@@ -1,22 +1,22 @@
 {
-  "computed_at": 1795989746.7935088,
-  "score": -35.5,
+  "computed_at": 1795993343.5645773,
+  "score": -37.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.5,
-      "note": "1h ↓ RSI 48 · 4h ↓ RSI 46 · 1d ↓ RSI 26 · 7d -1.4%",
+      "score": -69.9,
+      "note": "1h ↓ RSI 45 · 4h ↓ RSI 44 · 1d ↓ RSI 26 · 7d -1.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -36.3,
-      "note": "95 headlines · 6 bullish / 18 bearish",
+      "score": -43.4,
+      "note": "96 headlines · 5 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 20.3,
-      "note": "S&P +1.6% · DXY +0.3% · VIX 24",
+      "score": 26.4,
+      "note": "S&P +1.6% · DXY +0.0% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -57.1,
-      "note": "mcap -3.8% 24h · BTC dom 58.6%",
+      "score": -62.5,
+      "note": "mcap -4.2% 24h · BTC dom 58.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.4,
-      "note": "funding +0.0078% · taker buy 50.1%",
+      "score": 2.7,
+      "note": "funding +0.0081% · taker buy 49.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Digital Assets Thoughts Of The Week: Bitcoin, Nvidia, Stablecoins, Tokenization And Hacks",
+      "impact": "Bearish"
+    },
+    {
       "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
       "impact": "Bearish"
     },
     {
-      "title": "World liberty’s WLFI token plunges over 50% amid Binance dispute",
+      "title": "Bitcoin Recovers to $60,000 but ETF Outflows Persist; November Sets Record $5.78 Billion",
       "impact": "Bearish"
-    },
-    {
-      "title": "XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1795977065.3819861,
@@ -63,11 +63,11 @@
     "score": -27.8
   },
   "intraday": {
-    "score": -23.3,
+    "score": -25.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 47.4,
-    "btc_3h_return_pct": -1.86,
+    "btc_1h_rsi": 45.9,
+    "btc_3h_return_pct": -1.75,
     "btc_4h_rsi": 54.6,
     "btc_4h_above_ema20": true,
     "veto_short": false,
