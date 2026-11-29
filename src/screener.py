@@ -402,6 +402,26 @@ def passes_institutional_v3_gates(
     if details.get("us10y_alignment") == "HEADWIND":
         return False, "US 10Y Treasury Yield headwind (us10y_alignment=HEADWIND)"
 
+    # 1b. v7.0 Live BTC 1h Anti-Squeeze & Reversal Shield (prevents shorting into live 1h bounces!)
+    btc_note = str(((CURRENT_REGIME or {}).get("components") or {}).get("btc_momentum", {}).get("note") or "")
+    if (not is_long) and ("1h ↑" in btc_note):
+        return False, f"BTC 1h Anti-Squeeze Shield: BTC 1h is pumping UP ({btc_note}) — SHORT blocked"
+    if is_long and (not is_wz_reversal) and ("1h ↓" in btc_note):
+        return False, f"BTC 1h Dump Shield: BTC 1h is dumping DOWN ({btc_note}) — LONG blocked"
+    if btc_klines and len(btc_klines.get("close") or []) >= 25:
+        b_closes = [float(x) for x in btc_klines["close"][:-1]]
+        b_ema20 = smart_money._ema(b_closes, 20)[-1]
+        b_rsi = smart_money._rsi(b_closes, 14)
+        b_now = b_closes[-1]
+        b_prev2 = b_closes[-3] if len(b_closes) >= 3 else b_now
+        b_2bar_pct = ((b_now - b_prev2) / b_prev2 * 100.0) if b_prev2 > 0 else 0.0
+        if (not is_long) and b_ema20 is not None:
+            if (b_now > b_ema20 and (b_rsi is None or b_rsi >= 52.0)) or b_2bar_pct >= 0.45:
+                return False, f"BTC 1h Anti-Squeeze Shield: BTC above EMA20 / bouncing ({b_2bar_pct:+.2f}%, RSI {b_rsi}) — SHORT blocked"
+        if is_long and (not is_wz_reversal) and b_ema20 is not None:
+            if (b_now < b_ema20 and (b_rsi is None or b_rsi <= 48.0)) or b_2bar_pct <= -0.45:
+                return False, f"BTC 1h Dump Shield: BTC below EMA20 / dropping ({b_2bar_pct:+.2f}%, RSI {b_rsi}) — LONG blocked"
+
     # 2. US Macro Whipsaw Blackout Guard (FOMC / CPI / NFP 35-minute shock window)
     if recent_news_items:
         macro_chk = smart_money.check_macro_whipsaw_blackout(recent_news_items, now_utc=now_utc)
@@ -437,7 +457,7 @@ def passes_institutional_v3_gates(
 
     # 6b. Choppy / Sideways Market Filter (ADX >= 20.0 & Directional DI Alignment)
     # Validated on 58 live trades: ADX < 20 had -$4.73 net loss vs ADX >= 20 with 81.8% WR (+$37.37).
-    adx_raw = details.get("adx")
+    adx_raw = details.get("adx") if details.get("adx") is not None else details.get("adx_14")
     if adx_raw is not None:
         try:
             adx_num = float(adx_raw)
@@ -493,6 +513,52 @@ def passes_institutional_v3_gates(
             return False, liq_mag["reason"]
         if is_long and liq_mag.get("extreme_trap_long"):
             return False, liq_mag["reason"]
+        # v7.1 Active Short-Squeeze & Oversold Shield
+        rsi_cur = details.get("rsi_14")
+        if rsi_cur is not None and not is_wz_reversal:
+            try:
+                rsi_num = float(rsi_cur)
+                if (not is_long) and rsi_num < 32.0:
+                    return False, f"RSI oversold bottom trap (RSI {rsi_num:.1f} < 32.0 — SHORT blocked)"
+                if is_long and rsi_num > 68.0:
+                    return False, f"RSI overbought top trap (RSI {rsi_num:.1f} > 68.0 — LONG blocked)"
+            except (TypeError, ValueError):
+                pass
+
+        cvd_z_cur = details.get("cvd_zscore")
+        if cvd_z_cur is not None:
+            try:
+                cvd_num = float(cvd_z_cur)
+                if (not is_long) and cvd_num > 0.25:
+                    return False, f"positive buyer CVD impulse ({cvd_num:+.2f} > +0.25 — SHORT blocked)"
+                if is_long and cvd_num < -0.25:
+                    return False, f"negative seller CVD impulse ({cvd_num:+.2f} < -0.25 — LONG blocked)"
+            except (TypeError, ValueError):
+                pass
+
+        # Coin-level 1h EMA20 Higher-Low Reversal Check
+        if coin_klines and len(coin_klines.get("close") or []) >= 25:
+            c_cls = [float(x) for x in coin_klines["close"][:-1]]
+            c_lows = [float(x) for x in coin_klines["low"][:-1]]
+            c_highs = [float(x) for x in coin_klines["high"][:-1]]
+            c_ema20 = smart_money._ema(c_cls, 20)[-1]
+            if c_ema20 is not None and len(c_lows) >= 3:
+                if (not is_long) and c_cls[-1] > c_ema20 and c_lows[-1] > c_lows[-2]:
+                    return False, f"coin 1h structure already reversed UP above EMA20 (${c_ema20:.6g}) with higher-low — SHORT blocked"
+                if is_long and (not is_wz_reversal) and c_cls[-1] < c_ema20 and c_highs[-1] < c_highs[-2]:
+                    return False, f"coin 1h structure reversed DOWN below EMA20 (${c_ema20:.6g}) with lower-high — LONG blocked"
+
+        # Active Liquidation Squeeze Block (>=75% short liq above + negative funding OR oversold RSI OR OI <= 0.5%)
+        short_liq_share = float(liq_mag.get("short_liq_share_pct") or 50.0)
+        if (not is_long) and short_liq_share >= 75.0:
+            neg_fund = funding_pct is not None and float(funding_pct) <= -0.005
+            low_rsi = rsi_cur is not None and float(rsi_cur) < 34.0
+            flat_oi = oi_chg is not None and float(oi_chg) <= 0.5
+            if neg_fund or low_rsi or flat_oi:
+                return False, (
+                    f"active short-squeeze risk ({short_liq_share:.0f}% short liq above "
+                    f"at ${liq_mag['short_liq_above']:.6g}, RSI={rsi_cur}, OI={oi_chg}, funding={funding_pct})"
+                )
 
     # 8. Relative Strength (RS) vs. BTC Beta Filter
     if coin_klines and btc_klines and str(signal.get("symbol", "")).upper() != "BTCUSDT":
@@ -521,7 +587,7 @@ def passes_institutional_v3_gates(
             return False, ob_info["reason"]
         # Anti-Bottom-Chase Exhaustion Guard: When ADX >= 45 or directional DI >= 44, block if L2 book has opposing buyer/seller absorption
         ba_ratio = ob_info.get("bid_ask_ratio")
-        adx_val = float(details.get("adx") or 0.0)
+        adx_val = float(details.get("adx") or details.get("adx_14") or 0.0)
         minus_di_val = float(details.get("minus_di") or 0.0)
         plus_di_val = float(details.get("plus_di") or 0.0)
         if ba_ratio is not None:
@@ -1609,7 +1675,7 @@ def send_scan_summary(scanned, long_count, short_count, total_found, trend_long_
         "description": description,
         "fields": summary_fields,
         "footer": {
-            "text": "DeepPocket Tracker v6.4 — Strict ALIGNED H4+D1 & Decisive Regime (|Score| >= 20) Sniper"
+            "text": "DeepPocket Tracker v7.1 — Full 7-Bug Audit Fix (RSI/CVD/Squeeze Shield + Post-Settle Breaker + 1.40% SL)"
         },
     }
     payload = {"embeds": [embed]}
@@ -1872,6 +1938,14 @@ def main():
     def live_risk_block(signal):
         if signal.get("watch_only"):
             return None
+        streak_msg = quality_gate.loss_streak_pause(
+            os.path.join(os.path.dirname(__file__), "..", "deep_pocket_log.csv"),
+            extra_rows=journal_rows,
+            streak_limit=2,
+            lookback_hours=6.0,
+        )
+        if streak_msg:
+            return f"v7.0 Anti-Loss-Streak Pause: {streak_msg}"
         return breaker_message or risk_manager.check_new(signal, load_open())
 
     def register_for_sync(signal):
@@ -1881,7 +1955,17 @@ def main():
             raw_sl = float(signal["stop_loss"])
             if entry_p > 0 and raw_sl > 0:
                 risk_pct = abs(entry_p - raw_sl) / entry_p * 100.0
-                if risk_pct > smart_money.MAX_STOP_PCT:
+                if risk_pct < smart_money.MIN_STOP_PCT:
+                    # v7.0 Noise Floor: enforce >= 1.35% minimum SL distance so normal 15m wicks don't stop out winners
+                    raw_sl = round(
+                        entry_p * (1.0 - smart_money.MIN_STOP_PCT / 100.0)
+                        if is_l
+                        else entry_p * (1.0 + smart_money.MIN_STOP_PCT / 100.0),
+                        8,
+                    )
+                    signal["stop_loss"] = raw_sl
+                    signal["risk_pct"] = smart_money.MIN_STOP_PCT
+                elif risk_pct > smart_money.MAX_STOP_PCT:
                     # Cap maximum stop-loss distance at 2.25% ($2.25 on $100 trade) so 1 SL never exceeds 1 TP2 (+$2.45)
                     raw_sl = round(
                         entry_p * (1.0 - smart_money.MAX_STOP_PCT / 100.0)
@@ -1979,6 +2063,10 @@ def main():
               file=sys.stderr)
     silence_pre_cutover_positions(discord_cutover_ts)
     journal_rows = settle_open(get_tracker_klines)
+    # v7.1 Bug 2 Fix: refresh circuit breaker AFTER settling open trades so fresh SL hits count immediately!
+    breaker_message = risk_manager.breaker_reason()
+    if breaker_message:
+        print(f"[risk] post-settlement circuit breaker active: {breaker_message}")
     position_events = [row for row in journal_rows if row.get("outcome")]
     append_local(position_events)
     reportable_position_events = [row for row in position_events
@@ -2105,7 +2193,11 @@ def main():
                 strategy_policy_filtered += 1
                 record_rejection("unprofitable on historical candle backtest")
                 continue
-            selected["watch_only"] = policy == "WATCH_ONLY"
+            is_solo_non_core = (
+                len(selected.get("strategy_names") or []) < 2
+                and (selected.get("strategy_name") not in {"Smart Money Liquidity Sweep", "Smart Money CVD Breakdown", "Smart Money EMA20 Pullback"})
+            )
+            selected["watch_only"] = (policy == "WATCH_ONLY") or is_solo_non_core
             selected["backtest_approved"] = policy == "ACTIVE"
             family = quality_gate.family_of(selected.get("strategy_names", []))
             reason = quality_gate.check(selected, family, CURRENT_REGIME)

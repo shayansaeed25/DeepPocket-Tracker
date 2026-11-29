@@ -124,7 +124,8 @@ def independent_family_count(names, backtest_rankings=None):
         if name:
             if name in SMART_MONEY_STRATEGIES:
                 families.add(STRATEGY_FAMILY[name])
-                families.add("ORDERFLOW_CVD")
+                if name != "Future Admiral":
+                    families.add("ORDERFLOW_CVD")
             else:
                 families.add(STRATEGY_FAMILY.get(name, f"UNKNOWN:{name}"))
                 if isinstance(backtest_rankings, dict) and backtest_rankings.get(name, {}).get("approved"):

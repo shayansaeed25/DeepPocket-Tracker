@@ -22,8 +22,8 @@ import math
 from datetime import datetime, timezone
 from typing import Any
 
-MIN_STOP_PCT = 0.85
-MAX_STOP_PCT = 2.25
+MIN_STOP_PCT = 1.40
+MAX_STOP_PCT = 2.50
 
 # Fast Sniper TP1 / TP2 bounds (% of entry price) so +1.0%..+2.4% moves lock in TP1 + Break-Even
 SNIPER_TP1_MIN_PCT = 0.90
@@ -1532,10 +1532,18 @@ def evaluate_at_index(
         prev_c_fa = float(closes[idx - 1])
         slip_pct = abs(price - prev_c_fa) / prev_c_fa if prev_c_fa > 0 else 1.0
         if ema200 is not None and macd_val is not None and macd_sig is not None and adx_val_fa is not None:
-            if adx_val_fa > 20.0 and slip_pct <= 0.015:
+            if adx_val_fa >= 22.0 and slip_pct <= 0.015 and vol_ratio >= 1.25:
                 smc = _detect_recent_smc(opens, highs, lows, closes, idx, lookback=5)
-                # 5a. Future Admiral LONG (Exact v10.0 rules)
-                if price > ema200 and macd_val > macd_sig and smc["bull_smc"] and (btc_bearish_bias is not True) and not oi_quad["blocks_long"]:
+                # 5a. Future Admiral LONG (v7.0 Institutional Sniper: EMA20>EMA50>EMA200 + MACD + ADX>=22 + SMC + Buyer CVD)
+                if (
+                    price > ema20 > ema50
+                    and price > ema200
+                    and macd_val > macd_sig
+                    and smc["bull_smc"]
+                    and max(buy_share_1, buy_share_2) >= 0.53
+                    and (btc_bearish_bias is not True)
+                    and not oi_quad["blocks_long"]
+                ):
                     raw_sl = min(low_p - 0.30 * atr_val, price * (1.0 - MIN_STOP_PCT / 100.0))
                     risk_pct = (price - raw_sl) / price * 100.0
                     if (MIN_STOP_PCT - 1e-4) <= risk_pct <= MAX_STOP_PCT:
@@ -1548,7 +1556,7 @@ def evaluate_at_index(
                             "strategy_name": "Future Admiral",
                             "strategy_ids": [9005],
                             "strategy_names": ["Future Admiral"],
-                            "strategy_agreement_count": 2,
+                            "strategy_agreement_count": 1,
                             "timeframe": timeframe,
                             "direction": "LONG",
                             "action": "BUY",
@@ -1569,6 +1577,7 @@ def evaluate_at_index(
                                 "ema200": round(float(ema200), 8),
                                 "macd": macd_val,
                                 "macd_signal": macd_sig,
+                                "adx": adx_val_fa,
                                 "adx_14": adx_val_fa,
                                 "smc_type": smc_tag,
                                 "slippage_pct": round(slip_pct * 100.0, 2),
@@ -1584,8 +1593,16 @@ def evaluate_at_index(
                             },
                         })
 
-                # 5b. Future Admiral SHORT (Exact Bearish Mirror for Bearish Regimes)
-                if price < ema200 and macd_val < macd_sig and smc["bear_smc"] and (btc_bearish_bias is not False) and not oi_quad["blocks_short"]:
+                # 5b. Future Admiral SHORT (v7.0 Institutional Sniper: EMA20<EMA50<EMA200 + MACD + ADX>=22 + SMC + Seller CVD)
+                if (
+                    price < ema20 < ema50
+                    and price < ema200
+                    and macd_val < macd_sig
+                    and smc["bear_smc"]
+                    and min(buy_share_1, buy_share_2) <= 0.47
+                    and (btc_bearish_bias is not False)
+                    and not oi_quad["blocks_short"]
+                ):
                     raw_sl = max(high_p + 0.30 * atr_val, price * (1.0 + MIN_STOP_PCT / 100.0))
                     risk_pct = (raw_sl - price) / price * 100.0
                     if (MIN_STOP_PCT - 1e-4) <= risk_pct <= MAX_STOP_PCT:
@@ -1598,7 +1615,7 @@ def evaluate_at_index(
                             "strategy_name": "Future Admiral",
                             "strategy_ids": [9005],
                             "strategy_names": ["Future Admiral"],
-                            "strategy_agreement_count": 2,
+                            "strategy_agreement_count": 1,
                             "timeframe": timeframe,
                             "direction": "SHORT",
                             "action": "SELL",
@@ -1619,6 +1636,7 @@ def evaluate_at_index(
                                 "ema200": round(float(ema200), 8),
                                 "macd": macd_val,
                                 "macd_signal": macd_sig,
+                                "adx": adx_val_fa,
                                 "adx_14": adx_val_fa,
                                 "smc_type": smc_tag,
                                 "slippage_pct": round(slip_pct * 100.0, 2),

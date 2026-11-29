@@ -1,22 +1,22 @@
 {
-  "computed_at": 1795813345.2269855,
-  "score": -35.6,
+  "computed_at": 1795982544.9704509,
+  "score": -27.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -73.5,
-      "note": "1h ↓ RSI 37 · 4h ↓ RSI 44 · 1d ↓ RSI 26 · 7d -2.3%",
+      "score": -31.4,
+      "note": "1h ↑ RSI 66 · 4h ↓ RSI 55 · 1d ↓ RSI 31 · 7d -1.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -15.3,
-      "note": "133 headlines · 12 bullish / 16 bearish",
+      "score": -45.5,
+      "note": "91 headlines · 7 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 19.8,
-      "note": "S&P +1.6% · DXY +0.4% · VIX 24",
+      "score": 20.3,
+      "note": "S&P +1.6% · DXY +0.3% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -25,36 +25,36 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -43.6,
-      "note": "Fear & Greed 12 (Extreme Fear)",
+      "score": -44.8,
+      "note": "Fear & Greed 11 (Extreme Fear)",
       "weight": 0.1
     },
     "global": {
-      "score": -56.6,
-      "note": "mcap -3.8% 24h · BTC dom 57.7%",
+      "score": -38.3,
+      "note": "mcap -2.6% 24h · BTC dom 58.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.4,
-      "note": "funding +0.0013% · taker buy 50.1%",
+      "score": 3.1,
+      "note": "funding +0.0067% · taker buy 50.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin or XRP: Which Is Closer to Getting Back to Its All-Time High?",
+      "title": "Bitcoin Inflows surge as LTHs and Institutions step aside",
       "impact": "Bullish"
     },
     {
-      "title": "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff",
+      "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
       "impact": "Bearish"
     },
     {
-      "title": "Gold Rebounds Above $3,660: What Fed Rate Hike Bets Mean Next",
+      "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1795813347.8334599,
+  "last_report_ts": 1795977065.3819861,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.936,

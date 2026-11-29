@@ -216,7 +216,7 @@ class V60WZAndLiquidationTests(unittest.TestCase):
                 c = price + 0.35
                 h = c + 0.25
                 l = o - 0.20
-            v = 1500.0
+            v = 2400.0 if i == 228 else 1500.0
             opens.append(round(o, 4))
             highs.append(round(h, 4))
             lows.append(round(l, 4))
@@ -264,6 +264,78 @@ class V60WZAndLiquidationTests(unittest.TestCase):
             self.assertFalse(ok_partial)
             ok_aligned, reason = screener.passes_institutional_v3_gates(sig_aligned, backtest_rankings=None)
             self.assertTrue(ok_aligned, f"Expected ALIGNED SELL in -34.7 regime to pass, got: {reason}")
+        finally:
+            screener.CURRENT_REGIME = old_regime
+
+    def test_v70_btc_1h_anti_squeeze_shield_blocks_short_during_live_bounce(self):
+        bouncing_regime = {
+            "label": "BEARISH",
+            "score": -28.5,
+            "components": {
+                "btc_momentum": {"score": -31.4, "note": "1h ↑ RSI 66 · 4h ↓ RSI 55 · 1d ↓ RSI 31"}
+            },
+        }
+        dumping_regime = {
+            "label": "BEARISH",
+            "score": -34.7,
+            "components": {
+                "btc_momentum": {"score": -40.0, "note": "1h ↓ RSI 34 · 4h ↓ RSI 38 · 1d ↓ RSI 31"}
+            },
+        }
+        sig = {
+            "symbol": "TRXUSDT", "direction": "SELL", "action": "SELL",
+            "price": 0.2993, "stop_loss": 0.3040, "take_profit_1": 0.2960, "take_profit_2": 0.2925,
+            "strategy_name": "Future Admiral", "strategy_names": ["Future Admiral"],
+            "details": {
+                "session_name": "LONDON_NY_OVERLAP", "trend_alignment": "ALIGNED",
+                "trend_votes": {"4h": -1, "1d": -1}, "taker_buy_share_pct": 44.0,
+                "volume_ratio": 1.6, "adx": 26.0, "plus_di": 14.0, "minus_di": 32.0,
+            },
+        }
+        old_regime = screener.CURRENT_REGIME
+        try:
+            screener.CURRENT_REGIME = bouncing_regime
+            ok_bounce, reason = screener.passes_institutional_v3_gates(sig, backtest_rankings=None)
+            self.assertFalse(ok_bounce)
+            self.assertIn("Anti-Squeeze", reason)
+
+            screener.CURRENT_REGIME = dumping_regime
+            ok_dump, reason2 = screener.passes_institutional_v3_gates(sig, backtest_rankings=None)
+            self.assertTrue(ok_dump, f"Expected aligned SELL to pass, got: {reason2}")
+        finally:
+            screener.CURRENT_REGIME = old_regime
+
+    def test_v70_min_stop_floor_is_1_35_pct(self):
+        self.assertEqual(smart_money.MIN_STOP_PCT, 1.40)
+
+    def test_v71_blocks_oversold_rsi_and_positive_cvd_short_traps(self):
+        dump_regime = {
+            "label": "BEARISH", "score": -35.0,
+            "components": {"btc_momentum": {"score": -40.0, "note": "1h ↓ RSI 38 · 4h ↓ RSI 36 · 1d ↓ RSI 32"}},
+        }
+        kl = _make_capitulation_bounce_klines()
+        sig_rsi_trap = {
+            "symbol": "ADAUSDT", "direction": "SELL", "action": "SELL",
+            "price": 0.1421, "stop_loss": 0.1444, "take_profit_1": 0.1403, "take_profit_2": 0.1386,
+            "strategy_name": "Future Admiral", "strategy_names": ["Future Admiral", "Smart Vector"],
+            "details": {
+                "session_name": "LONDON_NY_OVERLAP", "trend_alignment": "ALIGNED",
+                "trend_votes": {"4h": -1, "1d": -1}, "taker_buy_share_pct": 44.0,
+                "volume_ratio": 1.7, "adx": 25.0, "plus_di": 14.0, "minus_di": 32.0,
+                "rsi_14": 21.5, "cvd_zscore": -0.5,
+            },
+        }
+        sig_cvd_trap = dict(sig_rsi_trap, details=dict(sig_rsi_trap["details"], rsi_14=42.0, cvd_zscore=1.62))
+        old_regime = screener.CURRENT_REGIME
+        try:
+            screener.CURRENT_REGIME = dump_regime
+            ok_rsi, r_rsi = screener.passes_institutional_v3_gates(sig_rsi_trap, backtest_rankings=None, coin_klines=kl)
+            self.assertFalse(ok_rsi)
+            self.assertIn("RSI oversold", r_rsi)
+
+            ok_cvd, r_cvd = screener.passes_institutional_v3_gates(sig_cvd_trap, backtest_rankings=None, coin_klines=kl)
+            self.assertFalse(ok_cvd)
+            self.assertIn("positive buyer CVD", r_cvd)
         finally:
             screener.CURRENT_REGIME = old_regime
 
