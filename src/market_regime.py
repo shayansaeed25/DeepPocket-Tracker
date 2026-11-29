@@ -218,14 +218,14 @@ def score_btc_intraday(k1h, k4h=None):
 
     intraday_score = round(s1h * 0.65 + s4h * 0.35, 1) if s4h is not None else round(s1h, 1)
     veto_short = bool(
-        (above_ema20_1h and rsi_1h >= 58.0)
-        or ret3h >= 0.80
-        or intraday_score >= 25.0
+        (above_ema20_1h and rsi_1h >= 62.0)
+        or ret3h >= 1.00
+        or intraday_score >= 35.0
     )
     veto_long = bool(
-        ((not above_ema20_1h) and rsi_1h <= 42.0)
-        or ret3h <= -0.80
-        or intraday_score <= -25.0
+        ((not above_ema20_1h) and rsi_1h <= 38.0)
+        or ret3h <= -1.00
+        or intraday_score <= -35.0
     )
     status = "BULLISH_BOUNCE" if veto_short else ("BEARISH_DUMP" if veto_long else "NEUTRAL")
     return {
@@ -712,9 +712,9 @@ def intraday_blocks_signal(regime, is_long):
     m = re.search(r"1h\s*([↑↓→])\s*RSI\s*(\d+(?:\.\d+)?)", note)
     if m:
         arrow, rsi_1h = m.group(1), float(m.group(2))
-        if (not is_long) and arrow == "↑" and rsi_1h >= 58.0:
+        if (not is_long) and arrow == "↑" and rsi_1h >= 62.0:
             return True, f"1H BTC Intraday Bounce Veto (cached note: 1h ↑ RSI {rsi_1h:.0f})"
-        if is_long and arrow == "↓" and rsi_1h <= 42.0:
+        if is_long and arrow == "↓" and rsi_1h <= 38.0:
             return True, f"1H BTC Intraday Dump Veto (cached note: 1h ↓ RSI {rsi_1h:.0f})"
     return False, None
 

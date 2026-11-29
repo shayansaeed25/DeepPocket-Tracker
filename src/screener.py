@@ -61,10 +61,10 @@ BUY_MIN_TAKER_BUY_PCT = 50.5   # Require buyers in control (>50.5% taker buy) on
 BEARISH_REGIME_NO_BUY_SCORE = -8.0
 BULLISH_REGIME_NO_SELL_SCORE = 10.0
 LIVE_REQUIRE_CONSENSUS = True      # v7.0: Solo signals had 40% SL rate (+$0.44) vs Consensus 26% SL (+$61.88)
-SHORT_MIN_RSI_FLOOR = 32.0         # v7.0: Block oversold bottom-shorting (Nov 29 SLs had RSI 21-28)
-LONG_MAX_RSI_CEILING = 68.0        # v7.0: Block overbought top-chasing
-SHORT_MAX_CVD_ZSCORE = 0.25        # v7.0: Block SHORT when spot buyers dominate CVD (e.g. TRX +1.62)
-LONG_MIN_CVD_ZSCORE = -0.25
+SHORT_MIN_RSI_FLOOR = 20.0         # v7.1 calibrated: only block extreme capitulation (<20), keep RSI 24-31 trend wins!
+LONG_MAX_RSI_CEILING = 80.0        # v7.1 calibrated: only block blow-off tops (>80)
+SHORT_MAX_CVD_ZSCORE = 0.80        # v7.1 calibrated: blocks strong buyer surge (e.g. TRX +1.62), keeps neutral +0.37 (DOT TP2)
+LONG_MIN_CVD_ZSCORE = -0.80
 
 CURRENT_REGIME = None
 
@@ -598,12 +598,8 @@ def passes_institutional_v3_gates(
         if ba_ratio is not None:
             if (not is_long) and (adx_val >= 45.0 or minus_di_val >= 44.0) and float(ba_ratio) >= 1.15:
                 return False, f"exhausted dump (ADX={adx_val:.1f}, -DI={minus_di_val:.1f}) into L2 buyer absorption ({float(ba_ratio):.2f}x bids/asks)"
-            if (not is_long) and liq_short_pct >= 75.0 and float(ba_ratio) >= 1.10:
-                return False, f"short-squeeze trap ({liq_short_pct:.0f}% short liqs above + L2 buyer absorption {float(ba_ratio):.2f}x)"
             if is_long and (adx_val >= 45.0 or plus_di_val >= 44.0) and float(ba_ratio) <= 0.85:
-                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)"
-            if is_long and (not is_wz_reversal) and liq_long_pct >= 75.0 and float(ba_ratio) <= 0.90:
-                return False, f"long-flush trap ({liq_long_pct:.0f}% long liqs below + L2 seller wall {float(ba_ratio):.2f}x)" 
+                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)" 
 
     # 10. Historical Vectorized Backtester Auto-Selector Gate
     if backtest_rankings:
@@ -1693,7 +1689,7 @@ def send_scan_summary(scanned, long_count, short_count, total_found, trend_long_
         "description": description,
         "fields": summary_fields,
         "footer": {
-            "text": "DeepPocket Terminal v7.0 — Intraday Bounce Veto · Squeeze Shield · Directional Circuit Breaker"
+            "text": "DeepPocket Terminal v7.1 — Intraday Bounce Veto · Squeeze Shield · Directional Circuit Breaker"
         },
     }
     payload = {"embeds": [embed]}
@@ -1834,7 +1830,7 @@ def send_discord_strategy_signal(signal):
         "title": f"{'🐋 ' if is_flow else '🎯 '}{factor}: {signal['symbol']} — {'BUY (LONG)' if is_long else 'SELL (SHORT)'}",
         "color": 3066993 if is_long else 15158332,
         "fields": fields,
-        "footer": {"text": "DeepPocket Terminal v7.0 · Consensus Sniper · Intraday Bounce Veto · Squeeze Shield"},
+        "footer": {"text": "DeepPocket Terminal v7.1 · Consensus Sniper · Intraday Bounce Veto · Squeeze Shield"},
     }]}
     try:
         resp = _post_discord(payload)

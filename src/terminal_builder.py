@@ -1,4 +1,4 @@
-"""DeepPocket Terminal v7.0 — Binance-Grade Interactive Dark Web Terminal Builder.
+"""DeepPocket Terminal v7.1 — Binance-Grade Interactive Dark Web Terminal Builder.
 
 Zero external dependencies (Python stdlib only). Reads the live persisted tracker state
 (`deep_pocket_log.csv`, `open_trades.json`, `market_regime.json`, `backtest_rankings.json`,
@@ -187,7 +187,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>DeepPocket Terminal v7.0 · Institutional Crypto Command Center</title>
+<title>DeepPocket Terminal v7.1 · Institutional Crypto Command Center</title>
 <style>
   :root {
     --bg: #0B0E11;
@@ -296,7 +296,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <div class="topbar">
   <div class="brand">
     <div class="logo">DP</div>
-    <div><h1>DeepPocket Terminal <span>v7.0 PRO</span></h1></div>
+    <div><h1>DeepPocket Terminal <span>v7.1 PRO</span></h1></div>
   </div>
   <div class="top-badges" id="topBadges"></div>
 </div>
@@ -401,7 +401,7 @@ function renderKPIs() {
     { lbl: "TP1+ Win Rate", val: `${k.win_rate_pct.toFixed(1)}%`, sub: `${k.tp2_hits} TP2 · ${k.be_hits} BE · ${k.sl_hits} SL`, cls: k.win_rate_pct >= 60 ? "pos" : "gold-txt" },
     { lbl: "Profit Factor", val: k.profit_factor.toFixed(2), sub: `${k.total_closed} Closed Paper Trades`, cls: k.profit_factor >= 1.5 ? "pos" : "gold-txt" },
     { lbl: "Max Drawdown", val: `${k.max_dd_pct.toFixed(2)}%`, sub: `SL Guard: 1.40%–2.50%`, cls: k.max_dd_pct <= 10 ? "gold-txt" : "neg" },
-    { lbl: "Protection Engine", val: "v7.0 ON", sub: `2-SL Dir. Breaker · RSI ≥32`, cls: "pos" },
+    { lbl: "Protection Engine", val: "v7.0 ON", sub: `2-SL Dir. Breaker · Anti-Paralysis`, cls: "pos" },
   ];
   document.getElementById("kpiGrid").innerHTML = items.map(it => `<div class="kpi"><div class="kpi-label">${it.lbl}</div><div class="kpi-val ${it.cls}">${it.val}</div><div class="kpi-sub">${it.sub}</div></div>`).join("");
 }
@@ -527,7 +527,7 @@ document.querySelectorAll(".ctrl-btn").forEach(btn => {
 });
 document.getElementById("searchCoin").addEventListener("input", renderLedger);
 renderTop(); renderKPIs(); renderEquityChart(); renderRegime(); renderOpenPositions(); renderDailyBars(); renderStrategies(); renderNews(); renderLedger();
-document.getElementById("footerTxt").textContent = `DeepPocket Terminal v7.0 · Generated ${DATA.generated_utc} · Paper Forward-Test Analytics (Not Financial Advice)`;
+document.getElementById("footerTxt").textContent = `DeepPocket Terminal v7.1 · Generated ${DATA.generated_utc} · Paper Forward-Test Analytics (Not Financial Advice)`;
 </script>
 </body>
 </html>
@@ -545,4 +545,4 @@ def build_terminal(output_path: Path | None = None) -> Path:
 
 if __name__ == "__main__":
     p = build_terminal()
-    print(f"Built DeepPocket Terminal v7.0 at: {p}")
+    print(f"Built DeepPocket Terminal v7.1 at: {p}")

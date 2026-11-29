@@ -82,7 +82,7 @@ class V70ProtectionAndTerminalTests(unittest.TestCase):
             "symbol": "ADAUSDT", "direction": "SHORT", "action": "SELL",
             "details": {
                 "session_name": "LONDON_NY_OVERLAP", "trend_alignment": "ALIGNED",
-                "taker_buy_share_pct": 44.0, "volume_ratio": 1.8, "adx": 30.0, "rsi_14": 21.5,
+                "taker_buy_share_pct": 44.0, "volume_ratio": 1.8, "adx": 30.0, "rsi_14": 18.5,
             },
         }
         sig_pos_cvd = {
@@ -152,6 +152,24 @@ class V70ProtectionAndTerminalTests(unittest.TestCase):
             self.assertNotIn("__DATA_JSON__", txt)
             self.assertIn("LIVE EQUITY CURVE", txt)
 
+
+    def test_v71_anti_paralysis_allows_normal_downtrend_momentum_winners(self):
+        bear_reg = {"score": -38.0, "label": "BEARISH", "components": {"btc_momentum": {"score": -35.0, "note": "1h ↓ RSI 46 · 4h ↓ RSI 40"}}}
+        sig_dot = {
+            "symbol": "DOTUSDT", "direction": "SHORT", "action": "SELL",
+            "details": {
+                "session_name": "LONDON_NY_OVERLAP", "trend_alignment": "ALIGNED",
+                "taker_buy_share_pct": 48.0, "cvd_zscore": 0.37, "volume_ratio": 1.3,
+                "adx": 26.0, "rsi_14": 27.5,
+            },
+        }
+        old_reg = screener.CURRENT_REGIME
+        try:
+            screener.CURRENT_REGIME = bear_reg
+            ok, why = screener.passes_institutional_v3_gates(sig_dot)
+            self.assertTrue(ok, f"Anti-paralysis violation! Winning momentum setup was blocked: {why}")
+        finally:
+            screener.CURRENT_REGIME = old_reg
 
 if __name__ == "__main__":
     unittest.main()

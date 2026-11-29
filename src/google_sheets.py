@@ -368,11 +368,11 @@ def build_market_radar_rows(regime: dict[str, Any] | None = None, breaker_status
         else ("🚫 LONGS VETOED (Red Dump)" if intra.get("veto_long") else "✅ Clear")
     )
     return [
-        ["⚡ DeepPocket Terminal v7.0 · Live Market Regime & Risk Radar", "Score / Level", "Status / Notes", "", "", "", "", "", ""],
+        ["⚡ DeepPocket Terminal v7.1 · Live Market Regime & Risk Radar", "Score / Level", "Status / Notes", "", "", "", "", "", ""],
         ["Composite BTC / Market Regime", f"{score:+.1f}/100" if score is not None else "n/a", label, "Intraday 1H/4H Radar", f"{intra.get('score', 'n/a')}", veto_txt, "Circuit Breaker", breaker_status, ""],
         ["BTC Multi-TF Momentum (30%)", str((comps.get("btc_momentum") or {}).get("score", "n/a")), str((comps.get("btc_momentum") or {}).get("note", "n/a")), "1H RSI / 3H Move", f"RSI {intra.get('btc_1h_rsi', 'n/a')} / {intra.get('btc_3h_return_pct', 'n/a')}%", str(intra.get("status", "N/A")), "SL Bounds", "1.40% – 2.50%", ""],
         ["US 10Y Treasury Yield (10%)", f"{us10y.get('level', 'n/a')}%", str((comps.get("us10y") or {}).get("note", "n/a")), "Macro (S&P·DXY·VIX)", str((comps.get("macro") or {}).get("score", "n/a")), str((comps.get("macro") or {}).get("note", "n/a")), "Consensus Rule", "2+ Families LIVE", ""],
-        ["Sentiment / Fear & Greed (10%)", str((comps.get("sentiment") or {}).get("score", "n/a")), str((comps.get("sentiment") or {}).get("note", "n/a")), "Derivatives / Flow", str((comps.get("derivatives") or {}).get("score", "n/a")), str((comps.get("derivatives") or {}).get("note", "n/a")), "RSI Shield", "Short >=32 / Long <=68", ""],
+        ["Sentiment / Fear & Greed (10%)", str((comps.get("sentiment") or {}).get("score", "n/a")), str((comps.get("sentiment") or {}).get("note", "n/a")), "Derivatives / Flow", str((comps.get("derivatives") or {}).get("score", "n/a")), str((comps.get("derivatives") or {}).get("note", "n/a")), "RSI Shield", "Short >=20 / Long <=80", ""],
         ["News Sentiment (20%)", str((comps.get("news") or {}).get("score", "n/a")), str((comps.get("news") or {}).get("note", "n/a")), "Global Crypto (10%)", str((comps.get("global") or {}).get("score", "n/a")), str((comps.get("global") or {}).get("note", "n/a")), "Dir. Breaker", "2 Same-Side SL -> 6h Pause", ""],
     ]
 

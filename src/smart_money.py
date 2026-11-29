@@ -932,21 +932,19 @@ def estimate_liquidation_magnets(
         )
 
     eff_rsi = rsi_val if rsi_val is not None else _rsi(closes[: use_idx + 1], 14)
+    # v7.1 calibrated (anti-paralysis): in normal downtrends short_share naturally sits 75-95%.
+    # Only hard-block when ALL extreme squeeze-capitulation conditions align simultaneously.
     squeeze_trap_short = bool(
-        short_share >= 75.0
-        and (
-            (funding_rate_pct is not None and float(funding_rate_pct) <= -0.005)
-            or (eff_rsi is not None and float(eff_rsi) <= 34.0)
-            or drz_val <= -1.5
-        )
+        short_share >= 85.0
+        and funding_rate_pct is not None
+        and float(funding_rate_pct) <= -0.015
+        and ((eff_rsi is not None and float(eff_rsi) <= 22.0) or drz_val <= -2.0)
     )
     squeeze_trap_long = bool(
-        long_share >= 75.0
-        and (
-            (funding_rate_pct is not None and float(funding_rate_pct) >= 0.020)
-            or (eff_rsi is not None and float(eff_rsi) >= 66.0)
-            or max_drz_val >= 1.5
-        )
+        long_share >= 85.0
+        and funding_rate_pct is not None
+        and float(funding_rate_pct) >= 0.030
+        and ((eff_rsi is not None and float(eff_rsi) >= 78.0) or max_drz_val >= 2.0)
     )
     squeeze_reason = None
     if squeeze_trap_short:
@@ -1624,7 +1622,7 @@ def evaluate_at_index(
 
                 # 5b. Future Admiral SHORT (v7.0 hardened: RSI >= 32 floor + seller CVD + wider SL + honest count=1)
                 fa_short_cvd_ok = min(buy_share_1, buy_share_2) <= 0.495 and cvd_z <= 0.25
-                fa_short_rsi_ok = rsi_val is None or float(rsi_val) >= 32.0
+                fa_short_rsi_ok = rsi_val is None or float(rsi_val) >= 20.0
                 if price < ema200 and macd_val < macd_sig and smc["bear_smc"] and fa_short_cvd_ok and fa_short_rsi_ok and (btc_bearish_bias is not False) and not oi_quad["blocks_short"]:
                     raw_sl = max(high_p + 0.85 * atr_val, price * (1.0 + MIN_STOP_PCT / 100.0))
                     risk_pct = (raw_sl - price) / price * 100.0
