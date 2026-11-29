@@ -1,17 +1,17 @@
 {
-  "computed_at": 1795982544.9704509,
-  "score": -27.3,
+  "computed_at": 1795986269.3572602,
+  "score": -26.8,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -31.4,
-      "note": "1h ↑ RSI 66 · 4h ↓ RSI 55 · 1d ↓ RSI 31 · 7d -1.4%",
+      "score": -38.2,
+      "note": "1h ↑ RSI 54 · 4h ↓ RSI 49 · 1d ↓ RSI 28 · 7d -1.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -45.5,
-      "note": "91 headlines · 7 bullish / 19 bearish",
+      "score": -44.5,
+      "note": "101 headlines · 5 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -25,32 +25,32 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -44.8,
-      "note": "Fear & Greed 11 (Extreme Fear)",
+      "score": -15.8,
+      "note": "Fear & Greed 11 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -38.3,
-      "note": "mcap -2.6% 24h · BTC dom 58.7%",
+      "score": -44.1,
+      "note": "mcap -2.9% 24h · BTC dom 58.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.1,
-      "note": "funding +0.0067% · taker buy 50.0%",
+      "score": 3.2,
+      "note": "funding +0.0068% · taker buy 50.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Inflows surge as LTHs and Institutions step aside",
-      "impact": "Bullish"
-    },
-    {
       "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
       "impact": "Bearish"
     },
     {
-      "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+      "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy",
       "impact": "Bearish"
     }
   ],
@@ -61,5 +61,17 @@
     "day_bps": 8.8,
     "week_bps": -11.6,
     "score": -27.8
-  }
+  },
+  "intraday": {
+    "score": 51.6,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 60.0,
+    "btc_3h_return_pct": 0.29,
+    "btc_4h_rsi": 54.6,
+    "btc_4h_above_ema20": true,
+    "veto_short": true,
+    "veto_long": false
+  },
+  "fear_greed_value": 11
 }
