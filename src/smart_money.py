@@ -22,7 +22,7 @@ import math
 from datetime import datetime, timezone
 from typing import Any
 
-MIN_STOP_PCT = 1.40
+MIN_STOP_PCT = 1.40   # v7.0: stops < 1.0% had 45.5% SL rate (2-5m wick-outs); 1.4-2.5% made +$47.56
 MAX_STOP_PCT = 2.50
 
 # Fast Sniper TP1 / TP2 bounds (% of entry price) so +1.0%..+2.4% moves lock in TP1 + Break-Even
@@ -786,6 +786,7 @@ def estimate_liquidation_magnets(
     idx: int | None = None,
     oi_change_pct: float | None = None,
     funding_rate_pct: float | None = None,
+    rsi_val: float | None = None,
 ) -> dict[str, Any]:
     """Estimate Short-Liquidation Clusters Above Price and Long-Liquidation Clusters Below Price
     using 100% free OHLCV 24h-72h swing pivots + 10x/25x/50x leverage bands + live OI & Funding skew.
@@ -803,6 +804,9 @@ def estimate_liquidation_magnets(
         "score_bonus_short": 0,
         "extreme_trap_short": False,
         "extreme_trap_long": False,
+        "squeeze_trap_short": False,
+        "squeeze_trap_long": False,
+        "squeeze_reason": None,
         "reason": None,
     }
     if not klines:
@@ -927,6 +931,35 @@ def estimate_liquidation_magnets(
             f"{long_share:.0f}% long liq magnet stacked below at ${long_magnet:.6g})"
         )
 
+    eff_rsi = rsi_val if rsi_val is not None else _rsi(closes[: use_idx + 1], 14)
+    squeeze_trap_short = bool(
+        short_share >= 75.0
+        and (
+            (funding_rate_pct is not None and float(funding_rate_pct) <= -0.005)
+            or (eff_rsi is not None and float(eff_rsi) <= 34.0)
+            or drz_val <= -1.5
+        )
+    )
+    squeeze_trap_long = bool(
+        long_share >= 75.0
+        and (
+            (funding_rate_pct is not None and float(funding_rate_pct) >= 0.020)
+            or (eff_rsi is not None and float(eff_rsi) >= 66.0)
+            or max_drz_val >= 1.5
+        )
+    )
+    squeeze_reason = None
+    if squeeze_trap_short:
+        squeeze_reason = (
+            f"short-squeeze liquidation trap ({short_share:.0f}% short liqs stacked above at "
+            f"${short_magnet:.6g}, RSI={eff_rsi}, funding={funding_rate_pct}%)"
+        )
+    elif squeeze_trap_long:
+        squeeze_reason = (
+            f"long-flush liquidation trap ({long_share:.0f}% long liqs stacked below at "
+            f"${long_magnet:.6g}, RSI={eff_rsi}, funding={funding_rate_pct}%)"
+        )
+
     return {
         "short_liq_above": round(short_magnet, 8),
         "short_liq_dist_pct": short_dist,
@@ -939,6 +972,9 @@ def estimate_liquidation_magnets(
         "score_bonus_short": bonus_short,
         "extreme_trap_short": extreme_trap_short,
         "extreme_trap_long": extreme_trap_long,
+        "squeeze_trap_short": squeeze_trap_short,
+        "squeeze_trap_long": squeeze_trap_long,
+        "squeeze_reason": squeeze_reason,
         "reason": reason,
     }
 
@@ -1532,19 +1568,12 @@ def evaluate_at_index(
         prev_c_fa = float(closes[idx - 1])
         slip_pct = abs(price - prev_c_fa) / prev_c_fa if prev_c_fa > 0 else 1.0
         if ema200 is not None and macd_val is not None and macd_sig is not None and adx_val_fa is not None:
-            if adx_val_fa >= 22.0 and slip_pct <= 0.015 and vol_ratio >= 1.25:
+            if adx_val_fa > 20.0 and slip_pct <= 0.015:
                 smc = _detect_recent_smc(opens, highs, lows, closes, idx, lookback=5)
-                # 5a. Future Admiral LONG (v7.0 Institutional Sniper: EMA20>EMA50>EMA200 + MACD + ADX>=22 + SMC + Buyer CVD)
-                if (
-                    price > ema20 > ema50
-                    and price > ema200
-                    and macd_val > macd_sig
-                    and smc["bull_smc"]
-                    and max(buy_share_1, buy_share_2) >= 0.53
-                    and (btc_bearish_bias is not True)
-                    and not oi_quad["blocks_long"]
-                ):
-                    raw_sl = min(low_p - 0.30 * atr_val, price * (1.0 - MIN_STOP_PCT / 100.0))
+                # 5a. Future Admiral LONG (v7.0 hardened: CVD + wider SL + honest agreement_count=1)
+                fa_long_cvd_ok = max(buy_share_1, buy_share_2) >= 0.505 and cvd_z >= -0.25
+                if price > ema200 and macd_val > macd_sig and smc["bull_smc"] and fa_long_cvd_ok and (btc_bearish_bias is not True) and not oi_quad["blocks_long"]:
+                    raw_sl = min(low_p - 0.85 * atr_val, price * (1.0 - MIN_STOP_PCT / 100.0))
                     risk_pct = (price - raw_sl) / price * 100.0
                     if (MIN_STOP_PCT - 1e-4) <= risk_pct <= MAX_STOP_PCT:
                         tp1, tp2, r_pct = compute_sniper_targets(price, raw_sl, is_long=True)
@@ -1593,17 +1622,11 @@ def evaluate_at_index(
                             },
                         })
 
-                # 5b. Future Admiral SHORT (v7.0 Institutional Sniper: EMA20<EMA50<EMA200 + MACD + ADX>=22 + SMC + Seller CVD)
-                if (
-                    price < ema20 < ema50
-                    and price < ema200
-                    and macd_val < macd_sig
-                    and smc["bear_smc"]
-                    and min(buy_share_1, buy_share_2) <= 0.47
-                    and (btc_bearish_bias is not False)
-                    and not oi_quad["blocks_short"]
-                ):
-                    raw_sl = max(high_p + 0.30 * atr_val, price * (1.0 + MIN_STOP_PCT / 100.0))
+                # 5b. Future Admiral SHORT (v7.0 hardened: RSI >= 32 floor + seller CVD + wider SL + honest count=1)
+                fa_short_cvd_ok = min(buy_share_1, buy_share_2) <= 0.495 and cvd_z <= 0.25
+                fa_short_rsi_ok = rsi_val is None or float(rsi_val) >= 32.0
+                if price < ema200 and macd_val < macd_sig and smc["bear_smc"] and fa_short_cvd_ok and fa_short_rsi_ok and (btc_bearish_bias is not False) and not oi_quad["blocks_short"]:
+                    raw_sl = max(high_p + 0.85 * atr_val, price * (1.0 + MIN_STOP_PCT / 100.0))
                     risk_pct = (raw_sl - price) / price * 100.0
                     if (MIN_STOP_PCT - 1e-4) <= risk_pct <= MAX_STOP_PCT:
                         tp1, tp2, r_pct = compute_sniper_targets(price, raw_sl, is_long=False)

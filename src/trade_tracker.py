@@ -425,7 +425,12 @@ def settle_open(fetch_klines):
                     trade["stop_loss"] = tp1
                     trade["ratchet_locked_tp1"] = True
             if stop_hit:
-                outcome = "BE_HIT" if (trade.get("break_even_activated") or trade.get("tp1_hit") or trade.get("ratchet_locked_tp1")) else "SL_HIT"
+                is_protected_be = bool(
+                    trade.get("break_even_activated")
+                    or trade.get("tp1_hit")
+                    or trade.get("ratchet_locked_tp1")
+                )
+                outcome = "BE_HIT" if is_protected_be else "SL_HIT"
                 hits.append((candle_ts, outcome, stop))
                 break
             if tp2_hit:

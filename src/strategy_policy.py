@@ -114,18 +114,27 @@ def classify_strategy_with_backtest(names, direction, backtest_rankings=None):
     return classify_strategy_group(names, direction)
 
 
+TRUE_CVD_STRATEGIES = frozenset({
+    "Smart Money Liquidity Sweep",
+    "Smart Money CVD Breakdown",
+    "Smart Money EMA20 Pullback",
+    "WZ Reversal & Liquidity Magnet",
+})
+
+
 def independent_family_count(names, backtest_rankings=None):
     """How many DIFFERENT indicator/orderflow families are in a group.
-    Strategies proven profitable on historical candles (`approved == True`) combine technical
-    structure + empirical historical edge (minimum 2 evidence families)."""
+    v7.0 fix: Future Admiral is a pure price/EMA200/MACD/SMC rule and NO LONGER receives
+    synthetic ORDERFLOW_CVD family credit."""
     families = set()
     for name in names:
         name = str(name).strip()
         if name:
-            if name in SMART_MONEY_STRATEGIES:
+            if name in TRUE_CVD_STRATEGIES:
                 families.add(STRATEGY_FAMILY[name])
-                if name != "Future Admiral":
-                    families.add("ORDERFLOW_CVD")
+                families.add("ORDERFLOW_CVD")
+            elif name in SMART_MONEY_STRATEGIES:
+                families.add(STRATEGY_FAMILY[name])
             else:
                 families.add(STRATEGY_FAMILY.get(name, f"UNKNOWN:{name}"))
                 if isinstance(backtest_rankings, dict) and backtest_rankings.get(name, {}).get("approved"):

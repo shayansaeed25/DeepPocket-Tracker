@@ -52,7 +52,7 @@ jobs:
           for f in last_signals.txt open_trades.json deep_pocket_log.csv dex_flow_state.json \
                    sheet_sync_pending.json discord_alert_cutover.json dashboard_reset.json \
                    market_regime.json recent_news.json seen_news.txt daily_board.json \
-                   quality_symbols_cache.json backtest_rankings.json; do
+                   quality_symbols_cache.json backtest_rankings.json terminal/index.html; do
             if [ -e "$f" ]; then git add -f "$f"; fi
           done
           if ! git diff --cached --quiet; then

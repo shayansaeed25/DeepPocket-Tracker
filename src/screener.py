@@ -48,6 +48,7 @@ import signal_quality
 import daily_board
 import smart_money
 import backtester
+import strategy_policy as strategy_policy_module
 
 WHALE_VOLUME_ENABLED = False
 ONCHAIN_DEX_LIVE_ENABLED = os.environ.get("ENABLE_ONCHAIN_DEX_LIVE", "0") == "1"  # Disabled: 0% WR in live audit
@@ -59,6 +60,11 @@ SELL_MAX_TAKER_BUY_PCT = 49.5  # Require sellers in control (<49.5% taker buy) o
 BUY_MIN_TAKER_BUY_PCT = 50.5   # Require buyers in control (>50.5% taker buy) on LONGs
 BEARISH_REGIME_NO_BUY_SCORE = -8.0
 BULLISH_REGIME_NO_SELL_SCORE = 10.0
+LIVE_REQUIRE_CONSENSUS = True      # v7.0: Solo signals had 40% SL rate (+$0.44) vs Consensus 26% SL (+$61.88)
+SHORT_MIN_RSI_FLOOR = 32.0         # v7.0: Block oversold bottom-shorting (Nov 29 SLs had RSI 21-28)
+LONG_MAX_RSI_CEILING = 68.0        # v7.0: Block overbought top-chasing
+SHORT_MAX_CVD_ZSCORE = 0.25        # v7.0: Block SHORT when spot buyers dominate CVD (e.g. TRX +1.62)
+LONG_MIN_CVD_ZSCORE = -0.25
 
 CURRENT_REGIME = None
 
@@ -402,25 +408,24 @@ def passes_institutional_v3_gates(
     if details.get("us10y_alignment") == "HEADWIND":
         return False, "US 10Y Treasury Yield headwind (us10y_alignment=HEADWIND)"
 
-    # 1b. v7.0 Live BTC 1h Anti-Squeeze & Reversal Shield (prevents shorting into live 1h bounces!)
-    btc_note = str(((CURRENT_REGIME or {}).get("components") or {}).get("btc_momentum", {}).get("note") or "")
-    if (not is_long) and ("1h ↑" in btc_note):
-        return False, f"BTC 1h Anti-Squeeze Shield: BTC 1h is pumping UP ({btc_note}) — SHORT blocked"
-    if is_long and (not is_wz_reversal) and ("1h ↓" in btc_note):
-        return False, f"BTC 1h Dump Shield: BTC 1h is dumping DOWN ({btc_note}) — LONG blocked"
-    if btc_klines and len(btc_klines.get("close") or []) >= 25:
-        b_closes = [float(x) for x in btc_klines["close"][:-1]]
-        b_ema20 = smart_money._ema(b_closes, 20)[-1]
-        b_rsi = smart_money._rsi(b_closes, 14)
-        b_now = b_closes[-1]
-        b_prev2 = b_closes[-3] if len(b_closes) >= 3 else b_now
-        b_2bar_pct = ((b_now - b_prev2) / b_prev2 * 100.0) if b_prev2 > 0 else 0.0
-        if (not is_long) and b_ema20 is not None:
-            if (b_now > b_ema20 and (b_rsi is None or b_rsi >= 52.0)) or b_2bar_pct >= 0.45:
-                return False, f"BTC 1h Anti-Squeeze Shield: BTC above EMA20 / bouncing ({b_2bar_pct:+.2f}%, RSI {b_rsi}) — SHORT blocked"
-        if is_long and (not is_wz_reversal) and b_ema20 is not None:
-            if (b_now < b_ema20 and (b_rsi is None or b_rsi <= 48.0)) or b_2bar_pct <= -0.45:
-                return False, f"BTC 1h Dump Shield: BTC below EMA20 / dropping ({b_2bar_pct:+.2f}%, RSI {b_rsi}) — LONG blocked"
+    # 1b. v7.0 Live 1H/4H Intraday Reversal & Bounce Veto
+    if not is_wz_reversal:
+        intra_blocked, intra_reason = market_regime.intraday_blocks_signal(CURRENT_REGIME, is_long)
+        if intra_blocked:
+            return False, intra_reason
+        if btc_klines and len((btc_klines.get("close") or [])) >= 26:
+            btc_intra = market_regime.score_btc_intraday(btc_klines)
+            if isinstance(btc_intra, dict):
+                if (not is_long) and btc_intra.get("veto_short"):
+                    return False, (
+                        f"live BTC 1h bounce veto (1h RSI {btc_intra.get('btc_1h_rsi')}, "
+                        f"3h {float(btc_intra.get('btc_3h_return_pct') or 0):+.2f}%)"
+                    )
+                if is_long and btc_intra.get("veto_long"):
+                    return False, (
+                        f"live BTC 1h dump veto (1h RSI {btc_intra.get('btc_1h_rsi')}, "
+                        f"3h {float(btc_intra.get('btc_3h_return_pct') or 0):+.2f}%)"
+                    )
 
     # 2. US Macro Whipsaw Blackout Guard (FOMC / CPI / NFP 35-minute shock window)
     if recent_news_items:
@@ -439,6 +444,18 @@ def passes_institutional_v3_gates(
     if (not is_wz_reversal) and trend_align != "ALIGNED":
         return False, f"H4+D1 trend structure is {trend_align} (requires strict ALIGNED on both 4h and 1d)"
 
+    # 4b. v7.0 Coin Local Structure Reclaim Guard
+    if (not is_wz_reversal) and coin_klines and len((coin_klines.get("close") or [])) >= 25:
+        c_closed = coin_klines["close"][:-1]
+        l_closed = (coin_klines.get("low") or [])[:-1]
+        h_closed = (coin_klines.get("high") or [])[:-1]
+        c_ema20 = ema(c_closed, 20)
+        if len(c_ema20) >= 2 and c_ema20[-1] is not None and c_ema20[-2] is not None and len(l_closed) >= 3 and len(h_closed) >= 3:
+            if (not is_long) and c_closed[-1] > c_ema20[-1] and c_closed[-2] > c_ema20[-2] and l_closed[-1] > l_closed[-2]:
+                return False, "coin reclaimed local EMA20 with higher lows (SHORT blocked)"
+            if is_long and c_closed[-1] < c_ema20[-1] and c_closed[-2] < c_ema20[-2] and h_closed[-1] < h_closed[-2]:
+                return False, "coin broke below local EMA20 with lower highs (LONG blocked)"
+
     # 5. Spot Taker CVD Alignment Gate
     t_buy_pct = details.get("taker_buy_share_pct")
     t_buy_frac = None
@@ -449,6 +466,18 @@ def passes_institutional_v3_gates(
             return False, f"opposing spot buyer absorption ({t_val:.1f}% taker buy > {SELL_MAX_TAKER_BUY_PCT}%)"
         if is_long and t_val < BUY_MIN_TAKER_BUY_PCT:
             return False, f"opposing spot seller pressure ({t_val:.1f}% taker buy < {BUY_MIN_TAKER_BUY_PCT}%)"
+
+    # 5b. v7.0 Spot CVD Z-Score Directional Check
+    cvd_z_raw = details.get("cvd_zscore")
+    if cvd_z_raw is not None:
+        try:
+            cvd_z_num = float(cvd_z_raw)
+            if (not is_long) and cvd_z_num > SHORT_MAX_CVD_ZSCORE:
+                return False, f"positive buyer CVD delta on SHORT (cvd_z={cvd_z_num:+.2f} > {SHORT_MAX_CVD_ZSCORE:+.2f})"
+            if is_long and (not is_wz_reversal) and cvd_z_num < LONG_MIN_CVD_ZSCORE:
+                return False, f"negative seller CVD delta on LONG (cvd_z={cvd_z_num:+.2f} < {LONG_MIN_CVD_ZSCORE:+.2f})"
+        except (TypeError, ValueError):
+            pass
 
     # 6. Minimum Volume Expansion Gate
     vol_ratio = details.get("volume_ratio")
@@ -463,6 +492,22 @@ def passes_institutional_v3_gates(
             adx_num = float(adx_raw)
             if adx_num < 20.0:
                 return False, f"choppy/ranging market (ADX {adx_num:.1f} < 20.0 minimum)"
+        except (TypeError, ValueError):
+            pass
+
+    # 6c. v7.0 RSI Exhaustion Floor / Ceiling
+    rsi_raw = details.get("rsi_14")
+    if rsi_raw is None and coin_klines and len((coin_klines.get("close") or [])) >= 18:
+        rsi_raw = smart_money._rsi(coin_klines["close"][:-1], 14)
+        if rsi_raw is not None:
+            details["rsi_14"] = rsi_raw
+    if rsi_raw is not None:
+        try:
+            rsi_num = float(rsi_raw)
+            if (not is_long) and rsi_num < SHORT_MIN_RSI_FLOOR:
+                return False, f"oversold bottom-chase SHORT blocked (RSI {rsi_num:.1f} < {SHORT_MIN_RSI_FLOOR:.0f})"
+            if is_long and (not is_wz_reversal) and rsi_num > LONG_MAX_RSI_CEILING:
+                return False, f"overbought top-chase LONG blocked (RSI {rsi_num:.1f} > {LONG_MAX_RSI_CEILING:.0f})"
         except (TypeError, ValueError):
             pass
     p_di_raw, m_di_raw = details.get("plus_di"), details.get("minus_di")
@@ -499,7 +544,7 @@ def passes_institutional_v3_gates(
     # 7b. Free Institutional Liquidation Magnet Telemetry & Extreme-Trap Guard (NO analysis paralysis)
     if coin_klines:
         liq_mag = smart_money.estimate_liquidation_magnets(
-            coin_klines, oi_change_pct=oi_chg, funding_rate_pct=funding_pct
+            coin_klines, oi_change_pct=oi_chg, funding_rate_pct=funding_pct, rsi_val=details.get("rsi_14")
         )
         if liq_mag.get("short_liq_above") is not None:
             details.setdefault("liq_short_above", liq_mag["short_liq_above"])
@@ -511,54 +556,12 @@ def passes_institutional_v3_gates(
             details.setdefault("liq_long_share_pct", liq_mag["long_liq_share_pct"])
         if (not is_long) and liq_mag.get("extreme_trap_short"):
             return False, liq_mag["reason"]
-        if is_long and liq_mag.get("extreme_trap_long"):
+        if (not is_long) and liq_mag.get("squeeze_trap_short"):
+            return False, liq_mag["squeeze_reason"]
+        if is_long and (not is_wz_reversal) and liq_mag.get("extreme_trap_long"):
             return False, liq_mag["reason"]
-        # v7.1 Active Short-Squeeze & Oversold Shield
-        rsi_cur = details.get("rsi_14")
-        if rsi_cur is not None and not is_wz_reversal:
-            try:
-                rsi_num = float(rsi_cur)
-                if (not is_long) and rsi_num < 32.0:
-                    return False, f"RSI oversold bottom trap (RSI {rsi_num:.1f} < 32.0 — SHORT blocked)"
-                if is_long and rsi_num > 68.0:
-                    return False, f"RSI overbought top trap (RSI {rsi_num:.1f} > 68.0 — LONG blocked)"
-            except (TypeError, ValueError):
-                pass
-
-        cvd_z_cur = details.get("cvd_zscore")
-        if cvd_z_cur is not None:
-            try:
-                cvd_num = float(cvd_z_cur)
-                if (not is_long) and cvd_num > 0.25:
-                    return False, f"positive buyer CVD impulse ({cvd_num:+.2f} > +0.25 — SHORT blocked)"
-                if is_long and cvd_num < -0.25:
-                    return False, f"negative seller CVD impulse ({cvd_num:+.2f} < -0.25 — LONG blocked)"
-            except (TypeError, ValueError):
-                pass
-
-        # Coin-level 1h EMA20 Higher-Low Reversal Check
-        if coin_klines and len(coin_klines.get("close") or []) >= 25:
-            c_cls = [float(x) for x in coin_klines["close"][:-1]]
-            c_lows = [float(x) for x in coin_klines["low"][:-1]]
-            c_highs = [float(x) for x in coin_klines["high"][:-1]]
-            c_ema20 = smart_money._ema(c_cls, 20)[-1]
-            if c_ema20 is not None and len(c_lows) >= 3:
-                if (not is_long) and c_cls[-1] > c_ema20 and c_lows[-1] > c_lows[-2]:
-                    return False, f"coin 1h structure already reversed UP above EMA20 (${c_ema20:.6g}) with higher-low — SHORT blocked"
-                if is_long and (not is_wz_reversal) and c_cls[-1] < c_ema20 and c_highs[-1] < c_highs[-2]:
-                    return False, f"coin 1h structure reversed DOWN below EMA20 (${c_ema20:.6g}) with lower-high — LONG blocked"
-
-        # Active Liquidation Squeeze Block (>=75% short liq above + negative funding OR oversold RSI OR OI <= 0.5%)
-        short_liq_share = float(liq_mag.get("short_liq_share_pct") or 50.0)
-        if (not is_long) and short_liq_share >= 75.0:
-            neg_fund = funding_pct is not None and float(funding_pct) <= -0.005
-            low_rsi = rsi_cur is not None and float(rsi_cur) < 34.0
-            flat_oi = oi_chg is not None and float(oi_chg) <= 0.5
-            if neg_fund or low_rsi or flat_oi:
-                return False, (
-                    f"active short-squeeze risk ({short_liq_share:.0f}% short liq above "
-                    f"at ${liq_mag['short_liq_above']:.6g}, RSI={rsi_cur}, OI={oi_chg}, funding={funding_pct})"
-                )
+        if is_long and (not is_wz_reversal) and liq_mag.get("squeeze_trap_long"):
+            return False, liq_mag["squeeze_reason"]
 
     # 8. Relative Strength (RS) vs. BTC Beta Filter
     if coin_klines and btc_klines and str(signal.get("symbol", "")).upper() != "BTCUSDT":
@@ -585,16 +588,22 @@ def passes_institutional_v3_gates(
             details["orderbook_ask_usd"] = ob_info["ask_usd"]
         if not ob_info["ok"]:
             return False, ob_info["reason"]
-        # Anti-Bottom-Chase Exhaustion Guard: When ADX >= 45 or directional DI >= 44, block if L2 book has opposing buyer/seller absorption
+        # Anti-Bottom-Chase Exhaustion Guard (v7.0: checks both `adx` and `adx_14` + squeeze magnet absorption)
         ba_ratio = ob_info.get("bid_ask_ratio")
         adx_val = float(details.get("adx") or details.get("adx_14") or 0.0)
         minus_di_val = float(details.get("minus_di") or 0.0)
         plus_di_val = float(details.get("plus_di") or 0.0)
+        liq_short_pct = float(details.get("liq_short_share_pct") or 50.0)
+        liq_long_pct = float(details.get("liq_long_share_pct") or 50.0)
         if ba_ratio is not None:
             if (not is_long) and (adx_val >= 45.0 or minus_di_val >= 44.0) and float(ba_ratio) >= 1.15:
                 return False, f"exhausted dump (ADX={adx_val:.1f}, -DI={minus_di_val:.1f}) into L2 buyer absorption ({float(ba_ratio):.2f}x bids/asks)"
+            if (not is_long) and liq_short_pct >= 75.0 and float(ba_ratio) >= 1.10:
+                return False, f"short-squeeze trap ({liq_short_pct:.0f}% short liqs above + L2 buyer absorption {float(ba_ratio):.2f}x)"
             if is_long and (adx_val >= 45.0 or plus_di_val >= 44.0) and float(ba_ratio) <= 0.85:
-                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)" 
+                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)"
+            if is_long and (not is_wz_reversal) and liq_long_pct >= 75.0 and float(ba_ratio) <= 0.90:
+                return False, f"long-flush trap ({liq_long_pct:.0f}% long liqs below + L2 seller wall {float(ba_ratio):.2f}x)" 
 
     # 10. Historical Vectorized Backtester Auto-Selector Gate
     if backtest_rankings:
@@ -1656,6 +1665,15 @@ def send_scan_summary(scanned, long_count, short_count, total_found, trend_long_
             "inline": True,
         },
     ]
+    gb_status = risk_manager.breaker_reason()
+    short_dir_status = risk_manager.directional_breaker_reason("SHORT")
+    long_dir_status = risk_manager.directional_breaker_reason("LONG")
+    breaker_parts = [x for x in (gb_status, short_dir_status, long_dir_status) if x]
+    summary_fields.append({
+        "name": "🛡️ Risk & Circuit Breaker Status",
+        "value": " | ".join(breaker_parts)[:900] if breaker_parts else "✅ All Risk Guards GREEN (Global & Directional)",
+        "inline": False,
+    })
     if backtest_rankings:
         active_str, disabled_str = backtester.format_discord_league_table(backtest_rankings)
         summary_fields.append({
@@ -1675,7 +1693,7 @@ def send_scan_summary(scanned, long_count, short_count, total_found, trend_long_
         "description": description,
         "fields": summary_fields,
         "footer": {
-            "text": "DeepPocket Tracker v7.1 — Full 7-Bug Audit Fix (RSI/CVD/Squeeze Shield + Post-Settle Breaker + 1.40% SL)"
+            "text": "DeepPocket Terminal v7.0 — Intraday Bounce Veto · Squeeze Shield · Directional Circuit Breaker"
         },
     }
     payload = {"embeds": [embed]}
@@ -1816,7 +1834,7 @@ def send_discord_strategy_signal(signal):
         "title": f"{'🐋 ' if is_flow else '🎯 '}{factor}: {signal['symbol']} — {'BUY (LONG)' if is_long else 'SELL (SHORT)'}",
         "color": 3066993 if is_long else 15158332,
         "fields": fields,
-        "footer": {"text": "DeepPocket Tracker v6.0 · WZ Math + Liquidation Magnet + Live OI/Funding"},
+        "footer": {"text": "DeepPocket Terminal v7.0 · Consensus Sniper · Intraday Bounce Veto · Squeeze Shield"},
     }]}
     try:
         resp = _post_discord(payload)
@@ -1931,22 +1949,18 @@ def main():
 
     synced_signal_ids = set()
 
-    breaker_message = risk_manager.breaker_reason()
-    if breaker_message:
-        print(f"[risk] circuit breaker active: {breaker_message}")
+    breaker_message = None  # v7.0: computed AFTER settle_open() so fresh SLs from this scan trip immediately!
 
     def live_risk_block(signal):
         if signal.get("watch_only"):
             return None
-        streak_msg = quality_gate.loss_streak_pause(
-            os.path.join(os.path.dirname(__file__), "..", "deep_pocket_log.csv"),
-            extra_rows=journal_rows,
-            streak_limit=2,
-            lookback_hours=6.0,
-        )
-        if streak_msg:
-            return f"v7.0 Anti-Loss-Streak Pause: {streak_msg}"
-        return breaker_message or risk_manager.check_new(signal, load_open())
+        if breaker_message:
+            return breaker_message
+        direction = signal.get("direction") or signal.get("action")
+        dir_pause = risk_manager.directional_breaker_reason(direction)
+        if dir_pause:
+            return dir_pause
+        return risk_manager.check_new(signal, load_open())
 
     def register_for_sync(signal):
         if signal.get("price") and signal.get("stop_loss"):
@@ -1956,7 +1970,6 @@ def main():
             if entry_p > 0 and raw_sl > 0:
                 risk_pct = abs(entry_p - raw_sl) / entry_p * 100.0
                 if risk_pct < smart_money.MIN_STOP_PCT:
-                    # v7.0 Noise Floor: enforce >= 1.35% minimum SL distance so normal 15m wicks don't stop out winners
                     raw_sl = round(
                         entry_p * (1.0 - smart_money.MIN_STOP_PCT / 100.0)
                         if is_l
@@ -1966,7 +1979,6 @@ def main():
                     signal["stop_loss"] = raw_sl
                     signal["risk_pct"] = smart_money.MIN_STOP_PCT
                 elif risk_pct > smart_money.MAX_STOP_PCT:
-                    # Cap maximum stop-loss distance at 2.25% ($2.25 on $100 trade) so 1 SL never exceeds 1 TP2 (+$2.45)
                     raw_sl = round(
                         entry_p * (1.0 - smart_money.MAX_STOP_PCT / 100.0)
                         if is_l
@@ -2063,12 +2075,17 @@ def main():
               file=sys.stderr)
     silence_pre_cutover_positions(discord_cutover_ts)
     journal_rows = settle_open(get_tracker_klines)
-    # v7.1 Bug 2 Fix: refresh circuit breaker AFTER settling open trades so fresh SL hits count immediately!
-    breaker_message = risk_manager.breaker_reason()
-    if breaker_message:
-        print(f"[risk] post-settlement circuit breaker active: {breaker_message}")
     position_events = [row for row in journal_rows if row.get("outcome")]
     append_local(position_events)
+
+    # v7.0: Re-evaluate circuit breaker AFTER settling open positions so fresh SL hits block immediately
+    breaker_message = risk_manager.breaker_reason()
+    if breaker_message:
+        print(f"[risk] circuit breaker active (post-settlement): {breaker_message}")
+    for side_chk in ("LONG", "SHORT"):
+        dir_msg = risk_manager.directional_breaker_reason(side_chk)
+        if dir_msg:
+            print(f"[risk] {dir_msg}")
     reportable_position_events = [row for row in position_events
                                   if not row.get("suppress_discord_updates")]
     queue_sheet_rows(reportable_position_events)
@@ -2156,10 +2173,19 @@ def main():
             backtester.save_rankings(backtest_rankings)
             backtester.write_markdown_report(backtest_rankings)
             try:
-                from google_sheets import sync_historical_backtest_table
+                from google_sheets import sync_historical_backtest_table, sync_market_radar_panel
                 sync_historical_backtest_table(backtest_rankings)
+                _b_parts = [x for x in (
+                    breaker_message,
+                    risk_manager.directional_breaker_reason("SHORT"),
+                    risk_manager.directional_breaker_reason("LONG"),
+                ) if x]
+                sync_market_radar_panel(
+                    regime=CURRENT_REGIME,
+                    breaker_status=" | ".join(_b_parts) if _b_parts else "✅ ALL GUARDS GREEN",
+                )
             except Exception as gs_exc:
-                print(f"[google-sheets] backtest table sync warning: {gs_exc}", file=sys.stderr)
+                print(f"[google-sheets] backtest/radar table sync warning: {gs_exc}", file=sys.stderr)
             print("[backtester] Historical Candle Backtest Rankings (last 120 closed 1h/4h bars across Top-30 universe):")
             for sname, st in sorted(
                 backtest_rankings.items(),
@@ -2193,11 +2219,7 @@ def main():
                 strategy_policy_filtered += 1
                 record_rejection("unprofitable on historical candle backtest")
                 continue
-            is_solo_non_core = (
-                len(selected.get("strategy_names") or []) < 2
-                and (selected.get("strategy_name") not in {"Smart Money Liquidity Sweep", "Smart Money CVD Breakdown", "Smart Money EMA20 Pullback"})
-            )
-            selected["watch_only"] = (policy == "WATCH_ONLY") or is_solo_non_core
+            selected["watch_only"] = policy == "WATCH_ONLY"
             selected["backtest_approved"] = policy == "ACTIVE"
             family = quality_gate.family_of(selected.get("strategy_names", []))
             reason = quality_gate.check(selected, family, CURRENT_REGIME)
@@ -2230,8 +2252,8 @@ def main():
             ob_depth = get_orderbook_depth(symbol)
             all_news = []
             try:
-                if os.path.exists(RECENT_NEWS_FILE):
-                    with open(RECENT_NEWS_FILE, "r", encoding="utf-8") as nf:
+                if os.path.exists(NEWS_CONTEXT_FILE):
+                    with open(NEWS_CONTEXT_FILE, "r", encoding="utf-8") as nf:
                         _loaded = json.load(nf)
                         all_news = _loaded if isinstance(_loaded, list) else []
             except Exception:
@@ -2248,6 +2270,15 @@ def main():
                 strategy_quality_filtered += 1
                 record_rejection(v3_reason)
                 print(f"[sniper-v3] {symbol} {selected['direction']} {', '.join(selected['strategy_names'])} rejected: {v3_reason}")
+                continue
+            member_list = selected.get("strategy_names") or []
+            if (LIVE_REQUIRE_CONSENSUS and not selected.get("watch_only")
+                    and len(member_list) < 2
+                    and "WZ Reversal & Liquidity Magnet" not in member_list):
+                strategy_quality_filtered += 1
+                record_rejection("solo strategy blocked (requires 2+ consensus for LIVE)")
+                print(f"[sniper-v7] {symbol} {selected['direction']} {', '.join(member_list)} "
+                      f"held back: solo strategy blocked (requires 2+ strategy consensus for LIVE)")
                 continue
             if ONLY_ALERT_TIER_AB and selected.get("tier") == "C":
                 strategy_quality_filtered += 1
@@ -2468,6 +2499,13 @@ def main():
           f"{strategy_candidate_count} timeframe trigger(s), {strategy_conflict_count} direction conflict(s), "
           f"{strategy_cooldown_count} cooldown-filtered, {strategy_policy_filtered} policy-filtered, "
           f"{strategy_quality_filtered} sniper/backtester-filtered.")
+
+    try:
+        import terminal_builder
+        terminal_builder.build_terminal()
+        print("[terminal] Updated Binance-Grade Web Terminal at terminal/index.html")
+    except Exception as exc:
+        print(f"[terminal] HTML terminal build warning: {exc}", file=sys.stderr)
 
     if ALWAYS_SEND_SCAN_SUMMARY:
         send_scan_summary(len(universe), long_count, short_count, found,

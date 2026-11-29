@@ -184,6 +184,63 @@ def score_btc_trend(k1h, k4h, k1d):
     return _clamp(base), " · ".join(notes)
 
 
+def score_btc_intraday(k1h, k4h=None):
+    """Fast 1H/4H Intraday Momentum & Reversal Radar (v7.0).
+
+    Prevents firing SHORT signals into an active green BTC bounce (or LONGs into a live dump)
+    while slower 1D EMAs / 24h news headlines still lag behind.
+    Returns a dict with intraday_score (-100..+100), 1h RSI, 3h impulse %, and directional vetoes.
+    """
+    c1h = ((k1h or {}).get("close") or [])[:-1]  # closed candles only
+    c4h = ((k4h or {}).get("close") or [])[:-1]
+    if len(c1h) < 25:
+        return None
+    ema20_1h = _ema(c1h, 20)[-1]
+    rsi_1h = _rsi(c1h, 14)
+    if ema20_1h is None or rsi_1h is None:
+        return None
+    price_1h = float(c1h[-1])
+    above_ema20_1h = price_1h > float(ema20_1h)
+    ret3h = ((price_1h / float(c1h[-4]) - 1.0) * 100.0) if len(c1h) >= 5 and float(c1h[-4]) > 0 else 0.0
+
+    s1h = (30.0 if above_ema20_1h else -30.0) + _clamp((rsi_1h - 50.0) * 2.0, -45.0, 45.0) + _clamp(ret3h * 18.0, -25.0, 25.0)
+    s1h = _clamp(s1h)
+
+    s4h = None
+    rsi_4h = None
+    above_ema20_4h = None
+    if len(c4h) >= 25:
+        ema20_4h = _ema(c4h, 20)[-1]
+        rsi_4h = _rsi(c4h, 14)
+        if ema20_4h is not None and rsi_4h is not None:
+            above_ema20_4h = float(c4h[-1]) > float(ema20_4h)
+            s4h = _clamp((35.0 if above_ema20_4h else -35.0) + _clamp((rsi_4h - 50.0) * 2.2, -65.0, 65.0))
+
+    intraday_score = round(s1h * 0.65 + s4h * 0.35, 1) if s4h is not None else round(s1h, 1)
+    veto_short = bool(
+        (above_ema20_1h and rsi_1h >= 58.0)
+        or ret3h >= 0.80
+        or intraday_score >= 25.0
+    )
+    veto_long = bool(
+        ((not above_ema20_1h) and rsi_1h <= 42.0)
+        or ret3h <= -0.80
+        or intraday_score <= -25.0
+    )
+    status = "BULLISH_BOUNCE" if veto_short else ("BEARISH_DUMP" if veto_long else "NEUTRAL")
+    return {
+        "score": intraday_score,
+        "status": status,
+        "btc_1h_above_ema20": above_ema20_1h,
+        "btc_1h_rsi": round(rsi_1h, 1),
+        "btc_3h_return_pct": round(ret3h, 2),
+        "btc_4h_rsi": round(rsi_4h, 1) if rsi_4h is not None else None,
+        "btc_4h_above_ema20": above_ema20_4h,
+        "veto_short": veto_short,
+        "veto_long": veto_long,
+    }
+
+
 def score_funding(rate_pct):
     """Funding as a crowding gauge: very positive = crowded longs (bearish), negative = squeeze fuel."""
     if rate_pct is None:
@@ -212,11 +269,20 @@ def score_taker_flow(k1h):
 
 
 def score_fear_greed(value, previous=None):
+    """Fear & Greed score with contrarian Extreme-Fear squeeze dampening (v7.0):
+    When Fear & Greed <= 18 (Extreme Fear / capitulation bottom), dampen the bearish drag
+    so extreme bottoms stop screaming 'STRONG BEARISH' right before a short-squeeze rally."""
     if value is None:
         return None
-    s = _clamp((value - 50) * 1.2, -60, 60)
+    val = float(value)
+    if val <= 18:
+        s = -15.0 - (18.0 - val) * 0.4
+    elif val >= 82:
+        s = 15.0 + (val - 82.0) * 0.4
+    else:
+        s = _clamp((val - 50.0) * 1.2, -60.0, 60.0)
     if previous is not None:
-        s += _clamp((value - previous) * 2, -15, 15)
+        s += _clamp((val - float(previous)) * 2.0, -15.0, 15.0)
     return _clamp(s)
 
 
@@ -343,7 +409,11 @@ def label_for(score, coverage):
 
 def _fetch_btc_momentum():
     k1h, k4h, k1d = _klines("1h", 220), _klines("4h", 220), _klines("1d", 260)
+    _fetch_btc_momentum.intraday = score_btc_intraday(k1h, k4h)
     return score_btc_trend(k1h, k4h, k1d)
+
+
+_fetch_btc_momentum.intraday = None
 
 
 def _fetch_derivatives():
@@ -374,7 +444,12 @@ def _fetch_sentiment():
     data = _get_json("https://api.alternative.me/fng/", {"limit": 2})["data"]
     value = int(data[0]["value"])
     prev = int(data[1]["value"]) if len(data) > 1 else None
-    return score_fear_greed(value, prev), f"Fear & Greed {value} ({data[0].get('value_classification', '')})"
+    _fetch_sentiment.fng_value = value
+    tag = " · ⚠️ Squeeze Bottom Zone" if value <= 18 else (" · ⚠️ Euphoria Top Zone" if value >= 82 else "")
+    return score_fear_greed(value, prev), f"Fear & Greed {value} ({data[0].get('value_classification', '')}){tag}"
+
+
+_fetch_sentiment.fng_value = None
 
 
 def _fetch_global():
@@ -523,6 +598,8 @@ def compute_regime(fetchers=None, now=None):
                            "weight": WEIGHTS.get(n, 0)} for n, (s, note) in components.items()},
         "headlines": list(getattr(fetchers.get("news"), "top", []) or []),
         "us10y": getattr(fetchers.get("us10y"), "info", None),
+        "intraday": getattr(fetchers.get("btc_momentum"), "intraday", None),
+        "fear_greed_value": getattr(fetchers.get("sentiment"), "fng_value", None),
     }
 
 
@@ -611,6 +688,37 @@ def yield_blocks_signal(regime, is_long, threshold=YIELD_GATE_THRESHOLD):
     return (info["score"] <= -threshold) if is_long else (info["score"] >= threshold)
 
 
+def intraday_blocks_signal(regime, is_long):
+    """Return (blocked: bool, reason: str | None) when live 1H/4H BTC intraday pulse opposes the trade.
+    Works both with the v7.0 `regime['intraday']` dict AND with legacy cached regime JSON notes
+    (e.g. `1h ↑ RSI 66`) so SHORTs never fire into an active green BTC rally."""
+    if not isinstance(regime, dict) or is_long is None:
+        return False, None
+    intra = regime.get("intraday")
+    if isinstance(intra, dict):
+        if (not is_long) and intra.get("veto_short"):
+            return True, (
+                f"1H/4H BTC Intraday Bounce Veto active (1h RSI {intra.get('btc_1h_rsi')}, "
+                f"3h {float(intra.get('btc_3h_return_pct') or 0):+.2f}%, intraday score {intra.get('score'):+.1f})"
+            )
+        if is_long and intra.get("veto_long"):
+            return True, (
+                f"1H/4H BTC Intraday Dump Veto active (1h RSI {intra.get('btc_1h_rsi')}, "
+                f"3h {float(intra.get('btc_3h_return_pct') or 0):+.2f}%, intraday score {intra.get('score'):+.1f})"
+            )
+        return False, None
+
+    note = str(((regime.get("components") or {}).get("btc_momentum") or {}).get("note") or "")
+    m = re.search(r"1h\s*([↑↓→])\s*RSI\s*(\d+(?:\.\d+)?)", note)
+    if m:
+        arrow, rsi_1h = m.group(1), float(m.group(2))
+        if (not is_long) and arrow == "↑" and rsi_1h >= 58.0:
+            return True, f"1H BTC Intraday Bounce Veto (cached note: 1h ↑ RSI {rsi_1h:.0f})"
+        if is_long and arrow == "↓" and rsi_1h <= 42.0:
+            return True, f"1H BTC Intraday Dump Veto (cached note: 1h ↓ RSI {rsi_1h:.0f})"
+    return False, None
+
+
 def yield_text(regime, is_long=None):
     info = (regime or {}).get("us10y")
     if not info:
@@ -663,6 +771,19 @@ def build_report_embed(regime):
         value = "n/a" if comp["score"] is None else f"{comp['score']:+.0f}  ·  {comp['note']}"
         fields.append({"name": f"{names.get(key, key)} ({int(comp['weight'] * 100)}%)",
                        "value": value[:300], "inline": False})
+    intra = regime.get("intraday")
+    if isinstance(intra, dict):
+        veto_lbl = "🚫 SHORTS VETOED (Green Bounce)" if intra.get("veto_short") else (
+            "🚫 LONGS VETOED (Red Dump)" if intra.get("veto_long") else "✅ Clear"
+        )
+        fields.insert(0, {
+            "name": "⚡ Live 1H/4H Intraday Reversal Radar",
+            "value": (
+                f"Score: **{intra.get('score', 0):+.1f}** · 1h RSI **{intra.get('btc_1h_rsi', 'n/a')}** · "
+                f"3h Move **{float(intra.get('btc_3h_return_pct') or 0):+.2f}%** · {veto_lbl}"
+            ),
+            "inline": False,
+        })
     if regime.get("headlines"):
         fields.append({"name": "Headlines moving the score", "inline": False, "value": "\n".join(
             f"{'🟢' if h['impact'] == 'Bullish' else '🔴'} {h['title']}" for h in regime["headlines"])[:900]})

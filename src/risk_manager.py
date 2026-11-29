@@ -30,6 +30,9 @@ MAX_SAME_DIRECTION_RISK_PCT = 3.0
 MAX_OPEN_POSITIONS = 5
 LOSS_STREAK_LIMIT = 3
 LOSS_STREAK_PAUSE_HOURS = 2.0
+DIRECTIONAL_LOSS_STREAK_LIMIT = 2      # v7.0: 2 consecutive same-side SLs pause that side
+DIRECTIONAL_LOSS_LOOKBACK_HOURS = 6.0
+DIRECTIONAL_LOSS_PAUSE_HOURS = 6.0
 DAILY_LOSS_LIMIT_R = 3.0
 
 
@@ -142,4 +145,63 @@ def breaker_reason(rows=None, now=None):
                   if (_parse_time(r.get("event_time_utc")) or day_start - timedelta(days=1)) >= day_start)
     if today_r <= -DAILY_LOSS_LIMIT_R:
         return f"daily loss limit reached ({today_r:+.1f}R) - live signals halted until 00:00 UTC"
+    return None
+
+
+def _normalize_side(row_or_dir):
+    if isinstance(row_or_dir, dict):
+        raw = str(row_or_dir.get("action") or row_or_dir.get("direction") or "").upper()
+    else:
+        raw = str(row_or_dir or "").upper()
+    if "BUY" in raw or "LONG" in raw:
+        return "LONG"
+    if "SELL" in raw or "SHORT" in raw:
+        return "SHORT"
+    return ""
+
+
+def directional_breaker_reason(
+    direction,
+    rows=None,
+    now=None,
+    streak_limit=DIRECTIONAL_LOSS_STREAK_LIMIT,
+    lookback_hours=DIRECTIONAL_LOSS_LOOKBACK_HOURS,
+    pause_hours=DIRECTIONAL_LOSS_PAUSE_HOURS,
+):
+    """v7.0 Directional Circuit Breaker:
+    If the last `streak_limit` (default 2) closed LIVE trades in the same direction (e.g. SHORT)
+    within `lookback_hours` (6h) were ALL `SL_HIT`, pause new live trades in THAT direction
+    for `pause_hours` (6h) so the bot never takes 5 consecutive stop-outs into a reversal."""
+    side = _normalize_side(direction)
+    if not side:
+        return None
+    rows = load_closed_live_rows() if rows is None else rows
+    now = now or datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=lookback_hours)
+
+    same_side = [r for r in rows if _normalize_side(r) == side]
+    streak = 0
+    streak_times = []
+    for row in same_side:
+        outcome = str(row.get("outcome") or "").upper()
+        ts = _parse_time(row.get("event_time_utc"))
+        if outcome == "SL_HIT":
+            if ts is not None and ts >= cutoff:
+                streak += 1
+                streak_times.append(ts)
+            else:
+                streak = 0
+                streak_times = []
+        elif outcome in {"TP2_HIT", "BE_HIT"}:
+            streak = 0
+            streak_times = []
+
+    if streak >= streak_limit and streak_times:
+        last_sl = max(streak_times)
+        resume = last_sl + timedelta(hours=pause_hours)
+        if now < resume:
+            return (
+                f"directional breaker: {streak} consecutive {side} stop-outs within {lookback_hours:g}h "
+                f"- {side} live signals paused until {resume:%H:%M} UTC"
+            )
     return None
