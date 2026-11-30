@@ -1,14 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "title": "Crypto News Today: DOJ Scam Sweep Hits 800, Swiss BTC ETF Opens, Zodia Breached - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EaXl1ekJXOE81VVpKWTl1X1h3aTdwdHVJZmtvc3A0S2ljTXZwN2p0cFJwN1pFWEFaY0tic0czanJERmIyS2RiSktScGp4WWptRDkzOUFkOGl3c3lSTjJHYkxjdVdObVQ3SmREYUNCazdSTWxvaVE1MkFaRQ?oc=5",
-  "timestamp": 1795734139.10358
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "title": "Bitcoin Rebounds Above $60,000 as Spot ETF Outflows Hit Record - Businesskorea",
@@ -542,5 +534,21 @@
   "title": "Bitcoin Recovers to $60,000 but ETF Outflows Persist; November Sets Record $5.78 Billion - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ajFVR3V1R19abThrM1N1c3NLdkVuRkFxLUlOTFFZUVRJQXpEV19sQU1NTzJjVDdrZEZROV9acFZxUU1zbDJMRGNLeUtzeTJDeXlUb2dSdFl4Q2JfQlIweUcxUElNNDB2YVR5V1BON1RCOURGRXc?oc=5",
   "timestamp": 1795993338.7939773
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "BlackRock\u2019s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000 - BeInCrypto",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHBRZjJZcWhvNUNkWjZqQ1Q0UnZCRnE2OVBpa2RicG9nTXZaYlF2eDhLUmZXT1NjWkFURDdpdzBDbU9BQlJKREk3Y0dUN1oyeEhYX2dBSmtpSEFtWDRlblNEc0JEX013V2YweEhqS3gyYXJYakttcGU2M08wS0hfSg?oc=5",
+  "timestamp": 1795996938.547162
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin falls below $60,000 as US spot ETF outflows continue - Chosunbiz",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXZONExBTGJIV0F6elV0bWc2MWdXR2dHNGtUZUFOWUV1X1BRbUNRcXBET0hNcERCOE5CM0pVM3FCRElwNVFXVFJWRWx2ZV9kVmdJelhhRXBOcHZSTDd6ZERab2hmTmhON01GbkNvZER6ZU5HTV9CdFhaVHBFWktfQdIBlAFBVV95cUxPazNhREM0Tzk3TVN4d1dBMGdvSTdDZEFFdzBQWVhZY1pmanFvbDR1X3hQZkpfWGdCVUtScURpYU9wNm9ENXN3dURFMVJtSUdsMFgtcFBta2lWWnJWVkVpWWhXYjFxYXpBWUlVTE5QdG42d0JMM3dtQi1mbHdacDNfUGQyYjZEVE5CY3kzWHBVdmNzZEhw?oc=5",
+  "timestamp": 1795996939.064731
  }
 ]

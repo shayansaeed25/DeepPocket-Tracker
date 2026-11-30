@@ -1,21 +1,21 @@
 {
-  "computed_at": 1795993343.5645773,
-  "score": -37.3,
+  "computed_at": 1795996944.3627276,
+  "score": -30.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -69.9,
-      "note": "1h ↓ RSI 45 · 4h ↓ RSI 44 · 1d ↓ RSI 26 · 7d -1.4%",
+      "score": -39.1,
+      "note": "1h ↑ RSI 54 · 4h ↓ RSI 49 · 1d ↓ RSI 29 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -43.4,
-      "note": "96 headlines · 5 bullish / 20 bearish",
+      "score": -60.4,
+      "note": "90 headlines · 3 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 26.4,
+      "score": 25.9,
       "note": "S&P +1.6% · DXY +0.0% · VIX 24",
       "weight": 0.1
     },
@@ -25,32 +25,32 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -15.8,
-      "note": "Fear & Greed 11 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -22.2,
+      "note": "Fear & Greed 19 (Extreme Fear)",
       "weight": 0.1
     },
     "global": {
-      "score": -62.5,
-      "note": "mcap -4.2% 24h · BTC dom 58.6%",
+      "score": -50.6,
+      "note": "mcap -3.4% 24h · BTC dom 58.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 2.7,
-      "note": "funding +0.0081% · taker buy 49.9%",
+      "score": 3.6,
+      "note": "funding +0.0049% · taker buy 50.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Gold, Bitcoin Plunge on Rate Hike Fears",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "impact": "Bearish"
+    },
+    {
       "title": "Digital Assets Thoughts Of The Week: Bitcoin, Nvidia, Stablecoins, Tokenization And Hacks",
-      "impact": "Bearish"
-    },
-    {
-      "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Recovers to $60,000 but ETF Outflows Persist; November Sets Record $5.78 Billion",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -27.8
   },
   "intraday": {
-    "score": -25.3,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.9,
-    "btc_3h_return_pct": -1.75,
-    "btc_4h_rsi": 54.6,
+    "score": 33.5,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 54.8,
+    "btc_3h_return_pct": -0.38,
+    "btc_4h_rsi": 50.0,
     "btc_4h_above_ema20": true,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
-  "fear_greed_value": 11
+  "fear_greed_value": 19
 }
