@@ -1,13 +1,5 @@
 [
  {
-  "coin": "UNI",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "UNI Surges 5.01% as Fidelity Adds Support, Multi-Chain Growth - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrUGdrUWJLTHpzY3hnUWFpUzdWUWMyelpjYk04LWdlb1hRLXZNVmFod0tNWV9HelBEUkdGbWprbTBXNno4SGh2MUViLUhaRDNObmh6TTlvTVIwaGdielNucUZPV3hZXzczOV9TZ0h3TWg?oc=5",
-  "timestamp": 1795752141.49573
- },
- {
   "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
@@ -534,5 +526,13 @@
   "title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
   "link": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
   "timestamp": 1796011338.6007187
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "BlackRock's 'Three Pillars' in the Digital Realm: The Future of Asset Management through Cryptocurrency ETFs and On-Chain Finance\u2014Interview with Yuki Tanaka - Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM09rWjBMMFdCalI5cUY0aEtTRnkwZHJ4VXR5aDZMVXcyOTZoT09DUV9aUkxrVGlRVmRoV0pjampLTlhYZGtIYk40THdBUnFzNXcwRXg5SkNDampfV2paRVpCNV9PUVg4RlQ2YmJ5ZEtGT0Y5S3FzdzFZdzJVQTRidWNtQks3d21oN3pPTzd0NA?oc=5",
+  "timestamp": 1796014941.4389572
  }
 ]
