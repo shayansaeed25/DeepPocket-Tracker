@@ -1,14 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
-  "link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
-  "timestamp": 1795779985.2345715
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "title": "Crypto Market Outlook, 27 November 2026: Bitcoin Holds $61K After a Record ETF Outflow Month - Howl.Link",
@@ -550,5 +542,29 @@
   "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
   "link": "https://cryptopotato.com/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch/",
   "timestamp": 1796036539.5784574
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Crypto Today: Bitcoin risk extending losses, Ethereum and XRP consolidates amid ETF outflows - Mitrade",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xES3dOaDhScF9Tb2N4Zy1MTldZVHZCeHBRME45UThSMEpKX3ZtZVVVRldtbmpMWFd1SmNBc2w0MmU3WEhTSTdnN04tMmhQUDNvVTNGNkdoZzBleHk2X25Xd3FuQkNmNXE0WFdaN0NsRjR1eGk4dUUzd2pNSkdDXzNSaw?oc=5",
+  "timestamp": 1796040139.4664965
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Price Prediction: Levels to Watch After 5 Straight Weeks of Spot ETF Outflows - CoinGape",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkNVYmR1VllpZ3ZvVzVTZzJyMWh5aFZUVlpPRXdvZ1NNblpZdXlNUWpZME12TENMS1VlTXpiQXAtQVQ5RUs4RnZad2liVE5JZE5CYzBFYjFyaFh6eE51dXU2azAtWG51Q2ZuMEZvY1gzRDQ3M0lVcDk3ai1kMUZ0bXBUMTlVOXVyUURSaWNfXzdDZkdYVGdUWnROOVNpcjZhTjlhRld0cmNZMDVhdTV0T1psRkk?oc=5",
+  "timestamp": 1796040139.9831362
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "title": "Halogen lists Malaysia\u2019s first Shariah Bitcoin ETF on Bursa Malaysia - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bjFGRU9PNkx3djF1SnVha1l6TVo3QnNIaXZJaW01eUFnU0NpZFowT3llQkFCQ3dBTzBhVU5JVUR0RmZod1ZSQ0V2UDg4WUVhUVcwVU5LYVhOcFpUbU1kdnU4THhqbjJKTGZiUUpmTU9UZFo3OUhyNkVR?oc=5",
+  "timestamp": 1796040140.4847884
  }
 ]
