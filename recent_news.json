@@ -1,29 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "JPMorgan Calls Bitcoin Bottom as ETF Outflows Top $5 Billion and Strategy's Premium Breaks Down - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93OTFkR0Uwemkwc2ZEaTgtQVdieEswN0laYURLSWtWLWlKTzY5WDFZbDhTempWQ3hlRmtHRm9jd0I3c29sTVNicjRXQXpIQkpidV9mVEpSU1ZmU01sVUxTZC1xNU9yS203d0JuZFAtcjVlQThDYUE?oc=5",
-  "timestamp": 1795798952.2383895
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Sinks Below $59,000 as ETF Outflows Hit $5.39 Billion and 63% of Liquidations Are Longs - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paFBJc2pOM0kxdUxIZW0xR1ZHS3Z2NUNJYkJkNm5sY2ZRUHlha1dfM2dzTG9YYVVZbnFXSDkzemJVYlJrVGtpdkkya25TSDVrbkZZUk9oMGxlejNWLU9hSVZtcVNMTi0yWk50MFU1V05jVXEwc2c?oc=5",
-  "timestamp": 1795798952.765138
- },
- {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Bearish",
-  "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
-  "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
-  "timestamp": 1795802540.7669473
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -606,5 +582,37 @@
   "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
   "timestamp": 1796054541.4943964
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "title": "Malaysia\u2019s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault - Bitcoin Magazine",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXQtY2JjNEE4QVVtcmZ0MlJaYV9YT0MwZHlmQVJJbE9CNUFtVDJIUnhLUlhPdWtMVmQtYzFRRnRNaHFQbm9OVkNMcmVVU0NqdlY5SjhwYS1xRmU2NmhlQmRqTG9QbHduME04cTRQcXg5S0dJaDJ4bTdMX0dVZlBBOQ?oc=5",
+  "timestamp": 1796061739.3789172
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin ETF Outflows Stretch to Eight Straight Sessions, Hit $3.4 Billion Over Two Weeks - bloomingbit",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DdjdtUjJNWUtUczZXOE5HOF9vbldWVTQyQVQ0dnpZUUNPMlp5ZW5PR2FSMlcySEtyRVEtR0RiVk8tanFzWjhfbHhTbDdSdEV4b3BEMA?oc=5",
+  "timestamp": 1796061739.9425259
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "BlackRock Bitcoin Yield ETF Targets July Launch - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHRKbjk4bDM5QVJwMmZVT1lEVnZMa2tuN2hScEJzQ3FEbnV0Sll4UTdublBVSGo1VGluQlBWeEhRcTFtekdXZDJkTDdhUFF4Ml81V0s0SldLRGZJSlRzeXBSVmlndXRROHBTOFQyWVhMOHViNnU3V3JrMmIwVWltWHFlMDl0bTRrVjBEUE03NXhoSVk?oc=5",
+  "timestamp": 1796061740.4835827
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin ETF Outflows Top $5.9B Over Five Straight Weeks - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHFaaUxIaTdOQ1FBWUlWZG1YcWs5OGYtMGhWbzE5V3JfOVljQ1Y2NEtDbFRabDBXMlpmRlEtRUEzLVJObHNwLUR1bkl6UFd3Q0dYc0lscVVoZzVWRXBrOG9lQmQ1WjgxcVowOW1JS1N5SEgwd3JBMk55OEowdXotTy1pU2tpLWVFeUE?oc=5",
+  "timestamp": 1796061741.180162
  }
 ]
