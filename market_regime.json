@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796014946.7110214,
-  "score": -23.3,
+  "computed_at": 1796018545.7689495,
+  "score": -26.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -35.4,
-      "note": "1h ↑ RSI 58 · 4h ↓ RSI 54 · 1d ↓ RSI 31 · 7d -2.1%",
+      "score": -39.0,
+      "note": "1h ↑ RSI 53 · 4h ↓ RSI 50 · 1d ↓ RSI 29 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.2,
-      "note": "94 headlines · 11 bullish / 20 bearish",
+      "score": -43.4,
+      "note": "93 headlines · 10 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 20.3,
-      "note": "S&P +1.6% · DXY +0.3% · VIX 24",
+      "score": 24.2,
+      "note": "S&P +1.6% · DXY +0.1% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -38.5,
-      "note": "mcap -2.6% 24h · BTC dom 58.7%",
+      "score": -41.9,
+      "note": "mcap -2.8% 24h · BTC dom 58.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 6.2,
-      "note": "funding +0.0040% · taker buy 51.1%",
+      "score": 5.2,
+      "note": "funding +0.0039% · taker buy 50.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Affirm: Fed Rate Hikes Are A Headwind, Not A DealBreaker (NASDAQ:AFRM)",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Cathie Wood calls Bitcoin antifragile as AI hacking fears grow",
+      "impact": "Bearish"
+    },
+    {
       "title": "Fed's December rate hike viewed as stubbornness, not credibility",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Markets Face Fed Rate Hike Risks as Nvidia Testifies",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -27.8
   },
   "intraday": {
-    "score": 52.5,
-    "status": "BULLISH_BOUNCE",
+    "score": 33.3,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.3,
-    "btc_3h_return_pct": 0.69,
+    "btc_1h_rsi": 53.5,
+    "btc_3h_return_pct": -0.52,
     "btc_4h_rsi": 54.0,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 19
