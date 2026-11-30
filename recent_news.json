@@ -1,6 +1,198 @@
 [
  {
   "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "title": "Crypto News Today: DOJ Scam Sweep Hits 800, Swiss BTC ETF Opens, Zodia Breached - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EaXl1ekJXOE81VVpKWTl1X1h3aTdwdHVJZmtvc3A0S2ljTXZwN2p0cFJwN1pFWEFaY0tic0czanJERmIyS2RiSktScGp4WWptRDkzOUFkOGl3c3lSTjJHYkxjdVdObVQ3SmREYUNCazdSTWxvaVE1MkFaRQ?oc=5",
+  "timestamp": 1795734139.10358
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Rebounds Above $60,000 as Spot ETF Outflows Hit Record - Businesskorea",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Za0tFM1djcmcwd1V0b3VJR0xuZVZzYjVud2xZMjVVSHd1WVUzSXd0cmxBRHh2N0ZLVmczN1J1VG5Cc25QNnAtVGZTTGZIbXRNSlFia2J4NlE5YXZlS2FhVmRtaXZjSnRIM18xSFFMakRnYmVn?oc=5",
+  "timestamp": 1795741341.362577
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "MicroStrategy (MSTR.US) premium falls to 0.88x; U.S. spot Bitcoin ETFs see net outflows of $4.7 billion in a single month. - \u5bcc\u9014\u725b\u725b",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3hfcktUUTYxUmY0YkRheExBLUFPNVJlQUdUZTVFOUZEcWVWX254ZV9SQndoRW5PTjVhM3FyN1hKVTBhNlpyZlNfXzRaZmlqamJvWDZaSE1mZTQ1MTYyWWZuaVlrZE9rejNrbFhDS0l0dU1KU0t0TWphV2pEek56Z05UT3hMakhsSmRfN1pRQ3B5VkRMcGVrZzlnQnB4RkM5N2hzeA?oc=5",
+  "timestamp": 1795744937.219704
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Tudor Investment Nearly Doubles IBIT Stake to $64.6 Million as Bitcoin ETF Bet Revives - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVN2Z3RzQmFZb0JxU2dYMWttSmtqeXBmWC1weGpVSTNEbk92X1hqdXlxNFRDSmJqeFZ0S09IWG9SY0xEUUEzOWdJNWJ5aVZSelh0Z05LYU1ONGNjaTh0ZEd6T1JNUXB2SHVDeFNCNXo0TEhzNlE?oc=5",
+  "timestamp": 1795747297.8128479
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "JPMorgan Spots a Record Bitcoin Signal Through MicroStrategy - BeInCrypto",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VVk14STdOQUtkNXVoX3NhZ0xWbVZRVTlid2VKeHI4TnJjcHFON3U2ZTFjNXhCRDBEMW9YNFpEOF9zTmszb25NbjV5Z3RYd1M4d0lYSnIxbUZXU3pXdmd0bURPamhUSE5RRHhELUUyRGY1TnVZN2Rz?oc=5",
+  "timestamp": 1795747298.2607372
+ },
+ {
+  "coin": "UNI",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "UNI Surges 5.01% as Fidelity Adds Support, Multi-Chain Growth - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrUGdrUWJLTHpzY3hnUWFpUzdWUWMyelpjYk04LWdlb1hRLXZNVmFod0tNWV9HelBEUkdGbWprbTBXNno4SGh2MUViLUhaRDNObmh6TTlvTVIwaGdielNucUZPV3hZXzczOV9TZ0h3TWg?oc=5",
+  "timestamp": 1795752141.49573
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "title": "BIT AM Lists Switzerland\u2019s First Spot Bitcoin ETF - Markets Media",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHFpTlVWTVFyQVpLOUVoSHFmZVVJci1RNFRvQkRsQ1dDZDdjc1NnaFlKdFZFNVBNclRvUWxnRzJWRTYzYmdET3VmTDNYRVpvdUVIM0RUVS1YRWhkSUp4ZEE1ZkdKdFJ3LWhtMy1YREk4RXRqRi1kV2hpTk04R19TZVpYTXA?oc=5",
+  "timestamp": 1795766537.1991632
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "What Binance\u2019s BlackRock Bitcoin ETF token can do as collateral - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3hGQlJtSmR5UDhlMGFiNmlIZzZ1VVdwMExRUDBzV0pSN1pTUUtNVjdQVk1qb3JXa1JfeWFuc2xHbFdCQXBtaG9FX0h4aUZtb1hkbFNPdDFLcnM5UHFsdUc0OWExUFdnbnVoMllhMklYSmlkdHZWSFFIRV8zS2UxWGM2ZDBiV2xDNzRn?oc=5",
+  "timestamp": 1795766537.6607752
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "title": "US Treasury Yields Surpass Bitcoin Futures Yields as BTC Basis Trade Loses Appeal in November 2026 - KuCoin",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3pQbEpCVm15aDVfeDZoVEJ5ZFVfWG1VbFlMNDB1eGxXUmlKSGZiMzYwdnhicDBfc0dGa2lpbFFWSWU4eFhHUVpNa3F6bS1TVkt3OGdTZjNjMFhlUkVHcDdZTk5KRXlfRmFUd0tMbUdGeGFXNFNKMDBJX0I3S1lXOGZ5RDF4VHl2Z0hwTWhNZ2w1bDZhRWVvSkdPeUdyMWNsTTdDWm1uQjVzZmVRQXRVR0Q4cHZNS2FqZHo0OFRpS1cwQWlU?oc=5",
+  "timestamp": 1795766542.138107
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin ETF Outflows vs AI ETF Inflows: Where Is Crypto Liquidity Going? - KuCoin",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGFNV292a3N4NmRsNUpHZ2lKN1A0Y2Q2MGNxWElkTVZSVXBiQVpaLUJGeUFRemNzSmh5WlBkc3RfUVFGcXhjWVczNjVRYVdtLTRxdXphNkdkc2NMaDJfWFZrcGVqS0p5NzVyNmVLaUlad2R6cDBoS3ZpN3F0RlVtZG1NU1I4NXlGUnRjT0x3NGJPOG9ZVTdDOTJMVkZEWGc?oc=5",
+  "timestamp": 1795777339.6395378
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Bitcoin ETFs Record $5.39 Billion Loss in November as BlackRock (BLK.US) Leads Sell-Off - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1IcGN4a0ZHSHNvTWp1Z1YzdnZVZjB3U0lQZVFCeFYzSXhhRTZKbk1hMUQyT2hremgtMHZrUzZtZUhXNUdTLVVEYVd4TF91SU5jSmdZZGluR016am1LdzhqT0Nuc2I1MjljNTJnVnVvNk9HbDRJRUtyZERhOU02MlRydktqdGkyODFfU00wVFF4N1p6Q2hKR0pROHM?oc=5",
+  "timestamp": 1795777340.1282475
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
+  "link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
+  "timestamp": 1795779985.2345715
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Crypto Market Outlook, 27 November 2026: Bitcoin Holds $61K After a Record ETF Outflow Month - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NREUtZy1JMjZ3MFA1VmwwVDhmN3dNVk94U0c0S3V5djUwQmlRanhsM2tKMmVYZ1pDSXBZ?oc=5",
+  "timestamp": 1795784541.4384797
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
+  "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1795788142.2116656
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Surpasses $61,000 Amid Record ETF Outflows - ForkLog",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yNGhBSjlOQ1d6Y2JKZHBBS2hfd0FiZ25WOF9LeFZvbi1sb0ZGaEQySmxLX1ZqNkwyRWtCSG1UZ0tjbG95VWV5RE0yZm9wZ2lPdU92SUIzZHh6Si16VGNzeFV4TlRoRkNVcHI1NkFaMGNKNlAxdDdDOXFmYzY?oc=5",
+  "timestamp": 1795788143.4879766
+ },
+ {
+  "coin": "LINK",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Fidelity Takes on Grayscale, Bitwise With New Chainlink ETF - Interlink Electronics (NASDAQ:LINK) - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHY2NzdRQ000dmlfQmFVN0Y3MTk3TUdFaHhXTUdGcVcxZ2tHdmFOWm5MeVBSLWdPUFR5ZFlFX2podXFlRnU4TXBvQzFJRHBvX1RrVE9BR1RPanpreU84NFplLVRId3YxbmNYWkFXNE12NlBXQTU3UUIxdXE5MWsxblc2MUJ4azRlVWZWQ0FBQ091X2VRbUtJN3cxc2ZsMlFEY3l3ZllsN2k3LXczZzB2WkM0eGdSdXQwa2xqUHJuQ3RJdw?oc=5",
+  "timestamp": 1795791738.6061811
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Reserve bill advances; ETF outflows top $5.3B - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHhMQlhyVHNFTGFRRHNBQUtSRENFeDJDdDBfaGFOd0k3WmI4ZEtZc2VwRmNEcHFqT2pLMzc5RW1NYUdPbUo4WnRJM1hyMVdpVXZMMzBKUTJ3WDk2azhLMkdKSHQ4ZWlIMDgzVVY5a1pNbEZ4VDItazhpS3hPSEdTRmxZVUVUVE1tYzgyVnZJWHRXWTA1UFVwSmF3LVBiQQ?oc=5",
+  "timestamp": 1795795340.2540746
+ },
+ {
+  "coin": "LINK",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "QUICK SPARK: Fidelity Takes on Grayscale, Bitwise With New Chainlink ETF - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHY2NzdRQ000dmlfQmFVN0Y3MTk3TUdFaHhXTUdGcVcxZ2tHdmFOWm5MeVBSLWdPUFR5ZFlFX2podXFlRnU4TXBvQzFJRHBvX1RrVE9BR1RPanpreU84NFplLVRId3YxbmNYWkFXNE12NlBXQTU3UUIxdXE5MWsxblc2MUJ4azRlVWZWQ0FBQ091X2VRbUtJN3cxc2ZsMlFEY3l3ZllsN2k3LXczZzB2WkM0eGdSdXQwa2xqUHJuQ3RJdw?oc=5",
+  "timestamp": 1795795340.7145977
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Ethereum slides below $1,650 as ETF outflows top $523M - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuR1JNRnVtbmhqNTNNclhKdmU1VXNsTEJDa2U3R1M3VGdwbEhOVjN1TTdOY25PRVgtU2FfZ2toMmFoNXFCRnA5RkJYWFBCc2h3bTdZUnYyMm5WUzh1Qlk3M0RFcGE2OVRydktj?oc=5",
+  "timestamp": 1795795341.1619
+ },
+ {
+  "coin": "LINK",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Chainlink Volatility Surges on Fidelity ETF Filing, Adoption News - CoinMarketCap",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SMkVyWkJndjFDOUZfODBrRnR0NzY0NTNYYmd4UEl2UGtoZ2FOZ3RNSTctMlctMWh5U0ZBQXJ6SU40WjlzM3ViNG5sWnV3X3hHRnhZVlk3YjRXYURTaGlYdThVTzVyX0VJWjFQZlB1WW4?oc=5",
+  "timestamp": 1795795341.7915142
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "JPMorgan Calls Bitcoin Bottom as ETF Outflows Top $5 Billion and Strategy's Premium Breaks Down - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93OTFkR0Uwemkwc2ZEaTgtQVdieEswN0laYURLSWtWLWlKTzY5WDFZbDhTempWQ3hlRmtHRm9jd0I3c29sTVNicjRXQXpIQkpidV9mVEpSU1ZmU01sVUxTZC1xNU9yS203d0JuZFAtcjVlQThDYUE?oc=5",
+  "timestamp": 1795798952.2383895
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Sinks Below $59,000 as ETF Outflows Hit $5.39 Billion and 63% of Liquidations Are Longs - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paFBJc2pOM0kxdUxIZW0xR1ZHS3Z2NUNJYkJkNm5sY2ZRUHlha1dfM2dzTG9YYVVZbnFXSDkzemJVYlJrVGtpdkkya25TSDVrbkZZUk9oMGxlejNWLU9hSVZtcVNMTi0yWk50MFU1V05jVXEwc2c?oc=5",
+  "timestamp": 1795798952.765138
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Bearish",
+  "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
+  "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+  "timestamp": 1795802540.7669473
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Ethereum ETF Outflows Hit Record 643,000 ETH as Analyst Sentiment Cools - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yYVktUm5WZVdtMm5vbGRHTWZUbERWT1RBdlM3emRqcGg5Q2VwMzZDaXl4VjZ3YTJ3S0dzcXRmQXhMaVZabFZ6ZFZtSV9leDBGeXF4NkNQcFNOeThLQkRsd2VRUFpHNndUUzNGbXZONFg3Y2NlZWc?oc=5",
+  "timestamp": 1795802546.0166457
+ },
+ {
+  "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
   "title": "Malaysia\u2019s first Bitcoin ETF to list on Bursa Dec. 2 - Crypto News",
@@ -334,309 +526,5 @@
   "title": "Ethereum faces ETF outflow risk as traders consider further impacts on supply dynamics - Traders Union",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzNfSlQyQ2dnUlB1WXg2T1lHVUw2alVYZ2p5V1JodWZabjJzT244dkVGbUFicXpvVXZJY3d3ODZIS0NwMjZ1UGRuUThfUEM1b3JJdFlrZWs3X2xaSllQZTBUOUlyQ1ZmV2RrSUVyMWhzeXdZYWtBQ3RFZ0FLTkMxYXZWcVFDbXFuZ1lDVnVJNDdHVmpNT3V1NGxR?oc=5",
   "timestamp": 1795975337.4430652
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkZjOHJuQVNoU25HRE5IMXVSNTYtR2lWVnFoNVFtMHFMOFZpQUhHUE84ZzBXYnEzYXdkTHFqWDE4dEw0NUNieVBMbUtoQjMyUnFIVXI2eUFRWTFIamJNNHB6SXg4MWNJbnhRVnBLcWZSTzN3djYtS0NaRU01VzhtaDRkWnluTFdXWUZtV2owS0x2dndCTFczQTJzMkZlbURoNDNtejNRQVNORC03OUctMElETkxiVGZKV1l3?oc=5",
-  "timestamp": 1795989741.5855918
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Recovers to $60,000 but ETF Outflows Persist; November Sets Record $5.78 Billion - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ajFVR3V1R19abThrM1N1c3NLdkVuRkFxLUlOTFFZUVRJQXpEV19sQU1NTzJjVDdrZEZROV9acFZxUU1zbDJMRGNLeUtzeTJDeXlUb2dSdFl4Q2JfQlIweUcxUElNNDB2YVR5V1BON1RCOURGRXc?oc=5",
-  "timestamp": 1795993338.7939773
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "BlackRock\u2019s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000 - BeInCrypto",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHBRZjJZcWhvNUNkWjZqQ1Q0UnZCRnE2OVBpa2RicG9nTXZaYlF2eDhLUmZXT1NjWkFURDdpdzBDbU9BQlJKREk3Y0dUN1oyeEhYX2dBSmtpSEFtWDRlblNEc0JEX013V2YweEhqS3gyYXJYakttcGU2M08wS0hfSg?oc=5",
-  "timestamp": 1795996938.547162
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin falls below $60,000 as US spot ETF outflows continue - Chosunbiz",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXZONExBTGJIV0F6elV0bWc2MWdXR2dHNGtUZUFOWUV1X1BRbUNRcXBET0hNcERCOE5CM0pVM3FCRElwNVFXVFJWRWx2ZV9kVmdJelhhRXBOcHZSTDd6ZERab2hmTmhON01GbkNvZER6ZU5HTV9CdFhaVHBFWktfQdIBlAFBVV95cUxPazNhREM0Tzk3TVN4d1dBMGdvSTdDZEFFdzBQWVhZY1pmanFvbDR1X3hQZkpfWGdCVUtScURpYU9wNm9ENXN3dURFMVJtSUdsMFgtcFBta2lWWnJWVkVpWWhXYjFxYXpBWUlVTE5QdG42d0JMM3dtQi1mbHdacDNfUGQyYjZEVE5CY3kzWHBVdmNzZEhw?oc=5",
-  "timestamp": 1795996939.064731
- },
- {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Bearish",
-  "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-  "link": "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit",
-  "timestamp": 1796000538.4841661
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
-  "link": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
-  "timestamp": 1796011338.6007187
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "BlackRock's 'Three Pillars' in the Digital Realm: The Future of Asset Management through Cryptocurrency ETFs and On-Chain Finance\u2014Interview with Yuki Tanaka - Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM09rWjBMMFdCalI5cUY0aEtTRnkwZHJ4VXR5aDZMVXcyOTZoT09DUV9aUkxrVGlRVmRoV0pjampLTlhYZGtIYk40THdBUnFzNXcwRXg5SkNDampfV2paRVpCNV9PUVg4RlQ2YmJ5ZEtGT0Y5S3FzdzFZdzJVQTRidWNtQks3d21oN3pPTzd0NA?oc=5",
-  "timestamp": 1796014941.4389572
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Reclaims $60,000 as 56% of Supply Sits Underwater and ETF Outflows Hit Record $5.78 Billion - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmc1ZqTnAtczZmZjAxRW1Fa0g1X0l0eElWcnFJazItQzZWbnVaTF81LU54RFltb2trUXlScWc2M3RBRkdJdzNmOGlISndKR05CN3RlWXNpOVVxX0gxNTZfX21MWUZzY0ZFT2JDUWdoc05VNmNoVXc?oc=5",
-  "timestamp": 1796025757.9463954
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JTHA3M3RyX2pxa2pUQ1pmbkprNUIxWUNvdnJBY2ZPSG9iUTNNNlRtNHhEaExsV3VxV3RYOG5hc0ZHSHk1XzZ4OV9ZalVMSW1wWldkTU41T3FXclBJelk1TlhHdU9KZ09sNXZScENMdnBuVDlGdzI0aA?oc=5",
-  "timestamp": 1796025758.60096
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "iShares Bitcoin Trust ETF (IBIT) - Yahoo! Finance Canada",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEwzbjcta2Z1N21QZWRrUUJvU2t3WFdZM2ZZR3lMb3oxN1BfWTkzbWl1N2IxNW0tclhxWVE0eU0yWUg5MUpHZUxYdXc0djloc1ZSS2VtcXpYRWN4aWdJZFBzOEJRMy14MnF3OEFIb2QwMVpTR0JUbEc4aVFvY01BQWdSdTFpWHVBaVNfR2ZkNzN2Zw?oc=5",
-  "timestamp": 1796025759.0997171
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Defends $60,000 Level, But November Still Brings 22% Plunge and Record Spot ETF Outflows - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aldNbE9HdzRaNTVWcUJjX2c3VEk4UUtHeHFiaHp1QmZra1FWQTE3Y0RGT2xaRDl0Wl8tNEdFRVBRVWpkX3lVU2VNQm9ZUnBvVmxqbUJSNU0wX2hGMEtNMmZoLWVyNGh3QjVldEFJMmQ2STNYc3c?oc=5",
-  "timestamp": 1796029340.7638013
- },
- {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Hyperliquid Price Forecast: HYPE reversal signals emerge despite record monthly ETF outflows - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOekRjNU1sdm53WjA0SFZfNlpldUFVV1Uyc0ZuRHFDWFZRYXdOZ2c2SmZMTDhMNnRHeDR5LXdlczZvYlpvNm15d2NXX3dBalZHM2k5ZXJWUnhEeFRKVERZb21PUWRrQWF1YWdXSUgyYzhGVUNrRDdjZGt3aDZWN1BQVFl2bFBFUnNFbnplNVpJTHlUWklFaUxfZHVnbWp3aWdYTXdEMU5FTVN6MHNxRUJaVGJ6SDlVZklkN3VzYThJT3d4V2g1Wkt5MVpiNEpVOXVTWThUd1B3Q2IzNkdHWEhka0dnRTl6aUlJN0l6VkxJd2dzUmlhQnYxREQ4WQ?oc=5",
-  "timestamp": 1796029341.3548737
- },
- {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Record Monthly ETF Outflows: HYPE Still Signals Reversal in Hyperliquid Price Forecast - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVUF4RFl3UURwSjU5WUFYejFYdUZ4M0MxOTNPemxMZFZ1Yld1Y2VUWmZobVlON1dOWEhJOWtCLUcwZVZXOWY5eW8zQkFSbGh6bWlXYUtBQ1VCdHB2TEljMzRGSE9uY25uU2lfSkpuVlcycXdObUFYMmJySVJhZ0Y2Y0VBTDZMMko2Vnd0R2Vlb2trZnVyZ0N6bDBJRzY3ZWdvMi1PT2dGSXlxN3c3Z2JLeUl2MU9TMFo2MlF2Y0xJTlVNYjJzVjd6WEw4QTJURlFhWWtneXVaV2hlUVpzOW5ERG4xeGlZd0tqZmJlZFBmRk1GVF9jaUUzdA?oc=5",
-  "timestamp": 1796029341.8612719
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
-  "link": "https://cryptopotato.com/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch/",
-  "timestamp": 1796036539.5784574
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Crypto Today: Bitcoin risk extending losses, Ethereum and XRP consolidates amid ETF outflows - Mitrade",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xES3dOaDhScF9Tb2N4Zy1MTldZVHZCeHBRME45UThSMEpKX3ZtZVVVRldtbmpMWFd1SmNBc2w0MmU3WEhTSTdnN04tMmhQUDNvVTNGNkdoZzBleHk2X25Xd3FuQkNmNXE0WFdaN0NsRjR1eGk4dUUzd2pNSkdDXzNSaw?oc=5",
-  "timestamp": 1796040139.4664965
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Price Prediction: Levels to Watch After 5 Straight Weeks of Spot ETF Outflows - CoinGape",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkNVYmR1VllpZ3ZvVzVTZzJyMWh5aFZUVlpPRXdvZ1NNblpZdXlNUWpZME12TENMS1VlTXpiQXAtQVQ5RUs4RnZad2liVE5JZE5CYzBFYjFyaFh6eE51dXU2azAtWG51Q2ZuMEZvY1gzRDQ3M0lVcDk3ai1kMUZ0bXBUMTlVOXVyUURSaWNfXzdDZkdYVGdUWnROOVNpcjZhTjlhRld0cmNZMDVhdTV0T1psRkk?oc=5",
-  "timestamp": 1796040139.9831362
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "title": "Halogen lists Malaysia\u2019s first Shariah Bitcoin ETF on Bursa Malaysia - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bjFGRU9PNkx3djF1SnVha1l6TVo3QnNIaXZJaW01eUFnU0NpZFowT3llQkFCQ3dBTzBhVU5JVUR0RmZod1ZSQ0V2UDg4WUVhUVcwVU5LYVhOcFpUbU1kdnU4THhqbjJKTGZiUUpmTU9UZFo3OUhyNkVR?oc=5",
-  "timestamp": 1796040140.4847884
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VblQ0WjBGOS00dWlvZUp1SlRfczlrWTZ2UUc4Z01iSFM4RG9JbWpKZVN6TG1KRFZHcWZETERRNVJxaDU2VmYzQXNOSU5yem9DVFlSTmxUaHhhdUt2SUJJWUdoU3NPaEZSajY1dmxwUXA2Y1VWWmZqZGVQM3A?oc=5",
-  "timestamp": 1796043741.719444
- },
- {
-  "coin": "BNB",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Bitcoin\u2019s $191,000 Jackpot, Fidelity Targets Chainlink, and BNB Builds a New Blockchain - YouHodler",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjcFdPbm9DTFVVRVNJLUk0b1dnZzc3dDNHMnNBWWxXRHVwZFlkX1NtaXI4VTBmZnh0anBqbDNJQ19ENXBtUDk2eUl2UnpfNk1maHdxZlBpRWYzd09vdEZzTXpvSEw?oc=5",
-  "timestamp": 1796043742.2141268
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5",
-  "timestamp": 1796043742.8185687
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin plunges 23% in November amid record ETF outflows - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTFXZkVuUXBndzBBTWljdDVWNTI4X3lMNlVjb3JEc2ZPU3p4V0ZjbWVhdlNfM2FzM1B3NW0zV0o0S3JFX29YaFVTXzR5bVhVNVVCZVNRQ1J5c0t5M2xIQ3FjR2l6Vy1mNDVycHRzUG1SZGF4VXE1YkdJVnptblhvdW1BRDEtM0puVERxeURXN3pKN1cwRExHckt3?oc=5",
-  "timestamp": 1796043743.422193
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-  "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796047343.4072886
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-  "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-  "timestamp": 1796047344.0478473
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Dented by Forced Liquidations, ETF Outflows -- Market Talk - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWVKYVkxYjB6SThINEhnSDRWaHlmLS03SkN3VHR5NFdad3FNa0ZoQktWa3BKeU1rd2pNUjc4cE43c1dKZ1lyaVpSYjY1WG5qdm52VE9DZlVhVlhxai03ZndiSzZEcXdVdDZqZXpTb2ZpZDBqU1hHX0hnVmRVbEtJQ3hoMzJmX0o4aC1kVUtaRmN4SDkwaEVCbnJXU01VUk5NanBSNmo2QnFudw?oc=5",
-  "timestamp": 1796047345.482868
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin price forecast: ETF outflows put $58,200 support at risk - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0dhTkVrY3RWV2d2cEVrVzBwamJpSF83NmtjcTR4bV84YnZEZ0JkRm9Xa3hBNjhFSnR5a3UwV3FqOXN2Vkx1aVBaeG1LX216aXhtbGdheXowWDNFbXJQaE5rS2J0TUZxNGo4WUJuc29RSG5FYnVYUFRpQkRlb2dndG1CMzRSZFd5YjdyTnotQUdlT0dzelY4czNzTDRoQm1xaGVWMVpSWXFNYVkzZ1E?oc=5",
-  "timestamp": 1796047346.031729
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin heads for sharpest monthly drop since 2022 as ETF outflows mount - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnQwcWdybUE2Mi1fcFZmeVlKOEUxOXM4cHduQlZNUHY2a19RWWNOU1ktODhmNHBSdmJkX0NWeWEwSXNFV3Rqay1fSUV3ZVdGX0N4X1g5WVp4SVVqNGNxMFJMYVF0Q3BCT1NiMURZTDN3alFYR3RJTGM0Z1plblNGeE9pUWt3aVA5bWZXSjFRQlI2TzR4N21TcVFhdXlMUQ?oc=5",
-  "timestamp": 1796047346.574884
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW5hWHB3RFIweG52SFlKdTlKellPQUIwLU1rU25WaWdIM0ZRc3I1ZTFDeG5hc09aZUlqcWtTaWZCOWpGR2lFaDd4ZWFuTFBmVzBRQThCam5qdG9fZ0MtNDlXaUJGeEhmOHI0Nk1tTHhsekUyVWRXZnRhQlN1STJ5X0tGWHhpXzJuUW5SQg?oc=5",
-  "timestamp": 1796047347.0740178
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Diverges From US Equity Rally Amid Record $5.78B Monthly ETF Outflows Ahead of December Fed Decision - Investorideas.com",
-  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTUQyeFI2MlU0alZXU1VUSFB4OHBBaGNKOVpMenJTbmN4THNTTzJid0tqSGJNVjU4WTZqXzZLYmJjQlZGOHlmWEQzWUg1akpVYUZxbElLcjVNWmNlUHE2MjQ3Z20wZmllVlJ5TldQb1BZdk1DQm85WGtoV3hKR0dZUWVxUXZRVTZtUkl6Qi11TkNrcVhYSXJpazIzSEc5OGF6SmZQdzRsWTRYZkh6d2NMR19ZakI5Xzk5TENwWWNaYmNlaldrbFFxYWNDU2VpalplOFFaUE5yb1VLRjI3RTd5VjA3RHJQV2hzZ2FsUVptQzR4ejl0Q3FMOEJJV2FJTVRKS2c?oc=5",
-  "timestamp": 1796050939.9715085
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQTZ1eUs4TWpSM1lST25ramYtM0F0di1kbjdGMy1mdlhWbThQLWpsRmFnSVVablAzRl9rZVV2Ynk4V1JZbldaMlhNVGQwZk0xSDVjcExDMGJlNzNUSlBGWjlEQWtUaElPemhIMmtnck9rY1M1SWR4YW9iVkxSX3NadmxlT0hvZXFqUFdDQUMzSFp0QjZ2blI3S2VSLUZlQW9aVnBiVXlSbm9iUHRkNVpWa1ZrWG1vTloxWlRjdEdXb2thWGw0bzFRdjVsWEs5OWlwcGxKVC1Eb3hKcldKRHRYdXY0cmJIUnZDajR4MlM5YUtrak1iNGV1R09IRzNEZHRRMzl6VTdUbUlSSDRVUF96QkF3M0Q?oc=5",
-  "timestamp": 1796050940.450718
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
-  "timestamp": 1796054541.4943964
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "title": "Malaysia\u2019s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault - Bitcoin Magazine",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXQtY2JjNEE4QVVtcmZ0MlJaYV9YT0MwZHlmQVJJbE9CNUFtVDJIUnhLUlhPdWtMVmQtYzFRRnRNaHFQbm9OVkNMcmVVU0NqdlY5SjhwYS1xRmU2NmhlQmRqTG9QbHduME04cTRQcXg5S0dJaDJ4bTdMX0dVZlBBOQ?oc=5",
-  "timestamp": 1796061739.3789172
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin ETF Outflows Stretch to Eight Straight Sessions, Hit $3.4 Billion Over Two Weeks - bloomingbit",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DdjdtUjJNWUtUczZXOE5HOF9vbldWVTQyQVQ0dnpZUUNPMlp5ZW5PR2FSMlcySEtyRVEtR0RiVk8tanFzWjhfbHhTbDdSdEV4b3BEMA?oc=5",
-  "timestamp": 1796061739.9425259
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "BlackRock Bitcoin Yield ETF Targets July Launch - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHRKbjk4bDM5QVJwMmZVT1lEVnZMa2tuN2hScEJzQ3FEbnV0Sll4UTdublBVSGo1VGluQlBWeEhRcTFtekdXZDJkTDdhUFF4Ml81V0s0SldLRGZJSlRzeXBSVmlndXRROHBTOFQyWVhMOHViNnU3V3JrMmIwVWltWHFlMDl0bTRrVjBEUE03NXhoSVk?oc=5",
-  "timestamp": 1796061740.4835827
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin ETF Outflows Top $5.9B Over Five Straight Weeks - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHFaaUxIaTdOQ1FBWUlWZG1YcWs5OGYtMGhWbzE5V3JfOVljQ1Y2NEtDbFRabDBXMlpmRlEtRUEzLVJObHNwLUR1bkl6UFd3Q0dYc0lscVVoZzVWRXBrOG9lQmQ1WjgxcVowOW1JS1N5SEgwd3JBMk55OEowdXotTy1pU2tpLWVFeUE?oc=5",
-  "timestamp": 1796061741.180162
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin ETF Outflows Hit $5.8B, Topping Monthly Record by 28% - Bitcoin Foundation",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
-  "timestamp": 1796065342.0907063
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "BlackRock IBIT Drives $5.78 Billion Bitcoin ETF Outflows In November - Crowdfund Insider",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbjM4ck1tQ2E0YW41MDU5Z29Idk1ackV3SXRYVVVlak1LUndpSHgxYnRxYkVwR3NHV1NWd0RqOG91emtMZ1BJRW1CNFpVa2RjcGJ0eEJlYWN6MC1nbnJSTGQzN091T1VGOXM0cmQ2M3lJRkttVVJjU24zbnBscUlXMzFuQTNJVUdLNXVOOWVfYU1MQ3o2WV9mSi1vSUdvVWsxalAwSkJqR1NCZFZ0d0Z0MnNwMjhhYmc?oc=5",
-  "timestamp": 1796065342.5341716
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "IBIT: Bitcoin Is Approaching Attractive Levels For Long-Term Accumulation (NASDAQ:IBIT) - Seeking Alpha",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkZLREd2eFcyR2R2NEFySGgxdWRGU002ZWozamlKUTFJZDUycndFSGFHMzF3T0RJOF9JNVhiclY4VzY2YXNmZldhSXdQd3JIQ1I5UHlzcWJmMzlCVlI5VFNnUDhmR29uaHZGZ1c3S2JCREllSm9RS1l6TDhuNzZwRUtuaHBSRGhadHFERHdVRHY5UG9iMXl0Z3NyUFFjakp3Rk00WjZyeUN6ckN1REZSQVE5VQ?oc=5",
-  "timestamp": 1796065342.9648101
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHRIbmFGalc2RlNhRXlocDV4N1FsZ1ZOLU9SU0RMdEpNLUp5OHh0U3laTjk2VTZXc01MSWgxa1hxSEhUaURCYkpXVHJrNUVlZmUtdDJqcmRpSkw1RXhNb3lUQ0JMNkZfTW0tNGRfRDIxWWtDb0N3ai1zbnM3RUk3QWk4QUNtWFJsNzdGMzFqazI4dw?oc=5",
-  "timestamp": 1796065343.537836
  }
 ]
