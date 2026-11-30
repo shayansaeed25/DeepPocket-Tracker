@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796032954.0955563,
-  "score": -29.1,
+  "computed_at": 1796036545.0043905,
+  "score": -26.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -58.5,
-      "note": "1h ↓ RSI 41 · 4h ↓ RSI 43 · 1d ↓ RSI 27 · 7d -2.1%",
+      "score": -55.1,
+      "note": "1h → RSI 48 · 4h ↓ RSI 47 · 1d ↓ RSI 28 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.7,
-      "note": "109 headlines · 8 bullish / 21 bearish",
+      "score": -29.6,
+      "note": "113 headlines · 9 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 17.6,
-      "note": "S&P +1.6% · DXY +0.2% · VIX 23",
+      "score": 16.4,
+      "note": "S&P +1.6% · DXY +0.3% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -26.1,
-      "note": "mcap -1.7% 24h · BTC dom 58.5%",
+      "score": -15.5,
+      "note": "mcap -1.0% 24h · BTC dom 58.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.3,
-      "note": "funding +0.0052% · taker buy 51.8%",
+      "score": 9.3,
+      "note": "funding +0.0050% · taker buy 52.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Trump-linked crypto token WLFI crashes 50% in weekend rout",
+      "impact": "Bearish"
+    },
+    {
       "title": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Affirm: Fed Rate Hikes Are A Headwind, Not A DealBreaker (NASDAQ:AFRM)",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto Today: Bitcoin risk extending losses, Ethereum and XRP consolidates amid ETF outflows",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.8
   },
   "intraday": {
-    "score": -61.3,
+    "score": -36.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 41.2,
-    "btc_3h_return_pct": -1.34,
+    "btc_1h_rsi": 48.3,
+    "btc_3h_return_pct": -0.0,
     "btc_4h_rsi": 46.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,

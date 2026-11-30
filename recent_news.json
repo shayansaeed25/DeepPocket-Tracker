@@ -1,22 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin ETF Outflows vs AI ETF Inflows: Where Is Crypto Liquidity Going? - KuCoin",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGFNV292a3N4NmRsNUpHZ2lKN1A0Y2Q2MGNxWElkTVZSVXBiQVpaLUJGeUFRemNzSmh5WlBkc3RfUVFGcXhjWVczNjVRYVdtLTRxdXphNkdkc2NMaDJfWFZrcGVqS0p5NzVyNmVLaUlad2R6cDBoS3ZpN3F0RlVtZG1NU1I4NXlGUnRjT0x3NGJPOG9ZVTdDOTJMVkZEWGc?oc=5",
-  "timestamp": 1795777339.6395378
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Bitcoin ETFs Record $5.39 Billion Loss in November as BlackRock (BLK.US) Leads Sell-Off - Moomoo",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1IcGN4a0ZHSHNvTWp1Z1YzdnZVZjB3U0lQZVFCeFYzSXhhRTZKbk1hMUQyT2hremgtMHZrUzZtZUhXNUdTLVVEYVd4TF91SU5jSmdZZGluR016am1LdzhqT0Nuc2I1MjljNTJnVnVvNk9HbDRJRUtyZERhOU02MlRydktqdGkyODFfU00wVFF4N1p6Q2hKR0pROHM?oc=5",
-  "timestamp": 1795777340.1282475
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
@@ -558,5 +542,13 @@
   "title": "Record Monthly ETF Outflows: HYPE Still Signals Reversal in Hyperliquid Price Forecast - www.tmgm.com",
   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVUF4RFl3UURwSjU5WUFYejFYdUZ4M0MxOTNPemxMZFZ1Yld1Y2VUWmZobVlON1dOWEhJOWtCLUcwZVZXOWY5eW8zQkFSbGh6bWlXYUtBQ1VCdHB2TEljMzRGSE9uY25uU2lfSkpuVlcycXdObUFYMmJySVJhZ0Y2Y0VBTDZMMko2Vnd0R2Vlb2trZnVyZ0N6bDBJRzY3ZWdvMi1PT2dGSXlxN3c3Z2JLeUl2MU9TMFo2MlF2Y0xJTlVNYjJzVjd6WEw4QTJURlFhWWtneXVaV2hlUVpzOW5ERG4xeGlZd0tqZmJlZFBmRk1GVF9jaUUzdA?oc=5",
   "timestamp": 1796029341.8612719
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
+  "link": "https://cryptopotato.com/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch/",
+  "timestamp": 1796036539.5784574
  }
 ]
