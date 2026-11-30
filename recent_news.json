@@ -3,38 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "title": "Bitcoin Reserve bill advances; ETF outflows top $5.3B - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHhMQlhyVHNFTGFRRHNBQUtSRENFeDJDdDBfaGFOd0k3WmI4ZEtZc2VwRmNEcHFqT2pLMzc5RW1NYUdPbUo4WnRJM1hyMVdpVXZMMzBKUTJ3WDk2azhLMkdKSHQ4ZWlIMDgzVVY5a1pNbEZ4VDItazhpS3hPSEdTRmxZVUVUVE1tYzgyVnZJWHRXWTA1UFVwSmF3LVBiQQ?oc=5",
-  "timestamp": 1795795340.2540746
- },
- {
-  "coin": "LINK",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "QUICK SPARK: Fidelity Takes on Grayscale, Bitwise With New Chainlink ETF - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHY2NzdRQ000dmlfQmFVN0Y3MTk3TUdFaHhXTUdGcVcxZ2tHdmFOWm5MeVBSLWdPUFR5ZFlFX2podXFlRnU4TXBvQzFJRHBvX1RrVE9BR1RPanpreU84NFplLVRId3YxbmNYWkFXNE12NlBXQTU3UUIxdXE5MWsxblc2MUJ4azRlVWZWQ0FBQ091X2VRbUtJN3cxc2ZsMlFEY3l3ZllsN2k3LXczZzB2WkM0eGdSdXQwa2xqUHJuQ3RJdw?oc=5",
-  "timestamp": 1795795340.7145977
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Ethereum slides below $1,650 as ETF outflows top $523M - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuR1JNRnVtbmhqNTNNclhKdmU1VXNsTEJDa2U3R1M3VGdwbEhOVjN1TTdOY25PRVgtU2FfZ2toMmFoNXFCRnA5RkJYWFBCc2h3bTdZUnYyMm5WUzh1Qlk3M0RFcGE2OVRydktj?oc=5",
-  "timestamp": 1795795341.1619
- },
- {
-  "coin": "LINK",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Chainlink Volatility Surges on Fidelity ETF Filing, Adoption News - CoinMarketCap",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SMkVyWkJndjFDOUZfODBrRnR0NzY0NTNYYmd4UEl2UGtoZ2FOZ3RNSTctMlctMWh5U0ZBQXJ6SU40WjlzM3ViNG5sWnV3X3hHRnhZVlk3YjRXYURTaGlYdThVTzVyX0VJWjFQZlB1WW4?oc=5",
-  "timestamp": 1795795341.7915142
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "title": "JPMorgan Calls Bitcoin Bottom as ETF Outflows Top $5 Billion and Strategy's Premium Breaks Down - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93OTFkR0Uwemkwc2ZEaTgtQVdieEswN0laYURLSWtWLWlKTzY5WDFZbDhTempWQ3hlRmtHRm9jd0I3c29sTVNicjRXQXpIQkpidV9mVEpSU1ZmU01sVUxTZC1xNU9yS203d0JuZFAtcjVlQThDYUE?oc=5",
   "timestamp": 1795798952.2383895
@@ -630,5 +598,13 @@
   "title": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did - 24/7 Wall St.",
   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQTZ1eUs4TWpSM1lST25ramYtM0F0di1kbjdGMy1mdlhWbThQLWpsRmFnSVVablAzRl9rZVV2Ynk4V1JZbldaMlhNVGQwZk0xSDVjcExDMGJlNzNUSlBGWjlEQWtUaElPemhIMmtnck9rY1M1SWR4YW9iVkxSX3NadmxlT0hvZXFqUFdDQUMzSFp0QjZ2blI3S2VSLUZlQW9aVnBiVXlSbm9iUHRkNVpWa1ZrWG1vTloxWlRjdEdXb2thWGw0bzFRdjVsWEs5OWlwcGxKVC1Eb3hKcldKRHRYdXY0cmJIUnZDajR4MlM5YUtrak1iNGV1R09IRzNEZHRRMzl6VTdUbUlSSDRVUF96QkF3M0Q?oc=5",
   "timestamp": 1796050940.450718
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
+  "timestamp": 1796054541.4943964
  }
 ]
