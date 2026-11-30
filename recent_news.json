@@ -1,13 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Ethereum ETF Outflows Hit Record 643,000 ETH as Analyst Sentiment Cools - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yYVktUm5WZVdtMm5vbGRHTWZUbERWT1RBdlM3emRqcGg5Q2VwMzZDaXl4VjZ3YTJ3S0dzcXRmQXhMaVZabFZ6ZFZtSV9leDBGeXF4NkNQcFNOeThLQkRsd2VRUFpHNndUUzNGbXZONFg3Y2NlZWc?oc=5",
-  "timestamp": 1795802546.0166457
- },
- {
   "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
@@ -614,5 +606,37 @@
   "title": "Bitcoin ETF Outflows Top $5.9B Over Five Straight Weeks - CoinMarketCap",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHFaaUxIaTdOQ1FBWUlWZG1YcWs5OGYtMGhWbzE5V3JfOVljQ1Y2NEtDbFRabDBXMlpmRlEtRUEzLVJObHNwLUR1bkl6UFd3Q0dYc0lscVVoZzVWRXBrOG9lQmQ1WjgxcVowOW1JS1N5SEgwd3JBMk55OEowdXotTy1pU2tpLWVFeUE?oc=5",
   "timestamp": 1796061741.180162
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin ETF Outflows Hit $5.8B, Topping Monthly Record by 28% - Bitcoin Foundation",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
+  "timestamp": 1796065342.0907063
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "BlackRock IBIT Drives $5.78 Billion Bitcoin ETF Outflows In November - Crowdfund Insider",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbjM4ck1tQ2E0YW41MDU5Z29Idk1ackV3SXRYVVVlak1LUndpSHgxYnRxYkVwR3NHV1NWd0RqOG91emtMZ1BJRW1CNFpVa2RjcGJ0eEJlYWN6MC1nbnJSTGQzN091T1VGOXM0cmQ2M3lJRkttVVJjU24zbnBscUlXMzFuQTNJVUdLNXVOOWVfYU1MQ3o2WV9mSi1vSUdvVWsxalAwSkJqR1NCZFZ0d0Z0MnNwMjhhYmc?oc=5",
+  "timestamp": 1796065342.5341716
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "IBIT: Bitcoin Is Approaching Attractive Levels For Long-Term Accumulation (NASDAQ:IBIT) - Seeking Alpha",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkZLREd2eFcyR2R2NEFySGgxdWRGU002ZWozamlKUTFJZDUycndFSGFHMzF3T0RJOF9JNVhiclY4VzY2YXNmZldhSXdQd3JIQ1I5UHlzcWJmMzlCVlI5VFNnUDhmR29uaHZGZ1c3S2JCREllSm9RS1l6TDhuNzZwRUtuaHBSRGhadHFERHdVRHY5UG9iMXl0Z3NyUFFjakp3Rk00WjZyeUN6ckN1REZSQVE5VQ?oc=5",
+  "timestamp": 1796065342.9648101
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHRIbmFGalc2RlNhRXlocDV4N1FsZ1ZOLU9SU0RMdEpNLUp5OHh0U3laTjk2VTZXc01MSWgxa1hxSEhUaURCYkpXVHJrNUVlZmUtdDJqcmRpSkw1RXhNb3lUQ0JMNkZfTW0tNGRfRDIxWWtDb0N3ai1zbnM3RUk3QWk4QUNtWFJsNzdGMzFqazI4dw?oc=5",
+  "timestamp": 1796065343.537836
  }
 ]

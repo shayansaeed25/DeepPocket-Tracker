@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796061746.8443723,
-  "score": -35.9,
+  "computed_at": 1796065348.8004148,
+  "score": -37.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -74.8,
-      "note": "1h ↓ RSI 37 · 4h ↓ RSI 39 · 1d ↓ RSI 26 · 7d -2.1%",
+      "score": -77.5,
+      "note": "1h ↓ RSI 33 · 4h ↓ RSI 36 · 1d ↓ RSI 26 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.0,
-      "note": "114 headlines · 7 bullish / 16 bearish",
+      "score": -30.4,
+      "note": "136 headlines · 9 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 4.7,
-      "note": "S&P +0.9% · DXY +0.5% · VIX 22",
+      "score": 4.8,
+      "note": "S&P +0.7% · DXY +0.4% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": -25.1,
-      "note": "4.96% · +2 bps 1d · +4 bps 5d · rising (headwind)",
+      "score": -13.6,
+      "note": "4.94% · +0 bps 1d · +2 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,44 +30,44 @@
       "weight": 0.1
     },
     "global": {
-      "score": -43.6,
-      "note": "mcap -2.9% 24h · BTC dom 57.5%",
+      "score": -49.6,
+      "note": "mcap -3.3% 24h · BTC dom 57.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.6,
-      "note": "funding +0.0026% · taker buy 50.9%",
+      "score": 3.6,
+      "note": "funding +0.0022% · taker buy 50.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "What a wobbling stock market means for Fed rate hikes",
+      "impact": "Bearish"
+    },
+    {
+      "title": "US bank failure and potential BOJ rate hike threaten crypto liquidity: Bitunix",
+      "impact": "Bearish"
+    },
+    {
       "title": "Three more Federal Reserve rate hikes expected - Deutsche Bank",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Gold eyes third consecutive monthly decline as Fed rate hike bets weigh",
-      "impact": "Bearish"
-    },
-    {
-      "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796043751.6223216,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.957,
-    "day_bps": 2.1,
-    "week_bps": 4.5,
-    "score": -25.1
+    "level": 4.936,
+    "day_bps": 0.0,
+    "week_bps": 2.4,
+    "score": -13.6
   },
   "intraday": {
-    "score": -56.6,
+    "score": -74.1,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.4,
-    "btc_3h_return_pct": -0.31,
+    "btc_1h_rsi": 32.3,
+    "btc_3h_return_pct": -1.03,
     "btc_4h_rsi": 40.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,
