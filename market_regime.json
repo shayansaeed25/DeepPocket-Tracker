@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796022145.284822,
-  "score": -28.0,
+  "computed_at": 1796025763.4563441,
+  "score": -29.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -39.5,
-      "note": "1h ↑ RSI 52 · 4h ↓ RSI 50 · 1d ↓ RSI 29 · 7d -2.1%",
+      "score": -54.2,
+      "note": "1h → RSI 49 · 4h ↓ RSI 48 · 1d ↓ RSI 28 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -45.0,
-      "note": "96 headlines · 9 bullish / 22 bearish",
+      "score": -39.8,
+      "note": "99 headlines · 9 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 23.1,
+      "score": 23.4,
       "note": "S&P +1.6% · DXY +0.2% · VIX 24",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -48.6,
-      "note": "mcap -3.2% 24h · BTC dom 58.6%",
+      "score": -32.6,
+      "note": "mcap -2.2% 24h · BTC dom 58.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.5,
-      "note": "funding +0.0055% · taker buy 50.5%",
+      "score": 4.9,
+      "note": "funding +0.0055% · taker buy 50.6%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Fed's December rate hike viewed as stubbornness, not credibility",
+      "title": "Bitcoin Reclaims $60,000 as 56% of Supply Sits Underwater and ETF Outflows Hit Record $5.78 Billion",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -27.8
   },
   "intraday": {
-    "score": 31.8,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 53.0,
-    "btc_3h_return_pct": -0.59,
-    "btc_4h_rsi": 54.0,
-    "btc_4h_above_ema20": true,
+    "score": -50.2,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 47.1,
+    "btc_3h_return_pct": -1.05,
+    "btc_4h_rsi": 46.9,
+    "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 19
 }

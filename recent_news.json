@@ -1,30 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "title": "BIT AM Lists Switzerland\u2019s First Spot Bitcoin ETF - Markets Media",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHFpTlVWTVFyQVpLOUVoSHFmZVVJci1RNFRvQkRsQ1dDZDdjc1NnaFlKdFZFNVBNclRvUWxnRzJWRTYzYmdET3VmTDNYRVpvdUVIM0RUVS1YRWhkSUp4ZEE1ZkdKdFJ3LWhtMy1YREk4RXRqRi1kV2hpTk04R19TZVpYTXA?oc=5",
-  "timestamp": 1795766537.1991632
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "What Binance\u2019s BlackRock Bitcoin ETF token can do as collateral - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3hGQlJtSmR5UDhlMGFiNmlIZzZ1VVdwMExRUDBzV0pSN1pTUUtNVjdQVk1qb3JXa1JfeWFuc2xHbFdCQXBtaG9FX0h4aUZtb1hkbFNPdDFLcnM5UHFsdUc0OWExUFdnbnVoMllhMklYSmlkdHZWSFFIRV8zS2UxWGM2ZDBiV2xDNzRn?oc=5",
-  "timestamp": 1795766537.6607752
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "title": "US Treasury Yields Surpass Bitcoin Futures Yields as BTC Basis Trade Loses Appeal in November 2026 - KuCoin",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3pQbEpCVm15aDVfeDZoVEJ5ZFVfWG1VbFlMNDB1eGxXUmlKSGZiMzYwdnhicDBfc0dGa2lpbFFWSWU4eFhHUVpNa3F6bS1TVkt3OGdTZjNjMFhlUkVHcDdZTk5KRXlfRmFUd0tMbUdGeGFXNFNKMDBJX0I3S1lXOGZ5RDF4VHl2Z0hwTWhNZ2w1bDZhRWVvSkdPeUdyMWNsTTdDWm1uQjVzZmVRQXRVR0Q4cHZNS2FqZHo0OFRpS1cwQWlU?oc=5",
-  "timestamp": 1795766542.138107
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "title": "Bitcoin ETF Outflows vs AI ETF Inflows: Where Is Crypto Liquidity Going? - KuCoin",
@@ -534,5 +510,29 @@
   "title": "BlackRock's 'Three Pillars' in the Digital Realm: The Future of Asset Management through Cryptocurrency ETFs and On-Chain Finance\u2014Interview with Yuki Tanaka - Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM09rWjBMMFdCalI5cUY0aEtTRnkwZHJ4VXR5aDZMVXcyOTZoT09DUV9aUkxrVGlRVmRoV0pjampLTlhYZGtIYk40THdBUnFzNXcwRXg5SkNDampfV2paRVpCNV9PUVg4RlQ2YmJ5ZEtGT0Y5S3FzdzFZdzJVQTRidWNtQks3d21oN3pPTzd0NA?oc=5",
   "timestamp": 1796014941.4389572
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Reclaims $60,000 as 56% of Supply Sits Underwater and ETF Outflows Hit Record $5.78 Billion - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmc1ZqTnAtczZmZjAxRW1Fa0g1X0l0eElWcnFJazItQzZWbnVaTF81LU54RFltb2trUXlScWc2M3RBRkdJdzNmOGlISndKR05CN3RlWXNpOVVxX0gxNTZfX21MWUZzY0ZFT2JDUWdoc05VNmNoVXc?oc=5",
+  "timestamp": 1796025757.9463954
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "XRP spot ETFs pull in $6.98 million as Bitcoin, Ether and Solana funds bleed - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JTHA3M3RyX2pxa2pUQ1pmbkprNUIxWUNvdnJBY2ZPSG9iUTNNNlRtNHhEaExsV3VxV3RYOG5hc0ZHSHk1XzZ4OV9ZalVMSW1wWldkTU41T3FXclBJelk1TlhHdU9KZ09sNXZScENMdnBuVDlGdzI0aA?oc=5",
+  "timestamp": 1796025758.60096
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "iShares Bitcoin Trust ETF (IBIT) - Yahoo! Finance Canada",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEwzbjcta2Z1N21QZWRrUUJvU2t3WFdZM2ZZR3lMb3oxN1BfWTkzbWl1N2IxNW0tclhxWVE0eU0yWUg5MUpHZUxYdXc0djloc1ZSS2VtcXpYRWN4aWdJZFBzOEJRMy14MnF3OEFIb2QwMVpTR0JUbEc4aVFvY01BQWdSdTFpWHVBaVNfR2ZkNzN2Zw?oc=5",
+  "timestamp": 1796025759.0997171
  }
 ]
