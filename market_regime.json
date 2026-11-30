@@ -1,22 +1,22 @@
 {
-  "computed_at": 1795996944.3627276,
-  "score": -30.9,
+  "computed_at": 1796000544.2573173,
+  "score": -31.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -39.1,
-      "note": "1h ↑ RSI 54 · 4h ↓ RSI 49 · 1d ↓ RSI 29 · 7d -2.1%",
+      "score": -37.0,
+      "note": "1h ↑ RSI 57 · 4h ↓ RSI 52 · 1d ↓ RSI 30 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -60.4,
-      "note": "90 headlines · 3 bullish / 21 bearish",
+      "score": -65.3,
+      "note": "91 headlines · 4 bullish / 24 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 25.9,
-      "note": "S&P +1.6% · DXY +0.0% · VIX 24",
+      "score": 24.7,
+      "note": "S&P +1.6% · DXY +0.1% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -50.6,
-      "note": "mcap -3.4% 24h · BTC dom 58.7%",
+      "score": -47.6,
+      "note": "mcap -3.2% 24h · BTC dom 58.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.6,
-      "note": "funding +0.0049% · taker buy 50.2%",
+      "score": 3.9,
+      "note": "funding +0.0040% · taker buy 50.3%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "title": "November Payrolls Seen Near 90,000 as Fed Weighs December Rate Hike",
       "impact": "Bearish"
     },
     {
-      "title": "Digital Assets Thoughts Of The Week: Bitcoin, Nvidia, Stablecoins, Tokenization And Hacks",
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1795977065.3819861,
+  "last_report_ts": 1796000546.8259265,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.936,
@@ -63,14 +63,14 @@
     "score": -27.8
   },
   "intraday": {
-    "score": 33.5,
-    "status": "NEUTRAL",
+    "score": 54.2,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 54.8,
-    "btc_3h_return_pct": -0.38,
+    "btc_1h_rsi": 57.0,
+    "btc_3h_return_pct": 1.15,
     "btc_4h_rsi": 50.0,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 19
