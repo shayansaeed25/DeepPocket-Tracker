@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796000544.2573173,
+  "computed_at": 1796004147.3549366,
   "score": -31.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -37.0,
-      "note": "1h ↑ RSI 57 · 4h ↓ RSI 52 · 1d ↓ RSI 30 · 7d -2.1%",
+      "score": -39.7,
+      "note": "1h ↑ RSI 52 · 4h ↓ RSI 49 · 1d ↓ RSI 29 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -65.3,
-      "note": "91 headlines · 4 bullish / 24 bearish",
+      "score": -62.0,
+      "note": "93 headlines · 5 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 24.7,
-      "note": "S&P +1.6% · DXY +0.1% · VIX 24",
+      "score": 22.6,
+      "note": "S&P +1.6% · DXY +0.2% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,8 +30,8 @@
       "weight": 0.1
     },
     "global": {
-      "score": -47.6,
-      "note": "mcap -3.2% 24h · BTC dom 58.7%",
+      "score": -44.6,
+      "note": "mcap -3.0% 24h · BTC dom 58.7%",
       "weight": 0.1
     },
     "derivatives": {
@@ -42,15 +42,15 @@
   },
   "headlines": [
     {
-      "title": "Gold, Bitcoin Plunge on Rate Hike Fears",
+      "title": "Markets Face Fed Rate Hike Risks as Nvidia Testifies",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook",
       "impact": "Bearish"
     },
     {
       "title": "November Payrolls Seen Near 90,000 as Fed Weighs December Rate Hike",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.8
   },
   "intraday": {
-    "score": 54.2,
+    "score": 45.6,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.0,
-    "btc_3h_return_pct": 1.15,
+    "btc_1h_rsi": 52.8,
+    "btc_3h_return_pct": 0.88,
     "btc_4h_rsi": 50.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
