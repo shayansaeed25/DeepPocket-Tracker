@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796043748.993065,
-  "score": -33.4,
+  "computed_at": 1796047352.0005023,
+  "score": -32.9,
   "label": "BEARISH",
-  "coverage": 0.9,
+  "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -69.3,
-      "note": "1h ↓ RSI 47 · 4h ↓ RSI 46 · 1d ↓ RSI 28 · 7d -2.1%",
+      "score": -72.7,
+      "note": "1h ↓ RSI 41 · 4h ↓ RSI 42 · 1d ↓ RSI 27 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -34.0,
-      "note": "113 headlines · 10 bullish / 21 bearish",
+      "score": -32.9,
+      "note": "102 headlines · 9 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 16.2,
+      "score": 14.6,
       "note": "S&P +1.6% · DXY +0.3% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
-      "score": -27.8,
-      "note": "4.94% · +9 bps 1d · -12 bps 5d · rising (headwind)",
+      "score": -13.6,
+      "note": "4.94% · +0 bps 1d · +2 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": null,
-      "note": "unavailable (HTTPError)",
+      "score": -32.8,
+      "note": "mcap -2.2% 24h · BTC dom 57.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.8,
-      "note": "funding +0.0056% · taker buy 51.9%",
+      "score": 8.6,
+      "note": "funding +0.0041% · taker buy 51.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In?",
+      "title": "Bitcoin Dented by Forced Liquidations, ETF Outflows -- Market Talk",
       "impact": "Bearish"
     },
     {
-      "title": "Trump-linked crypto token WLFI crashes 50% in weekend rout",
+      "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In?",
       "impact": "Bearish"
     },
     {
@@ -58,20 +58,20 @@
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.936,
-    "day_bps": 8.8,
-    "week_bps": -11.6,
-    "score": -27.8
+    "day_bps": 0.0,
+    "week_bps": 2.4,
+    "score": -13.6
   },
   "intraday": {
-    "score": -32.4,
-    "status": "NEUTRAL",
+    "score": -56.9,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 47.7,
-    "btc_3h_return_pct": 0.58,
+    "btc_1h_rsi": 42.0,
+    "btc_3h_return_pct": -0.89,
     "btc_4h_rsi": 44.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 19
 }

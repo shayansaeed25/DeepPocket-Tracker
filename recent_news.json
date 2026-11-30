@@ -1,21 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-  "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1795788142.2116656
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Bitcoin Surpasses $61,000 Amid Record ETF Outflows - ForkLog",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yNGhBSjlOQ1d6Y2JKZHBBS2hfd0FiZ25WOF9LeFZvbi1sb0ZGaEQySmxLX1ZqNkwyRWtCSG1UZ0tjbG95VWV5RE0yZm9wZ2lPdU92SUIzZHh6Si16VGNzeFV4TlRoRkNVcHI1NkFaMGNKNlAxdDdDOXFmYzY?oc=5",
-  "timestamp": 1795788143.4879766
- },
- {
   "coin": "LINK",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -590,5 +574,53 @@
   "title": "Bitcoin plunges 23% in November amid record ETF outflows - Traders Union",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTFXZkVuUXBndzBBTWljdDVWNTI4X3lMNlVjb3JEc2ZPU3p4V0ZjbWVhdlNfM2FzM1B3NW0zV0o0S3JFX29YaFVTXzR5bVhVNVVCZVNRQ1J5c0t5M2xIQ3FjR2l6Vy1mNDVycHRzUG1SZGF4VXE1YkdJVnptblhvdW1BRDEtM0puVERxeURXN3pKN1cwRExHckt3?oc=5",
   "timestamp": 1796043743.422193
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+  "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1796047343.4072886
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+  "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+  "timestamp": 1796047344.0478473
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Dented by Forced Liquidations, ETF Outflows -- Market Talk - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWVKYVkxYjB6SThINEhnSDRWaHlmLS03SkN3VHR5NFdad3FNa0ZoQktWa3BKeU1rd2pNUjc4cE43c1dKZ1lyaVpSYjY1WG5qdm52VE9DZlVhVlhxai03ZndiSzZEcXdVdDZqZXpTb2ZpZDBqU1hHX0hnVmRVbEtJQ3hoMzJmX0o4aC1kVUtaRmN4SDkwaEVCbnJXU01VUk5NanBSNmo2QnFudw?oc=5",
+  "timestamp": 1796047345.482868
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin price forecast: ETF outflows put $58,200 support at risk - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0dhTkVrY3RWV2d2cEVrVzBwamJpSF83NmtjcTR4bV84YnZEZ0JkRm9Xa3hBNjhFSnR5a3UwV3FqOXN2Vkx1aVBaeG1LX216aXhtbGdheXowWDNFbXJQaE5rS2J0TUZxNGo4WUJuc29RSG5FYnVYUFRpQkRlb2dndG1CMzRSZFd5YjdyTnotQUdlT0dzelY4czNzTDRoQm1xaGVWMVpSWXFNYVkzZ1E?oc=5",
+  "timestamp": 1796047346.031729
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin heads for sharpest monthly drop since 2022 as ETF outflows mount - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnQwcWdybUE2Mi1fcFZmeVlKOEUxOXM4cHduQlZNUHY2a19RWWNOU1ktODhmNHBSdmJkX0NWeWEwSXNFV3Rqay1fSUV3ZVdGX0N4X1g5WVp4SVVqNGNxMFJMYVF0Q3BCT1NiMURZTDN3alFYR3RJTGM0Z1plblNGeE9pUWt3aVA5bWZXSjFRQlI2TzR4N21TcVFhdXlMUQ?oc=5",
+  "timestamp": 1796047346.574884
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW5hWHB3RFIweG52SFlKdTlKellPQUIwLU1rU25WaWdIM0ZRc3I1ZTFDeG5hc09aZUlqcWtTaWZCOWpGR2lFaDd4ZWFuTFBmVzBRQThCam5qdG9fZ0MtNDlXaUJGeEhmOHI0Nk1tTHhsekUyVWRXZnRhQlN1STJ5X0tGWHhpXzJuUW5SQg?oc=5",
+  "timestamp": 1796047347.0740178
  }
 ]

@@ -26,6 +26,19 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "10:04"
+  },
+  {
+   "key": "PENDLEUSDT|SHORT|STRATEGY",
+   "symbol": "PENDLEUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money CVD Breakdown, Prime Edge, Smart Money EMA20 Pullback, Elite Trend, Future Admiral, Quant Prime",
+   "score": 93.0,
+   "tier": "A",
+   "price": 1.157,
+   "stop": 1.173198,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "14:04"
   }
  ],
  "posted_slots": [
