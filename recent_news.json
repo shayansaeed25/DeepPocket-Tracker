@@ -1,13 +1,5 @@
 [
  {
-  "coin": "LINK",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "title": "Fidelity Takes on Grayscale, Bitwise With New Chainlink ETF - Interlink Electronics (NASDAQ:LINK) - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHY2NzdRQ000dmlfQmFVN0Y3MTk3TUdFaHhXTUdGcVcxZ2tHdmFOWm5MeVBSLWdPUFR5ZFlFX2podXFlRnU4TXBvQzFJRHBvX1RrVE9BR1RPanpreU84NFplLVRId3YxbmNYWkFXNE12NlBXQTU3UUIxdXE5MWsxblc2MUJ4azRlVWZWQ0FBQ091X2VRbUtJN3cxc2ZsMlFEY3l3ZllsN2k3LXczZzB2WkM0eGdSdXQwa2xqUHJuQ3RJdw?oc=5",
-  "timestamp": 1795791738.6061811
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -622,5 +614,21 @@
   "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion - Crypto Briefing",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW5hWHB3RFIweG52SFlKdTlKellPQUIwLU1rU25WaWdIM0ZRc3I1ZTFDeG5hc09aZUlqcWtTaWZCOWpGR2lFaDd4ZWFuTFBmVzBRQThCam5qdG9fZ0MtNDlXaUJGeEhmOHI0Nk1tTHhsekUyVWRXZnRhQlN1STJ5X0tGWHhpXzJuUW5SQg?oc=5",
   "timestamp": 1796047347.0740178
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin Diverges From US Equity Rally Amid Record $5.78B Monthly ETF Outflows Ahead of December Fed Decision - Investorideas.com",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTUQyeFI2MlU0alZXU1VUSFB4OHBBaGNKOVpMenJTbmN4THNTTzJid0tqSGJNVjU4WTZqXzZLYmJjQlZGOHlmWEQzWUg1akpVYUZxbElLcjVNWmNlUHE2MjQ3Z20wZmllVlJ5TldQb1BZdk1DQm85WGtoV3hKR0dZUWVxUXZRVTZtUkl6Qi11TkNrcVhYSXJpazIzSEc5OGF6SmZQdzRsWTRYZkh6d2NMR19ZakI5Xzk5TENwWWNaYmNlaldrbFFxYWNDU2VpalplOFFaUE5yb1VLRjI3RTd5VjA3RHJQV2hzZ2FsUVptQzR4ejl0Q3FMOEJJV2FJTVRKS2c?oc=5",
+  "timestamp": 1796050939.9715085
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQTZ1eUs4TWpSM1lST25ramYtM0F0di1kbjdGMy1mdlhWbThQLWpsRmFnSVVablAzRl9rZVV2Ynk4V1JZbldaMlhNVGQwZk0xSDVjcExDMGJlNzNUSlBGWjlEQWtUaElPemhIMmtnck9rY1M1SWR4YW9iVkxSX3NadmxlT0hvZXFqUFdDQUMzSFp0QjZ2blI3S2VSLUZlQW9aVnBiVXlSbm9iUHRkNVpWa1ZrWG1vTloxWlRjdEdXb2thWGw0bzFRdjVsWEs5OWlwcGxKVC1Eb3hKcldKRHRYdXY0cmJIUnZDajR4MlM5YUtrak1iNGV1R09IRzNEZHRRMzl6VTdUbUlSSDRVUF96QkF3M0Q?oc=5",
+  "timestamp": 1796050940.450718
  }
 ]
