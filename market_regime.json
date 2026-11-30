@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796025763.4563441,
-  "score": -29.6,
+  "computed_at": 1796029346.8685594,
+  "score": -31.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -54.2,
-      "note": "1h → RSI 49 · 4h ↓ RSI 48 · 1d ↓ RSI 28 · 7d -2.1%",
+      "score": -56.8,
+      "note": "1h → RSI 44 · 4h ↓ RSI 45 · 1d ↓ RSI 28 · 7d -2.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -39.8,
-      "note": "99 headlines · 9 bullish / 22 bearish",
+      "score": -44.8,
+      "note": "106 headlines · 7 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 23.4,
-      "note": "S&P +1.6% · DXY +0.2% · VIX 24",
+      "score": 18.8,
+      "note": "S&P +1.6% · DXY +0.2% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -32.6,
-      "note": "mcap -2.2% 24h · BTC dom 58.5%",
+      "score": -34.4,
+      "note": "mcap -2.3% 24h · BTC dom 58.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.9,
-      "note": "funding +0.0055% · taker buy 50.6%",
+      "score": 9.4,
+      "note": "funding +0.0047% · taker buy 52.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Affirm: Fed Rate Hikes Are A Headwind, Not A DealBreaker (NASDAQ:AFRM)",
+      "title": "Bitcoin Defends $60,000 Level, But November Still Brings 22% Plunge and Record Spot ETF Outflows",
       "impact": "Bearish"
     },
     {
-      "title": "Cathie Wood calls Bitcoin antifragile as AI hacking fears grow",
+      "title": "Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Reclaims $60,000 as 56% of Supply Sits Underwater and ETF Outflows Hit Record $5.78 Billion",
+      "title": "598.5 BTC From Liquid’s September Hack Moves Again",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.8
   },
   "intraday": {
-    "score": -50.2,
+    "score": -51.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 47.1,
-    "btc_3h_return_pct": -1.05,
+    "btc_1h_rsi": 45.1,
+    "btc_3h_return_pct": -0.91,
     "btc_4h_rsi": 46.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
