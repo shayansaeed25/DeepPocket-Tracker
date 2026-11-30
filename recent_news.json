@@ -1,14 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "title": "Crypto Market Outlook, 27 November 2026: Bitcoin Holds $61K After a Record ETF Outflow Month - Howl.Link",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NREUtZy1JMjZ3MFA1VmwwVDhmN3dNVk94U0c0S3V5djUwQmlRanhsM2tKMmVYZ1pDSXBZ?oc=5",
-  "timestamp": 1795784541.4384797
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
@@ -566,5 +558,37 @@
   "title": "Halogen lists Malaysia\u2019s first Shariah Bitcoin ETF on Bursa Malaysia - Crypto Briefing",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bjFGRU9PNkx3djF1SnVha1l6TVo3QnNIaXZJaW01eUFnU0NpZFowT3llQkFCQ3dBTzBhVU5JVUR0RmZod1ZSQ0V2UDg4WUVhUVcwVU5LYVhOcFpUbU1kdnU4THhqbjJKTGZiUUpmTU9UZFo3OUhyNkVR?oc=5",
   "timestamp": 1796040140.4847884
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VblQ0WjBGOS00dWlvZUp1SlRfczlrWTZ2UUc4Z01iSFM4RG9JbWpKZVN6TG1KRFZHcWZETERRNVJxaDU2VmYzQXNOSU5yem9DVFlSTmxUaHhhdUt2SUJJWUdoU3NPaEZSajY1dmxwUXA2Y1VWWmZqZGVQM3A?oc=5",
+  "timestamp": 1796043741.719444
+ },
+ {
+  "coin": "BNB",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "title": "Bitcoin\u2019s $191,000 Jackpot, Fidelity Targets Chainlink, and BNB Builds a New Blockchain - YouHodler",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjcFdPbm9DTFVVRVNJLUk0b1dnZzc3dDNHMnNBWWxXRHVwZFlkX1NtaXI4VTBmZnh0anBqbDNJQ19ENXBtUDk2eUl2UnpfNk1maHdxZlBpRWYzd09vdEZzTXpvSEw?oc=5",
+  "timestamp": 1796043742.2141268
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5",
+  "timestamp": 1796043742.8185687
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "title": "Bitcoin plunges 23% in November amid record ETF outflows - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTFXZkVuUXBndzBBTWljdDVWNTI4X3lMNlVjb3JEc2ZPU3p4V0ZjbWVhdlNfM2FzM1B3NW0zV0o0S3JFX29YaFVTXzR5bVhVNVVCZVNRQ1J5c0t5M2xIQ3FjR2l6Vy1mNDVycHRzUG1SZGF4VXE1YkdJVnptblhvdW1BRDEtM0puVERxeURXN3pKN1cwRExHckt3?oc=5",
+  "timestamp": 1796043743.422193
  }
 ]
