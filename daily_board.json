@@ -13,6 +13,19 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "09:04"
+  },
+  {
+   "key": "ONDOUSDT|SHORT|STRATEGY",
+   "symbol": "ONDOUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money EMA20 Pullback, Quant Prime",
+   "score": 92.3,
+   "tier": "A",
+   "price": 0.2731,
+   "stop": 0.27811579,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "10:04"
   }
  ],
  "posted_slots": [
