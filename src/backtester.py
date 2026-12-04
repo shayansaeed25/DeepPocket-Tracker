@@ -35,7 +35,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BACKTEST_CACHE_FILE = os.path.join(ROOT, "backtest_rankings.json")
 BACKTEST_REPORT_MD = os.path.join(ROOT, "reports", "historical_backtest.md")
 
-MIN_PROFIT_FACTOR = 1.35
+MIN_PROFIT_FACTOR = 1.15  # v8.0: keeps 80%+ WR profitable strategies active during crashes
 MAX_DRAWDOWN_PCT = 12.0
 MIN_WIN_RATE_PCT = 52.0
 MIN_TRADES_FOR_PRUNING = 3

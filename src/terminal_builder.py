@@ -1,4 +1,4 @@
-"""DeepPocket Terminal v7.1 — Binance-Grade Interactive Dark Web Terminal Builder.
+"""DeepPocket Terminal v8.0 — Binance-Grade Interactive Dark Web Terminal Builder.
 
 Zero external dependencies (Python stdlib only). Reads the live persisted tracker state
 (`deep_pocket_log.csv`, `open_trades.json`, `market_regime.json`, `backtest_rankings.json`,
@@ -187,9 +187,27 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>DeepPocket Terminal v7.1 · Institutional Crypto Command Center</title>
+<title>DeepPocket Terminal v8.0 · Institutional Crypto Command Center</title>
 <style>
   :root {
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --surface2: #F1F5F9;
+    --border: #E2E8F0;
+    --gold: #1E3A5F;
+    --green: #15803D;
+    --green-bg: #DCFCE7;
+    --red: #B91C1C;
+    --red-bg: #FEE2E2;
+    --cyan: #0369A1;
+    --cyan-bg: #E0F2FE;
+    --amber-bg: #FEF3C7;
+    --text: #0F172A;
+    --muted: #475569;
+    --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    --mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  body.dark {
     --bg: #0B0E11;
     --surface: #181A20;
     --surface2: #1E2329;
@@ -204,8 +222,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     --amber-bg: rgba(240, 185, 11, 0.14);
     --text: #EAECEF;
     --muted: #848E9C;
-    --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
-    --mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 13px; line-height: 1.45; }
@@ -235,7 +251,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   .container { max-width: 1480px; margin: 0 auto; padding: 16px 20px 40px; }
   .alert-banner {
     display: none; padding: 11px 16px; border-radius: 8px; margin-bottom: 14px;
-    background: var(--red-bg); border: 1px solid rgba(246,70,93,.45); color: #FFD1D8;
+    background: var(--red-bg); border: 1px solid rgba(246,70,93,.45); color: var(--red);
     font-weight: 600; align-items: center; gap: 10px;
   }
   .alert-banner.show { display: flex; }
@@ -296,9 +312,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <div class="topbar">
   <div class="brand">
     <div class="logo">DP</div>
-    <div><h1>DeepPocket Terminal <span>v7.1 PRO</span></h1></div>
+    <div><h1>DeepPocket Terminal <span>v8.0 PRO</span></h1></div>
   </div>
-  <div class="top-badges" id="topBadges"></div>
+  <div class="top-badges"><span id="topBadges" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;"></span><button class="ctrl-btn" onclick="document.body.classList.toggle('dark')">🌗 Light / Dark</button></div>
 </div>
 <div class="container">
   <div id="alertBanner" class="alert-banner"></div>
@@ -339,14 +355,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="card">
       <div class="card-head">
         <div class="card-title">🏆 AUTO-SELECTOR STRATEGY LEADERBOARD (15 STRATEGIES)</div>
-        <span class="mono" style="font-size:11px;color:var(--muted);">PF ≥ 1.35 · WR ≥ 52% · Consensus LIVE</span>
+        <span class="mono" style="font-size:11px;color:var(--muted);">PF ≥ 1.15 · WR ≥ 52% · News Catalyst ON</span>
       </div>
       <div class="card-body table-wrap" id="strategyTableWrap"></div>
     </div>
     <div class="card">
       <div class="card-head">
         <div class="card-title">📰 LIVE MACRO &amp; CRYPTO NEWS WIRE</div>
-        <span class="mono" style="font-size:11px;color:var(--muted);">35m FOMC/CPI Blackout Active</span>
+        <span class="mono" style="font-size:11px;color:var(--muted);">Directional News Catalyst Engine v8.0</span>
       </div>
       <div class="card-body" id="newsWrap"></div>
     </div>
@@ -400,8 +416,8 @@ function renderKPIs() {
     { lbl: "Realized P&L", val: fmtUsd(k.realized_pnl), sub: `Gross +$${k.gross_win.toFixed(2)} / -$${k.gross_loss.toFixed(2)}`, cls: k.realized_pnl >= 0 ? "pos" : "neg" },
     { lbl: "TP1+ Win Rate", val: `${k.win_rate_pct.toFixed(1)}%`, sub: `${k.tp2_hits} TP2 · ${k.be_hits} BE · ${k.sl_hits} SL`, cls: k.win_rate_pct >= 60 ? "pos" : "gold-txt" },
     { lbl: "Profit Factor", val: k.profit_factor.toFixed(2), sub: `${k.total_closed} Closed Paper Trades`, cls: k.profit_factor >= 1.5 ? "pos" : "gold-txt" },
-    { lbl: "Max Drawdown", val: `${k.max_dd_pct.toFixed(2)}%`, sub: `SL Guard: 1.40%–2.50%`, cls: k.max_dd_pct <= 10 ? "gold-txt" : "neg" },
-    { lbl: "Protection Engine", val: "v7.0 ON", sub: `2-SL Dir. Breaker · Anti-Paralysis`, cls: "pos" },
+    { lbl: "Max Drawdown", val: `${k.max_dd_pct.toFixed(2)}%`, sub: `SL 1.4–3.2% · TP1 0.8–1.0%`, cls: k.max_dd_pct <= 10 ? "gold-txt" : "neg" },
+    { lbl: "Protection Engine", val: "v8.0 ON", sub: `2-SL Dir. Breaker · Anti-Paralysis`, cls: "pos" },
   ];
   document.getElementById("kpiGrid").innerHTML = items.map(it => `<div class="kpi"><div class="kpi-label">${it.lbl}</div><div class="kpi-val ${it.cls}">${it.val}</div><div class="kpi-sub">${it.sub}</div></div>`).join("");
 }
@@ -527,7 +543,7 @@ document.querySelectorAll(".ctrl-btn").forEach(btn => {
 });
 document.getElementById("searchCoin").addEventListener("input", renderLedger);
 renderTop(); renderKPIs(); renderEquityChart(); renderRegime(); renderOpenPositions(); renderDailyBars(); renderStrategies(); renderNews(); renderLedger();
-document.getElementById("footerTxt").textContent = `DeepPocket Terminal v7.1 · Generated ${DATA.generated_utc} · Paper Forward-Test Analytics (Not Financial Advice)`;
+document.getElementById("footerTxt").textContent = `DeepPocket Terminal v8.0 · Generated ${DATA.generated_utc} · Paper Forward-Test Analytics (Not Financial Advice)`;
 </script>
 </body>
 </html>
@@ -545,4 +561,4 @@ def build_terminal(output_path: Path | None = None) -> Path:
 
 if __name__ == "__main__":
     p = build_terminal()
-    print(f"Built DeepPocket Terminal v7.1 at: {p}")
+    print(f"Built DeepPocket Terminal v8.0 at: {p}")

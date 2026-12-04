@@ -22,12 +22,13 @@ import math
 from datetime import datetime, timezone
 from typing import Any
 
-MIN_STOP_PCT = 1.40   # v7.0: stops < 1.0% had 45.5% SL rate (2-5m wick-outs); 1.4-2.5% made +$47.56
-MAX_STOP_PCT = 2.50
+MIN_STOP_PCT = 1.40   # v8.0: stops < 1.0% had 45.5% SL rate; 1.4-3.2% handles crash volatility cleanly
+MAX_STOP_PCT = 3.20
 
-# Fast Sniper TP1 / TP2 bounds (% of entry price) so +1.0%..+2.4% moves lock in TP1 + Break-Even
-SNIPER_TP1_MIN_PCT = 0.90
-SNIPER_TP1_MAX_PCT = 1.25
+# Fast Sniper TP1 / TP2 bounds (% of entry price) — v8.0: lock 50% + Break-Even at 0.80%-1.00%
+# (Proven on 25 SLs: 7/25 SLs hit +0.80%..+1.12% profit before reversing to full SL!)
+SNIPER_TP1_MIN_PCT = 0.80
+SNIPER_TP1_MAX_PCT = 1.00
 SNIPER_TP2_MIN_PCT = 1.85
 SNIPER_TP2_MAX_PCT = 2.45
 TP1_RR = 0.60   # TP1 at 0.60R (clamped to 0.90%..1.25%) -> high hit rate + instant Break-Even lock
@@ -50,7 +51,7 @@ WALL_CLUSTER_MULTIPLIER = 4.5
 MACRO_BLACKOUT_MINUTES = 35.0
 MACRO_SHOCK_KEYWORDS = (
     "fomc", "federal reserve", "fed rate", "powell", "cpi", "inflation",
-    "nonfarm", "nfp", "payroll", "rate cut", "rate hike", "emergency",
+    "nonfarm", "nfp", "payroll", "rate cut", "rate hike",
 )
 
 
@@ -665,6 +666,124 @@ def check_macro_whipsaw_blackout(
                 continue
 
     return {"blackout": False, "age_minutes": None, "headline": None, "reason": None}
+
+
+def evaluate_news_catalyst(
+    recent_news_items: list[dict[str, Any]] | None,
+    direction: str,
+    symbol: str | None = None,
+    now_utc: datetime | None = None,
+    lookback_hours: float = 6.0,
+) -> dict[str, Any]:
+    """v8.0 Breaking News Catalyst Engine:
+    Instead of blindly blacking out ALL trades during a news-driven crash (e.g. BTC $61k -> $48k on
+    $716M ETF outflows + Fed rate hike), evaluates directional high-impact news in the last 6h:
+      - Bearish catalyst + SHORT -> TAILWIND (+8 score boost, allowed!)
+      - Bearish catalyst + LONG  -> HEADWIND (blocks falling-knife counter-news LONG!)
+      - Bullish catalyst + LONG  -> TAILWIND (+8 score boost, allowed!)
+      - Bullish catalyst + SHORT -> HEADWIND (blocks counter-news SHORT!)
+    Checks both market-wide BTC catalysts and coin-specific breaking news."""
+    neutral = {
+        "bias": "NEUTRAL",
+        "alignment": "NEUTRAL",
+        "score_bonus": 0.0,
+        "blocks_signal": False,
+        "bearish_count": 0,
+        "bullish_count": 0,
+        "top_headline": None,
+        "reason": None,
+    }
+    if not recent_news_items:
+        return neutral
+    now = now_utc or datetime.now(timezone.utc)
+    now_ts = now.timestamp()
+    cutoff = now_ts - lookback_hours * 3600.0
+    base_coin = str(symbol or "").upper().replace("USDT", "")
+    is_long = str(direction).upper() in {"LONG", "BUY"}
+
+    bear_weight = 0.0
+    bull_weight = 0.0
+    bear_cnt = 0
+    bull_cnt = 0
+    top_bear = None
+    top_bull = None
+
+    for item in recent_news_items:
+        if not isinstance(item, dict):
+            continue
+        ts = item.get("published_ts") or item.get("timestamp") or item.get("seen_ts")
+        if ts is None:
+            continue
+        try:
+            ts_f = float(ts)
+        except (TypeError, ValueError):
+            continue
+        if ts_f < cutoff or ts_f > now_ts + 300:
+            continue
+
+        coin = str(item.get("coin") or "BTC").upper()
+        if coin != "BTC" and base_coin and coin != base_coin:
+            continue
+        impact = str(item.get("impact") or "Mixed").strip()
+        if impact not in {"Bearish", "Bullish"}:
+            continue
+
+        sev = str(item.get("severity") or "MEDIUM").upper()
+        w = 2.0 if sev == "HIGH" else 1.0
+        if base_coin and coin == base_coin and coin != "BTC":
+            w *= 1.5  # Direct coin-specific news carries extra weight
+        title = str(item.get("title") or "")
+
+        if impact == "Bearish":
+            bear_weight += w
+            bear_cnt += 1
+            if top_bear is None or ts_f > top_bear[0]:
+                top_bear = (ts_f, title)
+        elif impact == "Bullish":
+            bull_weight += w
+            bull_cnt += 1
+            if top_bull is None or ts_f > top_bull[0]:
+                top_bull = (ts_f, title)
+
+    net = bull_weight - bear_weight
+    if net <= -2.0:
+        bias = "BEARISH"
+        top_hl = top_bear[1] if top_bear else None
+        if is_long:
+            return {
+                "bias": bias, "alignment": "COUNTER-NEWS", "score_bonus": -10.0,
+                "blocks_signal": True, "bearish_count": bear_cnt, "bullish_count": bull_cnt,
+                "top_headline": top_hl,
+                "reason": f"breaking BEARISH news catalyst ({bear_cnt} alerts, e.g. '{str(top_hl)[:70]}') blocks LONG",
+            }
+        return {
+            "bias": bias, "alignment": "TAILWIND", "score_bonus": 8.0,
+            "blocks_signal": False, "bearish_count": bear_cnt, "bullish_count": bull_cnt,
+            "top_headline": top_hl, "reason": None,
+        }
+
+    if net >= 2.0:
+        bias = "BULLISH"
+        top_hl = top_bull[1] if top_bull else None
+        if not is_long:
+            return {
+                "bias": bias, "alignment": "COUNTER-NEWS", "score_bonus": -10.0,
+                "blocks_signal": True, "bearish_count": bear_cnt, "bullish_count": bull_cnt,
+                "top_headline": top_hl,
+                "reason": f"breaking BULLISH news catalyst ({bull_cnt} alerts, e.g. '{str(top_hl)[:70]}') blocks SHORT",
+            }
+        return {
+            "bias": bias, "alignment": "TAILWIND", "score_bonus": 8.0,
+            "blocks_signal": False, "bearish_count": bear_cnt, "bullish_count": bull_cnt,
+            "top_headline": top_hl, "reason": None,
+        }
+
+    return {
+        "bias": "NEUTRAL", "alignment": "NEUTRAL", "score_bonus": 0.0,
+        "blocks_signal": False, "bearish_count": bear_cnt, "bullish_count": bull_cnt,
+        "top_headline": (top_bear[1] if top_bear else (top_bull[1] if top_bull else None)),
+        "reason": None,
+    }
 
 
 

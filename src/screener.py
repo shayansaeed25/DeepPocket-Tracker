@@ -427,11 +427,28 @@ def passes_institutional_v3_gates(
                         f"3h {float(btc_intra.get('btc_3h_return_pct') or 0):+.2f}%)"
                     )
 
-    # 2. US Macro Whipsaw Blackout Guard (FOMC / CPI / NFP 35-minute shock window)
+    # 2. v8.0 Breaking News Catalyst Engine & Smart Macro Whipsaw Guard
+    # - Clear directional breaking news (e.g. $716M ETF Outflows / Fed Rate Hike) acts as a
+    #   TAILWIND for aligned trades (+8 boost) and BLOCKS counter-news traps — NEVER blinding
+    #   the bot during a real crash!
+    # - Literal breaking (<35m) un-directional / Mixed FOMC/CPI/NFP shock still triggers blackout.
     if recent_news_items:
-        macro_chk = smart_money.check_macro_whipsaw_blackout(recent_news_items, now_utc=now_utc)
-        if macro_chk.get("blackout"):
-            return False, macro_chk["reason"]
+        cat_info = smart_money.evaluate_news_catalyst(
+            recent_news_items, direction, symbol=signal.get("symbol"), now_utc=now_utc
+        )
+        details["news_catalyst_bias"] = cat_info["bias"]
+        details["news_catalyst_alignment"] = cat_info["alignment"]
+        if cat_info.get("top_headline"):
+            details["news_catalyst_headline"] = str(cat_info["top_headline"])[:110]
+        if cat_info.get("blocks_signal") and not is_wz_reversal:
+            return False, cat_info["reason"]
+        if cat_info.get("score_bonus", 0) > 0 and details.get("quality_score") is not None:
+            details["quality_score"] = round(min(100.0, float(details["quality_score"]) + float(cat_info["score_bonus"])), 1)
+        # Only apply 35m 2-way blackout when catalyst direction is NOT already aligned with our trade
+        if cat_info.get("alignment") != "TAILWIND":
+            macro_chk = smart_money.check_macro_whipsaw_blackout(recent_news_items, now_utc=now_utc)
+            if macro_chk.get("blackout"):
+                return False, macro_chk["reason"]
 
     # 3. Session Gate (Asia Dead-Zone blocked)
     sess_name = details.get("session_name") or signal_quality.session_info()["name"]
@@ -508,6 +525,17 @@ def passes_institutional_v3_gates(
                 return False, f"oversold bottom-chase SHORT blocked (RSI {rsi_num:.1f} < {SHORT_MIN_RSI_FLOOR:.0f})"
             if is_long and (not is_wz_reversal) and rsi_num > LONG_MAX_RSI_CEILING:
                 return False, f"overbought top-chase LONG blocked (RSI {rsi_num:.1f} > {LONG_MAX_RSI_CEILING:.0f})"
+        except (TypeError, ValueError):
+            pass
+
+    # 6d. v8.0 Exhausted Parabolic Move Guard (stops Dec 3 XRPUSDT-style SL: ADX=47.0, RSI=22.99)
+    if adx_raw is not None and rsi_raw is not None:
+        try:
+            a_v, r_v = float(adx_raw), float(rsi_raw)
+            if (not is_long) and a_v >= 42.0 and r_v <= 24.0:
+                return False, f"exhausted parabolic dump SHORT blocked (ADX {a_v:.1f} >= 42 & RSI {r_v:.1f} <= 24)"
+            if is_long and (not is_wz_reversal) and a_v >= 42.0 and r_v >= 76.0:
+                return False, f"exhausted parabolic pump LONG blocked (ADX {a_v:.1f} >= 42 & RSI {r_v:.1f} >= 76)"
         except (TypeError, ValueError):
             pass
     p_di_raw, m_di_raw = details.get("plus_di"), details.get("minus_di")
@@ -599,7 +627,14 @@ def passes_institutional_v3_gates(
             if (not is_long) and (adx_val >= 45.0 or minus_di_val >= 44.0) and float(ba_ratio) >= 1.15:
                 return False, f"exhausted dump (ADX={adx_val:.1f}, -DI={minus_di_val:.1f}) into L2 buyer absorption ({float(ba_ratio):.2f}x bids/asks)"
             if is_long and (adx_val >= 45.0 or plus_di_val >= 44.0) and float(ba_ratio) <= 0.85:
-                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)" 
+                return False, f"exhausted rally (ADX={adx_val:.1f}, +DI={plus_di_val:.1f}) into L2 seller absorption ({float(ba_ratio):.2f}x bids/asks)"
+            rs_val = details.get("rs_vs_btc_pct")
+            if rs_val is not None:
+                rs_f = float(rs_val)
+                if (not is_long) and rs_f >= 1.5 and float(ba_ratio) >= 1.15:
+                    return False, f"strong relative-strength altcoin (RS {rs_f:+.2f}%) into L2 buyer wall ({float(ba_ratio):.2f}x) blocks SHORT"
+                if is_long and rs_f <= -1.5 and float(ba_ratio) <= 0.85:
+                    return False, f"weak laggard altcoin (RS {rs_f:+.2f}%) into L2 seller wall ({float(ba_ratio):.2f}x) blocks LONG" 
 
     # 10. Historical Vectorized Backtester Auto-Selector Gate
     if backtest_rankings:
@@ -1539,11 +1574,22 @@ def send_discord_signal(signal):
     if signal.get("confluence"):
         fields.append({"name": "Multi-Timeframe", "value": "Confirmed on 2+ timeframes", "inline": True})
 
+    cat_bias = details.get("news_catalyst_bias")
+    cat_align = details.get("news_catalyst_alignment")
+    cat_hl = details.get("news_catalyst_headline")
+    if cat_bias in {"BEARISH", "BULLISH"} and cat_hl:
+        cat_emoji = "🔴" if cat_bias == "BEARISH" else "🟢"
+        align_tag = "✅ TAILWIND (+8 Boost)" if cat_align == "TAILWIND" else f"⚠️ {cat_align}"
+        fields.append({
+            "name": f"📰 Breaking News Catalyst ({cat_emoji} {cat_bias})",
+            "value": f"{cat_hl} — **{align_tag}**",
+            "inline": False,
+        })
     news = signal.get("recent_news")
-    if news:
+    if news and (not cat_hl or news.get("title", "")[:40] not in str(cat_hl)):
         note = news_alignment_note(signal["direction"], news["impact"])
         news_value = f"[{news['category']}] {news['title'][:110]} — {note}"
-        fields.append({"name": f"📰 Recent News ({news['impact']})", "value": news_value, "inline": False})
+        fields.append({"name": f"📰 Coin News ({news['impact']})", "value": news_value, "inline": False})
 
     embed = {
         "title": f"{emoji} {label}: {base}/USDT",
@@ -1689,7 +1735,7 @@ def send_scan_summary(scanned, long_count, short_count, total_found, trend_long_
         "description": description,
         "fields": summary_fields,
         "footer": {
-            "text": "DeepPocket Terminal v7.1 — Intraday Bounce Veto · Squeeze Shield · Directional Circuit Breaker"
+            "text": "DeepPocket Terminal v8.0 — Intraday Bounce Veto · Squeeze Shield · Directional Circuit Breaker"
         },
     }
     payload = {"embeds": [embed]}
@@ -1830,7 +1876,7 @@ def send_discord_strategy_signal(signal):
         "title": f"{'🐋 ' if is_flow else '🎯 '}{factor}: {signal['symbol']} — {'BUY (LONG)' if is_long else 'SELL (SHORT)'}",
         "color": 3066993 if is_long else 15158332,
         "fields": fields,
-        "footer": {"text": "DeepPocket Terminal v7.1 · Consensus Sniper · Intraday Bounce Veto · Squeeze Shield"},
+        "footer": {"text": "DeepPocket Terminal v8.0 · Consensus Sniper · Intraday Bounce Veto · Squeeze Shield"},
     }]}
     try:
         resp = _post_discord(payload)
@@ -2268,13 +2314,26 @@ def main():
                 print(f"[sniper-v3] {symbol} {selected['direction']} {', '.join(selected['strategy_names'])} rejected: {v3_reason}")
                 continue
             member_list = selected.get("strategy_names") or []
+            _core_solo_allowed = {
+                "Smart Money EMA20 Pullback",
+                "Smart Money CVD Breakdown",
+                "WZ Reversal & Liquidity Magnet",
+            }
+            _solo_name = member_list[0] if len(member_list) == 1 else ""
+            _solo_pf = float((backtest_rankings or {}).get(_solo_name, {}).get("profit_factor") or 0.0)
+            _solo_q = float((selected.get("details") or {}).get("quality_score") or 0.0)
+            _is_proven_core_solo = (
+                len(member_list) == 1
+                and _solo_name in _core_solo_allowed
+                and (_solo_name == "WZ Reversal & Liquidity Magnet" or (_solo_pf >= 1.30 and _solo_q >= 75.0))
+            )
             if (LIVE_REQUIRE_CONSENSUS and not selected.get("watch_only")
                     and len(member_list) < 2
-                    and "WZ Reversal & Liquidity Magnet" not in member_list):
+                    and not _is_proven_core_solo):
                 strategy_quality_filtered += 1
-                record_rejection("solo strategy blocked (requires 2+ consensus for LIVE)")
-                print(f"[sniper-v7] {symbol} {selected['direction']} {', '.join(member_list)} "
-                      f"held back: solo strategy blocked (requires 2+ strategy consensus for LIVE)")
+                record_rejection("solo strategy blocked (requires 2+ consensus or proven core Smart-Money)")
+                print(f"[sniper-v8] {symbol} {selected['direction']} {', '.join(member_list)} "
+                      f"held back: solo strategy blocked (requires 2+ consensus or Core Smart-Money PF>=1.30)")
                 continue
             if ONLY_ALERT_TIER_AB and selected.get("tier") == "C":
                 strategy_quality_filtered += 1

@@ -349,7 +349,7 @@ MARKET_RADAR_START_ROW = 39
 
 
 def build_market_radar_rows(regime: dict[str, Any] | None = None, breaker_status: str = "✅ ALL GUARDS GREEN") -> list[list[Any]]:
-    """Build the Binance-Grade Live Market Regime, Intraday Pulse & Risk Radar panel (Dashboard D39:L44)."""
+    """Build the Clean Light-Mode Live Market Regime, Breaking News Catalyst & Risk Radar panel (Dashboard D39:L44)."""
     if regime is None:
         try:
             mr_path = Path(__file__).resolve().parent.parent / "market_regime.json"
@@ -367,12 +367,22 @@ def build_market_radar_rows(regime: dict[str, Any] | None = None, breaker_status
         "🚫 SHORTS VETOED (Green Bounce)" if intra.get("veto_short")
         else ("🚫 LONGS VETOED (Red Dump)" if intra.get("veto_long") else "✅ Clear")
     )
+    news_cat_txt = "NEUTRAL"
+    try:
+        rn_path = Path(__file__).resolve().parent.parent / "recent_news.json"
+        if rn_path.exists():
+            rn_items = json.loads(rn_path.read_text(encoding="utf-8"))
+            if isinstance(rn_items, list) and rn_items:
+                latest_n = rn_items[-1]
+                news_cat_txt = f"{latest_n.get('impact', 'Mixed')} · {str(latest_n.get('title', ''))[:48]}"
+    except Exception:
+        pass
     return [
-        ["⚡ DeepPocket Terminal v7.1 · Live Market Regime & Risk Radar", "Score / Level", "Status / Notes", "", "", "", "", "", ""],
+        ["⚡ DeepPocket Terminal v8.0 · Live Market Regime & Risk Radar (+ News Catalyst)", "Score / Level", "Status / Notes", "", "", "", "", "", ""],
         ["Composite BTC / Market Regime", f"{score:+.1f}/100" if score is not None else "n/a", label, "Intraday 1H/4H Radar", f"{intra.get('score', 'n/a')}", veto_txt, "Circuit Breaker", breaker_status, ""],
-        ["BTC Multi-TF Momentum (30%)", str((comps.get("btc_momentum") or {}).get("score", "n/a")), str((comps.get("btc_momentum") or {}).get("note", "n/a")), "1H RSI / 3H Move", f"RSI {intra.get('btc_1h_rsi', 'n/a')} / {intra.get('btc_3h_return_pct', 'n/a')}%", str(intra.get("status", "N/A")), "SL Bounds", "1.40% – 2.50%", ""],
-        ["US 10Y Treasury Yield (10%)", f"{us10y.get('level', 'n/a')}%", str((comps.get("us10y") or {}).get("note", "n/a")), "Macro (S&P·DXY·VIX)", str((comps.get("macro") or {}).get("score", "n/a")), str((comps.get("macro") or {}).get("note", "n/a")), "Consensus Rule", "2+ Families LIVE", ""],
-        ["Sentiment / Fear & Greed (10%)", str((comps.get("sentiment") or {}).get("score", "n/a")), str((comps.get("sentiment") or {}).get("note", "n/a")), "Derivatives / Flow", str((comps.get("derivatives") or {}).get("score", "n/a")), str((comps.get("derivatives") or {}).get("note", "n/a")), "RSI Shield", "Short >=20 / Long <=80", ""],
+        ["BTC Multi-TF Momentum (30%)", str((comps.get("btc_momentum") or {}).get("score", "n/a")), str((comps.get("btc_momentum") or {}).get("note", "n/a")), "1H RSI / 3H Move", f"RSI {intra.get('btc_1h_rsi', 'n/a')} / {intra.get('btc_3h_return_pct', 'n/a')}%", str(intra.get("status", "N/A")), "SL / TP1 Policy", "SL 1.4–3.2% · TP1 0.8–1.0%", ""],
+        ["US 10Y Treasury Yield (10%)", f"{us10y.get('level', 'n/a')}%", str((comps.get("us10y") or {}).get("note", "n/a")), "Macro (S&P·DXY·VIX)", str((comps.get("macro") or {}).get("score", "n/a")), str((comps.get("macro") or {}).get("note", "n/a")), "Auto-Selector PF", "PF >= 1.15 · Core Solo ON", ""],
+        ["Sentiment / Fear & Greed (10%)", str((comps.get("sentiment") or {}).get("score", "n/a")), str((comps.get("sentiment") or {}).get("note", "n/a")), "Derivatives / Flow", str((comps.get("derivatives") or {}).get("score", "n/a")), str((comps.get("derivatives") or {}).get("note", "n/a")), "News Catalyst", news_cat_txt, ""],
         ["News Sentiment (20%)", str((comps.get("news") or {}).get("score", "n/a")), str((comps.get("news") or {}).get("note", "n/a")), "Global Crypto (10%)", str((comps.get("global") or {}).get("score", "n/a")), str((comps.get("global") or {}).get("note", "n/a")), "Dir. Breaker", "2 Same-Side SL -> 6h Pause", ""],
     ]
 
@@ -1184,18 +1194,19 @@ def _ensure_tabs() -> None:
         count = len(widths)
         requests_to_format.extend([
             {"repeatCell": {"range": {"sheetId": tab_id, "startRowIndex": 0, "endRowIndex": 1},
-                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
+                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
                     "horizontalAlignment": "CENTER", "verticalAlignment": "MIDDLE", "wrapStrategy": "WRAP",
-                    "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True}}},
+                    "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True}}},
                 "fields": "userEnteredFormat(backgroundColor,horizontalAlignment,verticalAlignment,wrapStrategy,textFormat)"}},
             {"updateSheetProperties": {"properties": {"sheetId": tab_id, "gridProperties": {"frozenRowCount": 1}}, "fields": "gridProperties.frozenRowCount"}},
             {"setBasicFilter": {"filter": {"range": {"sheetId": tab_id, "startRowIndex": 0, "startColumnIndex": 0, "endColumnIndex": count}}}},
             {"updateDimensionProperties": {"range": {"sheetId": tab_id, "dimension": "ROWS", "startIndex": 0, "endIndex": 1},
                 "properties": {"pixelSize": 48}, "fields": "pixelSize"}},
             {"repeatCell": {"range": {"sheetId": tab_id, "startRowIndex": 1, "startColumnIndex": 0},
-                "cell": {"userEnteredFormat": {"verticalAlignment": "TOP", "wrapStrategy": "WRAP",
-                    "textFormat": {"fontSize": 10, "foregroundColor": {"red": 234 / 255, "green": 236 / 255, "blue": 239 / 255}}}},
-                "fields": "userEnteredFormat(verticalAlignment,wrapStrategy,textFormat.fontSize)"}},
+                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 1, "green": 1, "blue": 1},
+                    "verticalAlignment": "TOP", "wrapStrategy": "WRAP",
+                    "textFormat": {"fontSize": 10, "foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}}}},
+                "fields": "userEnteredFormat(backgroundColor,verticalAlignment,wrapStrategy,textFormat)"}},
         ])
         price_columns = ((6, 7, 8, 9, 11) if name == "Signals"
                          else (5, 6, 7, 9, 12, 14) if name == "Positions"
@@ -1223,7 +1234,7 @@ def _ensure_tabs() -> None:
         for existing_band in sheet_metadata[name].get("bandedRanges", []):
             if existing_band.get("bandedRangeId") is not None:
                 requests_to_format.append({"deleteBanding": {"bandedRangeId": existing_band["bandedRangeId"]}})
-        requests_to_format.append({"addBanding": {"bandedRange": {"range": {"sheetId": tab_id, "startRowIndex": 1, "startColumnIndex": 0, "endColumnIndex": count}, "rowProperties": {"firstBandColor": {"red": 11 / 255, "green": 14 / 255, "blue": 17 / 255}, "secondBandColor": {"red": 22 / 255, "green": 26 / 255, "blue": 30 / 255}}}}})
+        requests_to_format.append({"addBanding": {"bandedRange": {"range": {"sheetId": tab_id, "startRowIndex": 1, "startColumnIndex": 0, "endColumnIndex": count}, "rowProperties": {"firstBandColor": {"red": 1, "green": 1, "blue": 1}, "secondBandColor": {"red": 248 / 255, "green": 250 / 255, "blue": 252 / 255}}}}})
         if name == "System Health":
             requests_to_format.append({"repeatCell": {"range": {"sheetId": tab_id, "startRowIndex": 1, "startColumnIndex": 5, "endColumnIndex": 7},
                 "cell": {"userEnteredFormat": {"verticalAlignment": "TOP", "wrapStrategy": "WRAP"}},
@@ -1239,11 +1250,11 @@ def _ensure_tabs() -> None:
                 "cell": {"userEnteredFormat": {"verticalAlignment": "TOP", "wrapStrategy": "WRAP"}},
                 "fields": "userEnteredFormat(verticalAlignment,wrapStrategy)"}})
 
-    green = ({"red": 13 / 255, "green": 46 / 255, "blue": 33 / 255}, {"red": 14 / 255, "green": 203 / 255, "blue": 129 / 255})
-    blue = ({"red": 16 / 255, "green": 38 / 255, "blue": 60 / 255}, {"red": 56 / 255, "green": 189 / 255, "blue": 248 / 255})
-    red = ({"red": 53 / 255, "green": 20 / 255, "blue": 26 / 255}, {"red": 246 / 255, "green": 70 / 255, "blue": 93 / 255})
-    amber = ({"red": 51 / 255, "green": 41 / 255, "blue": 13 / 255}, {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255})
-    neutral = ({"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255}, {"red": 183 / 255, "green": 189 / 255, "blue": 198 / 255})
+    green = ({"red": 220 / 255, "green": 252 / 255, "blue": 231 / 255}, {"red": 22 / 255, "green": 101 / 255, "blue": 52 / 255})
+    blue = ({"red": 219 / 255, "green": 234 / 255, "blue": 254 / 255}, {"red": 30 / 255, "green": 64 / 255, "blue": 175 / 255})
+    red = ({"red": 254 / 255, "green": 226 / 255, "blue": 226 / 255}, {"red": 153 / 255, "green": 27 / 255, "blue": 27 / 255})
+    amber = ({"red": 254 / 255, "green": 243 / 255, "blue": 199 / 255}, {"red": 146 / 255, "green": 64 / 255, "blue": 14 / 255})
+    neutral = ({"red": 241 / 255, "green": 245 / 255, "blue": 249 / 255}, {"red": 51 / 255, "green": 65 / 255, "blue": 85 / 255})
     rule_specs = []
     for value, colors in (("SIGNAL", green), ("NO_SIGNAL", neutral), ("NO_TRADE", neutral),
                           ("DATA_HEALTH_WARNING", amber), ("ANALYSIS_ERROR", red)):
@@ -1264,20 +1275,15 @@ def _ensure_tabs() -> None:
     for value, colors in (("ACTION", red), ("REVIEW", amber), ("INFO", green)):
         rule_specs.append(("System Health", 4, value, colors))
 
-    def has_rule(name, column, value):
-        for existing_rule in sheet_metadata[name].get("conditionalFormats", []):
-            condition = existing_rule.get("booleanRule", {}).get("condition", {})
-            condition_values = [item.get("userEnteredValue") for item in condition.get("values", [])]
-            if condition.get("type") != "TEXT_EQ" or value not in condition_values:
-                continue
-            if any(int(item.get("startColumnIndex", 0)) <= column < int(item.get("endColumnIndex", 0))
-                   for item in existing_rule.get("ranges", [])):
-                return True
-        return False
+    # v8.0 Clean White Reset: delete old dark-mode conditional format rules so crisp light badges always apply
+    for tab_name in ("Signals", "Positions", "Backtesting", "System Health"):
+        existing_cf = sheet_metadata.get(tab_name, {}).get("conditionalFormats", [])
+        for cf_idx in range(len(existing_cf) - 1, -1, -1):
+            requests_to_format.append({
+                "deleteConditionalFormatRule": {"sheetId": sheets[tab_name], "index": cf_idx}
+            })
 
     for name, column, value, colors in rule_specs:
-        if has_rule(name, column, value):
-            continue
         background, foreground = colors
         requests_to_format.append({"addConditionalFormatRule": {"rule": {
             "ranges": [{"sheetId": sheets[name], "startRowIndex": 1,
@@ -1293,8 +1299,8 @@ def _ensure_tabs() -> None:
         "repeatCell": {
             "range": {"sheetId": dashboard_id, "startRowIndex": 0, "endRowIndex": 60, "startColumnIndex": 0, "endColumnIndex": 14},
             "cell": {"userEnteredFormat": {
-                "backgroundColor": {"red": 11 / 255, "green": 14 / 255, "blue": 17 / 255},
-                "textFormat": {"foregroundColor": {"red": 234 / 255, "green": 236 / 255, "blue": 239 / 255}, "fontSize": 10},
+                "backgroundColor": {"red": 1, "green": 1, "blue": 1},
+                "textFormat": {"foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}, "fontSize": 10},
             }},
             "fields": "userEnteredFormat(backgroundColor,textFormat)",
         }
@@ -1303,8 +1309,8 @@ def _ensure_tabs() -> None:
         "repeatCell": {
             "range": {"sheetId": dashboard_id, "startRowIndex": MARKET_RADAR_START_ROW - 1, "endRowIndex": MARKET_RADAR_START_ROW, "startColumnIndex": 3, "endColumnIndex": 12},
             "cell": {"userEnteredFormat": {
-                "backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 11},
+                "backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 11},
                 "verticalAlignment": "MIDDLE", "horizontalAlignment": "LEFT",
             }},
             "fields": "userEnteredFormat(backgroundColor,textFormat,verticalAlignment,horizontalAlignment)",
@@ -1315,25 +1321,25 @@ def _ensure_tabs() -> None:
     lower_end_idx = lower_start_idx + len(DASHBOARD_LOWER_ROWS)
     requests_to_format.extend([
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 0, "endRowIndex": 1},
-            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 13},
+            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 13},
                 "verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "wrapStrategy": "WRAP"}}, "fields": "userEnteredFormat"}},
         {"updateDimensionProperties": {"range": {"sheetId": dashboard_id, "dimension": "COLUMNS", "startIndex": 0, "endIndex": 1}, "properties": {"pixelSize": 290}, "fields": "pixelSize"}},
         {"updateDimensionProperties": {"range": {"sheetId": dashboard_id, "dimension": "COLUMNS", "startIndex": 1, "endIndex": 2}, "properties": {"pixelSize": 240}, "fields": "pixelSize"}},
         {"updateSheetProperties": {"properties": {"sheetId": dashboard_id, "gridProperties": {"frozenRowCount": 1}}, "fields": "gridProperties.frozenRowCount"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": len(DASHBOARD_ROWS), "startColumnIndex": 0, "endColumnIndex": 2}, "cell": {"userEnteredFormat": {"verticalAlignment": "TOP", "wrapStrategy": "WRAP", "padding": {"top": 8, "bottom": 8, "left": 10, "right": 10}}}, "fields": "userEnteredFormat(verticalAlignment,wrapStrategy,padding)"}},
         {"autoResizeDimensions": {"dimensions": {"sheetId": dashboard_id, "dimension": "ROWS", "startIndex": 0, "endIndex": len(DASHBOARD_ROWS)}}},
-        {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": len(DASHBOARD_ROWS), "startColumnIndex": 1, "endColumnIndex": 2}, "cell": {"userEnteredFormat": {"horizontalAlignment": "RIGHT", "textFormat": {"bold": True, "fontSize": 12, "foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}}}}, "fields": "userEnteredFormat(horizontalAlignment,textFormat)"}},
+        {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": len(DASHBOARD_ROWS), "startColumnIndex": 1, "endColumnIndex": 2}, "cell": {"userEnteredFormat": {"horizontalAlignment": "RIGHT", "textFormat": {"bold": True, "fontSize": 12, "foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}}}}, "fields": "userEnteredFormat(horizontalAlignment,textFormat)"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 0, "endRowIndex": 1,
                                   "startColumnIndex": 3, "endColumnIndex": 12},
-            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 11},
+            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 11},
                 "verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "wrapStrategy": "WRAP"}},
             "fields": "userEnteredFormat"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": table_rows,
                                   "startColumnIndex": 3, "endColumnIndex": 12},
             "cell": {"userEnteredFormat": {"verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER",
-                "textFormat": {"fontSize": 11, "foregroundColor": {"red": 234 / 255, "green": 236 / 255, "blue": 239 / 255}}}},
+                "textFormat": {"fontSize": 11, "foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}}}},
             "fields": "userEnteredFormat(verticalAlignment,horizontalAlignment,textFormat)"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": table_rows,
                                   "startColumnIndex": 3, "endColumnIndex": 4},
@@ -1349,20 +1355,20 @@ def _ensure_tabs() -> None:
             "fields": "userEnteredFormat.numberFormat"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": table_rows - 1, "endRowIndex": table_rows,
                                   "startColumnIndex": 3, "endColumnIndex": 12},
-            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 43 / 255, "green": 49 / 255, "blue": 57 / 255},
+            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 235 / 255, "green": 243 / 255, "blue": 254 / 255},
                                            "textFormat": {"bold": True}}},
             "fields": "userEnteredFormat(backgroundColor,textFormat)"}},
         # Lower breakdown section on Dashboard (D15:L20)
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": lower_start_idx, "endRowIndex": lower_start_idx + 1,
                                   "startColumnIndex": 3, "endColumnIndex": 12},
-            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 11},
+            "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 11},
                 "verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "wrapStrategy": "WRAP"}},
             "fields": "userEnteredFormat"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": lower_start_idx + 1, "endRowIndex": lower_end_idx,
                                   "startColumnIndex": 3, "endColumnIndex": 12},
             "cell": {"userEnteredFormat": {"verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER",
-                "textFormat": {"fontSize": 11, "foregroundColor": {"red": 234 / 255, "green": 236 / 255, "blue": 239 / 255}}}},
+                "textFormat": {"fontSize": 11, "foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}}}},
             "fields": "userEnteredFormat(verticalAlignment,horizontalAlignment,textFormat)"}},
         {"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": lower_start_idx + 1, "endRowIndex": lower_end_idx,
                                   "startColumnIndex": 3, "endColumnIndex": 4},
@@ -1386,7 +1392,7 @@ def _ensure_tabs() -> None:
     for existing_band in sheet_metadata["Dashboard"].get("bandedRanges", []):
         if existing_band.get("bandedRangeId") is not None:
             requests_to_format.append({"deleteBanding": {"bandedRangeId": existing_band["bandedRangeId"]}})
-    requests_to_format.append({"addBanding": {"bandedRange": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": len(DASHBOARD_ROWS), "startColumnIndex": 0, "endColumnIndex": 2}, "rowProperties": {"firstBandColor": {"red": 11 / 255, "green": 14 / 255, "blue": 17 / 255}, "secondBandColor": {"red": 22 / 255, "green": 26 / 255, "blue": 30 / 255}}}}})
+    requests_to_format.append({"addBanding": {"bandedRange": {"range": {"sheetId": dashboard_id, "startRowIndex": 1, "endRowIndex": len(DASHBOARD_ROWS), "startColumnIndex": 0, "endColumnIndex": 2}, "rowProperties": {"firstBandColor": {"red": 1, "green": 1, "blue": 1}, "secondBandColor": {"red": 248 / 255, "green": 250 / 255, "blue": 252 / 255}}}}})
     for row_index in (1, 2, 12, 13, 15, 16, 17, 19, 20):
         requests_to_format.append({"repeatCell": {"range": {"sheetId": dashboard_id, "startRowIndex": row_index, "endRowIndex": row_index + 1, "startColumnIndex": 1, "endColumnIndex": 2}, "cell": {"userEnteredFormat": {"numberFormat": {"type": "NUMBER", "pattern": "$#,##0.00;-$#,##0.00"}}}, "fields": "userEnteredFormat.numberFormat"}})
     for row_index in (11, 18):
@@ -1395,6 +1401,16 @@ def _ensure_tabs() -> None:
     # Format Analytics tab (A1:N12 Strategy Table + A15:N19 Breakdown + 3 Native Charts)
     if "Analytics" in sheets:
         analytics_id = sheets["Analytics"]
+        requests_to_format.append({
+            "repeatCell": {
+                "range": {"sheetId": analytics_id, "startRowIndex": 0, "endRowIndex": 60, "startColumnIndex": 0, "endColumnIndex": 15},
+                "cell": {"userEnteredFormat": {
+                    "backgroundColor": {"red": 1, "green": 1, "blue": 1},
+                    "textFormat": {"foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}, "fontSize": 10},
+                }},
+                "fields": "userEnteredFormat(backgroundColor,textFormat)",
+            }
+        })
         a_rows = len(ANALYTICS_STRATEGY_ROWS)
         for existing_band in sheet_metadata.get("Analytics", {}).get("bandedRanges", []):
             if existing_band.get("bandedRangeId") is not None:
@@ -1402,12 +1418,12 @@ def _ensure_tabs() -> None:
         requests_to_format.extend([
             {"updateSheetProperties": {"properties": {"sheetId": analytics_id, "gridProperties": {"frozenRowCount": 1}}, "fields": "gridProperties.frozenRowCount"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": 0, "endRowIndex": 1, "startColumnIndex": 0, "endColumnIndex": 14},
-                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                    "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 11},
+                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                    "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 11},
                     "verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "wrapStrategy": "WRAP"}},
                 "fields": "userEnteredFormat"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": 1, "endRowIndex": a_rows, "startColumnIndex": 0, "endColumnIndex": 14},
-                "cell": {"userEnteredFormat": {"verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "textFormat": {"fontSize": 10, "foregroundColor": {"red": 234 / 255, "green": 236 / 255, "blue": 239 / 255}}}},
+                "cell": {"userEnteredFormat": {"verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "textFormat": {"fontSize": 10, "foregroundColor": {"red": 15 / 255, "green": 23 / 255, "blue": 42 / 255}}}},
                 "fields": "userEnteredFormat(verticalAlignment,horizontalAlignment,textFormat)"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": 1, "endRowIndex": a_rows, "startColumnIndex": 0, "endColumnIndex": 1},
                 "cell": {"userEnteredFormat": {"horizontalAlignment": "LEFT", "textFormat": {"bold": True}}},
@@ -1422,11 +1438,11 @@ def _ensure_tabs() -> None:
                 "cell": {"userEnteredFormat": {"numberFormat": {"type": "NUMBER", "pattern": "0.00"}}},
                 "fields": "userEnteredFormat.numberFormat"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": a_rows - 1, "endRowIndex": a_rows, "startColumnIndex": 0, "endColumnIndex": 14},
-                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 43 / 255, "green": 49 / 255, "blue": 57 / 255}, "textFormat": {"bold": True}}},
+                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 235 / 255, "green": 243 / 255, "blue": 254 / 255}, "textFormat": {"bold": True}}},
                 "fields": "userEnteredFormat(backgroundColor,textFormat)"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": 14, "endRowIndex": 15, "startColumnIndex": 0, "endColumnIndex": 14},
-                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 35 / 255, "blue": 41 / 255},
-                    "textFormat": {"foregroundColor": {"red": 240 / 255, "green": 185 / 255, "blue": 11 / 255}, "bold": True, "fontSize": 10},
+                "cell": {"userEnteredFormat": {"backgroundColor": {"red": 30 / 255, "green": 58 / 255, "blue": 95 / 255},
+                    "textFormat": {"foregroundColor": {"red": 1, "green": 1, "blue": 1}, "bold": True, "fontSize": 10},
                     "verticalAlignment": "MIDDLE", "horizontalAlignment": "CENTER", "wrapStrategy": "WRAP"}},
                 "fields": "userEnteredFormat"}},
             {"repeatCell": {"range": {"sheetId": analytics_id, "startRowIndex": 15, "endRowIndex": 19, "startColumnIndex": 2, "endColumnIndex": 3},
@@ -1445,7 +1461,7 @@ def _ensure_tabs() -> None:
             {"updateDimensionProperties": {"range": {"sheetId": analytics_id, "dimension": "COLUMNS", "startIndex": 1, "endIndex": 13}, "properties": {"pixelSize": 115}, "fields": "pixelSize"}},
             {"updateDimensionProperties": {"range": {"sheetId": analytics_id, "dimension": "COLUMNS", "startIndex": 13, "endIndex": 14}, "properties": {"pixelSize": 230}, "fields": "pixelSize"}},
             {"addBanding": {"bandedRange": {"range": {"sheetId": analytics_id, "startRowIndex": 1, "endRowIndex": a_rows, "startColumnIndex": 0, "endColumnIndex": 14},
-                "rowProperties": {"firstBandColor": {"red": 11 / 255, "green": 14 / 255, "blue": 17 / 255}, "secondBandColor": {"red": 22 / 255, "green": 26 / 255, "blue": 30 / 255}}}}},
+                "rowProperties": {"firstBandColor": {"red": 1, "green": 1, "blue": 1}, "secondBandColor": {"red": 248 / 255, "green": 250 / 255, "blue": 252 / 255}}}}},
         ])
         existing_charts = sheet_metadata.get("Analytics", {}).get("charts", [])
         if not existing_charts:

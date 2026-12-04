@@ -1,65 +1,77 @@
 {
-  "computed_at": 1795982544.9704509,
-  "score": -27.3,
-  "label": "BEARISH",
+  "computed_at": 1796414548.3327973,
+  "score": -56.7,
+  "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -31.4,
-      "note": "1h ↑ RSI 66 · 4h ↓ RSI 55 · 1d ↓ RSI 31 · 7d -1.4%",
+      "score": -98.8,
+      "note": "1h ↓ RSI 28 · 4h ↓ RSI 26 · 1d ↓ RSI 14 · 7d -12.8%",
       "weight": 0.3
     },
     "news": {
-      "score": -45.5,
-      "note": "91 headlines · 7 bullish / 19 bearish",
+      "score": -56.1,
+      "note": "130 headlines · 2 bullish / 31 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 20.3,
-      "note": "S&P +1.6% · DXY +0.3% · VIX 24",
+      "score": -23.0,
+      "note": "S&P -1.5% · DXY -0.1% · VIX 20",
       "weight": 0.1
     },
     "us10y": {
-      "score": -27.8,
-      "note": "4.94% · +9 bps 1d · -12 bps 5d · rising (headwind)",
+      "score": -14.6,
+      "note": "5.03% · -5 bps 1d · +9 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
-      "score": -44.8,
-      "note": "Fear & Greed 11 (Extreme Fear)",
+      "score": -33.8,
+      "note": "Fear & Greed 6 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -38.3,
-      "note": "mcap -2.6% 24h · BTC dom 58.7%",
+      "score": -96.9,
+      "note": "mcap -6.5% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.1,
-      "note": "funding +0.0067% · taker buy 50.0%",
+      "score": 9.3,
+      "note": "funding +0.0100% · taker buy 52.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Inflows surge as LTHs and Institutions step aside",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
+      "title": "U.S.-listed foreign broker faces SEC charges",
       "impact": "Bearish"
     },
     {
-      "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1795977065.3819861,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1796396550.8232434,
+  "last_report_label": "STRONG BEARISH",
   "us10y": {
-    "level": 4.936,
-    "day_bps": 8.8,
-    "week_bps": -11.6,
-    "score": -27.8
-  }
+    "level": 5.028,
+    "day_bps": -4.8,
+    "week_bps": 9.2,
+    "score": -14.6
+  },
+  "intraday": {
+    "score": -94.4,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 28.3,
+    "btc_3h_return_pct": -3.77,
+    "btc_4h_rsi": 26.5,
+    "btc_4h_above_ema20": false,
+    "veto_short": false,
+    "veto_long": true
+  },
+  "fear_greed_value": 6
 }
