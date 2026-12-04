@@ -1148,5 +1148,85 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2t6Z2ZpYW5YSDZyV3hQMjFaRndjSkNhbU1hVVdXcTdqVVRaRGI1RGcwT3RQTlhZZVg3STNhZ3JpU2VMSEo0dm9pZUQ4cHFpV2RENFdtLXdlbzNobjZNbHlHVzF5Y01lVnY3MlNFYVlSNEl4b3hZTDJkRWczay1SNE0taXViNW1uaDRtZDBmcUJ0UUJDYUFVZg?oc=5",
   "timestamp": 1796414543.0332413,
   "published_ts": 1796414543.0332413
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+  "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+  "timestamp": 1796417407.3851507,
+  "published_ts": 1796414766.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnZ4LXd1Y3hpbGNLRXZMR2xEaXJCaU1QQllKWThsRWY2OUtQcnNkNE9oeHRKbWt3b2ZROFRjTVRELUNFTUcycUhxajY4SjB2Uy1QNDFDVWprRlRaT0NHVFc1ODFUOEx6Sk1URGRBazZYZlFQNzl6NkxzWkx1UkZVeEhhd2RwclhxTk1qUlp6WERMamsybXRaWThNenZXLTNiR3NqdUsxblRBOVBTTzFHa3ZiVmVJQlpuWG1TM1Q4WUluRnJidWZUdndCSkk0ZXBodXc?oc=5",
+  "timestamp": 1796417408.7409384,
+  "published_ts": 1796383860.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Ark Invest buys $36.8 million in Coinbase, Circle and Bitcoin ETF shares as Bitcoin falls",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0ZWZ01JRktFMkt6QmxnWVlMOHZuWGZoZlk0Rmg5N21ZdlhISHBNWDRiTmZMczc0LXRZendaX3V4N2h1aVNFb0MydmFURWE4Y3BNWXlpZVpESmdFeHp4a2dOVEcyMzBkNEpOQmxVRDFjSlNWeGxtUEh1U3E3TXNna3NHS0thMVh6V3F0QUZ1UmcydzdaT3ZDV0Rnc2ppWmVNczlNMnhsbS13dFE?oc=5",
+  "timestamp": 1796417408.7414255,
+  "published_ts": 1796389365.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Blockchain ID, Shariah Bitcoin ETF and a reserve that wasn\u2019t",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXp2eUtwZ3R4M2VUSjBwcThfVElSeU5UVERIS2JOWW50d3lqeGRwQU1SRDBLajd6bnB6S2loQkZheC1OTFFJUVZCMWpzY3NBSkRIR0tJcFR6ZkpWLTRDNWJPLTlmUUFzSlM2b2FQYjhBRXVMT1Buck03SUlDdU5OblNKaGczVDQ?oc=5",
+  "timestamp": 1796417408.7416065,
+  "published_ts": 1796378400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSzN5Rk9UbmdBS0RJSVpzbVVvLS1Pb0JMbi1NUkFhN0xUSmpXSE8wRVd3cmZBWno5UGtqUW5VNlZxZk14eDJ3a3FkUHp3c1BLTlpnNFRwei1UdDdrM3hxWnliMjVWNVBlZHlCUE5hcWFEU0lGT2VySzgwZ3JhY2lLX3VGQlNiYjZKLTl4Sg?oc=5",
+  "timestamp": 1796417408.7421117,
+  "published_ts": 1796367214.0
+ },
+ {
+  "coin": "BNB",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Hashdex Adds BNB, Litecoin, Sui, Avalanche and Hedera to NCIQ Spot Crypto ETF",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uU2t0eVVLYTFQc1pibloxek04NkFrS244bHRPSnJMRzVUWnRvTGZWckhWaVY4STVxRXpFSmlMNkdxSDdyMlk3dGpFMjhoWjItR19KZmZkZGktWmN1NkczUHQ1cmpJcC1pOXBIdFJwZHJfWkktOXc?oc=5",
+  "timestamp": 1796417408.7423196,
+  "published_ts": 1796396700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETFs Crushed as AI Encryption Fears Hit Bitcoin",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnpZeTB5ZjNVV2g3LWc1dGtsQXRQSy04N2ZHcWdSU09Idk83VnB6R1FDN1ROb1hrazUtOTc1Zzg4b1AxcVlJel9rdjJ5MXFUanU3bHEydUVPUlNkaS1SQUpWQlFqbzBULThJTWFEZkhLUVAwdE9FdlZWUGk0aEtyNE52em9yZVN0VnF5T2ZqcHQ0NlE?oc=5",
+  "timestamp": 1796417408.742492,
+  "published_ts": 1796334632.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Inflows Return After 10 Days of Outflows as Price Slides",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON250NVFjb2tlSjNUeFBVcWtoVHN4N1ZIZWZzM3VReWw3NDZUY0JsNEhpaGNmLWZ1TkJqTTRGVkdTOXJDZmZYRDEwMVVZcVluckVLRHR6V2tvelRHWExINzVOeUN6N1FRSGlUbjdTMGJiMmdFM3VhYU9mdTZDX0ZTSTd0Vko0SnlrTHhuM0NabWhoVEYwWWs3ZTdTN19uZlNWTXc5SWRR?oc=5",
+  "timestamp": 1796417408.7427323,
+  "published_ts": 1796364672.0
  }
 ]

@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796414548.3327973,
-  "score": -56.7,
+  "computed_at": 1796417413.1649497,
+  "score": -58.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -98.8,
-      "note": "1h ↓ RSI 28 · 4h ↓ RSI 26 · 1d ↓ RSI 14 · 7d -12.8%",
+      "score": -99.2,
+      "note": "1h ↓ RSI 27 · 4h ↓ RSI 26 · 1d ↓ RSI 14 · 7d -12.8%",
       "weight": 0.3
     },
     "news": {
-      "score": -56.1,
-      "note": "130 headlines · 2 bullish / 31 bearish",
+      "score": -62.5,
+      "note": "134 headlines · 3 bullish / 33 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -23.0,
-      "note": "S&P -1.5% · DXY -0.1% · VIX 20",
+      "score": -25.9,
+      "note": "S&P -1.4% · DXY -0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": -14.6,
-      "note": "5.03% · -5 bps 1d · +9 bps 5d · flat",
+      "score": -11.3,
+      "note": "5.02% · -5 bps 1d · +9 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,8 +30,8 @@
       "weight": 0.1
     },
     "global": {
-      "score": -96.9,
-      "note": "mcap -6.5% 24h · BTC dom 54.2%",
+      "score": -100.0,
+      "note": "mcap -6.8% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
@@ -42,25 +42,25 @@
   },
   "headlines": [
     {
-      "title": "U.S.-listed foreign broker faces SEC charges",
+      "title": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
       "impact": "Bearish"
     },
     {
-      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "title": "Why Is Bitcoin Price Crashing So Much Today?",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796396550.8232434,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
-    "level": 5.028,
-    "day_bps": -4.8,
-    "week_bps": 9.2,
-    "score": -14.6
+    "level": 5.022,
+    "day_bps": -5.4,
+    "week_bps": 8.6,
+    "score": -11.3
   },
   "intraday": {
     "score": -94.4,
