@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock sees resilient demand despite billions exiting its ETF",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGlrcHc3NWpLLUtrWnBLcEhuaFp3TG5nMVRqbVAzV2dSaDdibWg3ZDZMU3d4Q2pJZERnX2R4U09JeG5LRS1qcGlVVzhHcGNLQzVsZmEwcGgwb0dVYVV3eDZ2M1QyLTJVV0s5cnNQWXJrOHVDWlFJVGlYMmRnMTF6eVg3eWdEdWxZQTZUWWgzMXBlYkxGbXFPN0F1STdMaXlnam12QXYxYw?oc=5",
-  "timestamp": 1796162543.618205,
-  "published_ts": 1796162543.618205
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUHk0RjZLOU5XSmw4Wjlfczh2R2Nkem5XOGdSeGFfanh0dTRrRWEyeGw3Q1NzM0dVVUJHdzFfLXBzVzRURjlDbDlGeWRfSGFfaFRNRXNQelN6Z3hLVm5hMDVjNXgzbUE0alpRWjdBQ1c3OTQwTERvWlpUc3BxS1BfdC1JSlE0QllrS2F4MkIxUkl3V2pOdEVOcjVrNXhiTWxsUUFDczVhZ2lMbUZ3eUs2Zy1CNDNWUFBmRE1HZUNvZ0I2MkU0TF8wOS1B?oc=5",
-  "timestamp": 1796162544.2425306,
-  "published_ts": 1796162544.2425306
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "JUST IN: B2C2 COO Elizabeth Rossiello says Bitcoin ETF outflows are \"not really something that we're thinking is gonna stop institutional flow\" \ud83d\udc40 Banks, Funds, and exchanges are \"hedging, using options, and that's showing more maturity in the market as well",
@@ -1238,5 +1218,25 @@
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hHRktyYWVyenoySzRuRVdxUzRnaTNVWENIWVhhZ1gwVVpUTm04MDNpVTVCMURXM3pEQ2t6MVFkZjd3dGc3SjdTbGJIcTFORjBvbV96ZXFEZWtIeEdjRm43aVEyMzZ4WHhEVW5adlcxWTBjdmVqeUJjaVBOMjlCdkVLVXJYMUQ5OXBRazFsejZMZFhCSUQxb2Ztcjc?oc=5",
   "timestamp": 1796421741.1744285,
   "published_ts": 1796401519.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+  "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+  "timestamp": 1796425337.713276,
+  "published_ts": 1796421962.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Monochrome Bitcoin ETF (IBTC.XA) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMTNFVlR2LU1FSXJybnpEbDNOSzFMMkcweW1mNU1tM0FJSm43Mk9CXy1mYjA2U1dPVW5sZHRLR01IMHd0SUZ3eHRvQ2dCN0hjTjhiSDhDZHdyZkNteExTdEhDcXNfdw?oc=5",
+  "timestamp": 1796425338.9737494,
+  "published_ts": 1796371508.0
  }
 ]
