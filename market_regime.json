@@ -1,6 +1,6 @@
 {
-  "computed_at": 1796432573.4599862,
-  "score": -56.2,
+  "computed_at": 1796434419.2643502,
+  "score": -56.7,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -56.4,
-      "note": "28 headlines · 0 bullish / 6 bearish",
+      "score": -59.0,
+      "note": "139 headlines · 4 bullish / 32 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,26 +31,26 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -15.8% 24h · BTC dom 53.2%",
+      "note": "mcap -15.9% 24h · BTC dom 53.3%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 1.5,
-      "note": "funding -0.0034% · taker buy 49.5%",
+      "note": "funding -0.0010% · taker buy 49.5%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "title": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "title": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
       "impact": "Bearish"
     },
     {
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
       "impact": "Bearish"
     }
   ],

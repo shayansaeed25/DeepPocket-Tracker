@@ -1198,5 +1198,25 @@
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzZ1bkUtV1pfTzdpSUduNHpoZG1GRThjWUVsLUxrM2dPUlE1Z1pvdGhUTEFod0dKREVTNnZVSUZQcUdTR3I0TnI4bVFxUXNOZjk5bnItSTVpRDlqT1ozbk54cmk0MjZlZThqSmZYTFZGdXdoVFVCa2djeTkybTA3R0FCbUFkdTBPQ0VhRkRDMF96U3NISGpaSnB2TQ?oc=5",
   "timestamp": 1796428938.1841695,
   "published_ts": 1796421730.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US spot Bitcoin ETF buyers sit 41% under water as outflows mount",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jc0kycDhObjN4M2p5Nkl4S2JXRVd1VlBPSmNuUURDMmI4eXoxei1PWmU1OFlMR2dhZURrWE1PMWViNDBTR1dsUHd2Q0ZsUVQwVVNpR3NJUmlVU1JqSGMzWkVXR0R3WmUwN2dfM3h3V2RYcllxYURmOA?oc=5",
+  "timestamp": 1796434414.0937388,
+  "published_ts": 1796431408.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF Buyers Face 41% Paper Loss, Largest Since Launch",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTVNESktEVi1Fck5tQXNLaHZQQXBtSlpDRjVCMXI1Mld6N3htTlNRM240Tk9qSnUyTEJfZlJlVEdTZEtRblJzYUMzdTdvbVJQUk9QMFg5OEZFRFhQWVpRdUZzNW1yeG9laVcyY3pwaEpSVkNSMlF1Z1hfdFQ0ckE?oc=5",
+  "timestamp": 1796434414.595542,
+  "published_ts": 1796432460.0
  }
 ]
