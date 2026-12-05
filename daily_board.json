@@ -1,36 +1,7 @@
 {
- "date": "2026-12-04",
- "entries": [
-  {
-   "key": "BCHUSDT|SHORT|STRATEGY",
-   "symbol": "BCHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Nova Alpha, Smart Vector, Apex Trend",
-   "score": 94.9,
-   "tier": "A",
-   "price": 198.5,
-   "stop": 203.2635067,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "08:04"
-  },
-  {
-   "key": "BNBUSDT|SHORT|STRATEGY",
-   "symbol": "BNBUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Elite Trend, Global Core, Quant Prime",
-   "score": 87.6,
-   "tier": "A",
-   "price": 490.23,
-   "stop": 502.48575,
-   "timeframe": "1h",
-   "session": "US_SESSION",
-   "time": "18:45"
-  }
- ],
+ "date": "2026-12-05",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

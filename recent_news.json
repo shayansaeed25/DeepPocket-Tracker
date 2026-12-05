@@ -5,26 +5,6 @@
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-  "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-  "timestamp": 1796191337.440539,
-  "published_ts": 1796191337.440539
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity Advantage Bitcoin ETF - O (0P0001NY2V) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DZWE3X3p0X3NDSzg2Z2pKLXJNTExFWXR1ODlKWDE4RXhoZkZtMFJYYjMzRGZ2LVl2WXU0Rk1rVHB4c2JMWkVreHpZTmpKczhaZGdlSW5BeXJVZlI1T0pBdmlTR0lzNV9GT2c?oc=5",
-  "timestamp": 1796191338.8694212,
-  "published_ts": 1796191338.8694212
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzZpRi16X0ZYYVJibGtuMXpFZmtCbl9PdFdEc2lQUG1Gamh4WGNld3NYbm85amdnOWJaVVZNUWZjcW02eVc0ZW9MSExaSFgwY2NNVlVXWFJUeUJlWU1XSjl1VzRIa2N5WldqUzEwSElfYmhXdndMN05PaUFkSXFWZXZXMzNNa21SYWNzVGJPVmlPNlRSWTB5QVpUeFpXVWJVUnBHWFphSW40Ql9iaU9Fb2IzTExFRTBDV1JwelpUUkVUQ2F4S3BsR3BWckFINFNwbGpDQy15MlRjVXgzMV9hVXk4SFNLNzA3a3VEU0JDNDBhMGJu?oc=5",
   "timestamp": 1796194942.2037814,
   "published_ts": 1796194942.2037814
@@ -1228,5 +1208,35 @@
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVpqbE1tdVBpTFlfYmxJZ1BkYkloQ0VvYXZQUDFucFVVR0xVRTh4Y2lrRC1ueXZxMTFHY0Q5WEhab3pDckdRMGVSdXQ0QXdaUVBtVm5aT2V1dldEMlZhRXdvUmtpRXZUQ2Q5Zm9ldUFsRFJ3Rm1zREdSTjhFRjBZQUFlYTVXeFgtS0pRN1dVU0VWd0txWEgtV2RweWVKLWdjbVlKeGp2VG9ZQ0I4Nnh0ZEtB?oc=5",
   "timestamp": 1796446939.311015,
   "published_ts": 1796442761.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
+  "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQZ0dGRGlQYWEyaHVIeVROYWlXQWhoc0pCN3Q5amR3YmprWGIzc2ZsWG9zTno2VTVMd05UaUNybU9mNG91ck5wUWpMNUNMWTl3TExXcHNCOGFzWFJlWG1fc2JrYmNKbE1hMmU3cjY2YTAtakFwSzc5dkZvM2R5VFdEYm43M2tVSWtiWjNTSGtNUkNjNjEyeHplRGtiUktQSGExeDJuWXVOb2Y3ZE1qXzMtRXJMZ0owSUp2UXRXekNkZ3FweHRQMl9YdHJ1b2hjbncxRnlTajAzTmNNOEYxSnlRc3ExeUtkcTRpRXR3MXh2aXlPMkdfR3U2TEZqaHJXRHVtWU1hTUVXTFRkWHRSYi1VcFh3eE9DSWh5QTlpSy1zMUJMODJYQ3ZFWHRIU01QTVJycjI4QmxiYV9vTFBOdUEtUnVuakVrM2RtM1lhQmNxSVk3X2hkbVE3d3NnOE9jZm84VGE1RWZ6Z2lxUkZq?oc=5",
+  "timestamp": 1796450541.5834324,
+  "published_ts": 1796418000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "How Bitcoin ETFs changed the way some North Jersey investors get exposure",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeFBZQ3R5WXI3cjZoMVMzTXlLc2owaloxLVdscEdvNE9DM3FaQUsyR0R1alFMQ0NVdmZjOUpKal9qWm5LMlJGWW00VHlFSFhObklFT3pZZWJBdndseFZHWE53Z3NWa3pYUHhkVlF5d18xbXNiNUoyc19fVHE1MEtfWHZTY1hUVGRjQmVXZjE3V3VKUWZ6QmR3V3FOR2ZMRWNobjFrVkhwcFFIWnI0Mk5WT0VpY2pVMTdqdi1IMm5ENHJfeWVNVGJpRnBneVpGUFlnajhyRTZEU1FNZkRoQnh1VnBEVjV1LVphdEVsQVd6M2w?oc=5",
+  "timestamp": 1796450541.5837247,
+  "published_ts": 1796419680.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs See $1.25 Billion of Outflows in Two Days, Led by BlackRock's IBIT",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UcnlMQnNodS16eUJDV0ZwTXdXUUV6aXFvWkM4aFEtNnNPOG9tX0Q1NWVYS2kyWjI3MG4xS1lmeWFJajJDWWZYRHlXMlZlLUpKMnl0cw?oc=5",
+  "timestamp": 1796450541.584102,
+  "published_ts": 1796447696.0
  }
 ]
