@@ -1238,5 +1238,45 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UcnlMQnNodS16eUJDV0ZwTXdXUUV6aXFvWkM4aFEtNnNPOG9tX0Q1NWVYS2kyWjI3MG4xS1lmeWFJajJDWWZYRHlXMlZlLUpKMnl0cw?oc=5",
   "timestamp": 1796450541.584102,
   "published_ts": 1796447696.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Wipe Out All Their Gains Since Launch",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEg5enpIbFVmZy1tZS1kRy1wOTRlV3M0Tlk1N3F5Y000SFFicTI0QXZqdDBZZ0ZaMzU3czQ2RzBUWGtwZ213eklUM0tJWUZyVl9qamp0OVRrWUpVTjdkV0RKbXJwc3FoQ0ZrQmZTS1N2OF9JVm84VzNqOGRPTHJUVkpZQ1VzdkJXV3c?oc=5",
+  "timestamp": 1796454137.4183636,
+  "published_ts": 1796453500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnVzT0YzMm9YS1YxTGdocktRLVhGQktLZGFPbzhyOEVnNTJkeGRiOW40TWRadjdHdkdWOFh6Qk1PNHFoOWduX2FsdHpJVkhKRE01QTMtVE5aUHU4X25WeWFRRlBRa0lkanl3RUdzd1MyVjlxUXVCa01LUHBVa2QtQ2Yta2NsVFZpbkJRcWYwd08?oc=5",
+  "timestamp": 1796454137.4185722,
+  "published_ts": 1796451834.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Expands Crypto Footprint With Filings for NEAR, HYPE ETFs",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdzFDQ2xEdU1EX0tqYnZaaHBMTnJab0VNRkJ2bVFGdHRvRTE2UElxQkozUjV0cUdKbmwwVzhZUUUzeXo0dmlVNUdDQVZWNldRNnAxTGVuMGFsaUFLZ3BQMFR4TUxmSTFDLVFBb2k3MU9ocFZsNmc?oc=5",
+  "timestamp": 1796454137.909159,
+  "published_ts": 1796448300.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin falls below $42,000, Fidelity files for NEAR fund | Weekly recap",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XY3RtSXYtSTBDZ3BmQzd0T0lTR1lRdjFfRGRKNUExT05HaElQYldWQU1hT2VCeWJtNFRDQU1EZzR0WDgza0tqTUdieklMRWN6TExtX3lGVVV3Vmxvdjg5dXdiS0h2Sjh4RFBBNjV3cU9kOUh6?oc=5",
+  "timestamp": 1796454137.9093206,
+  "published_ts": 1796452800.0
  }
 ]

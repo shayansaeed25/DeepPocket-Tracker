@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796450546.8909414,
-  "score": -57.1,
+  "computed_at": 1796454142.949929,
+  "score": -56.5,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -99.8,
-      "note": "1h ↓ RSI 26 · 4h ↓ RSI 21 · 1d ↓ RSI 12 · 7d -24.1%",
+      "score": -98.7,
+      "note": "1h ↓ RSI 30 · 4h ↓ RSI 23 · 1d ↓ RSI 12 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -61.2,
-      "note": "93 headlines · 1 bullish / 21 bearish",
+      "score": -60.1,
+      "note": "139 headlines · 3 bullish / 34 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -13.4% 24h · BTC dom 53.2%",
+      "note": "mcap -12.3% 24h · BTC dom 53.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.9,
-      "note": "funding -0.0001% · taker buy 49.3%",
+      "score": 0.5,
+      "note": "funding -0.0020% · taker buy 49.2%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Market Crash: How Big Tech Companies Emerged Victorious Amidst the Turmoil",
+      "title": "Bitcoin plunges to $42,000 as crypto selloff deepens",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
+      "title": "Crypto Market Crash Continues as OpenAI Denies Quantum Breakthrough Rumors",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -76.0,
-    "status": "BEARISH_DUMP",
+    "score": -63.8,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 24.4,
-    "btc_3h_return_pct": 0.66,
+    "btc_1h_rsi": 30.4,
+    "btc_3h_return_pct": 1.88,
     "btc_4h_rsi": 19.9,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": true
   },
   "fear_greed_value": 9
