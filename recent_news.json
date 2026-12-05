@@ -1,15 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "XRP Profit-Taking Hits Five-Week High as Spot ETF Flows Turn Negative",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zcmlHQmJtTTMyOW5YVzBsT2dFR1NZWjIwb0VwUnM4cm9sZ2YzSXlmRXVHaUFVX01NRXlfSzVSU0owRmcwc2tiTTFmcWpqMEVMalpWSHkzZXRwSW9aem1xSm54UlVwRjVLaXlCaWc3Y1ZvSjlOLXc?oc=5",
-  "timestamp": 1796205740.2043173,
-  "published_ts": 1796205740.2043173
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1238,5 +1228,15 @@
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zX0x5Wk5TV29JaHBnR0FZM29oQkpCcHJiMXV4c04tTktSZGxnTk5WSEVWWlNxd2VGVFR6SFY4SDVLUXotdEtsOWQ5TE5JcHFITmxCQjdYX05QOEJPOG9XeFEweWVsM0tL?oc=5",
   "timestamp": 1796464939.5107656,
   "published_ts": 1796462168.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin\u2019s quantum threat could expose a hidden weakness in BlackRock\u2019s $38 billion ETF",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUliQWdpTUtxYmkyZlNkUWdrLWJBak5UaFNDMEFseGhoeGJBVklnQjVhYmVWSElPV1RTZGFTdTRvbkkySUhXWmxzNnJUaUtvSEo2MjJsSGhFR1pBZ3dKT3JfN1RtazE5Q29hUnFLQ2R4bFEtczZmS29MY2RmMlVyWlNxd1lhTXNEQWF1ZlQwNlZrZ0ZWZGdpOGZmbjlBSXJpeXlTTE12OVNUWDBi?oc=5",
+  "timestamp": 1796465616.2865152,
+  "published_ts": 1796465421.0
  }
 ]
