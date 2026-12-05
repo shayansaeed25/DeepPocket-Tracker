@@ -2,66 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "The Record Bitcoin ETF Exodus Isn\u2019t Entirely What It Looks Like, Analysts Say",
-  "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-  "timestamp": 1796248941.3930905,
-  "published_ts": 1796248941.3930905
- },
- {
-  "coin": "XRP",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "\u2018Our focus right now is with the regulators,\u2019 Ripple\u2019s Alderoty says as crypto recalibrates its Washington strategy",
-  "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
-  "timestamp": 1796248942.054894,
-  "published_ts": 1796248942.054894
- },
- {
-  "coin": "WLFI",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "WLFI Returns 27.8M Frozen USD1 to Binance From Hacker Wallet",
-  "link": "https://cryptopotato.com/wlfi-returns-27-8m-frozen-usd1-to-binance-from-hacker-wallet/",
-  "timestamp": 1796248942.8113735,
-  "published_ts": 1796248942.8113735
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows \u2014 Analyst Explains Why",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3VfUFUweERYdHUwNW80NHkxMngxcGdhLUk4OXpnMnBOcW9oZzRuVzE5OXdCMW94WkFkaWZoY05kSUwzTXJQRmFJRm83MFJnS0FOUEtqdXVKem5QVDg5RFdvSVh1YlVQLWpxeW1meTVGNnZIdS1abDdmbkNYeHlkSVNPZU5EYUo5cFhYWHN1X0MwX2pFVkExQWVtcUR5VmQwMWxoVnlyRXZ4VFRZTGxnZTh5TnFjQmIxOTVZbjJsdFNEa0xfLTlDYnAwdlF4bkJzQzFpVDVBcEFZUjBENFFjUk9OV21YRE9M?oc=5",
-  "timestamp": 1796248943.9968235,
-  "published_ts": 1796248943.9968235
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF outflows driven by mechanical deleveraging, analysts say",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TZ0VtbWgxOEhOQ1Z5X2Y0MlF0bFlQLW9JVUwwRldyd1BuSU1hMHJSUFNpYmhmNW1XOXVYclpBcS04Y01BQnA5eVdWVXVBbUtLOFV1M2NqRm9yTk1GTVhPdV9CdnY4R0lWRVZtQjV2ell5b3ZGTzRQQTliaHo?oc=5",
-  "timestamp": 1796248944.5638478,
-  "published_ts": 1796248944.5638478
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Struggles To Reclaim $60k On Elevated US Treasury Yields",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3FIU0tVRUE5UmJpRmtMb09MeUozcU1CUi1aaXZCU1l0UFFOM1d0M2Yzb1RnSVpYNWE2dzNZaEhLTFVtenJNQ2lESElyTnd3cVliT0hkdnpZcm9fSVVJZVVPUkpTSnc3Mm9WSUtuMmxJd2VsNlRkbnZETWtDOTI5NG5XTUVTZm9Cei1tTkxKSVBTV2lm?oc=5",
-  "timestamp": 1796248945.106524,
-  "published_ts": 1796248945.106524
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Why Is Bitcoin Going Down? BlackRock Blames the AI Buildout",

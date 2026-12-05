@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796508145.5969956,
-  "score": -54.9,
+  "computed_at": 1796511744.5659833,
+  "score": -56.3,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -94.0,
-      "note": "1h ↓ RSI 44 · 4h ↓ RSI 27 · 1d ↓ RSI 12 · 7d -24.1%",
+      "score": -96.4,
+      "note": "1h ↓ RSI 38 · 4h ↓ RSI 24 · 1d ↓ RSI 11 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -57.3,
-      "note": "121 headlines · 1 bullish / 28 bearish",
+      "score": -61.7,
+      "note": "115 headlines · 1 bullish / 29 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -11.1% 24h · BTC dom 53.2%",
+      "note": "mcap -10.5% 24h · BTC dom 53.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.8,
-      "note": "funding +0.0015% · taker buy 48.1%",
+      "score": -0.9,
+      "note": "funding +0.0007% · taker buy 48.7%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
+      "title": "Crypto Market Crash Continues as OpenAI Denies Quantum Breakthrough Rumors",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -58.8,
+    "score": -74.0,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 42.6,
-    "btc_3h_return_pct": 0.2,
+    "btc_1h_rsi": 39.1,
+    "btc_3h_return_pct": -0.71,
     "btc_4h_rsi": 24.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
