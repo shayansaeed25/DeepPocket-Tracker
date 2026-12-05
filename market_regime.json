@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796443342.8203502,
-  "score": -56.8,
+  "computed_at": 1796446944.7144186,
+  "score": -55.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -100.0,
-      "note": "1h ↓ RSI 21 · 4h ↓ RSI 20 · 1d ↓ RSI 12 · 7d -24.1%",
+      "score": -99.3,
+      "note": "1h ↓ RSI 28 · 4h ↓ RSI 23 · 1d ↓ RSI 12 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -59.3,
-      "note": "142 headlines · 4 bullish / 34 bearish",
+      "score": -56.4,
+      "note": "138 headlines · 3 bullish / 32 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -26.5,
+      "score": -25.6,
       "note": "S&P -1.5% · DXY -0.1% · VIX 22",
       "weight": 0.1
     },
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -14.6% 24h · BTC dom 53.2%",
+      "note": "mcap -14.0% 24h · BTC dom 53.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.8,
-      "note": "funding +0.0051% · taker buy 49.3%",
+      "score": 1.0,
+      "note": "funding +0.0024% · taker buy 49.3%",
       "weight": 0.1
     }
   },
@@ -50,11 +50,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "title": "Crypto Market Crash: How Big Tech Companies Emerged Victorious Amidst the Turmoil",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1796421749.9028924,
+  "last_report_ts": 1796446947.695974,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 5.022,
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -80.5,
-    "status": "BEARISH_DUMP",
+    "score": -67.5,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 21.3,
-    "btc_3h_return_pct": 0.28,
+    "btc_1h_rsi": 25.2,
+    "btc_3h_return_pct": 2.76,
     "btc_4h_rsi": 19.9,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": true
   },
   "fear_greed_value": 9
