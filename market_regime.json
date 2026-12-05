@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796504543.733928,
-  "score": -54.2,
+  "computed_at": 1796508145.5969956,
+  "score": -54.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -96.0,
-      "note": "1h ↓ RSI 40 · 4h ↓ RSI 25 · 1d ↓ RSI 11 · 7d -24.1%",
+      "score": -94.0,
+      "note": "1h ↓ RSI 44 · 4h ↓ RSI 27 · 1d ↓ RSI 12 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -51.0,
-      "note": "120 headlines · 3 bullish / 25 bearish",
+      "score": -57.3,
+      "note": "121 headlines · 1 bullish / 28 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -12.0% 24h · BTC dom 53.1%",
+      "note": "mcap -11.1% 24h · BTC dom 53.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.3,
-      "note": "funding +0.0028% · taker buy 48.2%",
+      "score": -2.8,
+      "note": "funding +0.0015% · taker buy 48.1%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
+      "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash?",
       "impact": "Bearish"
     },
     {
-      "title": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash?",
+      "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -81.1,
+    "score": -58.8,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.7,
-    "btc_3h_return_pct": -2.66,
+    "btc_1h_rsi": 42.6,
+    "btc_3h_return_pct": 0.2,
     "btc_4h_rsi": 24.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
