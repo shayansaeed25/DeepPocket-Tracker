@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796475744.787628,
-  "score": -57.4,
+  "computed_at": 1796479348.7053065,
+  "score": -57.1,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -100.0,
-      "note": "1h ↓ RSI 21 · 4h ↓ RSI 19 · 1d ↓ RSI 11 · 7d -24.1%",
+      "score": -98.7,
+      "note": "1h ↓ RSI 30 · 4h ↓ RSI 20 · 1d ↓ RSI 11 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -60.7,
-      "note": "139 headlines · 1 bullish / 38 bearish",
+      "score": -60.9,
+      "note": "140 headlines · 1 bullish / 38 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,26 +31,26 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -16.5% 24h · BTC dom 52.6%",
+      "note": "mcap -17.5% 24h · BTC dom 52.7%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -3.2,
-      "note": "funding +0.0004% · taker buy 47.9%",
+      "note": "funding +0.0021% · taker buy 47.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Crypto Market Crash: Bitcoin, ETH, XRP, BNB & Solana Lose Over 50% in 2026",
+      "impact": "Bearish"
+    },
     {
       "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
       "impact": "Bearish"
     },
     {
       "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Elon Musk’s Message on Bitcoin Price Crash",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -99.3,
+    "score": -98.6,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 20.3,
-    "btc_3h_return_pct": -6.81,
+    "btc_1h_rsi": 28.0,
+    "btc_3h_return_pct": -4.23,
     "btc_4h_rsi": 21.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,

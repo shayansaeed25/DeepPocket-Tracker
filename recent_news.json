@@ -1,45 +1,5 @@
 [
  {
-  "coin": "USD1",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet",
-  "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-  "timestamp": 1796220140.391976,
-  "published_ts": 1796220140.391976
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades: Crypto Markets Today",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRkt3Um01UFR2S05XVmhUdm9WT3ZCNnNHMmZ6Ny11MXhnRzJieG5sWDV3YWJoUFNoaW9yQnlVdXpLZUEtTkJqczB4OFVkMDhWX3p3NWR2UFJUSVExN05Vd1RwNlN5a1lXMFo1dlM0ZTFVLUU3MnU5ZGFPS2dKdjJnLUg0SGQ1anlBamh6QjVwNmFEbEVJSjJaWTlvVE5FTWhkaFBuc20wbVk2SUdsWUV3bg?oc=5",
-  "timestamp": 1796220142.4229724,
-  "published_ts": 1796220142.4229724
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Ethereum Tumbles 26% in November as Spot ETF Redemptions Hit $3.11 Billion in Two Months",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VjR3VVN3cnJTY0pacUFYVTRBX2hMYS0xckJiQUNEOEhYSG81ZElTeUdkUEFtX3JwQk1fcFRaMHFFOFZfVFpTb2k2NF82TGdxSmxSY253Mk1sS1ZVTmFTS0lMeTNYSDlrZ1lDRk05ZG94cHBqSXc?oc=5",
-  "timestamp": 1796220143.022045,
-  "published_ts": 1796220143.022045
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock\u2019s ETF Sheds $398M",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnJ4NWNKMkR2R2hhZlZrRXlvWnFlMDhoS283ejFUcUJmajFzaXNOaWR1OEk3STc2ZjliSm1relJHNXhTaWJsa2dtN2ZLamxJbWQ2NnhzT05yUkg1Nk1ieGRYTl9BSGRMMTNOTjBIR08zNnRDWUxJN09vamVSSjdQa1V2TEVsajRVTmZ5QzBPV0JMVFRLcFJCV3pJaUc?oc=5",
-  "timestamp": 1796220143.6308823,
-  "published_ts": 1796220143.6308823
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1248,5 +1208,15 @@
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94d2tDdHNzY0dNWkoyZ2xnOTkxakdfaUtJQ0V1WG1OZ1FJNGhGelFlaVl3cndOZ1lEMl9fX0hOTWtHeUlZZ0oybHotLUE4NXFkWENpdGNMOTY2RmlDMmFfbXY2MlMxeHBx?oc=5",
   "timestamp": 1796475740.6731644,
   "published_ts": 1796439420.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Post Record $4.5B in June Outflows, Worst Month Since 2024 Launch",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORThkTW5SUW5nSFY4LTJJWDM0aWw3RDEtb05hX0wwUDg0RkF4dXR4aUw4Y2stSFNveHlQQmlGYkpyM2Y4Mmtjc3V2S2ZIXzZ3X3Z4QzVyanZlNjVSdzF5NTNKdWpISVI1UE9RT0d1VktJUmJ3M3BHWUR2NkE1TjJsaEE2ZEd6QVhJakV3MTJWQnlwMV9Y?oc=5",
+  "timestamp": 1796479343.2487674,
+  "published_ts": 1796460460.0
  }
 ]
