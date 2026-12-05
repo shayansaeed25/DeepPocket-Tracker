@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto\u2019s Rules",
-  "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-  "timestamp": 1796238143.0285425,
-  "published_ts": 1796238143.0285425
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock says institutional Bitcoin ETF adoption keeps growing despite hedge fund exits",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcXpUa2Jjd0hUTlQ2amVCUl9mRzBDLUpNV0kxNFA2YWp4Z2kzbmtfYm5OZzlWd0RhZmlJcTNuRXNldlQzTzBmZGl0NVlpeVA0c2JJZ0NQYXJWZG9va0oxT1NuSDZrbHNuVWRPMkZHM1U3WVQ4ajhIREpBbXpTOGN0ckwyQlA4MHpzMURWVlZfcldValhpejNlV3dHaTBRRW5xZk5LakNRQXpqWHkySEpsV0xHaDZiTVBFTGZYUjlOSmJtUUhsWjdMMFNzSElFbVJBSFJfVk03dE1pZTZUYUc4eDRad01QaDZl?oc=5",
-  "timestamp": 1796238144.6646204,
-  "published_ts": 1796238144.6646204
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "December 16th Options Now Available For Ishares Bitcoin Trust ETF (IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG9ldkFkMG9valNjbzNmRkhzeXIyaHRINUFtN2l3Nnk2SEtvV0dVaGZESm9SV1pYSnBBNXdVMXhGWmVMU3JTdHdnODFVQ3d0ZFhfT2NSVEpXdnNkNV90eFNqNFpndE83TWx0UWtaUFNjUlJ0MnZtS0htUXlScEVhc3p0RS1UVDdHZGllOFN6U3NVOGZXMWhjOEtfR0tRV0k?oc=5",
-  "timestamp": 1796238145.2351837,
-  "published_ts": 1796238145.2351837
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
