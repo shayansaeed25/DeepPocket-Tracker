@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796425343.851372,
-  "score": -59.2,
+  "computed_at": 1796428943.7027774,
+  "score": -58.0,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
       "score": -100.0,
-      "note": "1h ↓ RSI 19 · 4h ↓ RSI 22 · 1d ↓ RSI 13 · 7d -12.8%",
+      "note": "1h ↓ RSI 18 · 4h ↓ RSI 21 · 1d ↓ RSI 12 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -62.8,
-      "note": "138 headlines · 2 bullish / 33 bearish",
+      "score": -65.9,
+      "note": "99 headlines · 3 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -25,18 +25,18 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -33.8,
-      "note": "Fear & Greed 6 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -12.6,
+      "note": "Fear & Greed 9 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -14.5% 24h · BTC dom 54.0%",
+      "note": "mcap -13.6% 24h · BTC dom 53.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.8,
-      "note": "funding +0.0061% · taker buy 50.6%",
+      "score": 2.3,
+      "note": "funding -0.0013% · taker buy 49.8%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto ",
+      "title": "Standard Chartered Halves Bitcoin Price Targets as BTC Crashes Below $49K",
       "impact": "Bearish"
     },
     {
-      "title": "Fed rate hike still in play despite disappointing jobs data",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -95.4,
+    "score": -99.1,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 19.4,
-    "btc_3h_return_pct": -5.67,
-    "btc_4h_rsi": 26.5,
+    "btc_1h_rsi": 18.2,
+    "btc_3h_return_pct": -6.75,
+    "btc_4h_rsi": 21.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true
   },
-  "fear_greed_value": 6
+  "fear_greed_value": 9
 }
