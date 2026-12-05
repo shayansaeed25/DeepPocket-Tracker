@@ -3,66 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock\u2019s ETF Sheds $398M",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTdHUUhGLVNjWlhwT1BFazdrUjh6UHplNGdmajExa0l4UGJXbmI0TjJGbmxWX0xhWC10dlF5Q1R1bDYzdEMxNTl5ZGw3bl9DR1ZRNFNoWXJUUnhFSTY0a2tybGFmYk5oc2FTQ0pEZjZsYXB1eHgyUWtTR0lpLWZJaS0wOGVPR0ZibDJnbDlubjc2R01SSWZvS0FIQ1paUQ?oc=5",
-  "timestamp": 1796223745.7607648,
-  "published_ts": 1796223745.7607648
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Hit by Risk Aversion, ETF Outflows -- Market Talk",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3hHNnRBUXlqM1YybUN6WkVqM0tOb2hXdFJJVlNOd0VnOGl4TzhUSGloQ0FIZDd3bTgwRndZNG5KSzZzcXBDMEhxOFpWdFpwODRiMWxDaHc3UDVuaWkwYlRlYnZvUGFIYVl2b1U0MVZhb0traVhwSTVaTkhhcktKR1FMem90Tjh5dXA4d0RRX21TUnV1V2oya1BlVkE2UQ?oc=5",
-  "timestamp": 1796223747.3433313,
-  "published_ts": 1796223747.3433313
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Falls Back as ETF Outflows Continue -- Market Talk",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjFqcjYyNHk4Z0hLS3FJaGVyVWJNc0tFUGw1bzhVcElpU2Rra1RNeVNCYVpFWHFqOUx0azRPVkNsSVhDOTZRT05tbjV3MjBWVzRDX2pXYVlDNEM4WTcwbmI5QlBPVDVjaWlUcF9LOVFBNUJjZ0FEV2g1X2FscFdDdzlscnVOZV9MdGhqQUNkUjJMcEkyYmxQdWF6S2hvazBr?oc=5",
-  "timestamp": 1796225257.9908397,
-  "published_ts": 1796225257.9908397
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum falls 26% in November as ETF outflows hit $1.49B",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xdkxqb0x3dXMyZFpWSk5jTktQQmtweEZLZFloR0U2UXYyUGZ4V2twdmcwd3d4LXUtcDhFLURfRHFWcnVJOFlMOUw2UWMwSTdycVpTV1dUSUZQSkRsRmp4dU9OUGo4VS1OQXJFeHpORkdTRnBZOWoxaExFcw?oc=5",
-  "timestamp": 1796227340.5572915,
-  "published_ts": 1796227340.5572915
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "ETF News | Bitcoin ETF Outflow Streak Hits 10 Days, Nearing June's Record, as Rebound Fades Below $60,000",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ja3JtRUpBQXA3ck9GSHVRUEw4cWQxU1JwdG5Sdk1iWHBkYXdSYmVEWVlGTXFGRDNSMkFrX1hBQnpFbWhyWDRtcmxXTW8zdm5fMGdvODhfU0N3SEc5Nm9EUlo2U1A?oc=5",
-  "timestamp": 1796227341.0579598,
-  "published_ts": 1796227341.0579598
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "ETF outflows fail to derail modest gains in Bitcoin, Ethereum, XRP: Crypto Today",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHlILTVoU3hwYndtb3BGcWxfemgxRXlpbnVSNVVCLTFlVm1Nb0pmNUxqWFE2dW91VUlIZU9LcW1NNEFjTzlaeHJCSzBWR1JTSTB1Rlp1eDZDYTdQekFXeVNuN3g2dDRsalhCTGtjQ2M5N0VlNzBsT011QU9MUUctblgxeDhaMkNVUnNFNUpkNG5KcWY4N0xlWXpYeWM1cm9DLVB5OWtkOHRYdmc2MFllako5d0psNkduSXZWY3NEZVdseWkzRkxfakxDLVE1OHpEeXFJQ1B3dw?oc=5",
-  "timestamp": 1796227341.6644692,
-  "published_ts": 1796227341.6644692
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin ETF outflows hit $4.18B as flows diverge outside IBIT",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40V1pvVHFYOHNmNzdNXzh1cE11dHdYbW56NnlEWFlHWFBjeGo4ejFmVUdjc3prMnBMazRwb0Q0ZXJJN2JYY3U5VnpyTFdDdjVqQW1DRUNZWG1rWmJ6S3VPZUM3TV9FOXBJTDlV?oc=5",

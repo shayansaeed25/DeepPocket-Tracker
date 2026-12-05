@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796482947.6954446,
-  "score": -56.5,
+  "computed_at": 1796486546.8890853,
+  "score": -55.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -98.0,
-      "note": "1h ↓ RSI 32 · 4h ↓ RSI 20 · 1d ↓ RSI 11 · 7d -24.1%",
+      "score": -98.6,
+      "note": "1h ↓ RSI 30 · 4h ↓ RSI 20 · 1d ↓ RSI 11 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -59.4,
-      "note": "117 headlines · 1 bullish / 30 bearish",
+      "score": -55.5,
+      "note": "138 headlines · 2 bullish / 37 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,26 +31,26 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -16.2% 24h · BTC dom 53.1%",
+      "note": "mcap -16.8% 24h · BTC dom 52.9%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -2.9,
-      "note": "funding +0.0019% · taker buy 48.0%",
+      "note": "funding +0.0029% · taker buy 48.0%",
       "weight": 0.1
     }
   },
   "headlines": [
-    {
-      "title": "Crypto Market Crash: Bitcoin, ETH, XRP, BNB & Solana Lose Over 50% in 2026",
-      "impact": "Bearish"
-    },
     {
       "title": "Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?",
       "impact": "Bearish"
     },
     {
       "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -89.6,
-    "status": "BEARISH_DUMP",
+    "score": -63.1,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 33.2,
-    "btc_3h_return_pct": -1.19,
-    "btc_4h_rsi": 21.4,
+    "btc_1h_rsi": 30.8,
+    "btc_3h_return_pct": 2.27,
+    "btc_4h_rsi": 19.9,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": true
   },
   "fear_greed_value": 9
