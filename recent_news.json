@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF outflows hit $4.18B as flows diverge outside IBIT",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40V1pvVHFYOHNmNzdNXzh1cE11dHdYbW56NnlEWFlHWFBjeGo4ejFmVUdjc3prMnBMazRwb0Q0ZXJJN2JYY3U5VnpyTFdDdjVqQW1DRUNZWG1rWmJ6S3VPZUM3TV9FOXBJTDlV?oc=5",
-  "timestamp": 1796230942.7207193,
-  "published_ts": 1796230942.7207193
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock moves $411.85 million in Bitcoin and Ethereum to Coinbase Prime",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc0x1Qk5iMHBnRTFEVFFVZjVLclNsek1FdldBemVlVEFjT1dhYXhKalRKQmpOZlNVZmxTQlctZGZ1QmZJOUlkU0NXd0NEQ3pWRnllcWcwYlNmV3BoV1MySFRqMExsQkdpa3M1SUFRaFVwREVudTRvT3ZpRGY3MWl4UlIwTVNCd0UybkJQYjRCaGg4eTkyMVNjaF9wY1MyZW9kWkRTZU91M3ZQVzFCUk1HaFBDel9oUzQtT1VWZ0xHRlBPQ19JNTMzMkFVVVAyNWxmRk9J?oc=5",
-  "timestamp": 1796230943.500405,
-  "published_ts": 1796230943.500405
- },
- {
-  "coin": "USD1",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Frozen USD1 from Binance hack returned to exchange",
-  "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796234539.0037873,
-  "published_ts": 1796234539.0037873
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-  "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-  "timestamp": 1796234539.7681127,
-  "published_ts": 1796234539.7681127
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-  "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-  "timestamp": 1796234540.4077716,
-  "published_ts": 1796234540.4077716
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "severity": "LOW",
