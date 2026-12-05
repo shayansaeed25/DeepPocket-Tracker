@@ -1,35 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-  "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796202142.2052588,
-  "published_ts": 1796202142.2052588
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkRXSmFEb0VJWWFYaXo5OE03MzRGM2dFQ2dDdW4xU1VWcjJDYUdzYzhlSWlramlleXhxQldvZUpWajBxMGVEc0d2SHl6SW5RQU1OSktMNW8tRVVxc04wcFZEUGFUSnNCRkhhaEI4MHVPWnRXcFNRQVI1YWQ0eFVrMDNBQ3J3UWlyTXg4NkFBbVdUUDBFUEhTck5FSzNibkVKRGtQV1VSa0NrRWlVR1VERGljdmNNVG9WeGlwbm5sRnV0RW0yYW1kNw?oc=5",
-  "timestamp": 1796202143.7321768,
-  "published_ts": 1796202143.7321768
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity Wise Origin Bitcoin Fund (FBTC) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBES1ZiSENsR0pyTnh6QU1GSGNnMFFkeEFQbDNjSGJxOFZXUWY4WDJzc19KVm5oMWx4YjFvSFVBc3Q3Mk54aEUyRDZjWU9ZcUJ3SXc?oc=5",
-  "timestamp": 1796205739.727534,
-  "published_ts": 1796205739.727534
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1258,5 +1228,15 @@
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XY3RtSXYtSTBDZ3BmQzd0T0lTR1lRdjFfRGRKNUExT05HaElQYldWQU1hT2VCeWJtNFRDQU1EZzR0WDgza0tqTUdieklMRWN6TExtX3lGVVV3Vmxvdjg5dXdiS0h2Sjh4RFBBNjV3cU9kOUh6?oc=5",
   "timestamp": 1796454137.9093206,
   "published_ts": 1796452800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs lose $1.8B as BlackRock\u2019s rebound lasts one day",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zX0x5Wk5TV29JaHBnR0FZM29oQkpCcHJiMXV4c04tTktSZGxnTk5WSEVWWlNxd2VGVFR6SFY4SDVLUXotdEtsOWQ5TE5JcHFITmxCQjdYX05QOEJPOG9XeFEweWVsM0tL?oc=5",
+  "timestamp": 1796464939.5107656,
+  "published_ts": 1796462168.0
  }
 ]
