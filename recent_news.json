@@ -2,56 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "U.S. ETF inflows hit $202B for second straight month as equity demand holds",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd182NEJ3VndUaHYzdVR4VGpyUDVBQ0lBS2E4emFQVGxvMHJCRjlmS21fWmp3Q2dKNVh1SGRjTzduRjB2cWtHQ254WWVNcDRRX3FZRDQyYXl4V3dlREd2WnFJeS1NcWVfbGs0T1o2b3d0NjNhSlo5SFkxQUxqQXFfaWhSSVZUUFo4eHo2VVZrSnhOWG1Fa0IxTURUYkZuZ2tMbzNxMk84ZURXdF9IVENqSFhhX0tMUDQ?oc=5",
-  "timestamp": 1796220144.2447064,
-  "published_ts": 1796220144.2447064
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Key facts: Bitcoin logs 8-week losing streak; ETF outflows, $1.5T volume",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWp3UjN6LW5kSG1hUmpLOFBHN0VTbHJnN0xqNFV1ZW9qSl9raUd2VlRHaXNTNnhCS2pkMUljMmh6S0pqSEtaeDFZT1dZS1lzNmttbEhVSGZjYzB3T2gyX3JnYkRHNkl4dnkwZEtVRlBCUEFnM1RZTmR1Y1BxdFNocHgwSUs4VmVhWGxaTXR1WHl6djY5dmJtSWY1dktEWlZlWk8wQW5DQWRKeEU2OE1zR05jZ2pGSFJnSllSTTg4V0FMUXFPZk9oUzdB?oc=5",
-  "timestamp": 1796220144.8833628,
-  "published_ts": 1796220144.8833628
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto Today: Bitcoin, Ethereum, XRP sustain mild gains despite ETF outflows",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS3ZkWDBCc2hIbVBsTEVsNV9LbkFvMjFHWlh5R0hFQ2pIRDdSaXV3bVhjWmRjbnQ0ZmhleEhENDBTVjJaVnpkMWhpckxaTGs4NGdDWEIzYXJDOWpLVGVBR0RXa1RKVHNSMVFzSDhfOG1vSTBST1E0SmxQZTJxaElVeUVpVDBlUWxTWGV5YWh3TnoyUFRETzlnYnVwcmlUQzN4Wl9lYl9WalRIV0Z4S0puRXZuZ2ZpbnQxdEhmdm5RUmg0b3RVZXF2ZC1xakhIQjk2WDZLRTRR?oc=5",
-  "timestamp": 1796220145.4139502,
-  "published_ts": 1796220145.4139502
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OQjZPVjVqRDRVUldTR2dkemxlNXpiVEszYW1qQm9VcTlsbnpaNXFXQVo2TW9ualJIamY0Q2c3NGtSVEpxd21SdjZGRmVrOUJWakFjeE92MndYMmdJb2VjTHdMa1ZIN3NhMXhvWTQ2MWFUX3QxYks0TzFOYw?oc=5",
-  "timestamp": 1796220146.5393758,
-  "published_ts": 1796220146.5393758
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Holds $60K as ETF Outflows Signal Demand Drop",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmlqSHpFdFZ5M0J6azVNV0Y1dVlDaDVaelF1bm5Val9wVmpTbVpUZklZYnhHREpqZnI4MjJLWE1ESnNLMlAwTGQyVW5TV3VfNWJ6TW4wQm1LUWFWLW82eUl6NzRnQS1tcFluSDJBVW9LczhPc0t1SzJyUXp3QW1TQ19hVnNlZXROVS11bw?oc=5",
-  "timestamp": 1796220147.1283267,
-  "published_ts": 1796220147.1283267
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock\u2019s ETF Sheds $398M",
@@ -1218,5 +1168,25 @@
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORThkTW5SUW5nSFY4LTJJWDM0aWw3RDEtb05hX0wwUDg0RkF4dXR4aUw4Y2stSFNveHlQQmlGYkpyM2Y4Mmtjc3V2S2ZIXzZ3X3Z4QzVyanZlNjVSdzF5NTNKdWpISVI1UE9RT0d1VktJUmJ3M3BHWUR2NkE1TjJsaEE2ZEd6QVhJakV3MTJWQnlwMV9Y?oc=5",
   "timestamp": 1796479343.2487674,
   "published_ts": 1796460460.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+  "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+  "timestamp": 1796482940.7183125,
+  "published_ts": 1796480931.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs bleed $535M in a day as five-day outflows hit $1.8B",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05YXRtVWxLak84Sk5SVDNXWnFYbGpMOHBmTV9PMVh0dUYxMmFzNmNTVk4xS0ZSQlZPZHo2OTZKWmE4OENqMmJzVXVrb1hFZS10TXZ1X19vMVRMWG0xNlR1V19oeEExTXl1U1RwZ2RoZWpTUQ?oc=5",
+  "timestamp": 1796482941.9423366,
+  "published_ts": 1796480609.0
  }
 ]
