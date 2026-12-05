@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-  "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-  "timestamp": 1796212944.8038685,
-  "published_ts": 1796212944.8038685
- },
- {
   "coin": "USD1",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -1238,5 +1228,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SQkMyVDI2c0NQeEFFQzBYMTZ5eGV2VmxaSkI0OUNzMGVSU19kY0Jja3VBU2ZhdWYxZU54d1FtT1BIR3N5M0NaRng0bTM2UlRZbldIUnNwZ1lENDFBVmQtb2ptRjl5bF8yY25INjFvSWtReVNPWEE?oc=5",
   "timestamp": 1796472137.3746176,
   "published_ts": 1796470500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zdVh2bVo0bDFzNGdLOUJkYVBxMW1Fa0pkcnZyTHktRnFaZ0hIWWFCdXR6cHlGZm9mOERJeG1vbU9HZmVqVE9hbmVXREZtQTUwOXc?oc=5",
+  "timestamp": 1796475740.6728446,
+  "published_ts": 1796466057.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Purpose Bitcoin ETF Non-Currency Hedged Units (BTCC-B.TO) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94d2tDdHNzY0dNWkoyZ2xnOTkxakdfaUtJQ0V1WG1OZ1FJNGhGelFlaVl3cndOZ1lEMl9fX0hOTWtHeUlZZ0oybHotLUE4NXFkWENpdGNMOTY2RmlDMmFfbXY2MlMxeHBx?oc=5",
+  "timestamp": 1796475740.6731644,
+  "published_ts": 1796439420.0
  }
 ]
