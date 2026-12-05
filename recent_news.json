@@ -3,56 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "JUST IN: B2C2 COO Elizabeth Rossiello says Bitcoin ETF outflows are \"not really something that we're thinking is gonna stop institutional flow\" \ud83d\udc40 Banks, Funds, and exchanges are \"hedging, using options, and that's showing more maturity in the market as well",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1dlZzBKY1hacDZfanJaWTNGMXZZN2hRdDJjN3lIaVhOSUVid1VldWFncFlQN3dYMWZ4S0VWbk1DREMwbVRhQTZReXJadktNQ3BlTThnWjJ3TEEzM3E5YTBkbnpPc1FwNXdWcDVuUHE3T2FRYlFKYV9ET1ZwSjRRc3ZZTDJ3NEhwY3ZuOFdNWEUyYVNxcFFuVXF2QUpTSVFRRUZjWFZ2UlNqTER2VWNkMHlhNFpDR2c?oc=5",
-  "timestamp": 1796169739.403375,
-  "published_ts": 1796169739.403375
- },
- {
-  "coin": "FF",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitget Wallet Report: Why Bitcoin is Diverging from US Equities Amid ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd3UwMllhaUp3SkhzWVkxRk8xR3NndjNZQ2tVQ3daOUxlaTZ5UXM5cHF3Wmg3OXRYb014MEFVS0FEd1ZZZktnWFVEcjMzb0N4bDYxYXBjNnFWTXhqaEN3dFJTZW1ELWM2T3RpZUI3WEVDNWszWERLZHIyLUI0N21hRkY4OXFIRFJPQkZIMDFLdnQ2c1hYdDlEdkViYkpjVC1ZaTZBYXEwaw?oc=5",
-  "timestamp": 1796169739.8435643,
-  "published_ts": 1796169739.8435643
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Recovers to $60,000 Level but ETF Outflows Persist for Ninth Day; \"Extreme Fear\" Leaves Bottoming Outlook Uncertain",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeTExUThrOUloemEtLTFkT2tHd1dOdEMwR3hGTlg0UmlDdTZ2dldhMzA0YTBmalcwMy14Qk9XVHlUWllqSHp5Nkt4WVIyRGVGaDBHX1pHZ2cwLW0yeVJfaXFERzZpNkRnRXI1OVVHWlFtVHlqSEE?oc=5",
-  "timestamp": 1796169740.3188875,
-  "published_ts": 1796169740.3188875
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMGdlYWphM3FtRWJUUjBleUFrZTVYZEM0SXl3YUNKazE3X0JLNGpOVkpUaU9FYzFKb1hRX1hZbnlKM1Q3Uk1NbUUtY0l6UkFKZUhQNHhNZndvRVh6Vjh3M0owOXVjVTMwRVp0dG5xaWZJOHZQRkJNeURZVm53VWxWbkRJMm4ySUhUdWhKRVRLckxxWGVoQThPZ3RrMTlDZW5QNWdtb3Z0MnpNbE9xTWVOZnVUSHZxUnBZa1JTRnhqeWJHY2pYU1E?oc=5",
-  "timestamp": 1796169740.786526,
-  "published_ts": 1796169740.786526
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Shariah Bitcoin ETF Lists on Bursa Malaysia in World First",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1VJMlIwbG16cTlvOGNNQ1M2T3U2TjNlYXJVdUNlY1ptSWxpMXlTYmlnV3FvSTVVeG1oU0xxWGV2ZkJvLU5UVGZjSXNIUWRyYkV4V3VlOFdCblNSX2NsYXFkYzl4VTJ3cV95SlZHWmNNcW96cVFHblJsSXNWalpmQ2JrOXZUZ3N2X29yM3piYVFXbzFvUFY4cHp4RmE?oc=5",
-  "timestamp": 1796173340.7717621,
-  "published_ts": 1796173340.7717621
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
