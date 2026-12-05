@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows \u2014 Analyst Explains Why",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOelNYbUZ4eV9CWnQzc3RNUjFVQlZhalQwQ0lhcnFZTUlkNm5qWFVUMjVGSWI3RnZielVPR0pOWGo5M3dHSm5Ra210Qk9iR0d5TS1EQzlISlhCV3NScE5IR1ZnRTg4WnptYWxhYXJLSjRzMkFyUVVvbnJvZlpLMXdkYm1nbGdkRk8tZGZXRmg3MFVsMmxKR0syS3M4TGhzWEQ0dHNITFZPNVlSQU1fd3FZT0JzV25YN2RHalM4c2lSYVdfX24zN3pkN0hZcGpqOHJ1NVpZLTdpcVVTTWNob3J1OV9LVG9VOVM4M0E?oc=5",
-  "timestamp": 1796241741.0394096,
-  "published_ts": 1796241741.0394096
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZl83dVZGQUVISmV0ckNfNE10NFpnMEo2OGZ3aW1IdEtBUG4wcklZcE9LN1FlSnR4RGJXT3A0WWsyby03NEYycHhTdTFpNllBVlRlaDNoMGdFRGpGODJIU0FBVVhWYUlZVGhsR19wanlLOUhNQUc5ZGFpaWNhN2JkbUk0d0w0Y1E0OUdid0JZTUQ?oc=5",
-  "timestamp": 1796241741.5433698,
-  "published_ts": 1796241741.5433698
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Sits on $54K Support After Eight Straight Weekly Losses as ETF Outflows Hit Record",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40dFA2bnJkVnBuLW9SYVo1a2txUnF4dTNUeV9yMXh1OU1feU1UZGpvcC1JVVh3TjVKbTExd091X2dlald1WUFJT0FaTTZOaWVqTk5JRmJqYVBwcEZ3a3plSV9wRUlaaXNjcmF0RDF5VjZWSXpEalE?oc=5",
-  "timestamp": 1796241742.0636225,
-  "published_ts": 1796241742.0636225
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "The Record Bitcoin ETF Exodus Isn\u2019t Entirely What It Looks Like, Analysts Say",
   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
   "timestamp": 1796248941.3930905,
@@ -1058,5 +1028,15 @@
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVlxakpPZXhGeHYxWFZkSmpVLTRmbnVSekJnUlpEWG1qaGk4MDAxd1NVSG5WQ3VaSG5kR3A3emx6Y3o2T193ZldQVGlseXpIRjd4a1B2WDVsOV9mTkJod1o3T2d1OE5RNnpzSmJXbGl3ME5CbEZKeVJqeW1xSWRRRFV4ZFlUSjVzRVQ3TGE3UjcwYzhTS3RLS2JvZWNYQlhFeHJFYWFhUGIzemkxT0dQWHNKSnNzeElubnQ5QWlQQ0tBaTdm?oc=5",
   "timestamp": 1796490140.2496328,
   "published_ts": 1796489460.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "BlackRock\u2019s IBIT Drives $225M Bitcoin ETF Inflows Despite Fear",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzJ6bUJDRzhMcU5teUxPSjJOTHpsZGZEX0RGUnQ3S2ZFYjdvclBfUDJOT2VsSWlaVjJLVEU0SVEzb054ZDI3ay1kSHNvd0gta0t2Um1Qei05aGhZQnh3bnFWQkhreW9FYUJQb0QybGlZLW4zLWJpNG54QzdzeDJxeF9ZRkRHeHJ3b3RKUWl0STFsZkFVY1hwRHpqQTUwNzBTckZUZDJKYjFUY2Za?oc=5",
+  "timestamp": 1796500978.6169496,
+  "published_ts": 1796427049.0
  }
 ]
