@@ -3,26 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzZpRi16X0ZYYVJibGtuMXpFZmtCbl9PdFdEc2lQUG1Gamh4WGNld3NYbm85amdnOWJaVVZNUWZjcW02eVc0ZW9MSExaSFgwY2NNVlVXWFJUeUJlWU1XSjl1VzRIa2N5WldqUzEwSElfYmhXdndMN05PaUFkSXFWZXZXMzNNa21SYWNzVGJPVmlPNlRSWTB5QVpUeFpXVWJVUnBHWFphSW40Ql9iaU9Fb2IzTExFRTBDV1JwelpUUkVUQ2F4S3BsR3BWckFINFNwbGpDQy15MlRjVXgzMV9hVXk4SFNLNzA3a3VEU0JDNDBhMGJu?oc=5",
-  "timestamp": 1796194942.2037814,
-  "published_ts": 1796194942.2037814
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-  "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-  "timestamp": 1796198539.4403062,
-  "published_ts": 1796198539.4403062
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
