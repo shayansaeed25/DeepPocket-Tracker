@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796486546.8890853,
-  "score": -55.9,
+  "computed_at": 1796490145.8779721,
+  "score": -56.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -98.6,
-      "note": "1h ↓ RSI 30 · 4h ↓ RSI 20 · 1d ↓ RSI 11 · 7d -24.1%",
+      "score": -96.2,
+      "note": "1h ↓ RSI 39 · 4h ↓ RSI 25 · 1d ↓ RSI 12 · 7d -24.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -55.5,
-      "note": "138 headlines · 2 bullish / 37 bearish",
+      "score": -61.5,
+      "note": "136 headlines · 2 bullish / 39 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,26 +31,26 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -16.8% 24h · BTC dom 52.9%",
+      "note": "mcap -15.2% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.9,
-      "note": "funding +0.0029% · taker buy 48.0%",
+      "score": -2.6,
+      "note": "funding +0.0039% · taker buy 48.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Elon Musk’s Message on Bitcoin Price Crash",
+      "impact": "Bearish"
+    },
+    {
       "title": "Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -63.1,
+    "score": -53.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 30.8,
-    "btc_3h_return_pct": 2.27,
+    "btc_1h_rsi": 38.4,
+    "btc_3h_return_pct": 2.62,
     "btc_4h_rsi": 19.9,
     "btc_4h_above_ema20": false,
     "veto_short": true,
