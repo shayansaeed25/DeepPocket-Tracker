@@ -1,45 +1,5 @@
 [
  {
-  "coin": "POL",
-  "category": "Partnership",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
-  "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-  "timestamp": 1796306543.9059331,
-  "published_ts": 1796306543.9059331
- },
- {
-  "coin": "LDO",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Lido expands into lending with checks for stolen crypto collateral",
-  "link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-  "timestamp": 1796306544.4384174,
-  "published_ts": 1796306544.4384174
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock's Robert Mitchnick says AI buildout is competing with crypto for capital",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMS14RXNhODd6Q1hLazQ1SWt1YWxaQ181WFRJTG9DcGxqQktmeWZqTGNxSjJydjJFd0xwVFFpMWRDUFd1VElxYnF0VGV2eWNRR0FaYWZVN0l4X1RDaElTblZ6Wk04dk5JYTM1Rm0tU29XYndTY2RWTzVZOC1LdHU0Q29iUUZTSEU4bTlxRzZId1Z1MjNlamx0azNwdjVJNTJSb1VTcHNyNmVyZ3otQVdrTjc2dTVvdk9rWVZGVnhoeDh2WE5mQXpQZHg3VGNPTDVERmdKUTNJNTdwWFRueThocQ?oc=5",
-  "timestamp": 1796306545.603949,
-  "published_ts": 1796306545.603949
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Crashes 10% on Quantum Fears and ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU201ejRhRTduX2VfUl81TnZwSG5rU3NBMmJxSWo2X01NY3JlUkVGMjVwQlE0ZWFCbWpLMmJTRER5OGJaOU1MU3docDFKWk9JOFc5TGh1SmpveUUwbUtCTDZla0NGZ1NBcmZFZWF2NVRwdjRSc2tySkNNX1lGb0JSUnFwTGtkR2FjQnc4TVBmLUdmR1J3NlZ2R1drZXhHS3NvYlJlYWxNY2JMN2w0M2xIRzA0VVEwV1dveTVlR3Q1akFiZGxQQ0NPbQ?oc=5",
-  "timestamp": 1796306546.1745126,
-  "published_ts": 1796306546.1745126
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -928,5 +888,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxSjRYMHN2Ni1Fd0s0aVdyV21kZ3BpX3FULS0tVk1JdFpNZW9tT0duc3V0TXBUWlZaNnFYSjE1eTNkSXhkWE5TaHpRc21Ud181cFBIODQ1S21hNkNucmNaa3JWcnZTa0ZpdEhJcGhZckl3Nk5neUE?oc=5",
   "timestamp": 1796562142.0482934,
   "published_ts": 1796559900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
+  "timestamp": 1796569338.7401986,
+  "published_ts": 1796564300.0
  }
 ]
