@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796554944.7405818,
-  "score": -46.4,
+  "computed_at": 1796558553.8939462,
+  "score": -46.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -88.4,
-      "note": "1h ↓ RSI 56 · 4h ↓ RSI 34 · 1d ↓ RSI 18 · 7d -27.4%",
+      "score": -89.0,
+      "note": "1h ↓ RSI 55 · 4h ↓ RSI 33 · 1d ↓ RSI 18 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -52.1,
-      "note": "60 headlines · 0 bullish / 14 bearish",
+      "score": -58.2,
+      "note": "99 headlines · 2 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -49.0,
-      "note": "mcap -3.3% 24h · BTC dom 54.2%",
+      "score": -43.2,
+      "note": "mcap -2.9% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.2,
-      "note": "funding -0.0062% · taker buy 50.6%",
+      "score": 14.9,
+      "note": "funding -0.0086% · taker buy 51.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto market crash: Top reasons why Bitcoin, altcoins are going down",
+      "title": "Fed Rate Hike Odds Hit 100% This Month Despite Trump's Calls for Cuts",
       "impact": "Bearish"
     },
     {
-      "title": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries",
+      "title": "Bitcoin Slides as Liquidations and ETF Outflows Compound Quantum Fears",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 14.5,
+    "score": 18.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 55.5,
-    "btc_3h_return_pct": 2.15,
-    "btc_4h_rsi": 28.9,
+    "btc_1h_rsi": 55.7,
+    "btc_3h_return_pct": 2.31,
+    "btc_4h_rsi": 33.6,
     "btc_4h_above_ema20": false,
     "veto_short": true,
     "veto_long": false

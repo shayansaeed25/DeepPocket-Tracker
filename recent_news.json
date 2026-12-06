@@ -888,5 +888,35 @@
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDFsb2xEekFhZ0VwZzkxQ1plYno5SjRUZDhOcTJTT0dwQkpZWldQZ0ZSOG56SEJTbHBSTENZcDRVc29jSG9obVlteTE0MURrUXI2ejYtSEZKX1dsblYtcU4ySmJnU1dhYmViSmRJMzRFbDM1RkVmNkxVWEk0OHpBV0hJYUhwRDdvVzdPazh1a3pkVW5mZXc?oc=5",
   "timestamp": 1796547739.6391382,
   "published_ts": 1796546452.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs face $35B in paper losses as Wall Street\u2019s crypto bet turns sour",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xc0Zrdno4dXo2dU1iN0txOE9ocXRTb0xEUk1NYzNpZk1ZTU16Nm81ZC1hOHNjc0pueWJZdUhTRkdON0NuSlRhNm1lLUF5YzY5dFVqem5kMy1KZ3pHMVdzNDNWZTVCU3h2V3NuaUQwSG9HT1ppY1FDQQ?oc=5",
+  "timestamp": 1796558547.6642623,
+  "published_ts": 1796558340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Rebounds Above $51K But Fed, ETF Outflows Keep $42K Bottom in Doubt",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rblNjdUpocjlFbVk5UU9YQ2Z0bEZyRTZrUmxaakFsdW1ScTI0Zk9MbWZQbllSWkpZaEpYN1dlZnUzeFE3T0NPY0tiMWYtNURacGMtS1owWjJpN2c0UVBJVHRNLUJoUlcta3RyTEgyNWphck80c1E?oc=5",
+  "timestamp": 1796558548.4310453,
+  "published_ts": 1796555100.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "XRP price is crashing despite ETF inflows and steady RLUSD growth",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5",
+  "timestamp": 1796558549.0905905,
+  "published_ts": 1796544299.0
  }
 ]
