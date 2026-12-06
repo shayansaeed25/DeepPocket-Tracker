@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796580143.9195752,
-  "score": -29.2,
+  "computed_at": 1796581951.6947303,
+  "score": -32.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -70.9,
-      "note": "1h ↑ RSI 63 · 4h ↓ RSI 40 · 1d ↓ RSI 23 · 7d -27.4%",
+      "score": -72.5,
+      "note": "1h ↑ RSI 59 · 4h ↓ RSI 39 · 1d ↓ RSI 22 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -26.9,
-      "note": "99 headlines · 7 bullish / 18 bearish",
+      "score": -18.3,
+      "note": "97 headlines · 8 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,24 +30,24 @@
       "weight": 0.1
     },
     "global": {
-      "score": 20.5,
-      "note": "mcap +1.4% 24h · BTC dom 54.6%",
+      "score": -16.5,
+      "note": "mcap -1.1% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.2,
-      "note": "funding -0.0064% · taker buy 50.6%",
+      "score": 4.7,
+      "note": "funding -0.0048% · taker buy 50.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump Demands Massive Rate Cut in All Caps, While Markets Price In 100% Chance of Hike",
+      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
       "impact": "Bullish"
     },
     {
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-      "impact": "Bearish"
+      "title": "Trump Demands Massive Rate Cut in All Caps, While Markets Price In 100% Chance of Hike",
+      "impact": "Bullish"
     },
     {
       "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",

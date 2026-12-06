@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "\u2018No need to panic\u2019: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-  "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-  "timestamp": 1796320941.8635998,
-  "published_ts": 1796320941.8635998
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",

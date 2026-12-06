@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796580215.240023,
+  "updated_at": 1796582019.3181133,
   "rankings": {
     "Smart Money Liquidity Sweep": {
       "strategy": "Smart Money Liquidity Sweep",
@@ -32,7 +32,7 @@
       "gross_loss_usd": 13.71,
       "net_pnl_usd": 10.6,
       "profit_factor": 1.77,
-      "max_drawdown_pct": 2.72,
+      "max_drawdown_pct": 3.65,
       "expectancy_r": 0.161,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
