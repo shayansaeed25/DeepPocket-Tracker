@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796562147.0022647,
-  "score": -35.4,
+  "computed_at": 1796565744.6179821,
+  "score": -32.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -70.7,
-      "note": "1h ↑ RSI 64 · 4h ↓ RSI 40 · 1d ↓ RSI 22 · 7d -27.4%",
+      "score": -72.2,
+      "note": "1h ↑ RSI 61 · 4h ↓ RSI 38 · 1d ↓ RSI 21 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -56.2,
-      "note": "97 headlines · 1 bullish / 23 bearish",
+      "score": -64.0,
+      "note": "91 headlines · 3 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 12.5,
-      "note": "mcap +0.8% 24h · BTC dom 54.8%",
+      "score": 56.9,
+      "note": "mcap +3.8% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 16.4,
-      "note": "funding -0.0091% · taker buy 52.0%",
+      "score": 16.6,
+      "note": "funding -0.0071% · taker buy 52.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
       "impact": "Bearish"
     },
     {
       "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed Rate Hike Odds Hit 100% This Month Despite Trump's Calls for Cuts",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 31.1,
+    "score": 25.6,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 65.6,
-    "btc_3h_return_pct": 4.19,
+    "btc_1h_rsi": 61.3,
+    "btc_3h_return_pct": 2.45,
     "btc_4h_rsi": 33.6,
     "btc_4h_above_ema20": false,
     "veto_short": true,
