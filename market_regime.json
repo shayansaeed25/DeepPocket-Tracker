@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796581951.6947303,
-  "score": -32.4,
+  "computed_at": 1796583748.1667805,
+  "score": -33.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -72.5,
+      "score": -72.3,
       "note": "1h ↑ RSI 59 · 4h ↓ RSI 39 · 1d ↓ RSI 22 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -18.3,
-      "note": "97 headlines · 8 bullish / 18 bearish",
+      "score": -22.1,
+      "note": "98 headlines · 10 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -16.5,
-      "note": "mcap -1.1% 24h · BTC dom 54.4%",
+      "score": -15.3,
+      "note": "mcap -1.0% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.7,
-      "note": "funding -0.0048% · taker buy 50.6%",
+      "score": 2.4,
+      "note": "funding -0.0037% · taker buy 49.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Trump calls for significant interest rate cuts in US",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
+      "impact": "Bearish"
+    },
+    {
       "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Trump Demands Massive Rate Cut in All Caps, While Markets Price In 100% Chance of Hike",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
       "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1796562149.9475253,
+  "last_report_ts": 1796583751.7659917,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 5.022,
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 27.4,
-    "status": "BULLISH_BOUNCE",
+    "score": 1.6,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 62.4,
-    "btc_3h_return_pct": 1.02,
+    "btc_1h_rsi": 58.3,
+    "btc_3h_return_pct": -0.74,
     "btc_4h_rsi": 39.8,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 8
