@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Fails to Hold $60,000 as ETF Outflows Persist",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZWGhmVk5EaXpSTzlyVHczWXZzTFBoOUNaU1JFN2xTUnhFQVRTT3plQ0pkTkZkM0hqRXBsV2FhZko2Sm4xYkpvN3YwbUNQeUJfZ0d3bHlid2tqWkdDbUF2WHRVRjlfRThrZXRPR2xFQnFKcTdK?oc=5",
-  "timestamp": 1796263341.4449098,
-  "published_ts": 1796263341.4449098
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Rebound Loses Steam in $59,000 Range as ETF Outflows, High Rates Weigh",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90MnNrbldkLW1vZ0oxUUR0WGRPekVsOXB4cTFXQXViZE5vd1dEV0ZJNS1KNXA4eHBDNExZZVI0WDRJWHFBcmtCMGNYbFQ0UHJnWE5oZg?oc=5",
-  "timestamp": 1796263342.031324,
-  "published_ts": 1796263342.031324
- },
- {
-  "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
   "severity": "HIGH",
