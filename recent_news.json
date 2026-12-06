@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls below $51,000 after BlackRock-led ETF inflow",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSRTh2VGtmR0xSMXRNekZ0MXhfNnVxazJPS1M0NVpldEhNUGt5VlZ0VVBBUThjNXJleWdQSEVLZFo3aEpGSUVESGVfdWtGNTZRaDdWRVAwZDJPVWU3MzZpakxKTmFRSHZ5VFg5T2VjdXV1dw?oc=5",
-  "timestamp": 1796320271.882865,
-  "published_ts": 1796320271.882865
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
