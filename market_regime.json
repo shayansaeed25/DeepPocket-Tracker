@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796515350.8160071,
-  "score": -56.6,
+  "computed_at": 1796518945.407307,
+  "score": -55.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -95.5,
-      "note": "1h ↓ RSI 42 · 4h ↓ RSI 25 · 1d ↓ RSI 12 · 7d -27.4%",
+      "score": -95.6,
+      "note": "1h ↓ RSI 41 · 4h ↓ RSI 25 · 1d ↓ RSI 12 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -60.9,
-      "note": "113 headlines · 1 bullish / 28 bearish",
+      "score": -59.8,
+      "note": "94 headlines · 2 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -100.0,
-      "note": "mcap -7.1% 24h · BTC dom 52.8%",
+      "score": -91.0,
+      "note": "mcap -6.1% 24h · BTC dom 52.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.8,
-      "note": "funding +0.0015% · taker buy 49.3%",
+      "score": 1.4,
+      "note": "funding +0.0020% · taker buy 49.5%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
+      "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash?",
       "impact": "Bearish"
     },
     {
-      "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash?",
+      "title": "Spot Bitcoin ETFs Post More Than $1.25 Billion in Outflows",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1796493757.226476,
+  "last_report_ts": 1796518948.3408883,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 5.022,
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -68.3,
+    "score": -78.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 40.3,
-    "btc_3h_return_pct": -0.35,
+    "btc_1h_rsi": 40.7,
+    "btc_3h_return_pct": -1.25,
     "btc_4h_rsi": 24.1,
     "btc_4h_above_ema20": false,
     "veto_short": false,
