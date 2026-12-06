@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Why is Bitcoin price down today despite $190M in ETF inflows?",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckZmSm0yZXJrZXNYS2hub2FMdUEzSkhvSklldnNBdG01SFV1ZkZuQ3ZUYTUwWU5tbmUxZkxaNEJaRzdKVl84bE1Jazl6MTNpS3JXc1hOd0x5SUxpQUFIV1F1SWlDdHVNWkgtek9oTnNkc0Q4ckljT2dybGJLeEhXSQ?oc=5",
-  "timestamp": 1796277740.8680325,
-  "published_ts": 1796277740.8680325
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "IBIT Price Forecast \u2014 IBIT ($33.63) $38.75 Upside Target on Bitcoin ETF Outflows Easing",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2dGNDVfUEZYUkVWcXBjRkZWNjlZT3RMZjIwQzh0eTVfdWtjaUN4RTlGTjZscmxFWnZnRldNV1E5MVJJa1VqQkh3UXNQLXBuN3dyWVV6SWRhSXBGVC04MHVjUjQ5dzBaOUotOEprZGxqZ0N5ck5QdUhnMXpTOHVILU10cEt5Z1pXX0QxeGdaaXNqVmhoRGx6THNHb2l3N1hnSE96bElzSlY4VmMwX0tnckgtMHc4TkxtRGpoUm9B?oc=5",
-  "timestamp": 1796277744.8138766,
-  "published_ts": 1796277744.8138766
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs Post First Net Inflow in 11 Trading Days; BlackRock Draws $221.5 Million",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TRThfUzhXdW9pUnJpWTRKM2lLTnVSRzE0dDZWWW4yNU50Z2JfdllLcVMteHJ5QS1iWUNGWnl5cEJpTldlazNXY0ZyTUd0RG5FTkZ0Xw?oc=5",
-  "timestamp": 1796277745.3471608,
-  "published_ts": 1796277745.3471608
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "\u2018Nobody Is Buying\u2019: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back",
@@ -918,5 +888,15 @@
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oaHFCREZFZTMtNlVHMGdGMFM0ei01cFVWTVZOYmpKS1ZXeUtubDRGQlJ0dWVoME9KdG9fZGVjNXdPNTBwTi1TOEtoaURmaWZ4TkRNMHVzRTJGYUdL0gFcQVVfeXFMT2hocUJERkVlMy02VUcwZ0YwUzR6LTVwVVZNVk5iakpLVld5S25sNEZCUnR1ZWgwT0p0b19kZWM1d081MHBOLVM4S2hpRGZpZnhORE0wdXNFMkZhR0s?oc=5",
   "timestamp": 1796533339.5782118,
   "published_ts": 1796526540.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Blackrock Collegeadvantage 529 Plan - Ishares Core 1-5 Year USD Bond ETF (CIVJX)",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KY1NRV3J1LWs1bjhEYXZtY2dERWtkMlJBV0lIWGplTkxudm1rbjVrdnJZQlFnU0ljWEdQRW1sdmxSNDZKbmg0MDdMcDBCdm1xNDBQaWw0UUxETzdPVU1r?oc=5",
+  "timestamp": 1796540539.499894,
+  "published_ts": 1796505130.0
  }
 ]
