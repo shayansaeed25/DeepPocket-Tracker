@@ -1,6 +1,6 @@
 {
-  "computed_at": 1796533344.7533934,
-  "score": -49.9,
+  "computed_at": 1796536944.4118385,
+  "score": -49.5,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -63.3,
-      "note": "103 headlines · 2 bullish / 30 bearish",
+      "score": -53.5,
+      "note": "104 headlines · 2 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": -36.9,
-      "note": "mcap -2.5% 24h · BTC dom 53.1%",
+      "score": -52.7,
+      "note": "mcap -3.5% 24h · BTC dom 53.0%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 0.8,
-      "note": "funding +0.0028% · taker buy 49.3%",
+      "note": "funding +0.0018% · taker buy 49.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes?",
+      "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?",
       "impact": "Bearish"
     },
     {
-      "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
+      "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes?",
       "impact": "Bearish"
     },
     {
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 1.5,
-    "status": "BULLISH_BOUNCE",
+    "score": -6.5,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 47.4,
-    "btc_3h_return_pct": 1.16,
+    "btc_1h_rsi": 47.0,
+    "btc_3h_return_pct": 0.53,
     "btc_4h_rsi": 29.2,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 8
