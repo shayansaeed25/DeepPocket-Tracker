@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796594557.3996196,
-  "score": -20.7,
+  "computed_at": 1796598143.4670718,
+  "score": -26.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -72.5,
-      "note": "1h → RSI 57 · 4h ↓ RSI 40 · 1d ↓ RSI 22 · 7d -27.4%",
+      "score": -87.2,
+      "note": "1h ↓ RSI 54 · 4h ↓ RSI 39 · 1d ↓ RSI 21 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": 19.2,
-      "note": "92 headlines · 14 bullish / 14 bearish",
+      "score": 15.6,
+      "note": "94 headlines · 14 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -25.6,
-      "note": "S&P -1.5% · DXY -0.1% · VIX 22",
+      "score": -29.2,
+      "note": "S&P -1.5% · DXY +0.0% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": 32.8,
-      "note": "mcap +2.2% 24h · BTC dom 53.8%",
+      "score": 33.8,
+      "note": "mcap +2.3% 24h · BTC dom 53.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.8,
-      "note": "funding +0.0010% · taker buy 48.1%",
+      "score": -3.4,
+      "note": "funding +0.0027% · taker buy 47.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts",
+      "title": "Trump Says Fed Needs Big Rate Cuts, Not Small Ones, and Must Move Quickly",
       "impact": "Bullish"
+    },
+    {
+      "title": "UAE Borrowing Costs Likely to Rise as US Fed Eyes Rate Hike",
+      "impact": "Bearish"
     },
     {
       "title": "Opinion | The Trump Crypto Crash",
       "impact": "Bearish"
-    },
-    {
-      "title": "Trump demands Federal Reserve make \"major interest rate cuts\" ahead of FOMC : Finance : JKN",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1796583751.7659917,
@@ -63,15 +63,15 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 25.2,
-    "status": "NEUTRAL",
+    "score": -12.1,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 60.3,
-    "btc_3h_return_pct": 0.99,
+    "btc_1h_rsi": 53.0,
+    "btc_3h_return_pct": -1.89,
     "btc_4h_rsi": 40.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 8
 }
