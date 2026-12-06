@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796590945.1576881,
-  "score": -17.2,
+  "computed_at": 1796594557.3996196,
+  "score": -20.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -70.8,
-      "note": "1h ↑ RSI 62 · 4h ↓ RSI 41 · 1d ↓ RSI 23 · 7d -27.4%",
+      "score": -72.5,
+      "note": "1h → RSI 57 · 4h ↓ RSI 40 · 1d ↓ RSI 22 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": 34.4,
-      "note": "93 headlines · 15 bullish / 13 bearish",
+      "score": 19.2,
+      "note": "92 headlines · 14 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 31.3,
-      "note": "mcap +2.1% 24h · BTC dom 54.7%",
+      "score": 32.8,
+      "note": "mcap +2.2% 24h · BTC dom 53.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.3,
-      "note": "funding +0.0010% · taker buy 48.6%",
+      "score": -2.8,
+      "note": "funding +0.0010% · taker buy 48.1%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bullish"
     },
     {
-      "title": "Trump demands Federal Reserve make \"major interest rate cuts\" ahead of FOMC : Finance : JKN",
-      "impact": "Bullish"
+      "title": "Opinion | The Trump Crypto Crash",
+      "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+      "title": "Trump demands Federal Reserve make \"major interest rate cuts\" ahead of FOMC : Finance : JKN",
       "impact": "Bullish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 25.7,
-    "status": "BULLISH_BOUNCE",
+    "score": 25.2,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 63.2,
-    "btc_3h_return_pct": 0.71,
+    "btc_1h_rsi": 60.3,
+    "btc_3h_return_pct": 0.99,
     "btc_4h_rsi": 40.9,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 8

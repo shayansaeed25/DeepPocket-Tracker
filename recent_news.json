@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "JPMorgan says bitcoin short covering has begun after \u2018extreme\u2019 bearish positioning",
-  "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-  "timestamp": 1796331743.5173693,
-  "published_ts": 1796331743.5173693
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why Is BlackRock's iShares Bitcoin Trust ETF Down Today? - iShares Bitcoin Trust (NASDAQ:IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT0wtUm1nZGF4S1hNSHNFUWpEa0JfaGs4eFoxaVJYYUpaeC1BUVY0SW1xMHdEaG90enpaVkFSVHFvaHhuZm9DUnkwRjZqMzRBWTQ1NElSbE1YSTFKR0FxcUM5ZmhRWHdpWnJPSjNXdU1BTzE5TTZ6cUVOV3UzSG5BSjlqVjdDMWNOVHl0TGNzR0ZTRjluT1lzOTZaZk84aXJmRy1GNnZpUFJPTk5VN1gxeHZnZ3VIVG44dmhKUHBQWGlFdlNJampFXzRjNzFVLU1EQzYwSnBtcmtJbk1kdUVzd3FiRDJDU3Ru?oc=5",
-  "timestamp": 1796331745.7211163,
-  "published_ts": 1796331745.7211163
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin falls below $51,000 after BlackRock-led ETF inflow",
@@ -868,5 +848,15 @@
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1FoTDY3SzluV09FaTd2V3lEMEJDeFBOcFBpLUxtLTFFb2ZKNm9QWU9fTHJrZWt0bVUxd1hELXVFMkl2aHhsMkhtR3pZeWpZb1NDUzJDbjdsaDdGOTNuQktmek5uQ1VjaFpkcDd1T0t3Q0Jacnh0cXNycXNRSkxWWkhOUEJFSmlTa1NqSVphV19qUV9BendxY0pGcXU?oc=5",
   "timestamp": 1796587338.9623342,
   "published_ts": 1796580450.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify (NYSEARCA:BITO)",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkdtTjJGUzF2VTBqT1FzSEgtaFJ4Q0lWVkMtcDVVVkppanlZS0JlTzlDaEdMakhFeVZYb19nQ3ZHUVlSSzFZd2RMaE1MWl9vaTJEb0dQSk5DbzVqR0NLX0lvNFlFMjdqMEtzVldqd1BMREF4MHR0c3M1M0MzRHRiQmhIbmU3VjYwM2xLYmM1dlFhZ2dhc0tKNy1yTFlPM2l2MlhnUnNxdl9jcVk?oc=5",
+  "timestamp": 1796594553.2473767,
+  "published_ts": 1796590865.0
  }
 ]
