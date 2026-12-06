@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Abu Dhabi Exchange to List Grayscale Bitcoin ETF Dec. 9",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW0wQnd0eDhyRmZBWGZ3RUNpcElBNks3WGJEQV80NkswcXRVM0dPUDZsY25BT0ZPYURwcVNHNnBpZFhfalRZMUM1alEtSkxMbXk3eER1bFJ6Ry1yVEt6eUN1d19iTlVNdF9wQUl0Mnlqejh4TU8yM1luUVpncElYRkhhSmEwbF91cHJ3WmJMTFdtNjdpVkl5Ri1fZjhiQTNHc1VmUmJHRQ?oc=5",
-  "timestamp": 1796266944.5019832,
-  "published_ts": 1796266944.5019832
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52YWZsV3JoOGZWVDBZUUp6TGNvNVNRTjItVGVVa3d5Z3l1QVZMRWpkMmNQc0NydjZDTldqMEtqSzc5UldzMmIwS0dqbG9HQmpJVDROSmpxbVZkNDJaR3lJZ24yZ2ZhR0w4aVVqY1pjVFFfTEI0bFE?oc=5",
-  "timestamp": 1796266945.494775,
-  "published_ts": 1796266945.494775
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",

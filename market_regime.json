@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796526145.6282504,
-  "score": -47.9,
+  "computed_at": 1796529744.9437513,
+  "score": -48.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -94.1,
-      "note": "1h ↓ RSI 45 · 4h ↓ RSI 27 · 1d ↓ RSI 13 · 7d -27.4%",
+      "score": -91.9,
+      "note": "1h ↓ RSI 49 · 4h ↓ RSI 30 · 1d ↓ RSI 16 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -57.8,
-      "note": "90 headlines · 1 bullish / 22 bearish",
+      "score": -59.8,
+      "note": "105 headlines · 2 bullish / 28 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -25.9,
-      "note": "mcap -1.7% 24h · BTC dom 52.9%",
+      "score": -32.0,
+      "note": "mcap -2.1% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 2.1,
-      "note": "funding +0.0028% · taker buy 49.7%",
+      "score": 1.6,
+      "note": "funding +0.0040% · taker buy 49.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash?",
+      "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
       "impact": "Bearish"
     },
     {
-      "title": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets",
+      "title": "Where the $9B in Crypto Liquidations Goes",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -41.6,
+    "score": 5.1,
     "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.3,
-    "btc_3h_return_pct": 1.55,
-    "btc_4h_rsi": 24.1,
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 48.2,
+    "btc_3h_return_pct": 2.38,
+    "btc_4h_rsi": 29.2,
     "btc_4h_above_ema20": false,
     "veto_short": true,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 8
 }
