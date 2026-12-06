@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uMUU1aFQydW9HNVRZeHh4NHV1Q0NHWVRGeGJtbm1uVVU3MFRkazZ2R1dzT0pGQy0yaW9aR3YxZW8tZG5SZERzNU9YcGE1RWRnby1MWGptQVp0UG5vSVdBcHBmVjBTRUFXSWd1a3Iyd3lmblN1d1E?oc=5",
-  "timestamp": 1796270543.446233,
-  "published_ts": 1796270543.446233
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Why is Bitcoin price down today despite $190M in ETF inflows?",
@@ -918,5 +908,15 @@
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV08teExQN3VMMUhMak5ZaVkxT3BrRW9SeS15dGRkX3RBYURKNTc3d0trVXZ3N1g1clRkbXp2OEw1SEw2TFl2TDRNeVRNTlkzel9xeUc3cnk4S2h0OWEwdFpDZmVacC11T1hyRndUa3JZUnA4eS1KU3BGXzVDYjRrNFlTUExMSHdIUzc0dFRDODAtVVNkTy1KbThSSklYdWNkdzNtdnAwYldnczFHeXQ0c0FhZkltUzBhc0ZadU4taFpxNnB6dGJ1VEpLbXdMczQ?oc=5",
   "timestamp": 1796504538.559763,
   "published_ts": 1796503505.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "U.S. Spot Bitcoin ETFs Shed $1.8 Billion in a Week",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oaHFCREZFZTMtNlVHMGdGMFM0ei01cFVWTVZOYmpKS1ZXeUtubDRGQlJ0dWVoME9KdG9fZGVjNXdPNTBwTi1TOEtoaURmaWZ4TkRNMHVzRTJGYUdL0gFcQVVfeXFMT2hocUJERkVlMy02VUcwZ0YwUzR6LTVwVVZNVk5iakpLVld5S25sNEZCUnR1ZWgwT0p0b19kZWM1d081MHBOLVM4S2hpRGZpZnhORE0wdXNFMkZhR0s?oc=5",
+  "timestamp": 1796533339.5782118,
+  "published_ts": 1796526540.0
  }
 ]
