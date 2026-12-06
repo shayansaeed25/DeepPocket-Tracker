@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796547799.926879,
+  "updated_at": 1796550911.504352,
   "rankings": {
     "Smart Money Liquidity Sweep": {
       "strategy": "Smart Money Liquidity Sweep",
@@ -50,7 +50,7 @@
       "gross_loss_usd": 12.78,
       "net_pnl_usd": 15.82,
       "profit_factor": 2.24,
-      "max_drawdown_pct": 5.82,
+      "max_drawdown_pct": 4.95,
       "expectancy_r": 0.226,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
@@ -104,7 +104,7 @@
       "gross_loss_usd": 31.93,
       "net_pnl_usd": 25.16,
       "profit_factor": 1.79,
-      "max_drawdown_pct": 9.11,
+      "max_drawdown_pct": 9.28,
       "expectancy_r": 0.16,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
@@ -194,7 +194,7 @@
       "gross_loss_usd": 45.77,
       "net_pnl_usd": 39.47,
       "profit_factor": 1.86,
-      "max_drawdown_pct": 8.05,
+      "max_drawdown_pct": 7.29,
       "expectancy_r": 0.179,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
@@ -212,7 +212,7 @@
       "gross_loss_usd": 45.65,
       "net_pnl_usd": -4.27,
       "profit_factor": 0.91,
-      "max_drawdown_pct": 10.21,
+      "max_drawdown_pct": 10.55,
       "expectancy_r": 0.056,
       "approved": false,
       "verdict": "\ud83d\uded1 DISABLED (KICKED OUT)"
@@ -230,7 +230,7 @@
       "gross_loss_usd": 81.51,
       "net_pnl_usd": 55.14,
       "profit_factor": 1.68,
-      "max_drawdown_pct": 11.65,
+      "max_drawdown_pct": 11.91,
       "expectancy_r": 0.093,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
