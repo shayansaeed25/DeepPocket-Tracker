@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum\u2019s But There\u2019s a Catch",
-  "link": "https://cryptopotato.com/blackrock-puts-hyperliquid-revenue-at-about-3-6-times-ethereums-but-theres-a-catch/",
-  "timestamp": 1796288539.6376853,
-  "published_ts": 1796288539.6376853
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -908,5 +898,15 @@
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzFJZHBkUXU0WGJhYS14bExFdGdPTVpKX3pNdFdYbXhOeUdjSkZ6OXdwME5LekZSSnplSlFIVUhyWlZyZldCcEhZaEc3RjBIQS1hVG91REltRkkwcWdwcDN3cGEyVE0xaFB2NA?oc=5",
   "timestamp": 1796544165.2114592,
   "published_ts": 1796542904.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock's Bitcoin ETF shrank 16.5 times faster than its gold fund during November's selloff",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDFsb2xEekFhZ0VwZzkxQ1plYno5SjRUZDhOcTJTT0dwQkpZWldQZ0ZSOG56SEJTbHBSTENZcDRVc29jSG9obVlteTE0MURrUXI2ejYtSEZKX1dsblYtcU4ySmJnU1dhYmViSmRJMzRFbDM1RkVmNkxVWEk0OHpBV0hJYUhwRDdvVzdPazh1a3pkVW5mZXc?oc=5",
+  "timestamp": 1796547739.6391382,
+  "published_ts": 1796546452.0
  }
 ]
