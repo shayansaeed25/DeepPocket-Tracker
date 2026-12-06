@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "\u2018Nobody Is Buying\u2019: Bitcoin Crashes to $56,000 as Whales and Spot ETFs Pull Back",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNBdXowa3BfSjR3eUN1cG1xRlNTa3ZwdDVDNTFPUzBlQVh3akltWXRBTVdjbXdWZ0t5RDh1R2Y3WWkzanhTVjhpM3FJNUNoMmxJUDdGbW50eWVfOUo5WEZMN3U3azk3QkVSREZXbGtzajFWVHlibUQ4WXliTF9faWFJQ3dMNXBPMkNJYkRvTzJqaHF5MnJBLU00U284cjJxN2dfbWVvMk5QRGRXSHZSSnlJWHlPMl9iUUZVSDNxaE1wakRtR2U5OFp2RUc1QlZobjZF?oc=5",
-  "timestamp": 1796284944.762864,
-  "published_ts": 1796284944.762864
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -898,5 +888,25 @@
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KY1NRV3J1LWs1bjhEYXZtY2dERWtkMlJBV0lIWGplTkxudm1rbjVrdnJZQlFnU0ljWEdQRW1sdmxSNDZKbmg0MDdMcDBCdm1xNDBQaWw0UUxETzdPVU1r?oc=5",
   "timestamp": 1796540539.499894,
   "published_ts": 1796505130.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Slides as Liquidations and ETF Outflows Compound Quantum Fears",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORzM5UmEtMW54cGMyaHZxMXRRaGdtNlhaSjdpZW4xRU5hdlVyWXdmT2dqdWxLNWVwMFZ5VWN3Rnhfbk1BSExCb0htWl95czctbkpZdkZRYkhJWllMTGdycmNIOXR5TXhWbm42TEdBbnRNSWtTdW5OSkYwUHcyVnVkU2xzM1RuY2lYOTlkV29xUWQyLWQzTXY3ck1qN1Z3QkhHeVZzd3A2NFZyb05CakthOWRWX1ZLMFFXU0l4SUxoN1ppWGpjNS1CcmJTTlFyQQ?oc=5",
+  "timestamp": 1796544164.398314,
+  "published_ts": 1796520780.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin crash \u2014 Crypto Drop Deepens as ETF Outflows and Margin Calls Spark Fresh Fears",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzFJZHBkUXU0WGJhYS14bExFdGdPTVpKX3pNdFdYbXhOeUdjSkZ6OXdwME5LekZSSnplSlFIVUhyWlZyZldCcEhZaEc3RjBIQS1hVG91REltRkkwcWdwcDN3cGEyVE0xaFB2NA?oc=5",
+  "timestamp": 1796544165.2114592,
+  "published_ts": 1796542904.0
  }
 ]

@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796540544.1760964,
-  "score": -49.1,
+  "computed_at": 1796544170.8635597,
+  "score": -50.2,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -93.7,
-      "note": "1h ↓ RSI 44 · 4h ↓ RSI 28 · 1d ↓ RSI 13 · 7d -27.4%",
+      "score": -91.9,
+      "note": "1h ↓ RSI 49 · 4h ↓ RSI 30 · 1d ↓ RSI 15 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -50.3,
-      "note": "102 headlines · 1 bullish / 25 bearish",
+      "score": -55.1,
+      "note": "103 headlines · 2 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -52.5,
-      "note": "mcap -3.5% 24h · BTC dom 52.8%",
+      "score": -60.0,
+      "note": "mcap -4.0% 24h · BTC dom 52.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.0,
-      "note": "funding +0.0014% · taker buy 49.3%",
+      "score": 1.6,
+      "note": "funding +0.0014% · taker buy 49.5%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes?",
+      "title": "Bitcoin Slides as Liquidations and ETF Outflows Compound Quantum Fears",
       "impact": "Bearish"
     },
     {
-      "title": "Where the $9B in Crypto Liquidations Goes",
+      "title": "Bitcoin Crashes Below $42,000, Erasing Post-ETF Gains as Standard Chartered Slashes Targets",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January",
+      "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash?",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1796518948.3408883,
+  "last_report_ts": 1796544173.6710637,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 5.022,
@@ -63,15 +63,15 @@
     "score": -11.3
   },
   "intraday": {
-    "score": -68.7,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 44.5,
-    "btc_3h_return_pct": -1.17,
-    "btc_4h_rsi": 29.2,
+    "score": -12.5,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 47.8,
+    "btc_3h_return_pct": -0.06,
+    "btc_4h_rsi": 28.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 8
 }
