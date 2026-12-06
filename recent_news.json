@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why Is Bitcoin Going Down? BlackRock Blames the AI Buildout",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUZpUTRaQWpLeDB5eG5XN0pxaXFncTI4VjdBR0MtVWpzRmVPMGZxYWtTWHprWmVDUmYyaWw1SGZrZVlKcm55dXliY184aFhFQ2hUcFhlZjM2OUZjTzZ1MWFOWTh3TzJtMEhiejdoZkJGazA5Q2FTelhPUkxxQmZhbHNtT0xfOGd6b2NPU2xsYw?oc=5",
-  "timestamp": 1796252551.0939698,
-  "published_ts": 1796252551.0939698
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Cryptocurrencies fall as US hiring slows and Bitcoin ETF outflows rise",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkhTdlhZZXJ1b0Zla0Z0Y2hPX0pockNnM3FxYTlWN3ZCV2t4S1lRMXJsZk9jRE9ldmFvd2hQNWpLOGdFa05kZEJyTEFzNXRIWVR3N2Q2YjgzZk5veE5UVk5CcjRQRFRPam8xa1EtYlVaRVZBLTZMdzB5bmdXSHFlc9IBlAFBVV95cUxNeDBGbU91c051bWw1TFB0T3VlRTgzcWpXMmRXY3NuVkZwU3lLZDNpcDVfTG44a3N0ejRXSzBsQ0tkRXlENmV3d3FmUEFYeE9FQ3B6ZEhWc1JISGxaNlAyaXdMWWhtRjRaaHFKd0lLM3J5RU8xbDJFaFA1aWhnTXFWSlBESF9nWWtjcERlanNLNEtFM2M4?oc=5",
-  "timestamp": 1796256143.3823414,
-  "published_ts": 1796256143.3823414
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
