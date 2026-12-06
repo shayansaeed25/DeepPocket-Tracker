@@ -868,5 +868,25 @@
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ240Z20tdV92bkg3VnZSd05UTlAwOFdwMHpseEgxeEhSWWdxWVpvbFdyZ1BMYlZSbXAtV2gxSW9yTHZIeWdGakhXV1lSSDJ6d3lFZUVIdUpZajFJSkExMmYyejQtcnlodm9kSnVDWF9LVWdUTk9tbGlKdUhHS1M1UWxWdi1ZOEpqMXJ4c242d3VvWGUxTzZ0TEgycjV5d0VYQWpwMVZzN0dUN29LbjByenZrR0V5bFEzbXBGdElUbk1vYmZZVG9kWlN0VjllRU9UVFh0T0RaWQ?oc=5",
   "timestamp": 1796572943.1879675,
   "published_ts": 1796569826.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock ETH Staking Fund Reaches $254M in One Week",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGhOVXhQWXFFeWxwU3B1ZTdQX3lsSEtRelhPSVFzNDduLUVFTV81ZkUzNklYdkNDWERmNmdhbEt4a0d5MXFCVG9wUVVmQmpxN2JRSHVYMEc3aXRibHY1WG1qd0lYN0tTZ3pBODVrTTdzZjFTbEhhMlNDMjdyRVpHaUhnc2RRSnpMUUtEeTlOMTlESjNodEllcVNYU3IzaGU1?oc=5",
+  "timestamp": 1796587338.9618847,
+  "published_ts": 1796553624.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin SV rises nearly 19% as crypto sector volatility surges and ETF outflows fuel rebound",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1FoTDY3SzluV09FaTd2V3lEMEJDeFBOcFBpLUxtLTFFb2ZKNm9QWU9fTHJrZWt0bVUxd1hELXVFMkl2aHhsMkhtR3pZeWpZb1NDUzJDbjdsaDdGOTNuQktmek5uQ1VjaFpkcDd1T0t3Q0Jacnh0cXNycXNRSkxWWkhOUEJFSmlTa1NqSVphV19qUV9BendxY0pGcXU?oc=5",
+  "timestamp": 1796587338.9623342,
+  "published_ts": 1796580450.0
  }
 ]
