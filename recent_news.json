@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Key facts: Bitcoin falls, rebounds; ETF inflows end outflow streak",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNVNad0todG1mQUZoWjdJNE9fT0tIZ2VMcjhXVHB3UGcyM0Q0MjlOR1g2bzlSOGlUeE5tbU5NQlA4el9JRzVlZzM3aHVadzQ2N2VOemJsbUdvS1R3dDlLUlBacnEtYXc2TjZ5bVktZDJBU3FpejFvdDlzWi1JQTdCdkhwMlpabXVQS2ttNWdtcURHWC1kczdVR296NVhtUnd5TWVUNzl6Q1dsUXJsUkwzbURiaEJ5aWFrZlVmUmZLYmNTQlk?oc=5",
-  "timestamp": 1796302940.093143,
-  "published_ts": 1796302940.093143
- },
- {
   "coin": "POL",
   "category": "Partnership",
   "impact": "Bullish",
@@ -918,5 +908,25 @@
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ViS1lIRWdvRk1pVVU5bG05cDJkU3NfT3M3bi1VTkYyVGp5N1ZtLTJNanY2X1hoUXM4OVZKek9lVm5LTUF3NS16NHUyQ25GelYxcllCWmVGWmFwRlA2bVNYQnVGU1RVWXpHYXktczZqMC1nb1dNbEdWRDRKMHBXS2RvNVMtTnVmQ3QyMXAwbjhfUXhpTHBLelVCVVpqS1NENzJYeGJPeHZGaWdGaW5uM1gtRV9BaUxObWNwOEdFZw?oc=5",
   "timestamp": 1796558549.0905905,
   "published_ts": 1796544299.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Key facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTk9SajQ4dXI2cVhXX0VTaENUdndoUjdzeVVCaEFZeGU5enlBUVhUNFEwSHc4eU4xb01ZZ1J2dXpwV3U5SXJMUjM3UzNsZ1NheTJSaERjV29jdzR5andacFpoZngxc1RiU29uT3BZRjBBWGNKRVRQcE5CS3JCTzl4dy1NUmthSnNRc0lwaHN5Z1hIMTRRODdSZnVqRVNEdVd5TW9xeEVEUmhNb0lXS2QxVFRwOVBzX3kwTzVZMGdvZVpldndEZWpr?oc=5",
+  "timestamp": 1796562141.4596965,
+  "published_ts": 1796558400.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxSjRYMHN2Ni1Fd0s0aVdyV21kZ3BpX3FULS0tVk1JdFpNZW9tT0duc3V0TXBUWlZaNnFYSjE1eTNkSXhkWE5TaHpRc21Ud181cFBIODQ1S21hNkNucmNaa3JWcnZTa0ZpdEhJcGhZckl3Nk5neUE?oc=5",
+  "timestamp": 1796562142.0482934,
+  "published_ts": 1796559900.0
  }
 ]
