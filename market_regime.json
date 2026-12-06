@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796587344.3170428,
-  "score": -27.0,
+  "computed_at": 1796590945.1576881,
+  "score": -17.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -70.9,
+      "score": -70.8,
       "note": "1h ↑ RSI 62 · 4h ↓ RSI 41 · 1d ↓ RSI 23 · 7d -27.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -9.6,
-      "note": "94 headlines · 11 bullish / 17 bearish",
+      "score": 34.4,
+      "note": "93 headlines · 15 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 18.6,
-      "note": "mcap +1.2% 24h · BTC dom 54.7%",
+      "score": 31.3,
+      "note": "mcap +2.1% 24h · BTC dom 54.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.0,
-      "note": "funding -0.0001% · taker buy 49.3%",
+      "score": -1.3,
+      "note": "funding +0.0010% · taker buy 48.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump calls for a ‘giant’ rate cut two days before the Fed is expected to raise rates again",
+      "title": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts",
       "impact": "Bullish"
     },
     {
-      "title": "Trump calls for significant interest rate cuts in US",
+      "title": "Trump demands Federal Reserve make \"major interest rate cuts\" ahead of FOMC : Finance : JKN",
       "impact": "Bullish"
     },
     {
-      "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+      "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
       "impact": "Bullish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 16.6,
+    "score": 25.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 62.6,
-    "btc_3h_return_pct": -0.0,
+    "btc_1h_rsi": 63.2,
+    "btc_3h_return_pct": 0.71,
     "btc_4h_rsi": 40.9,
     "btc_4h_above_ema20": false,
     "veto_short": true,
