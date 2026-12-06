@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Spot Bitcoin ETFs trade over $4.5 billion in first hour as IBIT leads the rush",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSzktaHFVRGtjVEQ2QjZ4RzJQa3otWUZ4clU4YXVLT3NDdndrZ2Frb0Z5N0xYSWRoWkJQNVJyRkhzYUVHYWtoTXppbVBGOExTUVJhVzQxYnM3bGxsSlB3SWptZ2l4bzVRUU9GeXJCUQ?oc=5",
-  "timestamp": 1796313744.754393,
-  "published_ts": 1796313744.754393
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin drops to $50,855 after record ETF outflows",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53V3lZWHYyYjNSZDlMWlJubzJKTkFTUDd1RDVNR1lkeHBtSnFSeDI4Yk9KZDFrZWZzR0g0bTNCSC1kX05NQUhkTUtYM1pUQ3FtMzZMZTNmN3Fmei1yVmxPZUNjMEVlVUJIT25r?oc=5",
-  "timestamp": 1796313745.3688626,
-  "published_ts": 1796313745.3688626
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin falls below $51,000 after BlackRock-led ETF inflow",
