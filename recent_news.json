@@ -828,5 +828,15 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzUwclNsa25VazlodGlMbXZoQ015YVFqLXNHZnZ0Y2NSYlppXzVrc1V2SURxYkJQVDk2VE1PNGYtYUNyMjBTWUc2cjNuQ0xDd002b25zWjJaaHpUdWhaNXRpQXJMaUZtckdicFB5OG9aV1lsNWVpV05ZQ0N3Smx0RzhQalI4MWdQYi1iMDFrMUlneVYzU2pjdFlQaGZjOEZvX0xwcmdkbnMzWl95TWtZ?oc=5",
   "timestamp": 1796635759.8073785,
   "published_ts": 1796634678.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $1.8 Billion in a Week as Market Confidence Crumbles",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdENHSU1wM2d5Yzh0VEo0ZmJLWVRhc2EwRFRfZnV3clpVQzd1TkgwRUppUWZZcGJ4VGVyYkVGMlhlNi1SQThuYUdwM3FiUkVzTFRtU09ETEhWbnljYzNRQjFPb0FNMExSbTlsYVlHUF8tckxzTFZ4a0hXb2piNmU2ZmFhSDFhOXZNYS1xMnJVTHdEcVluemRTVlVzX3JMZGc?oc=5",
+  "timestamp": 1796637739.8476386,
+  "published_ts": 1796636816.0
  }
 ]

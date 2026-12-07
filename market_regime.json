@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796635765.902938,
-  "score": -17.0,
+  "computed_at": 1796637745.50302,
+  "score": -15.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -52.0,
-      "note": "1h ↑ RSI 67 · 4h ↓ RSI 49 · 1d ↓ RSI 28 · 7d -22.6%",
+      "score": -54.3,
+      "note": "1h ↑ RSI 62 · 4h ↓ RSI 47 · 1d ↓ RSI 27 · 7d -22.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -15.2,
-      "note": "81 headlines · 11 bullish / 14 bearish",
+      "score": 1.9,
+      "note": "68 headlines · 12 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.1,
-      "note": "S&P -1.5% · DXY -0.2% · VIX 22",
+      "score": -16.9,
+      "note": "S&P -1.5% · DXY -0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 65.8,
-      "note": "mcap +4.4% 24h · BTC dom 55.3%",
+      "score": 59.5,
+      "note": "mcap +4.0% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.8,
-      "note": "funding -0.0098% · taker buy 47.1%",
+      "score": 0.7,
+      "note": "funding -0.0098% · taker buy 46.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Why Trump’s push for steep rate cuts clashes with rising prices, strong growth, and a $40 trillion debt",
+      "impact": "Bullish"
+    },
+    {
       "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut",
       "impact": "Bullish"
     },
     {
-      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-      "impact": "Bearish"
-    },
-    {
-      "title": "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes",
+      "title": "The Fed Is Likely To Forge Ahead With Interest Rate Hikes",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 70.7,
+    "score": 46.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 69.5,
-    "btc_3h_return_pct": 1.56,
+    "btc_1h_rsi": 63.6,
+    "btc_3h_return_pct": -0.06,
     "btc_4h_rsi": 46.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
