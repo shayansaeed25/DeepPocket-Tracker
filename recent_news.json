@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT) Seasonal Returns Chart - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxSVNIZkNpWl94c0czUmVDSkVIeEFzT0xtT1BSR2R5eXBqM0VqTDdJVnF3dHBlWnBfVzJ0Z1JwYkZNcUd2ZDNHbmNvVFlJUVN2TTdhbFBOclYxMGtLOWczWDBB?oc=5",
-  "timestamp": 1796342543.141952,
-  "published_ts": 1796342543.141952
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "BlackRock\u2019s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin falls to a two-year low",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWlMV01nOUNDU0RyMGhiWGV1bGpLQS1TTlhBMTl0LTBrNjRaNmdoYmFFMk1reE5zb0JkX0xpckNjanpib1VueEhSUGh1QlpvTDhnWWNVYTNkRkdPMDZBQXpmVEN0ZnJNRmM2VS1JMTZHT1Fsd0QwanRRXzR0Q1E5M01GNEg0dU1XQjVoZG1aOVBfejNYU2xNdzhjRnVHZWc2YWRIRmpCQ1I4UQ?oc=5",
   "timestamp": 1796349740.8024664,
@@ -838,5 +828,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkdtTjJGUzF2VTBqT1FzSEgtaFJ4Q0lWVkMtcDVVVkppanlZS0JlTzlDaEdMakhFeVZYb19nQ3ZHUVlSSzFZd2RMaE1MWl9vaTJEb0dQSk5DbzVqR0NLX0lvNFlFMjdqMEtzVldqd1BMREF4MHR0c3M1M0MzRHRiQmhIbmU3VjYwM2xLYmM1dlFhZ2dhc0tKNy1yTFlPM2l2MlhnUnNxdl9jcVk?oc=5",
   "timestamp": 1796594553.2473767,
   "published_ts": 1796590865.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock IBIT posts $5.24 billion net outflows in November, diverges from gold ETF",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVdaaTRILVBsb0dqNm9MUTV0eEFRRlREcEs3MS1XOVVfOENEdk5TbWFHT1I5YjZUTzJTaG5lRWZRSUZ2blJjRTJGMmVIR1ZoY3NaVXdDUUVIcDBOcDZaOXpQU0djQmhPWl9NR1VvYUE1WGlmQmhwS3B4SnFQYUh2ZmhERGRUTFBJbDRHNHQ2VHhjU0dRV3VPc3dfYkYtajY1Y0lvZkN1Q25uSGxKa25yR2pibWpPUzAzM1RDTzJrRGVRd3pKQWc?oc=5",
+  "timestamp": 1796605126.8220859,
+  "published_ts": 1796600747.0
  }
 ]
