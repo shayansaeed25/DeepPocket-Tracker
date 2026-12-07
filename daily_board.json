@@ -1,6 +1,33 @@
 {
  "date": "2026-12-07",
- "entries": [],
+ "entries": [
+  {
+   "key": "FILUSDT|SHORT|STRATEGY",
+   "symbol": "FILUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Future Admiral",
+   "score": 100.0,
+   "tier": "A",
+   "price": 0.4098,
+   "stop": 0.41678081,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "13:03"
+  },
+  {
+   "key": "BNBUSDT|SHORT|STRATEGY",
+   "symbol": "BNBUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Nova Alpha, Quant Prime",
+   "score": 100.0,
+   "tier": "A",
+   "price": 449.92,
+   "stop": 458.69077572,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "13:03"
+  }
+ ],
  "posted_slots": [
   6,
   12

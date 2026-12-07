@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin News: BTC Falls Below $51,000 as BlackRock ETF Loses $420 Million",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaHdtMFBRWUtHWGNpT05IaGxXVkFLU3dKa0VVRGt2WE45UzJhOVphLThiaTlFa3VtdDhZLVpwZ1U3WjlVSF9yS2JEWG5LbmxXYVRDWmZZQktZZUEwbTl1MU9zS28tMjZfMDVhdjNrRjdEM0FRRDBIejRqa0FPWEhmQjgzVmhEa055VXMzVE1JRnQ5OWpNaFowYnp1d0htM3Qt?oc=5",
-  "timestamp": 1796389343.0947697,
-  "published_ts": 1796389343.0947697
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin News | Bitcoin Tests $50,000, Lowest Since August 2024, as ETF Outflows Return and AI Stocks Slide",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Vcl8xaTNUYktZY1pQRFlZRXF1ZVA4NjBwSms0elF1anZZMXBRdFI5YWowMDAyTlFac0tncjFRdFBSV243dC1nNk5ZYWZnRW5QU1owel9idHk0T0lxdjRtN2VvM08?oc=5",
-  "timestamp": 1796389343.7424715,
-  "published_ts": 1796389343.7424715
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -878,5 +858,25 @@
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hRUZzRmFwTlFHemYxdjBOaHNabXJ2T3kzSFZRQzFBM3ZZWVNnaUIzVXk5WUFxaWpEZTBIaXlfVE1yck5PZHB4cXdUTGg2ZHNZMFIwYzZveG9xdThiMUFFX1ZmS1pDNDFfODEwSzZrU21HcG5vUlJjTUhB?oc=5",
   "timestamp": 1796644940.9685965,
   "published_ts": 1796641989.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
+  "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+  "timestamp": 1796648548.8648422,
+  "published_ts": 1796644180.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Deutsche Bank warns Bitcoin faces pressure from Fed, ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WLWVtNlEtYlRaQl9wSkhEV1JJN0k3ZDdFak9yVHp2TWxnbWpqNEF3U251TnV3b1VMYnppZ2kxS0lWeU1YazRoUWN4akEwcmJoYnAxRTl0Zy1TaXBQMzllRmIzTUd4YzFtMWU3UUpiRlRkc0U1?oc=5",
+  "timestamp": 1796648550.2762246,
+  "published_ts": 1796648220.0
  }
 ]
