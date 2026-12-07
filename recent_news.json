@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpPOFZ2TUM3clQ2WDlUR2Z0TTlvVk1pNVNqRGE3X2k1Tmc2UFdESlY4dTVrb0xPOFNqaEQ3dFY1MW95YlhiOE9DTjUzU0tJdlVzVldSYVBxbzh6ai1WYnU1WWVoRGdWR01vZktrVk0xZUlIT2xqcTRKTFNzYnc5SW1UdE5rSTBQeGY1NlFuVUVDT0hZRkw0eGVHVklLM3NNZlJBVkR3dTZXR01LQ1E?oc=5",
-  "timestamp": 1796403747.4774077,
-  "published_ts": 1796403747.4774077
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto ETF Outflows Hit $871M as IBIT Sheds $420M in a Day",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1AxZ1BjRnhNSFNlVjBwTFFsOXBFc2NsNUhIcmx6TkY0VFE0Tk9VcGlCV2VzSXFaRE8zS2lVXzdXNTRtU19vc294bkZNLWxLbEJNNE81Ri04eG9od2wzZVN6MVB2NWZVcENMYS1TMGJKUzZCa3otZGNhNy04eWtyUm9jalFzdmZqNmxnMGdMV2NNNHJxUFk1eTJlTHdicXkzMkRWVjVyV2NJRW5N?oc=5",
-  "timestamp": 1796403747.9908636,
-  "published_ts": 1796403747.9908636
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN0JmcmlZTDZBS3MxYkYtUEV3X2FycWpPbk1tbUtUYm9GUFRTWnNGZnJtQzM0OHVMQ1prcDIwTUpFNFRMeVpkemNrN0lkcmh3Zy1PNUhISExuTi1SN3B3T0dvaEYtV2xiMy1ISFdoalY5U2ZXcVpGV0NmNW5SbW1aZVQ2Y2hQQk1ONTJXQjF4aV9aZ2lneC1RU3dCbDRBY19BVG9GUUU5ckxpMllRQ25mMmt1RmR4SVV4akF4eUllTmNVZkQ5SWw5ZjlKcmFBSThmYkpIY3UyRzFnaGFkaTdPanZWTFBSR3MzQkE?oc=5",
-  "timestamp": 1796403748.555653,
-  "published_ts": 1796403748.555653
- },
- {
-  "coin": "BNB",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Five Altcoins Included in Hashdex\u2019s US Spot ETF, with BNB Holding the Largest Share",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDN0tta2NuWjk0U2dOV3dSZmlITHdkMHVfTFBQWHJXck9HdXBuRHNraEJnWEktaXhyRmlrSDlYdjdaOTZtNGx5bVBzcExndEtieFJtZjBVQ1g?oc=5",
-  "timestamp": 1796403749.0346248,
-  "published_ts": 1796403749.0346248
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -968,5 +928,25 @@
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRUU1neFVxLUJjQ2VSeDhTRm5nT2VPTzRDclg3U2tjVEMxQUxkdkdsQkZfbUxSQVNnVmIydlJidXBjbUNXdU5LQzJva01nOGl6cV9Xd0xld0xZZ0poVFhnelFUbFJWcnJNRVJaN1VOaUpEUQ?oc=5",
   "timestamp": 1796662946.2502763,
   "published_ts": 1796658928.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+  "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+  "timestamp": 1796666544.434784,
+  "published_ts": 1796665564.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Deutsche Bank Flags Three More Bitcoin Threats Beyond Quantum: Rate Hikes, ETF Outflows and AI",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5V296UnJBT0dKUEM5M0ZRZFduYTBWM0xXdEZ1eVhUTXpkSklTd2RoZVRvRGhDTUFqTzVCb0lUZ19PRjI0M0Y2aXBMQTFJdncyWHNWN3J0cWthWElScVNpaHFkbjlfWjI2ell5cVFlcGZxWmJTa3c?oc=5",
+  "timestamp": 1796666545.7444475,
+  "published_ts": 1796661300.0
  }
 ]
