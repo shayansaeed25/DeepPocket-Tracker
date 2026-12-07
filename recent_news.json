@@ -858,5 +858,25 @@
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWWlFOF9tRjR3MS1oQVFubEJrQUJ4bkZ4ZTh4SmJXeFNjY25QdW5QMk9GRGpOX21YLVNxdzBUNUQ0VUpVenJpUkV6cEh5c1ZiclRXMENidw?oc=5",
   "timestamp": 1796641341.9510741,
   "published_ts": 1796618615.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Physical Bitcoin, ASX Convenience: Inside iShares Bitcoin ETF (ASX:IBIT)",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS095YTJtbC1KVWVoNlYycjRpck0zcWdnLVZwaTVzcFhQc0JkaFU2UUFJYlprdEZwYXYtY3JIUkZaX2tVVU9QYVlqZG9RSkFsXy1tS0VIX2liOXMxamkyTEh1bGxnNEttWURXbHc1X1ZPNmFHRXFkSVdnZzY5ZndHUEc4TG9qeWdUTU1VT0ZKZWN6Rm53RGJUdF9xSndfMy16TXpVNDNnMEU?oc=5",
+  "timestamp": 1796644940.9684258,
+  "published_ts": 1796642280.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hRUZzRmFwTlFHemYxdjBOaHNabXJ2T3kzSFZRQzFBM3ZZWVNnaUIzVXk5WUFxaWpEZTBIaXlfVE1yck5PZHB4cXdUTGg2ZHNZMFIwYzZveG9xdThiMUFFX1ZmS1pDNDFfODEwSzZrU21HcG5vUlJjTUhB?oc=5",
+  "timestamp": 1796644940.9685965,
+  "published_ts": 1796641989.0
  }
 ]
