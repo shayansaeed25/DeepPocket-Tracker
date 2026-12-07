@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF Flows Forecast \u2014 IBIT ($29.55) $34.90 Upside Target on $221.5M Inflow",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1RqZEVhTzhNRXNVMmNUYWRwbm5fbjRBZzQ1ZnhhVG5fNTFrNDBla3FNSkdFaWRqOVZwZ2F3ZDFjZDJ6SUVoX0pTZnBKU201LVBIVFlPTGR6WFFPYWx6VFAteUhxZVR4SXM3eWVEMGl1RzZhS24xWi1XeHZQLTk3T3NMRFF3SDZUVXdpei1mZ3hvRGxlZXNQOXF2Ync5ZjN5SmVvUE9uY2tiSXh3YUR1cXFXN2hsLTV1VmZDcGcyMzA?oc=5",
-  "timestamp": 1796371347.79249,
-  "published_ts": 1796371347.79249
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History",
@@ -788,5 +778,25 @@
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnJDWDJRb3ZiRnFaN1I1Q1lWdFR3ZVpFSG1qY0RwM241LTZ4V0swNkRBalBFaVNxM2xWWkpnZDR5aEViZk5qYnZLMW51VHhuY3V0dGplWDdSd0Znd3k3SDVzakt1WVh3SHJqT2VTV0hHOEtNQTRoQVRxR2wwLVp6UnhCR3V5Q0dTaXNOSQ?oc=5",
   "timestamp": 1796626941.0455377,
   "published_ts": 1796620117.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Saw Second-Worst Week in History",
+  "link": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
+  "timestamp": 1796630549.5326958,
+  "published_ts": 1796628938.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdndyYm5Ic2pYZGVvSklOSmQzQkFYdFEyVFFWNDJoUThWajdTemI5MGdZVzlGY3pXbUtMaG9OYU1yZmxKX3FiNEtaRVpHNkZMUjlabXJyVzk3cnd1bG1WYlRMTFRuNllCOG8zTGhuWW5WeHBKdnZuWUhRQ1pBRXBxelgxcllvZFhUSFctbEZUTUZKZE84a0M4dTN2aVRZVHpS?oc=5",
+  "timestamp": 1796630549.9226367,
+  "published_ts": 1796628390.0
  }
 ]
