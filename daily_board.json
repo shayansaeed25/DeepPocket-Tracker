@@ -26,6 +26,19 @@
    "timeframe": "1h",
    "session": "LONDON_NY_OVERLAP",
    "time": "13:03"
+  },
+  {
+   "key": "LTCUSDT|SHORT|STRATEGY",
+   "symbol": "LTCUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Future Admiral",
+   "score": 100.0,
+   "tier": "A",
+   "price": 34.48,
+   "stop": 34.96272,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "14:03"
   }
  ],
  "posted_slots": [

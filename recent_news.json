@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-  "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796392939.343019,
-  "published_ts": 1796392939.343019
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Tests $50,000 as ETF Outflows Hit $716 Million and Quantum Fears Deepen",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXNMMlYxQ2dVZkZzRmlRNS0xNnJLVEtOMmFSX0dWN3FXT1NLZXFuaDRRMUQ3aEpYV0xHbjd0X2Ixcnpla0MzRGhGLUR2ZnN3c1FobGpIQnVybFpxckRjd2ZWRl9QQjI5c0hsYU82SGhWcEhIR2hyZ0dEMzNDeUVxWWgwNkM5aDVVRG9vTTJ6VlJiSmUyWU1qMlJHTXNRczhMaWRoRA?oc=5",
-  "timestamp": 1796392940.603139,
-  "published_ts": 1796392940.603139
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -878,5 +858,95 @@
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WLWVtNlEtYlRaQl9wSkhEV1JJN0k3ZDdFak9yVHp2TWxnbWpqNEF3U251TnV3b1VMYnppZ2kxS0lWeU1YazRoUWN4akEwcmJoYnAxRTl0Zy1TaXBQMzllRmIzTUd4YzFtMWU3UUpiRlRkc0U1?oc=5",
   "timestamp": 1796648550.2762246,
   "published_ts": 1796648220.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+  "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1796652152.7061648,
+  "published_ts": 1796650185.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+  "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+  "timestamp": 1796652153.348274,
+  "published_ts": 1796651501.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Michael Saylor\u2019s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+  "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+  "timestamp": 1796652153.4070234,
+  "published_ts": 1796648983.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Strategy Buys the Dip, Adds 500 Bitcoin (BTC) Worth $23 Million",
+  "link": "https://cryptopotato.com/strategy-buys-the-dip-adds-500-bitcoin-btc-worth-23-million/",
+  "timestamp": 1796652154.225684,
+  "published_ts": 1796650108.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdC1rdy1vOWhtX2ktTFFPUEtrUTNjTnl4azZPd2xjSkFQalVkODBIQzlpajhmVjZjR2RJS0VVMWFhM2k3eXFQRDJtY1BjZk83Y21jVXpCQUNkQVpURjB4c0Y0U0JBQXdLYmw4ZDZ0WjhPWUZMOHNUb19SMVdMUFdia0VZRHhncHBmUVNoMnhNOUo3Q3dVbU4wUjJ6RmF4WFpkSVE?oc=5",
+  "timestamp": 1796652154.718483,
+  "published_ts": 1796650223.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Orion Digital Corp - Remaining Bitcoin ETF Ho",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUNmLTRHdlowWlRoUGZxRkVqRFpkLUNsLWhTYk5RaTVaa2FkZXVhZkV3RjcwcXlqVGpfVzhUOXJibGVQbndScUszNXFjMzRCbWEyU1ZwQjQ2S0JJU3djWmRMSkx1ajhidTkzbUhpNG5mbnNmaGdwWUp4cUpRbzJIaTd1bmNaV3MwUnd1aEtOVlZoQmU1cTRVVE1NZjQtbjBVdnRoS2I3TFppdw?oc=5",
+  "timestamp": 1796652155.495597,
+  "published_ts": 1796648989.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Orion Digital sells Bitcoin ETF holdings for C$2.3M By Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckhtOUlqaElXb1RGNzdpX2VvRnAwVDRxRDBOdzNsZHM3ZUxTSldnNnltMi0xU25xTTBseW02Rms3a29VZl8tTk1JbHB5VjJaOGRzTVBrYVF6NVhuMFFUTG9hU2J5UmVxZmx2d1BpSnpLVnpQRXhDbnY1eVJsNWZxWkFYY2NXWWZlQ3VpT2V4X2pxaV80ZVd6Mm1qQnY4ZDlPQlBJYk1kZVVtZDUzNm93?oc=5",
+  "timestamp": 1796652155.4957638,
+  "published_ts": 1796649635.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "AI quantum panic pushes bitcoin ETF paper losses past $35B - Protos",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQUNaZndXdG83YkR3VGI1QVVIUU9fUEtMSTNlUTJOWlBtdmluX2IzaUIxSjFZV3BTb1U1THZJRXdtMW9NRTlPeHRHR1h6Nnh5MFg4Rl91OTVXYXpVZFZLMU9YcldibjcxS1BuS3RYMTNvOG13UG5fTm1tUFRyOEp5S2dLYw?oc=5",
+  "timestamp": 1796652155.496044,
+  "published_ts": 1796651403.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Orion Digital Announces Monetization of Majority of Bitcoin ETF Holdings",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRmU2bWtQX0FzX25vVG1lQ19mQUtSVkQ4NTk2LU5CcnV2ZHVfMWU5RnlFRHN6NUgtWTlkSll5cGg0bmVBUzVMRV9lZFBwZm1ZWnpaZTAxbjV5Y2czdUxlMDJVS2hQWjZPdGNZWWlzZWc2OGdVUmItSTF5blM0aEJ6dWZneUM2OW5kZXJYcl9kaGRxbHhQR2Z0VjlMdVVsa21hVU1tZ0ZteHMyUWlKcVF6U0N1X3Zpb2dTWU9ud0dxOWZ4bFlhbklPU0ltYXE4UXV0M1c4aDFaU0tVTGRyTEJ6ajg4SHFCN1l2ZzZSay1QNzRkRkNGWmtVRmktOHkxb2xfRkFVOHVn?oc=5",
+  "timestamp": 1796652156.0114646,
+  "published_ts": 1796648658.0
  }
 ]
