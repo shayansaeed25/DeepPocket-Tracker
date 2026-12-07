@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796634150.7291782,
-  "score": -19.3,
+  "computed_at": 1796635765.902938,
+  "score": -17.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -51.0,
-      "note": "1h ↑ RSI 69 · 4h ↓ RSI 49 · 1d ↓ RSI 29 · 7d -22.6%",
+      "score": -52.0,
+      "note": "1h ↑ RSI 67 · 4h ↓ RSI 49 · 1d ↓ RSI 28 · 7d -22.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -25.1,
-      "note": "107 headlines · 12 bullish / 22 bearish",
+      "score": -15.2,
+      "note": "81 headlines · 11 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.7,
+      "score": -16.1,
       "note": "S&P -1.5% · DXY -0.2% · VIX 22",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 60.5,
-      "note": "mcap +4.0% 24h · BTC dom 55.2%",
+      "score": 65.8,
+      "note": "mcap +4.4% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 1.8,
-      "note": "funding -0.0100% · taker buy 47.1%",
+      "note": "funding -0.0098% · taker buy 47.1%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bullish"
     },
     {
-      "title": "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes",
+      "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
       "impact": "Bearish"
     },
     {
-      "title": "Trump demands massive interest rate cut from FED",
-      "impact": "Bullish"
+      "title": "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796630556.9508326,
