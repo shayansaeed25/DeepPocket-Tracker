@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity ETF clients pull $203.55 million from Bitcoin and $41.55 million from Ether",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZm12blZqalB4RGZzeWJXVXhLRGpzbWNPTHUtNDRMb2toS05oeFpFS0lkbXd3V29LYml5bXlOUWVPNVg1WEdBWldTM2U2THhtblZTUlpOVU9KRUNKTGhmXzNpMVUyZkRiSndVZ3RkVUJ4TWttQXREQS1jU0dWSDM2WWZFY2pUZGlMVE1PQks5NUNCaS1faGVvVmNJUzlWNG5RVUxxUERLZFYxcnBpUDVLc3poeHFnQlFjbUV4M0J5LWVSVnh3WEE0RTVKN0VmWDdHWmRHTjlBU3JCNGJQY1dhMQ?oc=5",
-  "timestamp": 1796356941.363551,
-  "published_ts": 1796356941.363551
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Malaysia\u2019s Halogen Capital lists world\u2019s first shariah spot bitcoin ETF, eyes top three ranking",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHhhc0o0VWFDemVudHVCZXJwTloweEhyXzJtdWFsUmE1em1CU3pJQ1l6SjB0cnVNaXV0TDdPV05wY0xNYkJxWVJ2RjNiQ1U2UU0tTjRZTWpSaWk2X01UdEROOWpYQi1PU1BvRUxDeUQ0bEJoSXUxVzBwdG1yYjh4ZW5jeDRab0RDS0JtMUY4RE0?oc=5",
-  "timestamp": 1796356941.8895211,
-  "published_ts": 1796356941.8895211
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity ETF clients pull $203.55 million from Bitcoin and $41.55 million from Ether",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oa1hlRm4tYlg3M2JQelp1MU5ySGRVeE53S2N0aEhrT2E4UGdKak9vQllXT2N0Y015Z05kNm9OMENuSHBtN3NMajY5STZ3ZTlhNUJZeGJleXhRaVZWR1c3N0lmdXB3Q00yUVdoRExoRGI?oc=5",
-  "timestamp": 1796360540.3842096,
-  "published_ts": 1796360540.3842096
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "MicroStrategy ETFs Plunge as Bitcoin Slides",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWhJWnBsNUNVb2RlNVFQQy1qVFZHSktlSkxIRHd0eXM3eG5NcS05dHB2TTQ2cDFhV1RNWm1kcmdmZXJ6NUV1QTdFU1RWcTRjVHlzNGd1dmJ4VW15V3ptaTJBWFdxQXlIMXY2ZDIzVTVSZGJiaEJrUjhDanJpLUVIODcwRHpWeEhOS0hQbmlDWkZUQQ?oc=5",
-  "timestamp": 1796360540.862543,
-  "published_ts": 1796360540.862543
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "BlackRock and other Bitcoin ETF issuers see $715.6 million in outflows",
