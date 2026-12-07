@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-  "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-  "timestamp": 1796425337.713276,
-  "published_ts": 1796421962.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Monochrome Bitcoin ETF (IBTC.XA) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMTNFVlR2LU1FSXJybnpEbDNOSzFMMkcweW1mNU1tM0FJSm43Mk9CXy1mYjA2U1dPVW5sZHRLR01IMHd0SUZ3eHRvQ2dCN0hjTjhiSDhDZHdyZkNteExTdEhDcXNfdw?oc=5",
-  "timestamp": 1796425338.9737494,
-  "published_ts": 1796371508.0
- },
- {
   "coin": "NEAR",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -818,5 +798,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUxmTkVVaUg4UGRUWUtGSkZUNDU1TzdQei1YYXFXN1l3aVVpdzdZcDYxM09fWVJlalc1TmFiNlhmQWc3Ull6VWtzNnBGR3o0UVRQR2dnSUxUSUpCeTVxc25LSEtzWjRpMXZSWjRnWWRQTkRnLVhaN2J5X2loNWtVOEhRbEdRUnF6bzUwdDRpbnVKaW9QYS10UE5WV3phQnYtQVpZOUxkR214UQ?oc=5",
   "timestamp": 1796677343.0769458,
   "published_ts": 1796674560.0
+ },
+ {
+  "coin": "HYPE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP\u2019s?",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5",
+  "timestamp": 1796684540.7586815,
+  "published_ts": 1796682660.0
  }
 ]
