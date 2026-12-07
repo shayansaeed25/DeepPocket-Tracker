@@ -4,56 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "US jobs and ETF outflows: Bitcoin price slides to $50,700",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mOUxPdE53R0ZCVDhiT0twRHFPZkNXeHZpaWsyZUxmZ1U2dkY2MC1FbHU5SElUSkJ3RVZncXRuTUlBMmNXQk1tMlJTMFBXUDFoOFgtQTcyb1Q4LTNjX3FGMnR3SEgtRXIyazY4bjAwT19jSDBuRms3d1JOUXU?oc=5",
-  "timestamp": 1796410950.915416,
-  "published_ts": 1796410950.915416
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF: BlackRock and Fidelity cause a hemorrhage of 716 million dollars",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ1RwRjJhZ01ZSkpLSDZfS1k4SjF5QWNlbTdzcFUtTF84al9kd3JaZW9zdGp3VWpzS3ltVUtPemNuX3h1VmRmTzhPZS0yTmQxTGpZQVcwZmVDd0ZBU2J0ZWJtanFaQkFpTzFQVkZPRU9ycEZOaFRacU40NGpCdU11ZDJ5OTVIQnpCZHVlR1I5eUNxdmdmNGlHV18tLW4?oc=5",
-  "timestamp": 1796410951.4331067,
-  "published_ts": 1796410951.4331067
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Today: BTC Falls Below $51K as US Jobs Stall and ETF Outflows Mount",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHc3Qmp2VWlqdDNpbVJxcG5qZ0ZEb1FKaER3ejF3WGtHR0hNb2ZlemhMMWloMUVrX3BlVVRPb0ZLd3FBNUtDbXFmZVNEWnBPYlpfaDViRUhNTHFMdTE0bXYzTGV0VFdBVTF0NUxrRGZvWXU5VVFHdWNWLW1iNk5rS0RUenViS3dDbEF6WGI3cU5hUWs?oc=5",
-  "timestamp": 1796410951.993294,
-  "published_ts": 1796410951.993294
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Breaks $50,000 for First Time Since August 2024 as ETF Outflows and Quantum Fears Snowball",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaSEZrWjVndVltX1BjTnQzenZDdEZJbkdSbmMyMGpoRjM1TC1KanhiZWlxVzZwckpTa1c3c01EdWV6eHpPUWtVaWx6aHFTSlJGNG9aYkxpRnBmWElJMjhOOUY1TXYxQTFSeVhYWk9sQUl4c3VkbkE?oc=5",
-  "timestamp": 1796414542.4014041,
-  "published_ts": 1796414542.4014041
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "XRP ETF inflows defy crypto's quantum scare",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2t6Z2ZpYW5YSDZyV3hQMjFaRndjSkNhbU1hVVdXcTdqVVRaRGI1RGcwT3RQTlhZZVg3STNhZ3JpU2VMSEo0dm9pZUQ4cHFpV2RENFdtLXdlbzNobjZNbHlHVzF5Y01lVnY3MlNFYVlSNEl4b3hZTDJkRWczay1SNE0taXViNW1uaDRtZDBmcUJ0UUJDYUFVZg?oc=5",
-  "timestamp": 1796414543.0332413,
-  "published_ts": 1796414543.0332413
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
   "timestamp": 1796417407.3851507,
@@ -928,5 +878,25 @@
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
   "timestamp": 1796670149.1324835,
   "published_ts": 1796669100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+  "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+  "timestamp": 1796673741.458486,
+  "published_ts": 1796672023.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitwise CEO Hunter Horsley publishes Bitcoin ETF wallet addresses",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWNvbkptTGNoZW9xNGFXZ2wzbllOcnlYZFdGY3ZDMGJPcVhmUVUyTTNLUW9HbXJqUFMydHhDT2l4OXF0VmRiNy10V2NpLUk1V0hkNHFiclB2RXlUZzA1R1czS0pQSkpIN3lNZlUtR0RBVUFvQTU1U05aSDZTRWJEbVdhcExBdEJCMDd1WGt3QXI4XzFSMEUyS1NBSnNIdGRKalpUTENHbFlReVJSRnF2eFZsRTJvR01BdmxFdk9CZk9Lcnc5REdzRm1R?oc=5",
+  "timestamp": 1796673743.8419259,
+  "published_ts": 1796670483.0
  }
 ]
