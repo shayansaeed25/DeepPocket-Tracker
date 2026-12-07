@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zdVh2bVo0bDFzNGdLOUJkYVBxMW1Fa0pkcnZyTHktRnFaZ0hIWWFCdXR6cHlGZm9mOERJeG1vbU9HZmVqVE9hbmVXREZtQTUwOXc?oc=5",
-  "timestamp": 1796378550.8635502,
-  "published_ts": 1796378550.8635502
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Crypto ETFs Lose $871 Million as BlackRock and Fidelity Lead Bitcoin Withdrawals",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1AxZ1BjRnhNSFNlVjBwTFFsOXBFc2NsNUhIcmx6TkY0VFE0Tk9VcGlCV2VzSXFaRE8zS2lVXzdXNTRtU19vc294bkZNLWxLbEJNNE81Ri04eG9od2wzZVN6MVB2NWZVcENMYS1TMGJKUzZCa3otZGNhNy04eWtyUm9jalFzdmZqNmxnMGdMV2NNNHJxUFk1eTJlTHdicXkzMkRWVjVyV2NJRW5N?oc=5",
-  "timestamp": 1796378551.2885559,
-  "published_ts": 1796378551.2885559
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin News: BTC Falls Below $51,000 as BlackRock ETF Loses $420 Million",
@@ -838,5 +818,45 @@
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdENHSU1wM2d5Yzh0VEo0ZmJLWVRhc2EwRFRfZnV3clpVQzd1TkgwRUppUWZZcGJ4VGVyYkVGMlhlNi1SQThuYUdwM3FiUkVzTFRtU09ETEhWbnljYzNRQjFPb0FNMExSbTlsYVlHUF8tckxzTFZ4a0hXb2piNmU2ZmFhSDFhOXZNYS1xMnJVTHdEcVluemRTVlVzX3JMZGc?oc=5",
   "timestamp": 1796637739.8476386,
   "published_ts": 1796636816.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Shed $1.8 Billion in a Week as IBIT Drives 85% of Redemptions",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc1BFaXlDbTMzZ3JCNUhhQktPTE9Mckh4ZGJlTm1TcTVPOVVrSXlkN3hkT2c2VXVSY2hfSlFtRFNJSTV5ZWJibXd0Q1ltNFRFbGhhUTJVcXgwNzJKYW0zMXlUZWZaandld19VM28tblhPT2NRakE?oc=5",
+  "timestamp": 1796641339.6632519,
+  "published_ts": 1796639100.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum rebounds 20% to near $1,500 after ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWVpfRFFoTFlBOGZvOGEtOVFOYW5tR1JBRmpuaFpBalpxNi1idW9hT1huVEhoRUtUdUJQdmlPUXUzLUtDNDdUVXFFLXFOZW9YOWpqdzk0b0VwYkZqcHMtSlpySm8xc0ZIR0pDdE0wUlJ6R2ZJ?oc=5",
+  "timestamp": 1796641340.5020843,
+  "published_ts": 1796639437.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Outflows Hit $1.8 Billion Last Week, Second-Highest on Record",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa1lMTXBlUnZCeUpkcW1PQVlSNW1HblhJdTByUzRzczA4LXU0czZaOVJlUE5PNmJURXREcV9QZGVWYnBmR0lsQmtVbDMwN082Q29keVl3b1hCazRHb3NQNklrc2FDenVFTEpkSjlyV3I2ekV5dUhZLVFON3ZtRmZzSTQ4SkpwZG1HYkNEUlIxdXJqNXBPRFpBa29rRENDQkk1cXBaWXU3WWV0V1pLRndDc1lBREttYWt0cG1Sb2RBWTNTNVRQVXhnRXY2dndSZ0k?oc=5",
+  "timestamp": 1796641341.182744,
+  "published_ts": 1796614860.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Nasdaq and NYSE Arca Introduce 23-Hour Trading, Opening a New Era for Bitcoin ETFs",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWWlFOF9tRjR3MS1oQVFubEJrQUJ4bkZ4ZTh4SmJXeFNjY25QdW5QMk9GRGpOX21YLVNxdzBUNUQ0VUpVenJpUkV6cEh5c1ZiclRXMENidw?oc=5",
+  "timestamp": 1796641341.9510741,
+  "published_ts": 1796618615.0
  }
 ]

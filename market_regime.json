@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796637745.50302,
-  "score": -15.1,
+  "computed_at": 1796641346.58433,
+  "score": -22.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -54.3,
-      "note": "1h ↑ RSI 62 · 4h ↓ RSI 47 · 1d ↓ RSI 27 · 7d -22.6%",
+      "score": -56.9,
+      "note": "1h ↑ RSI 57 · 4h ↓ RSI 45 · 1d ↓ RSI 26 · 7d -22.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 1.9,
-      "note": "68 headlines · 12 bullish / 12 bearish",
+      "score": -13.9,
+      "note": "111 headlines · 14 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.9,
-      "note": "S&P -1.5% · DXY -0.1% · VIX 22",
+      "score": -16.1,
+      "note": "S&P -1.5% · DXY -0.2% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": 59.5,
-      "note": "mcap +4.0% 24h · BTC dom 55.1%",
+      "score": 30.7,
+      "note": "mcap +2.0% 24h · BTC dom 55.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.7,
-      "note": "funding -0.0098% · taker buy 46.7%",
+      "score": -1.5,
+      "note": "funding -0.0086% · taker buy 46.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Trump urges Fed to make sharp interest rate cut",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "impact": "Bearish"
+    },
+    {
       "title": "Why Trump’s push for steep rate cuts clashes with rising prices, strong growth, and a $40 trillion debt",
       "impact": "Bullish"
-    },
-    {
-      "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut",
-      "impact": "Bullish"
-    },
-    {
-      "title": "The Fed Is Likely To Forge Ahead With Interest Rate Hikes",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796630556.9508326,
@@ -63,14 +63,14 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 46.1,
-    "status": "BULLISH_BOUNCE",
+    "score": 33.3,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 63.6,
-    "btc_3h_return_pct": -0.06,
+    "btc_1h_rsi": 58.3,
+    "btc_3h_return_pct": -0.56,
     "btc_4h_rsi": 46.5,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 6
