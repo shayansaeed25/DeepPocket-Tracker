@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls below $51,000 after BlackRock-led ETF inflow",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3F6M25uMEVvSmVmc3Z0ZWpLczdDRjVJeVNLeGNCdUl4MTRtUUdXYl9ZV0FLaG5vSzRVaV9mdHNuWTkzbXpSN2dkaTlfbkgtakwxeFZjbHNmdE5XYXRWSHdKbldWakYzMG5FejFPMktlVTAwQ3N1eWtjS0xsQTU0cnZZSDBwbVZzTzh2dVJGTEo1R2VfeFVsS21iMXE4LWJqb1VqZUkwX0hwTU1qa2dLNEN5ODB5NlB6RHJrYWtuOA?oc=5",
-  "timestamp": 1796338945.5474346,
-  "published_ts": 1796338945.5474346
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "BlackRock\u2019s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEk3aGJiajRpeFpMeWs1eGJIdDdqNy13cHhFaW5zU1FpekstZmFNekhFUTRzLVU3VkwtZDgzWmh6LW5PR3B1d1lscm1UZnk3TUlrZFJmX2tuV3FoR216Yk1UZk91eEo5Tk52LW1ReDVCekY1dWxtMmZieTVOR2JmU3Z6QkNXaG0wRGVQVllfU28tSDBxbzVpNU82VGxCd2RQY0E3TE42VURtU2dEeFpFYlJqVGgyZw?oc=5",
-  "timestamp": 1796338946.1027145,
-  "published_ts": 1796338946.1027145
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "iShares Bitcoin Trust ETF (IBIT) Seasonal Returns Chart - Yahoo Finance",
