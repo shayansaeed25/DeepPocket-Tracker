@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796659355.6755424,
-  "score": -31.1,
+  "computed_at": 1796662951.447307,
+  "score": -35.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -55.8,
-      "note": "1h ↑ RSI 58 · 4h ↓ RSI 46 · 1d ↓ RSI 27 · 7d -22.6%",
+      "score": -58.9,
+      "note": "1h ↑ RSI 53 · 4h ↓ RSI 44 · 1d ↓ RSI 25 · 7d -22.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -39.6,
-      "note": "110 headlines · 8 bullish / 17 bearish",
+      "score": -46.4,
+      "note": "128 headlines · 10 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.6,
-      "note": "S&P -1.0% · DXY -0.2% · VIX 23",
+      "score": -14.9,
+      "note": "S&P -1.0% · DXY -0.2% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
-      "score": -34.9,
-      "note": "5.02% · +0 bps 1d · +10 bps 5d · rising (headwind)",
+      "score": -25.0,
+      "note": "5.00% · -2 bps 1d · +8 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": 17.1,
-      "note": "mcap +1.1% 24h · BTC dom 54.3%",
+      "score": -5.6,
+      "note": "mcap -0.4% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -10.5,
-      "note": "funding +0.0000% · taker buy 45.5%",
+      "score": -11.3,
+      "note": "funding -0.0030% · taker buy 45.2%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Crypto Market Crash: Why BTC Plunged From $61K to $41K",
+      "impact": "Bearish"
+    },
     {
       "title": "Trump slams Fed for housing slump as rate hike looms",
       "impact": "Bearish"
@@ -48,26 +52,22 @@
     {
       "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Plunged Below $41,000 Over the Weekend. Here's What's Driving the Cryptocurrency's Collapse.",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796652163.0614614,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.022,
-    "day_bps": 0.0,
-    "week_bps": 9.9,
-    "score": -34.9
+    "level": 5.004,
+    "day_bps": -1.8,
+    "week_bps": 8.1,
+    "score": -25.0
   },
   "intraday": {
-    "score": 53.9,
+    "score": 51.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.1,
-    "btc_3h_return_pct": 1.56,
+    "btc_1h_rsi": 55.7,
+    "btc_3h_return_pct": 1.82,
     "btc_4h_rsi": 45.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
