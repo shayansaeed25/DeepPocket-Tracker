@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-  "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796407347.4926822,
-  "published_ts": 1796407347.4926822
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Nears $50K as ETF Outflows Hit $716M in One Day",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXNMMlYxQ2dVZkZzRmlRNS0xNnJLVEtOMmFSX0dWN3FXT1NLZXFuaDRRMUQ3aEpYV0xHbjd0X2Ixcnpla0MzRGhGLUR2ZnN3c1FobGpIQnVybFpxckRjd2ZWRl9QQjI5c0hsYU82SGhWcEhIR2hyZ0dEMzNDeUVxWWgwNkM5aDVVRG9vTTJ6VlJiSmUyWU1qMlJHTXNRczhMaWRoRA?oc=5",
-  "timestamp": 1796409859.4187381,
-  "published_ts": 1796409859.4187381
- },
- {
-  "coin": "ZEC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Zcash price drops 50% amid regulatory concerns and ETF outflows",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQU2ZVclBseHVCMUxzclpfQjNrSHl2LXNteDlOOUZaWDBFMEFUNTExNlRnbkhrN2ZJcWtUcGhpdGM4VUtBeFA1OHRYRG1oQjFhWnJsYXhNZDFWX1RhR0xueENWdDRuOGd2NG1xX1NSU2djdkRt?oc=5",
-  "timestamp": 1796409859.9145846,
-  "published_ts": 1796409859.9145846
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -948,5 +918,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5V296UnJBT0dKUEM5M0ZRZFduYTBWM0xXdEZ1eVhUTXpkSklTd2RoZVRvRGhDTUFqTzVCb0lUZ19PRjI0M0Y2aXBMQTFJdncyWHNWN3J0cWthWElScVNpaHFkbjlfWjI2ell5cVFlcGZxWmJTa3c?oc=5",
   "timestamp": 1796666545.7444475,
   "published_ts": 1796661300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
+  "timestamp": 1796670149.1324835,
+  "published_ts": 1796669100.0
  }
 ]
