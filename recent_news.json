@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin's quantum selloff confuses preparation with a breach",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnczVHVSRUhnYjF6YjkxcEFXaVBjZm5sR2FTMGx6LXdEYW1MS0tPdWxvcjhKWDlHbk1XRi14bG56aGY1Qy02OFZENTkzcWowQUJhdWRyU1FNUzQ5b0xmMDdUc19qdmoxTm9KYnBEeXUtZnltVUxJdHBCTjBMSVVoLWcxVnh0ZmdTZGpfSTd5TmxfaVV2QnludG1nczdKcFBBYUF6TjdhcXRSeWNnelZ4eU1GUVQzdw?oc=5",
-  "timestamp": 1796396541.964528,
-  "published_ts": 1796396541.964528
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETFs Lose $716M as IBIT, FBTC ETFs Lead Fresh Investor Exodus - iShares Bitcoin Trust (NASDAQ:IBI",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEhxMW96T1BWUUU0ZGs4ejM4Qlp5Yi1LV2ZjSTl0WEptVzZFdGVWU3ZGbjJGQWljbVRkY1FTYzQ0bTVlTmxtR2M2emNucmZ4VlFuSVRtQ1NJdmdaVHdUbmR0NzlSSHk0RkgtM0d5N0hhOHRyM1BNbFdrdjBsdDlySm5FTlFOOHp3M2w4WWlJbTlIb25TNFdtYnZsaGI5M05aMDU1UTJrUEJUeVdkMmxFekVBWWdwTm9kZThJRFQ4a3JWUkFBX0ZIci1mVTFiOGlJM29jSnlhQWRXeFU?oc=5",
-  "timestamp": 1796396542.6012638,
-  "published_ts": 1796396542.6012638
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "XRP Posts First ETF Inflow of December Despite Price Crash",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzBpUUw4ck0teEhkejlEN0VWSGQzaHlYRWhpb0t5OV9KMUpoRjUzLWJlRXBxWnoza2hxeWFSQ3RKWnN2M0ROVFg2eWlBZlg2b1BMZ1lIeHJhVHZITWkyNlI2enFUNi03V2NiRUtvMXJXczNyLXRfQjFlcGhoYVdkbXdFZ3hKZjh3TVhTNzR3MU54c1AxM0J2dS1GNDlvTXFiYXJKVzJKdm0wSi1xejlvNnRSMHdjX2c?oc=5",
-  "timestamp": 1796396543.1142392,
-  "published_ts": 1796396543.1142392
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -948,5 +918,25 @@
   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRmU2bWtQX0FzX25vVG1lQ19mQUtSVkQ4NTk2LU5CcnV2ZHVfMWU5RnlFRHN6NUgtWTlkSll5cGg0bmVBUzVMRV9lZFBwZm1ZWnpaZTAxbjV5Y2czdUxlMDJVS2hQWjZPdGNZWWlzZWc2OGdVUmItSTF5blM0aEJ6dWZneUM2OW5kZXJYcl9kaGRxbHhQR2Z0VjlMdVVsa21hVU1tZ0ZteHMyUWlKcVF6U0N1X3Zpb2dTWU9ud0dxOWZ4bFlhbklPU0ltYXE4UXV0M1c4aDFaU0tVTGRyTEJ6ajg4SHFCN1l2ZzZSay1QNzRkRkNGWmtVRmktOHkxb2xfRkFVOHVn?oc=5",
   "timestamp": 1796652156.0114646,
   "published_ts": 1796648658.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETF Investors Have Lost Billions Since the Funds Launched. Now What?",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjkwMGZoLTAxVVp1cEl0TGlXaTVyN0Fya0lUUlo4UXUzYnE3a1pUMnBsbENaelR2M3BMNHRXanlIUkt0bUYyRm9sLS1EUXJxZDRNT3N2SmhFd29NYWNhdU9GZUFwQWtEMGNkNlY1bFZ1Rm4wR0lydUJmcmpab1puSy1lTS1obUtSRmdRZS1oOVhZam4xdUZzWmdXUHVrWkdTbVhxUXdGSDluVjI4M2NYT3R6NGJFRDJQTEdZTXFn?oc=5",
+  "timestamp": 1796655747.8352466,
+  "published_ts": 1796654052.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin and Ethereum ETFs shed $845M as BlackRock leads withdrawals",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGwxLTItZmcyNUVLeHFfVmg5UC1SN1B6LWNiR1kwMDVWUXoySXFRUkdsZHlPb0lsYVBHQkUyNHNwcGlkQXA3QTItTXhXa1ZaVVg4ZVh3UXc0SzhFWXJkenhQY2JySUt0NW11OXBaZHJIWUh2RVdhVHFQSmpCaVpIV3RTdlpsakxxNmtoT2NDS2s?oc=5",
+  "timestamp": 1796655747.835619,
+  "published_ts": 1796654849.0
  }
 ]

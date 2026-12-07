@@ -39,6 +39,32 @@
    "timeframe": "1h",
    "session": "LONDON_NY_OVERLAP",
    "time": "14:03"
+  },
+  {
+   "key": "WLDUSDT|SHORT|STRATEGY",
+   "symbol": "WLDUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Prime Edge, Nova Alpha, Future Admiral, Apex Trend",
+   "score": 100.0,
+   "tier": "A",
+   "price": 0.2031,
+   "stop": 0.20880352,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "15:04"
+  },
+  {
+   "key": "ETHUSDT|SHORT|STRATEGY",
+   "symbol": "ETHUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Future Admiral, Quant Prime",
+   "score": 100.0,
+   "tier": "A",
+   "price": 1451.84,
+   "stop": 1478.89710217,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "15:04"
   }
  ],
  "posted_slots": [
