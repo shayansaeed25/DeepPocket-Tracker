@@ -1,25 +1,5 @@
 [
  {
-  "coin": "NEAR",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-  "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-  "timestamp": 1796421739.6447332,
-  "published_ts": 1796420805.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock Sends $518M in BTC & ETH to Coinbase: More Selling Ahead?",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hHRktyYWVyenoySzRuRVdxUzRnaTNVWENIWVhhZ1gwVVpUTm04MDNpVTVCMURXM3pEQ2t6MVFkZjd3dGc3SjdTbGJIcTFORjBvbV96ZXFEZWtIeEdjRm43aVEyMzZ4WHhEVW5adlcxWTBjdmVqeUJjaVBOMjlCdkVLVXJYMUQ5OXBRazFsejZMZFhCSUQxb2Ztcjc?oc=5",
-  "timestamp": 1796421741.1744285,
-  "published_ts": 1796401519.0
- },
- {
   "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
