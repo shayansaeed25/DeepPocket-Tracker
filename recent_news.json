@@ -3,46 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFdqZUNqckwtNUQ1VjlEaEtHckdUSUlWdlZCbGp0NVhuX055Qkt1ZTBwdXNNd2VJXzVVTHJOV1RvZGllUlQxNlNOc2xBeHFKU2R6UkR2SV9UZGlwNkZvR0w4c09ISEVrdUQ2YVVfR2xrQ1E0NGVidEVaU3piYWtBcy1hRXFVWDVMWWZ3NUl6NElTdW4zZ2EwMA?oc=5",
-  "timestamp": 1796400142.4017224,
-  "published_ts": 1796400142.4017224
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETFs Lose $716M as IBIT, FBTC ETFs Lead Fresh Exodus: Where Are the Dip Buyers?",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEhxMW96T1BWUUU0ZGs4ejM4Qlp5Yi1LV2ZjSTl0WEptVzZFdGVWU3ZGbjJGQWljbVRkY1FTYzQ0bTVlTmxtR2M2emNucmZ4VlFuSVRtQ1NJdmdaVHdUbmR0NzlSSHk0RkgtM0d5N0hhOHRyM1BNbFdrdjBsdDlySm5FTlFOOHp3M2w4WWlJbTlIb25TNFdtYnZsaGI5M05aMDU1UTJrUEJUeVdkMmxFekVBWWdwTm9kZThJRFQ4a3JWUkFBX0ZIci1mVTFiOGlJM29jSnlhQWRXeFU?oc=5",
-  "timestamp": 1796400142.895498,
-  "published_ts": 1796400142.895498
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Record Bitcoin ETF outflows signal risk reduction rather than structural shift, Cryptex Finance CEO says",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hTlVmc0FWREYtMjVlbloyaEd5eXlrMnlhNFQ5dmJqVWJMMk4ybm5uQTdTdHA3ZDhhTkV6cE5jeXN6c1c2SUtHdEx3UFUxaWt3aGgtM3MzM1d2SHVKMTYxQ2ktNVNqTjhfUlNhTg?oc=5",
-  "timestamp": 1796400143.4368947,
-  "published_ts": 1796400143.4368947
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGpPSFlfeFBiX2Nta1c5cUMwQUo5X3hqOWNZZ1JPTmwtcEIycXdLdUNFRnZDSllUWF9uUHd2VmFkQ0hLV1NYWUZkdFk4cURldjdBSXJHbi1iNWEtVTF1VzltZW10SXUwT29MSmhKdkNycUNMX2Vzc1NlVl96dFpxS185aDR4U1lXendhWElsbzdkejFWYUV6NlR1QkYzQ0V5Z25GSVZza3lxdWNUTGpiVGZHdHlmYmhMSkw5Q1lR?oc=5",
-  "timestamp": 1796400143.971356,
-  "published_ts": 1796400143.971356
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmpPOFZ2TUM3clQ2WDlUR2Z0TTlvVk1pNVNqRGE3X2k1Tmc2UFdESlY4dTVrb0xPOFNqaEQ3dFY1MW95YlhiOE9DTjUzU0tJdlVzVldSYVBxbzh6ai1WYnU1WWVoRGdWR01vZktrVk0xZUlIT2xqcTRKTFNzYnc5SW1UdE5rSTBQeGY1NlFuVUVDT0hZRkw0eGVHVklLM3NNZlJBVkR3dTZXR01LQ1E?oc=5",
@@ -938,5 +898,25 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGwxLTItZmcyNUVLeHFfVmg5UC1SN1B6LWNiR1kwMDVWUXoySXFRUkdsZHlPb0lsYVBHQkUyNHNwcGlkQXA3QTItTXhXa1ZaVVg4ZVh3UXc0SzhFWXJkenhQY2JySUt0NW11OXBaZHJIWUh2RVdhVHFQSmpCaVpIV3RTdlpsakxxNmtoT2NDS2s?oc=5",
   "timestamp": 1796655747.835619,
   "published_ts": 1796654849.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin, Ether ETFs Lose $606M as BlackRock IBIT Leads Exits",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzUwclNsa25VazlodGlMbXZoQ015YVFqLXNHZnZ0Y2NSYlppXzVrc1V2SURxYkJQVDk2VE1PNGYtYUNyMjBTWUc2cjNuQ0xDd002b25zWjJaaHpUdWhaNXRpQXJMaUZtckdicFB5OG9aV1lsNWVpV05ZQ0N3Smx0RzhQalI4MWdQYi1iMDFrMUlneVYzU2pjdFlQaGZjOEZvX0xwcmdkbnMzWl95TWtZ?oc=5",
+  "timestamp": 1796659348.7446933,
+  "published_ts": 1796634678.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Rebounds to $47,000 After $535.7M Spot ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm01MWV3Wmg3MnYwLTRORE90S3pHekR4cmNpVDhwdENlS0ZBRmlXSVpXZFhEREc0SDZSbHNBM2hlNjN3bXctZ1Z2RlYxeWRlQ2xmal91LTN1N1Rjc2IyY0o2NWswY3lMT05kNHhqMlczNEV1dExlZFl6SDVUajdfV2k3YUs0SW93LXFmRHdxdW1uQ2xrdzU4MldBLXBrLWM?oc=5",
+  "timestamp": 1796659349.9209847,
+  "published_ts": 1796629652.0
  }
 ]
