@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Return After 10 Days of Outflows as Price Slides",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON250NVFjb2tlSjNUeFBVcWtoVHN4N1ZIZWZzM3VReWw3NDZUY0JsNEhpaGNmLWZ1TkJqTTRGVkdTOXJDZmZYRDEwMVVZcVluckVLRHR6V2tvelRHWExINzVOeUN6N1FRSGlUbjdTMGJiMmdFM3VhYU9mdTZDX0ZTSTd0Vko0SnlrTHhuM0NabWhoVEYwWWs3ZTdTN19uZlNWTXc5SWRR?oc=5",
-  "timestamp": 1796367741.1397605,
-  "published_ts": 1796367741.1397605
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETF Flows Forecast \u2014 IBIT ($29.55) $34.90 Upside Target on $221.5M Inflow",
@@ -788,5 +778,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1na3FobG56a1N3RmVQcEZVNFJ6Rkw0T2NHZ0NKRlJSMlZQTHAxT2s4TVgydDdSUGdWMUNub3FERWFyQUJQMDNMazIzZVJWekszMW5HcQ?oc=5",
   "timestamp": 1796623338.9366817,
   "published_ts": 1796620361.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Halogen lists Shariah Bitcoin ETF on Bursa Malaysia",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnJDWDJRb3ZiRnFaN1I1Q1lWdFR3ZVpFSG1qY0RwM241LTZ4V0swNkRBalBFaVNxM2xWWkpnZDR5aEViZk5qYnZLMW51VHhuY3V0dGplWDdSd0Znd3k3SDVzakt1WVh3SHJqT2VTV0hHOEtNQTRoQVRxR2wwLVp6UnhCR3V5Q0dTaXNOSQ?oc=5",
+  "timestamp": 1796626941.0455377,
+  "published_ts": 1796620117.0
  }
 ]

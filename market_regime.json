@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796623344.2303054,
-  "score": -17.8,
+  "computed_at": 1796626946.0741932,
+  "score": -22.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -53.5,
-      "note": "1h ↑ RSI 67 · 4h ↓ RSI 46 · 1d ↓ RSI 27 · 7d -22.6%",
+      "score": -51.9,
+      "note": "1h ↑ RSI 69 · 4h ↓ RSI 48 · 1d ↓ RSI 28 · 7d -22.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -1.0,
-      "note": "102 headlines · 11 bullish / 14 bearish",
+      "score": -21.3,
+      "note": "78 headlines · 6 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -30.2,
-      "note": "S&P -1.5% · DXY +0.1% · VIX 22",
+      "score": -28.8,
+      "note": "S&P -1.5% · DXY +0.0% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": 47.4,
-      "note": "mcap +3.2% 24h · BTC dom 54.3%",
+      "score": 36.1,
+      "note": "mcap +2.4% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 2.2,
-      "note": "funding -0.0108% · taker buy 47.2%",
+      "score": 2.4,
+      "note": "funding -0.0127% · taker buy 47.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "title": "Tether passed Ethereum in market value after ether's 19% crash",
       "impact": "Bearish"
     },
     {
-      "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week",
-      "impact": "Bullish"
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796608946.1340892,
@@ -63,11 +63,11 @@
     "score": -11.3
   },
   "intraday": {
-    "score": 38.3,
+    "score": 42.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 66.5,
-    "btc_3h_return_pct": 1.24,
+    "btc_1h_rsi": 68.3,
+    "btc_3h_return_pct": 1.94,
     "btc_4h_rsi": 43.6,
     "btc_4h_above_ema20": false,
     "veto_short": true,
