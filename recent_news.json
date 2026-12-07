@@ -3,16 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock and other Bitcoin ETF issuers see $715.6 million in outflows",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MMnB3SU9MMENJbXlPZ2hzUDZJSkdmUzZuaUllYzlHQUctR0l2bHp2MXdxdDdaMHhmMDRlZDEzd2pJRmlDMWJnSXM2eGNFWXBVYWNCV2NmY3g1bEp3cEJBNGZIQVpYSlptVUhrcklPcy0tdzlLQ3B1RmZn?oc=5",
-  "timestamp": 1796364138.2842548,
-  "published_ts": 1796364138.2842548
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin ETF Inflows Return After 10 Days of Outflows as Price Slides",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON250NVFjb2tlSjNUeFBVcWtoVHN4N1ZIZWZzM3VReWw3NDZUY0JsNEhpaGNmLWZ1TkJqTTRGVkdTOXJDZmZYRDEwMVVZcVluckVLRHR6V2tvelRHWExINzVOeUN6N1FRSGlUbjdTMGJiMmdFM3VhYU9mdTZDX0ZTSTd0Vko0SnlrTHhuM0NabWhoVEYwWWs3ZTdTN19uZlNWTXc5SWRR?oc=5",
@@ -788,5 +778,15 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVdaaTRILVBsb0dqNm9MUTV0eEFRRlREcEs3MS1XOVVfOENEdk5TbWFHT1I5YjZUTzJTaG5lRWZRSUZ2blJjRTJGMmVIR1ZoY3NaVXdDUUVIcDBOcDZaOXpQU0djQmhPWl9NR1VvYUE1WGlmQmhwS3B4SnFQYUh2ZmhERGRUTFBJbDRHNHQ2VHhjU0dRV3VPc3dfYkYtajY1Y0lvZkN1Q25uSGxKa25yR2pibWpPUzAzM1RDTzJrRGVRd3pKQWc?oc=5",
   "timestamp": 1796605126.8220859,
   "published_ts": 1796600747.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot-Bitcoin ETFs Post $1.799 Billion in Weekly Net Outflows, Second-Largest on Record",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1na3FobG56a1N3RmVQcEZVNFJ6Rkw0T2NHZ0NKRlJSMlZQTHAxT2s4TVgydDdSUGdWMUNub3FERWFyQUJQMDNMazIzZVJWekszMW5HcQ?oc=5",
+  "timestamp": 1796623338.9366817,
+  "published_ts": 1796620361.0
  }
 ]
