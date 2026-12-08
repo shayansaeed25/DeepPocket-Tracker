@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV08teExQN3VMMUhMak5ZaVkxT3BrRW9SeS15dGRkX3RBYURKNTc3d0trVXZ3N1g1clRkbXp2OEw1SEw2TFl2TDRNeVRNTlkzel9xeUc3cnk4S2h0OWEwdFpDZmVacC11T1hyRndUa3JZUnA4eS1KU3BGXzVDYjRrNFlTUExMSHdIUzc0dFRDODAtVVNkTy1KbThSSklYdWNkdzNtdnAwYldnczFHeXQ0c0FhZkltUzBhc0ZadU4taFpxNnB6dGJ1VEpLbXdMczQ?oc=5",
-  "timestamp": 1796504538.559763,
-  "published_ts": 1796503505.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1048,5 +1038,15 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFhqeC1qM3RMaDdQQUt4ZVZjNGJ2N2E5eXUxMmtQa3prYmgwWjhRVUNOQ0xBQUoxRlJhaThBcjBPVkNhX2s2enlreVFXNC1DZS1UYmJoMGl4YkhjQ291Y01mUHdXYXliSGxsLVFmY0ltSE1hZG1hbWlPVXR6OFo5dWx1UUw1UGpYQ3E1Tml1eHZ3S0ZfQnVyelhXZ0RVWXIyRFFfVzd5N2ZENWkyWlZ1QzJxWi0yQWtrN0thM3ZR?oc=5",
   "timestamp": 1796760236.64076,
   "published_ts": 1796757874.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin falls 22% in a week as ETF outflows and liquidations hit crypto market",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGxOQWNkWUpzNXhkM2N1aDJZR0xvcXo4MGo2bFNTSUhuMXYwZFdnanBIUEx0LWNuSlFZMzZIRzJUVFpDZmtCdFUtVlNVMGRkQjdhSUhIR1dscS1wQ2V3R0l5OGpmc1pZUzZ3RlVQbTVGOE1NSTlVZ012ZjJQbWVHb0VLZXBmSkpEUnNqdEt4VWRxaTdiNVZvcG1MQ2xFWXJfTjhPaHp0WQ?oc=5",
+  "timestamp": 1796763740.4351742,
+  "published_ts": 1796760133.0
  }
 ]
