@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796763745.7720182,
-  "score": -30.9,
+  "computed_at": 1796766389.9536018,
+  "score": -31.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -57.6,
-      "note": "1h ↑ RSI 52 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
+      "score": -57.2,
+      "note": "1h ↑ RSI 53 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.2,
-      "note": "141 headlines · 5 bullish / 19 bearish",
+      "score": -32.7,
+      "note": "137 headlines · 5 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 8.6,
+      "score": 7.6,
       "note": "S&P +0.5% · DXY +0.1% · VIX 22",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -46.2,
-      "note": "mcap -3.1% 24h · BTC dom 54.4%",
+      "score": -48.3,
+      "note": "mcap -3.2% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -4.5,
-      "note": "funding -0.0010% · taker buy 47.5%",
+      "note": "funding -0.0008% · taker buy 47.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "4 Altcoins Worth Watching After the Crypto Market Crash",
+      "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
       "impact": "Bearish"
     },
     {
-      "title": "As Crypto Crashes, SEC Wants Brokers to Hold More Crypto",
+      "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
       "impact": "Bearish"
     }
   ],
