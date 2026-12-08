@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796766389.9536018,
-  "score": -31.2,
+  "computed_at": 1796770946.422678,
+  "score": -28.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -57.2,
-      "note": "1h ↑ RSI 53 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
+      "score": -56.8,
+      "note": "1h ↑ RSI 54 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.7,
-      "note": "137 headlines · 5 bullish / 18 bearish",
+      "score": -24.1,
+      "note": "143 headlines · 9 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -48.3,
-      "note": "mcap -3.2% 24h · BTC dom 54.4%",
+      "score": -45.6,
+      "note": "mcap -3.0% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.5,
-      "note": "funding -0.0008% · taker buy 47.5%",
+      "score": -0.4,
+      "note": "funding -0.0005% · taker buy 48.9%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
+      "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
       "impact": "Bearish"
     },
     {
@@ -63,14 +63,14 @@
     "score": -12.5
   },
   "intraday": {
-    "score": 49.1,
-    "status": "BULLISH_BOUNCE",
+    "score": 32.6,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 53.4,
-    "btc_3h_return_pct": 1.24,
+    "btc_1h_rsi": 54.1,
+    "btc_3h_return_pct": -0.25,
     "btc_4h_rsi": 48.0,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 7
