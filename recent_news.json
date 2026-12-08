@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Post Record $4.5B in June Outflows, Worst Month Since 2024 Launch",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORThkTW5SUW5nSFY4LTJJWDM0aWw3RDEtb05hX0wwUDg0RkF4dXR4aUw4Y2stSFNveHlQQmlGYkpyM2Y4Mmtjc3V2S2ZIXzZ3X3Z4QzVyanZlNjVSdzF5NTNKdWpISVI1UE9RT0d1VktJUmJ3M3BHWUR2NkE1TjJsaEE2ZEd6QVhJakV3MTJWQnlwMV9Y?oc=5",
-  "timestamp": 1796479343.2487674,
-  "published_ts": 1796460460.0
- },
- {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-  "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-  "timestamp": 1796482940.7183125,
-  "published_ts": 1796480931.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs bleed $535M in a day as five-day outflows hit $1.8B",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05YXRtVWxLak84Sk5SVDNXWnFYbGpMOHBmTV9PMVh0dUYxMmFzNmNTVk4xS0ZSQlZPZHo2OTZKWmE4OENqMmJzVXVrb1hFZS10TXZ1X19vMVRMWG0xNlR1V19oeEExTXl1U1RwZ2RoZWpTUQ?oc=5",
-  "timestamp": 1796482941.9423366,
-  "published_ts": 1796480609.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash?",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVlxakpPZXhGeHYxWFZkSmpVLTRmbnVSekJnUlpEWG1qaGk4MDAxd1NVSG5WQ3VaSG5kR3A3emx6Y3o2T193ZldQVGlseXpIRjd4a1B2WDVsOV9mTkJod1o3T2d1OE5RNnpzSmJXbGl3ME5CbEZKeVJqeW1xSWRRRFV4ZFlUSjVzRVQ3TGE3UjcwYzhTS3RLS2JvZWNYQlhFeHJFYWFhUGIzemkxT0dQWHNKSnNzeElubnQ5QWlQQ0tBaTdm?oc=5",
   "timestamp": 1796490140.2496328,
@@ -948,5 +918,15 @@
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1V4d1BSY2xRQm1EODBEYi1abEFCLURhb0g3UGNKWTBzaU05clR0MXNXWE1FS3otbVJNMW4weWdIUjNmRzhwZG1pSGd0c2xIbTNWSTl6QzRhdDNjUWtNN19KMjFMTVoyUWppOW5jNm9LeVF3eUtzWnFRQUpJUU1NNGhsaVRJa3g0akd3eDcwbG5ZbEpIeXdoaE1IY2NMaWFBYnNsNVRQRVZUbm9MM2p1aHRVX0RFUVlCeDFUM0Y1U01EUTh6UGd0eTlKRjFDSEhYRTlPcllEblJPNEFCblFLcG5wSEdUZw?oc=5",
   "timestamp": 1796738541.5120773,
   "published_ts": 1796733556.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Return to the Green as Fidelity Leads With $340M Inflows",
+  "link": "https://cryptopotato.com/bitcoin-etfs-return-to-the-green-as-fidelity-leads-with-340m-inflows/",
+  "timestamp": 1796742142.3172708,
+  "published_ts": 1796739927.0
  }
 ]
