@@ -1,75 +1,7 @@
 {
- "date": "2026-12-07",
- "entries": [
-  {
-   "key": "FILUSDT|SHORT|STRATEGY",
-   "symbol": "FILUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Future Admiral",
-   "score": 100.0,
-   "tier": "A",
-   "price": 0.4098,
-   "stop": 0.41678081,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "13:03"
-  },
-  {
-   "key": "BNBUSDT|SHORT|STRATEGY",
-   "symbol": "BNBUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Nova Alpha, Quant Prime",
-   "score": 100.0,
-   "tier": "A",
-   "price": 449.92,
-   "stop": 458.69077572,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "13:03"
-  },
-  {
-   "key": "LTCUSDT|SHORT|STRATEGY",
-   "symbol": "LTCUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Future Admiral",
-   "score": 100.0,
-   "tier": "A",
-   "price": 34.48,
-   "stop": 34.96272,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "14:03"
-  },
-  {
-   "key": "WLDUSDT|SHORT|STRATEGY",
-   "symbol": "WLDUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Prime Edge, Nova Alpha, Future Admiral, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 0.2031,
-   "stop": 0.20880352,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "15:04"
-  },
-  {
-   "key": "ETHUSDT|SHORT|STRATEGY",
-   "symbol": "ETHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Future Admiral, Quant Prime",
-   "score": 100.0,
-   "tier": "A",
-   "price": 1451.84,
-   "stop": 1478.89710217,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "15:04"
-  }
- ],
+ "date": "2026-12-08",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

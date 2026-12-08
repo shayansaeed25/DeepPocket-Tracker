@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796706148.8858106,
-  "score": -34.4,
+  "computed_at": 1796709747.8901753,
+  "score": -37.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -57.9,
-      "note": "1h ↑ RSI 54 · 4h ↓ RSI 45 · 1d ↓ RSI 25 · 7d -20.4%",
+      "score": -56.6,
+      "note": "1h ↑ RSI 57 · 4h ↓ RSI 46 · 1d ↓ RSI 26 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -29.6,
-      "note": "135 headlines · 6 bullish / 23 bearish",
+      "score": -43.3,
+      "note": "137 headlines · 4 bullish / 27 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.3,
-      "note": "S&P -1.0% · DXY -0.2% · VIX 23",
+      "score": -18.7,
+      "note": "S&P -1.0% · DXY +0.1% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -45.7,
-      "note": "mcap -3.0% 24h · BTC dom 54.3%",
+      "score": -45.1,
+      "note": "mcap -3.0% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -10.7,
-      "note": "funding -0.0006% · taker buy 45.4%",
+      "score": -10.8,
+      "note": "funding -0.0014% · taker buy 45.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
       "impact": "Bearish"
     },
     {
-      "title": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shi",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -25.0
   },
   "intraday": {
-    "score": 16.4,
-    "status": "NEUTRAL",
+    "score": 26.0,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 52.9,
-    "btc_3h_return_pct": 0.91,
+    "btc_1h_rsi": 56.0,
+    "btc_3h_return_pct": 1.55,
     "btc_4h_rsi": 43.1,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 7
