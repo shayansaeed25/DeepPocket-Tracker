@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796716945.4242134,
-  "score": -38.6,
+  "computed_at": 1796720546.4966197,
+  "score": -36.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -56.9,
-      "note": "1h ↑ RSI 56 · 4h ↓ RSI 46 · 1d ↓ RSI 26 · 7d -20.4%",
+      "score": -54.7,
+      "note": "1h ↑ RSI 60 · 4h ↓ RSI 48 · 1d ↓ RSI 27 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -42.6,
-      "note": "119 headlines · 2 bullish / 21 bearish",
+      "score": -42.8,
+      "note": "142 headlines · 5 bullish / 28 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -18.5,
-      "note": "S&P -1.0% · DXY +0.1% · VIX 23",
+      "score": -14.7,
+      "note": "S&P -1.0% · DXY +0.2% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -59.0,
-      "note": "mcap -3.9% 24h · BTC dom 55.3%",
+      "score": -50.2,
+      "note": "mcap -3.3% 24h · BTC dom 55.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -10.8,
-      "note": "funding -0.0013% · taker buy 45.4%",
+      "score": -12.2,
+      "note": "funding -0.0010% · taker buy 44.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+      "impact": "Bearish"
+    },
     {
       "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
       "impact": "Bearish"
     },
     {
       "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -25.0
   },
   "intraday": {
-    "score": 45.2,
+    "score": 47.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.8,
-    "btc_3h_return_pct": 0.64,
+    "btc_1h_rsi": 59.3,
+    "btc_3h_return_pct": 0.52,
     "btc_4h_rsi": 46.3,
     "btc_4h_above_ema20": true,
     "veto_short": true,
