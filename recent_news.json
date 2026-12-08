@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "How Far Underwater Are Bitcoin ETF Investors After the Latest Crash?",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVlxakpPZXhGeHYxWFZkSmpVLTRmbnVSekJnUlpEWG1qaGk4MDAxd1NVSG5WQ3VaSG5kR3A3emx6Y3o2T193ZldQVGlseXpIRjd4a1B2WDVsOV9mTkJod1o3T2d1OE5RNnpzSmJXbGl3ME5CbEZKeVJqeW1xSWRRRFV4ZFlUSjVzRVQ3TGE3UjcwYzhTS3RLS2JvZWNYQlhFeHJFYWFhUGIzemkxT0dQWHNKSnNzeElubnQ5QWlQQ0tBaTdm?oc=5",
-  "timestamp": 1796490140.2496328,
-  "published_ts": 1796489460.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "BlackRock\u2019s IBIT Drives $225M Bitcoin ETF Inflows Despite Fear",
@@ -968,5 +958,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RSHB6VVY4M3kxR0JpbjFOTWpmOFFhdUxUWFZkTjBlWDBWNktIMktLQU14WU9FVHdMQkNNTTdScEhOMjRIN2c4dGJOM3RBZHVSblItZEIwcWUwU2FNSlpWSWpNck00NUE5MDBhRkxKT1g3S3FLcGc?oc=5",
   "timestamp": 1796745742.3212185,
   "published_ts": 1796742300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
+  "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+  "timestamp": 1796749338.8350887,
+  "published_ts": 1796733847.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVHRycFBKbzVKSUxkN29kNkVBT2xQdmh4N3dFUko5MjAwRmJhTDRBamxfZ2dZcGZjbWg2RndiQ0U0QVpWSThlYTRWMVc0ZkdNMmx6Z1lRY29EZkZQelN0NFFiTXhyNDAxTnl6aThEM3hkcjN3MFV1SDhpTHhReFBqekxOcVFpM25wXzl4bGJQajgwQ2hpd1NVb1NBQjdKLVhKSmZkRDRnc1pMVmVpMmdpN2psX3F4LXNhLTJOdFpZdklwR3ltbnc?oc=5",
+  "timestamp": 1796749341.0249457,
+  "published_ts": 1796745606.0
  }
 ]
