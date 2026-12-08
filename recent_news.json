@@ -928,5 +928,45 @@
   "link": "https://cryptopotato.com/bitcoin-etfs-return-to-the-green-as-fidelity-leads-with-340m-inflows/",
   "timestamp": 1796742142.3172708,
   "published_ts": 1796739927.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Unpacking The Bitcoin ETF Options Frenzy",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaE9QWG5QdTRpMGVwMF9OWDMxTk5wcklQLXZaOTE4TUZYZ0pic09KSUoxQjFDWVNXQzQ1c3hPcjFENjc2dFBKa1VSS3ZDZU9mZVFqXzZjMHhmRDBPc3F2MFE3bGJHb2swb082WTBHRG5vdW1YVkpPcE4zTm1ieGk4LVRYNWw5Y1lYdjRISGtLSVp4SHMxTFRHXzl5ajBWa2dRdHpHag?oc=5",
+  "timestamp": 1796745740.559981,
+  "published_ts": 1796743730.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Fidelity Bitcoin ETF Sees $340M Inflows as BTC Holds $48K Ahead of Fed Decision",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
+  "timestamp": 1796745740.5602105,
+  "published_ts": 1796730094.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Recovers to $47,286 as Quantum Security Backing and ETF Inflows Return",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUZUU29ndHd4RVh3WEpSRmFQcm1GTDRoZEZMYVNuUTRDdHhDby1wZW1FQ1dFdnk2ZDBJRG1sZTFyYUpfRUxndTNYeHU2VnVCSlZCRTcwMERqdVNuQS14SHVVZEQ4UGNQYVhWRm9fV1lhOTZQNHZsMjdJMDl1Y09INXBzMkl2WVl0VzB5YXJ0UWk1dEMtUF8zZHNHTDVNOUduX3JOQVhR?oc=5",
+  "timestamp": 1796745741.7129567,
+  "published_ts": 1796742133.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs End Two-Day Slide With $214M Inflow as Fidelity's FBTC Pulls In $340M",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RSHB6VVY4M3kxR0JpbjFOTWpmOFFhdUxUWFZkTjBlWDBWNktIMktLQU14WU9FVHdMQkNNTTdScEhOMjRIN2c4dGJOM3RBZHVSblItZEIwcWUwU2FNSlpWSWpNck00NUE5MDBhRkxKT1g3S3FLcGc?oc=5",
+  "timestamp": 1796745742.3212185,
+  "published_ts": 1796742300.0
  }
 ]

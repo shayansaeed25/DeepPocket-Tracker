@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796742148.5947967,
-  "score": -37.1,
+  "computed_at": 1796745747.201199,
+  "score": -37.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -76.1,
-      "note": "1h ↓ RSI 41 · 4h ↓ RSI 42 · 1d ↓ RSI 25 · 7d -20.4%",
+      "score": -77.8,
+      "note": "1h ↓ RSI 37 · 4h ↓ RSI 40 · 1d ↓ RSI 24 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -39.2,
-      "note": "140 headlines · 7 bullish / 27 bearish",
+      "score": -31.7,
+      "note": "126 headlines · 5 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 1.5,
-      "note": "S&P +0.2% · DXY +0.2% · VIX 22",
+      "score": -4.8,
+      "note": "S&P -0.2% · DXY +0.1% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
-      "score": 1.3,
-      "note": "5.00% · -1 bps 1d · -6 bps 5d · flat",
+      "score": 9.0,
+      "note": "4.98% · -2 bps 1d · -7 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,46 +30,46 @@
       "weight": 0.1
     },
     "global": {
-      "score": -41.0,
-      "note": "mcap -2.7% 24h · BTC dom 54.2%",
+      "score": -47.7,
+      "note": "mcap -3.2% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.5,
-      "note": "funding -0.0011% · taker buy 46.2%",
+      "score": -12.3,
+      "note": "funding +0.0008% · taker buy 44.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-      "impact": "Bearish"
-    },
-    {
-      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
-      "impact": "Bearish"
-    },
-    {
       "title": "SEC Charges Sangrix, Ex-CEO Over Crypto Mining Deals",
       "impact": "Bearish"
+    },
+    {
+      "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1796727757.9513416,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.997,
-    "day_bps": -0.7,
-    "week_bps": -5.7,
-    "score": 1.3
+    "level": 4.983,
+    "day_bps": -2.1,
+    "week_bps": -7.1,
+    "score": 9.0
   },
   "intraday": {
-    "score": -37.3,
+    "score": -71.8,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 40.7,
-    "btc_3h_return_pct": -2.47,
-    "btc_4h_rsi": 47.8,
-    "btc_4h_above_ema20": true,
+    "btc_1h_rsi": 37.2,
+    "btc_3h_return_pct": -2.65,
+    "btc_4h_rsi": 40.7,
+    "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true
   },
