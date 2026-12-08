@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796756552.5770302,
-  "score": -26.1,
+  "computed_at": 1796760241.5781372,
+  "score": -28.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -56.5,
+      "score": -56.2,
       "note": "1h ↑ RSI 55 · 4h ↓ RSI 48 · 1d ↓ RSI 26 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -23.3,
-      "note": "145 headlines · 8 bullish / 20 bearish",
+      "score": -31.2,
+      "note": "143 headlines · 5 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 6.3,
-      "note": "S&P +0.4% · DXY +0.1% · VIX 22",
+      "score": 8.0,
+      "note": "S&P +0.5% · DXY +0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": 9.0,
-      "note": "4.98% · -2 bps 1d · -7 bps 5d · flat",
+      "score": 3.6,
+      "note": "4.99% · -1 bps 1d · -6 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,46 +30,46 @@
       "weight": 0.1
     },
     "global": {
-      "score": -36.1,
-      "note": "mcap -2.4% 24h · BTC dom 54.4%",
+      "score": -41.2,
+      "note": "mcap -2.7% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.4,
-      "note": "funding +0.0023% · taker buy 46.9%",
+      "score": -5.8,
+      "note": "funding +0.0003% · taker buy 47.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "As Crypto Crashes, SEC Wants Brokers to Hold More Crypto",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC",
+      "impact": "Bearish"
+    },
+    {
       "title": "CZ Says He Bought Bitcoin Daily Through the Crash. Here’s What the Investment Would Have Returned",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Sangrix SEC Charges Target Mining Deal Disclosures",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796753045.1195776,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.983,
-    "day_bps": -2.1,
-    "week_bps": -7.1,
-    "score": 9.0
+    "level": 4.993,
+    "day_bps": -1.1,
+    "week_bps": -6.1,
+    "score": 3.6
   },
   "intraday": {
-    "score": 23.2,
+    "score": 54.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 55.3,
-    "btc_3h_return_pct": 2.71,
-    "btc_4h_rsi": 40.7,
-    "btc_4h_above_ema20": false,
+    "btc_1h_rsi": 55.9,
+    "btc_3h_return_pct": 3.02,
+    "btc_4h_rsi": 48.0,
+    "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
   },
