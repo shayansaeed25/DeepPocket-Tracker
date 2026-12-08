@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin\u2019s quantum threat could expose a hidden weakness in BlackRock\u2019s $38 billion ETF",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUliQWdpTUtxYmkyZlNkUWdrLWJBak5UaFNDMEFseGhoeGJBVklnQjVhYmVWSElPV1RTZGFTdTRvbkkySUhXWmxzNnJUaUtvSEo2MjJsSGhFR1pBZ3dKT3JfN1RtazE5Q29hUnFLQ2R4bFEtczZmS29MY2RmMlVyWlNxd1lhTXNEQWF1ZlQwNlZrZ0ZWZGdpOGZmbjlBSXJpeXlTTE12OVNUWDBi?oc=5",
-  "timestamp": 1796465616.2865152,
-  "published_ts": 1796465421.0
- },
- {
   "coin": "NEAR",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -838,5 +828,45 @@
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUWpMTTFMMGV3Y2UxU3VITl8xU3hNTlNIQVdqTDladjNld0hRYmllSHRKQjQ3elBDcUJheXBfYkJRWW9SZDQ2OG9TVUNOOXdwU3dsS2t1NFk5NUVMQVNja0VYalR1UDJUOHZWX1JKWW8zc21FM3VEcF80OFYxOWNwWkxCWHlFclZMd19TSzJVemh2Rjl5NnFwN2ZLSkIzd2R1cWMydGpwa1A5WTZVeVp6TmtoQVFud09KcEM1YVkwQ3BpVkZNZU5BV3BiUC1yVG1TNWpaOVhfQmFDdXVXelZGOFdPUmlGX3RUVGVUSXZ1UnFWRkNPMU0tOEdvQ3E5a1lfTkstalpHTTRYUQ?oc=5",
   "timestamp": 1796723571.486427,
   "published_ts": 1796710620.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+  "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+  "timestamp": 1796727744.9620097,
+  "published_ts": 1796727136.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalUwQzExYXNzMTh6dzBWbk1FNDBGWTJ0enU1SW1ScDk3TWJoRVpFZkVudWI1NFF0U3I1WTkyVmJjMWVENXBfZk13OUZxOVdPOWJ3Z2l6NFZKMGppb1ZQbWRIZzMxRDlWdGk2dVhieExrQ2Y5MXVvbVE3MURQZDBvME9hWTFoY3VqVGNMVEpkUV9DWm5qZ0xxSkVZbGZnVk9QTEd2MFhKQXZJbGxYZnJGOTNQX2NMMFFSMlByV3VaSFFTYUVDWDJ5VWZwUm9YS3dtajR0aA?oc=5",
+  "timestamp": 1796727749.2640712,
+  "published_ts": 1796724954.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMmJFVmE5Ny1MMC04WTlRWDVQbkpRV2J1cGpWazhfYkprajhPLTYzcHZpamdIS0tkdDZMakIxMGFDWTk5T2R5VzZoSU5wQUVuQzhxWGpYXzNVdlo5NUJYU21sMzFoS0gzampid0VaSUF0aTk1Z2c?oc=5",
+  "timestamp": 1796727749.7958515,
+  "published_ts": 1796724377.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here's What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
+  "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM09sWEdYRXRpZlo1SW5uX25vVkVKM3NpaUY4ODIwNkxpU1FDNkw4RjJIcEhEN2RKdjdKNUtXcmRmSWk1QzZoZldlSlZXM3J2NlVBbWZ5dGczZkp1bmZwZjI5cmxYZDlMOEpxS0phRUJnUnZWWUI1c3RuU1hWRE1FSWg1YTJiRTROUTF3TERQRkpSeVZYRGJTWHhjUV9rRHZKUGl1dDZiVXh2a3paMmRXd0RGLTJpcHJSLV9CVHRSVkx3ekRBVGdFRXFLbi0xVmUxMnFfSTdKa2JBQVVaUVZjSHF3ZXJZbUUyMElyOEVkRlZsckFTRUxmcXJLWmR6MzJKUlE5T2Q3eDZkWkZ5SC1Dd3ZGVXNyM0luUXBSMUl5RXFLbjF1cFlrTzFGZWZ5cGc2WGF3cTFpRUpydk9PQzZ5cXFVcFljRW8wSWNxMDBDd04?oc=5",
+  "timestamp": 1796727749.796272,
+  "published_ts": 1796726580.0
  }
 ]
