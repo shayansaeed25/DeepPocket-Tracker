@@ -1,15 +1,5 @@
 [
  {
-  "coin": "NEAR",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Fidelity files for NEAR and Hyperliquid ETFs as crypto markets slide",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzZ1bkUtV1pfTzdpSUduNHpoZG1GRThjWUVsLUxrM2dPUlE1Z1pvdGhUTEFod0dKREVTNnZVSUZQcUdTR3I0TnI4bVFxUXNOZjk5bnItSTVpRDlqT1ozbk54cmk0MjZlZThqSmZYTFZGdXdoVFVCa2djeTkybTA3R0FCbUFkdTBPQ0VhRkRDMF96U3NISGpaSnB2TQ?oc=5",
-  "timestamp": 1796428938.1841695,
-  "published_ts": 1796421730.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -808,5 +798,25 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5",
   "timestamp": 1796684540.7586815,
   "published_ts": 1796682660.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "VanEck Beats $178M Suit Over Scrapped Bitcoin ETF Deal",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVB5NkVfUmhtNV9VZ0VhMWFibnQtSGZ0Rk95RVpubGFlVjRSSWUyX3Q1WS1CNTNTa0tSMFFTOVR1YzJ1Wlp6a2ExeF83YWRSOWltQWt6WEJFRGppV3hvMGU2N3hhMkVFdjlSX2tVa3QtdXRhYXJOQzk1UHNHZHpQQmMtdnhnSTFZNEJwR0VNVFJpUUtVVnV0SnVwbjE5RGJkUDlvMTFyTDE1UWRQd2Zr0gFWQVVfeXFMT3gtQnBSdk1BRGFkemJwVk8xdm9vbDhEWHYtNFZ4WXN6bm1aZnhfanhGUU84MjNqd0FGUjhSS01XNkdneWRobjZReGNZZlczbUNYWE5WNlE?oc=5",
+  "timestamp": 1796688139.465523,
+  "published_ts": 1796685961.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.85) $29.67 Upside Target on Bitcoin Rebound",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONlRTeFdUVWdJRkc5VHlkVUpsbUtZTjZtdmY2RTA0dVAtcm5yMnZvZzhoR3ZheTlDNjYzTzNsX0dOT0d6bjdIOEVaekdxNjA5cWNjbzR3TDREcy1mOEJvLUc4UFlwRlliVVdJQ2h0a3FOeHIzZjVYbjhfVXo4cWVsR1Z0R0Nrb1BfVGxCMXBvR0ZXbVlLNE9BMXdkcFcwVG9oZmQ2Q25MOFdtRGJMMU9NYWo5Zlp1eW5feDZXWkNXTFZGeHY4M204?oc=5",
+  "timestamp": 1796688139.465826,
+  "published_ts": 1796679900.0
  }
 ]
