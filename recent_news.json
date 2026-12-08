@@ -818,5 +818,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVgtTkRvTnFYSEVCNEZaY2FOaG03cU91V20xMEZnMmdEXzM2TUx0S25vX1BtRUVmQjVrLXB0dDRralRCZ1JVUGwzRVR4WGoxeEdQYTlKUmNuUnk3bkJGblZWRVloa2Jsak8zWXlzN1ZRWFdUNkpWOWpNakVZalJGVm5kM2tERDF6ZVpOcE1McEIzRDVoTHFjYkNEanpTb2hVRlgwN0h0dHFUcTg?oc=5",
   "timestamp": 1796720541.5000625,
   "published_ts": 1796716922.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmNVRE51aHJNRERXaEF4cnpDQVZZOGdsUkZVRG9pYUwzRWJGdl96Y3pQTC1aa1IzZHFra2t3NHhnQ20tOVBkSnNfX1VfazkyRk9LYmlMVzVIZ0RIM3RPMGFLd0JUNkJTZkhlTC0zTVk2MHFXcmgxcGE5UVphalgxSHU0UlZFWUxhbDlrX1dlZ3JxZFdIbm92VmV1UTJGRWhGRlE?oc=5",
+  "timestamp": 1796723571.4852643,
+  "published_ts": 1796710200.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs See $214 Million Rebound, but BlackRock Investors Keep Selling",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJsejFyUUJjVUdvNFN3T01XRU1fdnRiVW9NYndTMjdINkNjYS1icVdadllaUk1TeFplV25Xb2F3VzRvUmZtU1AzSjdLMFRzeDRnRHM5QVFuWm5LNDRlSUR4MmVYMEJrTjdRRjRkNXQxMF9xMFNmSDJFZTlmNG93UmkxUnpkb2FLZjFNVkRaZzFIR3FhcExubllma3FUVWxxNE9yY0x3?oc=5",
+  "timestamp": 1796723571.4854426,
+  "published_ts": 1796721750.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Investors In Top Crypto ETFs Took A $21.7 Billion \u2018Bath\u2019 Chasing Returns And Now \u2018It's Gotten Even Worse\u2019, Morningstar Says",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUWpMTTFMMGV3Y2UxU3VITl8xU3hNTlNIQVdqTDladjNld0hRYmllSHRKQjQ3elBDcUJheXBfYkJRWW9SZDQ2OG9TVUNOOXdwU3dsS2t1NFk5NUVMQVNja0VYalR1UDJUOHZWX1JKWW8zc21FM3VEcF80OFYxOWNwWkxCWHlFclZMd19TSzJVemh2Rjl5NnFwN2ZLSkIzd2R1cWMydGpwa1A5WTZVeVp6TmtoQVFud09KcEM1YVkwQ3BpVkZNZU5BV3BiUC1yVG1TNWpaOVhfQmFDdXVXelZGOFdPUmlGX3RUVGVUSXZ1UnFWRkNPMU0tOEdvQ3E5a1lfTkstalpHTTRYUQ?oc=5",
+  "timestamp": 1796723571.486427,
+  "published_ts": 1796710620.0
  }
 ]
