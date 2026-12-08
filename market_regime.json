@@ -1,26 +1,26 @@
 {
-  "computed_at": 1796749346.754494,
-  "score": -38.0,
+  "computed_at": 1796753027.2580607,
+  "score": -30.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -77.1,
-      "note": "1h ↓ RSI 39 · 4h ↓ RSI 41 · 1d ↓ RSI 24 · 7d -20.4%",
+      "score": -58.8,
+      "note": "1h ↑ RSI 50 · 4h ↓ RSI 46 · 1d ↓ RSI 25 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.5,
-      "note": "124 headlines · 5 bullish / 20 bearish",
+      "score": -29.6,
+      "note": "132 headlines · 5 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.5,
-      "note": "S&P +0.2% · DXY +0.0% · VIX 23",
+      "score": 6.2,
+      "note": "S&P +0.4% · DXY +0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": 9.0,
+      "score": 8.0,
       "note": "4.98% · -2 bps 1d · -7 bps 5d · flat",
       "weight": 0.1
     },
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -77.0,
-      "note": "mcap -5.1% 24h · BTC dom 54.0%",
+      "score": -54.5,
+      "note": "mcap -3.6% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -11.2,
-      "note": "funding +0.0037% · taker buy 45.3%",
+      "score": -9.3,
+      "note": "funding +0.0042% · taker buy 45.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "impact": "Bearish"
+    },
     {
       "title": "SEC Charges Sangrix, Ex-CEO Over Crypto Mining Deals",
       "impact": "Bearish"
@@ -48,26 +52,22 @@
     {
       "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying",
-      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1796727757.9513416,
+  "last_report_ts": 1796753045.1195776,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.983,
-    "day_bps": -2.1,
-    "week_bps": -7.1,
-    "score": 9.0
+    "level": 4.985,
+    "day_bps": -1.9,
+    "week_bps": -6.9,
+    "score": 8.0
   },
   "intraday": {
-    "score": -73.0,
+    "score": -37.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 36.3,
-    "btc_3h_return_pct": -2.83,
+    "btc_1h_rsi": 46.6,
+    "btc_3h_return_pct": 0.49,
     "btc_4h_rsi": 40.7,
     "btc_4h_above_ema20": false,
     "veto_short": false,

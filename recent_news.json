@@ -978,5 +978,35 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVHRycFBKbzVKSUxkN29kNkVBT2xQdmh4N3dFUko5MjAwRmJhTDRBamxfZ2dZcGZjbWg2RndiQ0U0QVpWSThlYTRWMVc0ZkdNMmx6Z1lRY29EZkZQelN0NFFiTXhyNDAxTnl6aThEM3hkcjN3MFV1SDhpTHhReFBqekxOcVFpM25wXzl4bGJQajgwQ2hpd1NVb1NBQjdKLVhKSmZkRDRnc1pMVmVpMmdpN2psX3F4LXNhLTJOdFpZdklwR3ltbnc?oc=5",
   "timestamp": 1796749341.0249457,
   "published_ts": 1796745606.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitwise Bitcoin ETF (BITB) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTkoteGJVUDdrVW8xTGVzb2FWc0lDbHlwM1RTSndrOEk3cHpxR1l2Q1l2V01IR0FlVkNUakVrbjJKUXlDUDdTclRIZ1RFQ1dud3c?oc=5",
+  "timestamp": 1796753021.035703,
+  "published_ts": 1796722810.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "BTC Rebounds on ETF Inflows, ANT\u2019s October Crypto Break & ETH\u2019s Roadmap Update and ZEC Goes PQ",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
+  "timestamp": 1796753021.0362248,
+  "published_ts": 1796749718.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Proshares Ultra Bitcoin ETF (BITU) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mMVJDNDZrYmxhR2hmclp4VHNVUTJVa1h6QzNLcV9FQU15T0g0V193UmM3NjB0Tnd6bXRRMnZ2dDRNcUFQN2Q1M3hJVlNueDZPY1E?oc=5",
+  "timestamp": 1796753022.8908343,
+  "published_ts": 1796669463.0
  }
 ]
