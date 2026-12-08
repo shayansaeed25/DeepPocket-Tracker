@@ -798,5 +798,25 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONlRTeFdUVWdJRkc5VHlkVUpsbUtZTjZtdmY2RTA0dVAtcm5yMnZvZzhoR3ZheTlDNjYzTzNsX0dOT0d6bjdIOEVaekdxNjA5cWNjbzR3TDREcy1mOEJvLUc4UFlwRlliVVdJQ2h0a3FOeHIzZjVYbjhfVXo4cWVsR1Z0R0Nrb1BfVGxCMXBvR0ZXbVlLNE9BMXdkcFcwVG9oZmQ2Q25MOFdtRGJMMU9NYWo5Zlp1eW5feDZXWkNXTFZGeHY4M204?oc=5",
   "timestamp": 1796688139.465826,
   "published_ts": 1796679900.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "ETF Inflows Near $2 Trillion as Investors Diversify",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdWZWF3TzZsRXdqTVRfVlVDMHk3Rlg3TVQ4MGhNZnZLSXhLQ2J4US14UnFJYWJPMUtRM3BDSXZPRnFlWlJZUzY0NUJ3VTVTT0NuN1BkY2ZPVUplNVNmZnRQZHczcWprNDQtMDQ1QXpWZnRsczlhTFJqRTh5alJET0lyVFRLVGlVS1M0OTdnM0ZkbGZWb1Fz?oc=5",
+  "timestamp": 1796702537.9895737,
+  "published_ts": 1796686761.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Investors rush to exit in Bitcoin ETFs",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWWNEaDZDbGloNDJKVkEweEdsYjhWdjk0Zkl1bHlsS3RjdTV1Q0FOUmR6OGdhZmhYS0xVN1d3R3VMMjBjWENpVEFlN3VxNUVMTFpLZDYyMS1ySDUxajdXSHY2YURWWFc1cEZCYVhOOUJDWXNRdUZuWUVVM01UTms?oc=5",
+  "timestamp": 1796702538.5958848,
+  "published_ts": 1796698905.0
  }
 ]
