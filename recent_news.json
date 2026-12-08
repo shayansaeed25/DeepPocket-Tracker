@@ -1,15 +1,5 @@
 [
  {
-  "coin": "NEAR",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Fidelity Files for NEAR and Hyperliquid ETFs With Staking Income Built In",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SQkMyVDI2c0NQeEFFQzBYMTZ5eGV2VmxaSkI0OUNzMGVSU19kY0Jja3VBU2ZhdWYxZU54d1FtT1BIR3N5M0NaRng0bTM2UlRZbldIUnNwZ1lENDFBVmQtb2ptRjl5bF8yY25INjFvSWtReVNPWEE?oc=5",
-  "timestamp": 1796472137.3746176,
-  "published_ts": 1796470500.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -868,5 +858,35 @@
   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM09sWEdYRXRpZlo1SW5uX25vVkVKM3NpaUY4ODIwNkxpU1FDNkw4RjJIcEhEN2RKdjdKNUtXcmRmSWk1QzZoZldlSlZXM3J2NlVBbWZ5dGczZkp1bmZwZjI5cmxYZDlMOEpxS0phRUJnUnZWWUI1c3RuU1hWRE1FSWg1YTJiRTROUTF3TERQRkpSeVZYRGJTWHhjUV9rRHZKUGl1dDZiVXh2a3paMmRXd0RGLTJpcHJSLV9CVHRSVkx3ekRBVGdFRXFLbi0xVmUxMnFfSTdKa2JBQVVaUVZjSHF3ZXJZbUUyMElyOEVkRlZsckFTRUxmcXJLWmR6MzJKUlE5T2Q3eDZkWkZ5SC1Dd3ZGVXNyM0luUXBSMUl5RXFLbjF1cFlrTzFGZWZ5cGc2WGF3cTFpRUpydk9PQzZ5cXFVcFljRW8wSWNxMDBDd04?oc=5",
   "timestamp": 1796727749.796272,
   "published_ts": 1796726580.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+  "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+  "timestamp": 1796731339.5449579,
+  "published_ts": 1796729820.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
+  "timestamp": 1796731341.9214795,
+  "published_ts": 1796730100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Wintermute Says Bitcoin Must Top $50,000 for Rebound to Gain Credibility as ETF Outflows Weigh",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LMmJrM2hMVThQdFNRYzUzdHhNZ1lRQTJRMEJpVzZIZzVTcUpvSFR5R1NzT2FYbkdGVVYzMHhHc21DLXZqQ0l3bzN5OUlTVzdVX0FyaA?oc=5",
+  "timestamp": 1796731341.921803,
+  "published_ts": 1796730350.0
  }
 ]

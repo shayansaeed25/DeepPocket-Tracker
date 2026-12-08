@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796727754.272146,
-  "score": -38.7,
+  "computed_at": 1796731347.0481403,
+  "score": -36.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
       "score": -56.3,
-      "note": "1h ↑ RSI 57 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
+      "note": "1h ↑ RSI 56 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -43.5,
-      "note": "147 headlines · 4 bullish / 26 bearish",
+      "score": -40.8,
+      "note": "103 headlines · 3 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -14.9,
-      "note": "S&P -1.0% · DXY +0.1% · VIX 22",
+      "score": -16.6,
+      "note": "S&P -1.0% · DXY +0.3% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -63.9,
-      "note": "mcap -4.3% 24h · BTC dom 55.2%",
+      "score": -44.3,
+      "note": "mcap -3.0% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -9.9,
-      "note": "funding +0.0005% · taker buy 45.7%",
+      "score": -8.5,
+      "note": "funding -0.0001% · taker buy 46.2%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "title": "Fed preview: Will bitcoin (BTC) slide deeper on Dec Fed rate hike?",
       "impact": "Bearish"
     },
     {
-      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -25.0
   },
   "intraday": {
-    "score": 34.2,
-    "status": "NEUTRAL",
+    "score": 43.9,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 54.9,
-    "btc_3h_return_pct": -0.1,
-    "btc_4h_rsi": 46.3,
+    "btc_1h_rsi": 59.3,
+    "btc_3h_return_pct": 0.15,
+    "btc_4h_rsi": 47.8,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 7
