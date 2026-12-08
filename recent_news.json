@@ -1008,5 +1008,15 @@
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mMVJDNDZrYmxhR2hmclp4VHNVUTJVa1h6QzNLcV9FQU15T0g0V193UmM3NjB0Tnd6bXRRMnZ2dDRNcUFQN2Q1M3hJVlNueDZPY1E?oc=5",
   "timestamp": 1796753022.8908343,
   "published_ts": 1796669463.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull $214M as Fidelity's FBTC Adds $340M",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUlfTmlvWm93VDJYTURWVld3ckNPUGRycVg5RmstZXkxYm1DU25EX3VFU2E2Z004aEVJQ00yVFNhYnQ5c25sQzYwblJ1TTFPN3pFdG9EaVhWVlZ0TWc1WFA0WUpnT25jRG9abTYxd3ZGXy1zSlRmZ21wTmpwN3I1MWFIVWktejliTlFVVkNSdlIwZDhDMnBwLXJsUnVRUk9lQUM5LTVJa3lqenNySUpVaTV6WQ?oc=5",
+  "timestamp": 1796756547.2427945,
+  "published_ts": 1796731445.0
  }
 ]
