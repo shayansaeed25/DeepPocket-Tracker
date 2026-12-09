@@ -1,17 +1,17 @@
 {
-  "computed_at": 1796810545.3896315,
-  "score": -23.5,
+  "computed_at": 1796814145.5198722,
+  "score": -22.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -53.2,
-      "note": "1h ↑ RSI 59 · 4h ↓ RSI 51 · 1d ↓ RSI 28 · 7d -20.7%",
+      "score": -50.5,
+      "note": "1h ↑ RSI 64 · 4h ↓ RSI 53 · 1d ↓ RSI 30 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.3,
-      "note": "141 headlines · 12 bullish / 15 bearish",
+      "score": -7.5,
+      "note": "92 headlines · 6 bullish / 7 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -34.5,
-      "note": "mcap -2.3% 24h · BTC dom 55.6%",
+      "score": -25.2,
+      "note": "mcap -1.7% 24h · BTC dom 55.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.4,
-      "note": "funding -0.0005% · taker buy 48.5%",
+      "score": 0.5,
+      "note": "funding -0.0011% · taker buy 49.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
-      "impact": "Bullish"
-    },
-    {
-      "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike",
+      "title": "Trump berates Fed governors ahead of likely interest-rate hike",
       "impact": "Bearish"
     },
     {
-      "title": "BTC Price Prediction: Crash Exposes Bitcoin Seller Divide",
+      "title": "Warsh risks Trump’s wrath with Fed poised for another rate hike",
+      "impact": "Bearish"
+    },
+    {
+      "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -12.5
   },
   "intraday": {
-    "score": 57.8,
+    "score": 56.8,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 58.6,
-    "btc_3h_return_pct": 1.18,
+    "btc_1h_rsi": 62.7,
+    "btc_3h_return_pct": 0.64,
     "btc_4h_rsi": 51.4,
     "btc_4h_above_ema20": true,
     "veto_short": true,

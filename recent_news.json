@@ -1178,5 +1178,55 @@
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaU5VTjk1RHB6aW81SGVRa3p1RHFBUmFiSjk5NThNUS1pSkZMZHhBUVFGNDVkRHJ6cmtUNkRHaVRwRGNEU3hFYm9jaU9rbFA1TGh0Z01EWGxQMHZjbUs4RWhoR28xbjJGR1FOQ0s0Wlk2dUcxMG1GdGpZTjVWRzF0VDk1ZkhiSmxoSXdVRjB0NjNQR28?oc=5",
   "timestamp": 1796810540.5323966,
   "published_ts": 1796808510.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
+  "link": "https://cryptopotato.com/bitcoin-btc-reclaims-48k-ahead-of-fomc-meeting-ethena-ena-soars-15-daily-market-watch/",
+  "timestamp": 1796814139.0049171,
+  "published_ts": 1796812062.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Bitcoin ETF Attracts $298 Million as Crypto ETF Flows Remain Mixed Ahead of Fed Decision",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclB2WVNSWkRWS0xVMmUzTE5MLVRicjAydk9TeUJBbjdTamhsX2VnLXUwclVrYWFsYTE1LUxnVFRmR0NYb1FPY0pKQllxUFBjNXJhZUtycFF1NFBPcFlZeVZWOVdGYU9IVHNvYXYzVEpralB5VGJWVlVPbmJvVk4wRjA4ZzdLQk5LbnluQ29RWEJDd3luU05kNkRIR2FPalg0elRfVzdpWDZqZEdxQndGdDNJVkpNYVJiZ0R1NXZCOA?oc=5",
+  "timestamp": 1796814139.4690778,
+  "published_ts": 1796813208.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44QVJDREx0QXZraXRkMXBqMHlDREVhYzdFU1lTT1drQlFOeWI3S1JTMEFlamRjRDVPOG9yQnJyTzZPYXBfVm9pM3F4VXg2WUtMd0xKbV9wUktJSGtXQko4SHlBaE45YnlrTmFCTnhteWtVRTFKSERDYmVn?oc=5",
+  "timestamp": 1796814139.469332,
+  "published_ts": 1796812945.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Spot ETFs Draw $418 Million in a Single Day as Fidelity's FBTC Takes In Nearly $300 Million to Lead",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81eDkwM2VOaEFHOUVnd096djRsSldTa25FX1g2T2tvSjdKMU1FTmw4Y011WUdYUl91S1hyUk1PU0V0dnhnWEVGWF9vZW15YzhxT2VnU0ZqLUo5Y3pubmc2ZTRJX1VwTks2dDg2NjF6ekN0OXJjcnc?oc=5",
+  "timestamp": 1796814139.4697025,
+  "published_ts": 1796804324.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Spot Ether ETF Outflows Hit $10.4M as Streak Reaches 17 Days",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUFmRjlJdnZMRllIb1p5bUZibnAxaERBNDUyLWpIU1Zha0JSRHp4c0RYTndFZ0k5a2d3OWVjNzVZMU9TbEhhNHBUbGl1SWFLUXZKZEppNnpjcm1TMWtaSkVXLXZidzBLdXN6azlCMm1xZ21tM1RDOU9wU0VVc1hRNkN3RjVUWXJ0RnNkMHh3QQ?oc=5",
+  "timestamp": 1796814139.4711308,
+  "published_ts": 1796799728.0
  }
 ]
