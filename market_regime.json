@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796839346.7834756,
-  "score": -2.2,
+  "computed_at": 1796842946.4031425,
+  "score": -6.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -22.6,
-      "note": "1h ↑ RSI 79 · 4h ↑ RSI 63 · 1d ↓ RSI 36 · 7d -20.7%",
+      "score": -23.8,
+      "note": "1h ↑ RSI 73 · 4h ↑ RSI 62 · 1d ↓ RSI 35 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -8.2,
-      "note": "118 headlines · 15 bullish / 11 bearish",
+      "score": -16.2,
+      "note": "136 headlines · 13 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -1.6,
-      "note": "S&P -0.2% · DXY -0.0% · VIX 21",
+      "score": -5.1,
+      "note": "S&P -0.4% · DXY +0.0% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
-      "score": 23.3,
-      "note": "4.96% · -4 bps 1d · -11 bps 5d · falling (tailwind)",
+      "score": 16.8,
+      "note": "4.97% · -3 bps 1d · -10 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 51.9,
-      "note": "mcap +3.5% 24h · BTC dom 55.6%",
+      "score": 37.5,
+      "note": "mcap +2.5% 24h · BTC dom 55.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.5,
-      "note": "funding -0.0093% · taker buy 50.7%",
+      "score": 11.3,
+      "note": "funding -0.0099% · taker buy 50.3%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Michael Burry’s Tax-Loss Warning Puts BlackRock’s $3.4 Billion Bitcoin ETF Outflows in Focus",
+      "title": "Michael Burry’s Tax-Loss Warning Puts IBIT's $3.4B Outflows in Focus - iShares Bitcoin Trust (NASDAQ:IBIT",
       "impact": "Bearish"
     },
     {
@@ -57,17 +57,17 @@
   "last_report_ts": 1796828556.6259284,
   "last_report_label": "NEUTRAL",
   "us10y": {
-    "level": 4.963,
-    "day_bps": -4.1,
-    "week_bps": -11.3,
-    "score": 23.3
+    "level": 4.975,
+    "day_bps": -2.9,
+    "week_bps": -10.1,
+    "score": 16.8
   },
   "intraday": {
-    "score": 75.1,
+    "score": 77.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 78.1,
-    "btc_3h_return_pct": 0.43,
+    "btc_1h_rsi": 78.8,
+    "btc_3h_return_pct": 0.67,
     "btc_4h_rsi": 61.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
