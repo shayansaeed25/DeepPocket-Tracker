@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBybTkxdWJkVFJkbzRGX21admkzRlJ5RHBPV1hMelM3YTZkNndfamVKRGx1TzZPSFZ6WGVrSWRRTVZrM2JDR1RlUG1LY0ZBenFhZWtwWXJRaWV6cXBBUkxwZjh5empiR25hR1o0djdmbjNoOWk5ZFc4MnctejNHYmR4YjRhbEVjNmRaZS1oTVZySC1xNmhfeDJHTmdqWW1FOEh6eXFTMkY0QQ?oc=5",
-  "timestamp": 1796569338.7401986,
-  "published_ts": 1796564300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "US Bitcoin ETFs Sit on $30 Billion in Unrealized Losses; Market Cap Falls Below Walmart",
@@ -1268,5 +1258,45 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMkZ6QUlKNkhnZ0NTcldLa25UaUFFZXE2WmcxOHJqcXA5N1FMYnYyeHgtYnhFOUVJQ2JiYlB2WkdkMkxpMUNSVU5pNTVZUEdCM2ZsbDR0bVlXSnNtVWY0RE5iMndZYTY3cDRqX1RIM2dWejUwSnc?oc=5",
   "timestamp": 1796824943.567919,
   "published_ts": 1796823300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Institutional Money Starts Returning to Bitcoin ETFs -- Market Talk",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGNqN09CM3dOYVhUV0FkNkRacUtDN1UtUXhsVG5Ca0Ftb2pUbEgzbXVEekk2UHlUMzVlNFNmaUlnREZVVS02aXQyanpMMWhRdHpnZGNGOEZZaFlBNTJ0UE5mX2g3aVdBUHVrWEpBMmxzbU0yWjFnX0h1Z2tfbGJlZ2psWFJBRlRjeDFMbTBDT0JWN29jOHI1S25lNmxJc09sOFc5Z0YxckVjLU53?oc=5",
+  "timestamp": 1796828548.2782555,
+  "published_ts": 1796826638.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXlZMXAwdTl4cHIyX0s1dnF6ZzRlc2E5SGlaZl9NYkl3NlQ0U2V5SnFXRWh1QmhXWm5paUhRTElmV2dlNWdvanVQd3pCVDIySnlkdERjSFhtUFV1eTZkNlgxUmpmMTZNTVE?oc=5",
+  "timestamp": 1796828548.2791588,
+  "published_ts": 1796807124.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs erase total gains since inception amid crypto turbulence",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFRHZkVJd3hQbFZBSGpfWm9kODR2ZFhxdG9iS1g4ZWRZR0FJUEIzWHlnNS1mUzRHWnkwbFVEQWF0ZGJ3eGNNcUlIX2dycWlXdXZ4Skp3NUxZS3p6SmlzekVuQnNYcjQweUJZbFVXYnRSRUo1amRmMFNzYkN2a294U01Ed3pVUF9hMWw2MEViMnVOZXcxYnhyeUV3N0Q0MDQ2SjBzcEctT01CRHUwcnJXUldYb0UtSU0?oc=5",
+  "timestamp": 1796828548.2793932,
+  "published_ts": 1796827013.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Why Is Ethereum Down Today? ETH Slips Below $1,500, Off 15.5% in a Week as ETF Outflows Continue",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc081MXBnek9LTF9zWkEtSVBIT2hCQ1FkVTlTMTVmOWVmWE5uNWFidi0tX254NC1LYm1fWUdud0JTTmhqcmxpalJTcmMwWTdUaFA1MGFiek1YUGFqajAxQk5GenZiQTlpZktLMmRfVFVMUDJPeHdHVmFaM1FQUHhyOEpFeXJXOThXR1JwS2V0ZUd3ajc1TW9FZHNMbVd3YVBlLXMwdGtnLU9uTUk5RVE?oc=5",
+  "timestamp": 1796828548.2796428,
+  "published_ts": 1796827947.0
  }
 ]
