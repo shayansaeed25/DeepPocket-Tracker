@@ -1,25 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock ETH Staking Fund Reaches $254M in One Week",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGhOVXhQWXFFeWxwU3B1ZTdQX3lsSEtRelhPSVFzNDduLUVFTV81ZkUzNklYdkNDWERmNmdhbEt4a0d5MXFCVG9wUVVmQmpxN2JRSHVYMEc3aXRibHY1WG1qd0lYN0tTZ3pBODVrTTdzZjFTbEhhMlNDMjdyRVpHaUhnc2RRSnpMUUtEeTlOMTlESjNodEllcVNYU3IzaGU1?oc=5",
-  "timestamp": 1796587338.9618847,
-  "published_ts": 1796553624.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin SV rises nearly 19% as crypto sector volatility surges and ETF outflows fuel rebound",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1FoTDY3SzluV09FaTd2V3lEMEJDeFBOcFBpLUxtLTFFb2ZKNm9QWU9fTHJrZWt0bVUxd1hELXVFMkl2aHhsMkhtR3pZeWpZb1NDUzJDbjdsaDdGOTNuQktmek5uQ1VjaFpkcDd1T0t3Q0Jacnh0cXNycXNRSkxWWkhOUEJFSmlTa1NqSVphV19qUV9BendxY0pGcXU?oc=5",
-  "timestamp": 1796587338.9623342,
-  "published_ts": 1796580450.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1408,5 +1388,35 @@
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUx4MTlXcXZzY0tWOVJqTVFWemdWandxLXlFc3ZaZkNmQWwzNDJaUFdnaHJaRnlWTXZzek9nQWgtbW1TR3JIZ3ZzUFhlRW9kOXVnYkZLam1NdlJrb2EyU21Pd0pOdU5YTEk4QUU1NThzYjRuMmQ1bUVEaDRyc00tOTV0d0gtb2UxRmlr?oc=5",
   "timestamp": 1796839341.9018347,
   "published_ts": 1796838260.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+  "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+  "timestamp": 1796846541.370909,
+  "published_ts": 1796843407.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETF\u2019s FINALLY See Some Inflow Relief, Price Jumps Back Above $50K",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVE9udjE1NzBoS3FNQ1V6YUh1cmZMaVlyQVlFc2xiV3JVNk5saER0Zl9iYldpaFp0SUgxSW1tbWFrUXVtN3RHRHJGOTJHb3dUTEdWVEtFamREUV8yOUFoV0hoOGtYb0I0TFVqVE93OWJGZTNCamsxQ0FXS3B5akxLSlhtUVFqRG04UUdfM1dNWWdFcHJnQ2I2RDl6X3pQUXZiNkNfRVZzeGU2VlBhanhIY2lfTlZIeFhJ?oc=5",
+  "timestamp": 1796846542.3772857,
+  "published_ts": 1796843011.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Banks Load Up on Bitcoin ETFs: Wells Fargo Doubles Its Stake to $2.35 Billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpbV9Sd0d6ZzVYeUx4bTdrd0h5aHBzVkIzV1VLMmwyWThxbjd5QzhwdjFFWUZmNTJ3UlBiM0o3cy1EdXV5SWtZVFhHOHMwZmRBamk0SDlNYUpRVGJVY2djZk1MREJGcUFidVhkSXNsMlk5M3BoMlE?oc=5",
+  "timestamp": 1796846543.9641528,
+  "published_ts": 1796806278.0
  }
 ]
