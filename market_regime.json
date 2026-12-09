@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796832146.5796905,
-  "score": -2.6,
+  "computed_at": 1796835744.6498272,
+  "score": 0.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -23.5,
-      "note": "1h ↑ RSI 76 · 4h ↑ RSI 62 · 1d ↓ RSI 35 · 7d -20.7%",
+      "score": -23.0,
+      "note": "1h ↑ RSI 78 · 4h ↑ RSI 62 · 1d ↓ RSI 35 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.2,
-      "note": "112 headlines · 15 bullish / 12 bearish",
+      "score": 5.6,
+      "note": "108 headlines · 13 bullish / 7 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.4,
-      "note": "S&P +0.1% · DXY -0.1% · VIX 21",
+      "score": -0.3,
+      "note": "S&P -0.2% · DXY -0.1% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
-      "score": 15.6,
-      "note": "4.98% · -3 bps 1d · -10 bps 5d · flat",
+      "score": 19.0,
+      "note": "4.97% · -3 bps 1d · -11 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,44 +30,44 @@
       "weight": 0.1
     },
     "global": {
-      "score": 47.1,
-      "note": "mcap +3.1% 24h · BTC dom 55.3%",
+      "score": 54.9,
+      "note": "mcap +3.7% 24h · BTC dom 55.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 6.5,
-      "note": "funding -0.0039% · taker buy 51.2%",
+      "score": 14.2,
+      "note": "funding -0.0067% · taker buy 51.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "✨ The global crypto market cap has slipped below $2 trillion, hitting a low of $1.7 trillion in December! ₿ Bitcoin is d",
+      "impact": "Bearish"
+    },
+    {
       "title": "Crypto Weekly: market plunges on encryption warning, AI risks persist",
       "impact": "Bearish"
     },
     {
-      "title": "Trump berates Fed governors ahead of likely interest-rate hike",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Trump urges Fed officials to lower borrowing costs amid looming rate hike",
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796828556.6259284,
   "last_report_label": "NEUTRAL",
   "us10y": {
-    "level": 4.977,
-    "day_bps": -2.7,
-    "week_bps": -9.9,
-    "score": 15.6
+    "level": 4.971,
+    "day_bps": -3.3,
+    "week_bps": -10.5,
+    "score": 19.0
   },
   "intraday": {
     "score": 86.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 76.9,
-    "btc_3h_return_pct": 1.93,
+    "btc_1h_rsi": 77.5,
+    "btc_3h_return_pct": 2.17,
     "btc_4h_rsi": 61.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
