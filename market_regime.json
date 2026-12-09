@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796781762.277083,
-  "score": -26.2,
+  "computed_at": 1796785346.5065196,
+  "score": -32.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -55.8,
-      "note": "1h ↑ RSI 56 · 4h ↓ RSI 48 · 1d ↓ RSI 27 · 7d -20.7%",
+      "score": -73.5,
+      "note": "1h → RSI 46 · 4h ↓ RSI 45 · 1d ↓ RSI 25 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -20.1,
-      "note": "142 headlines · 5 bullish / 15 bearish",
+      "score": -20.3,
+      "note": "125 headlines · 3 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 9.5,
+      "score": 9.8,
       "note": "S&P +0.5% · DXY -0.0% · VIX 22",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -26.7,
-      "note": "mcap -1.8% 24h · BTC dom 54.5%",
+      "score": -40.2,
+      "note": "mcap -2.7% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.8,
-      "note": "funding -0.0008% · taker buy 48.7%",
+      "score": -1.2,
+      "note": "funding +0.0000% · taker buy 48.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
+      "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Survey expects the Federal Reserve to raise interest rates again next spring; recession risks remain moderate",
       "impact": "Bearish"
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
-      "impact": "Bearish"
-    },
-    {
-      "title": "4 Altcoins Worth Watching After the Crypto Market Crash",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -12.5
   },
   "intraday": {
-    "score": 16.3,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.1,
-    "btc_3h_return_pct": 0.34,
+    "score": -46.7,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 46.2,
+    "btc_3h_return_pct": -0.62,
     "btc_4h_rsi": 46.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 5
 }
