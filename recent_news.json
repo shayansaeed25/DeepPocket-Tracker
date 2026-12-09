@@ -1068,5 +1068,25 @@
   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckZjc1hXWjlsalR5SS1Rak9vV3k5ZUlfU0MyNEo5ZGYwMy0xcDk1eEk4RDVfcS00bmdfWHBKQ1hvNHIzaEEzSTY0UEEyVGJZSkwxaDJhR2tSX3pVOFlGUFM5SXF1dTVETVJQMndZa0J6aEpSV2t4bklYeWk4QkNnVllVTXV1NVdYS2w0dFJSWFN5b3pYNXlOMndIcEhnbU03Y3RTcjZWNllYVUJmd1MyblhSdVlsX1ZTWmdkQWdYM0lyUWk1MjA1VXlsRVVsOUZJcTU2SVpnZkphS1IzQU9PbDk4b0FlQ2Q1eFlXaA?oc=5",
   "timestamp": 1796770941.0744517,
   "published_ts": 1796767352.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcWhsak55SzZVUUo1WGZhQ2wyc0NqQk4xNk55WG4wdmV1SUl3cHh1Y2FOYWpGbWc1R0NSTDJYeWY1QnE2YjdBR2dtSVZyZ0Vud3NtRFNpNTV5VVRpQWp2bjRicHdCX2ZNUXlGN3I4NHNIOF82RWNoZldobldlMkp5WG5aWVRTczR1Tl9nWk1EcWtLT3hmUUdWWXllNUlJS185b3U0SDVtYlRPcEVxYlBZdHBzUkQ5Q2NFbFczMkNSZXlIWUttRGUwWjQ2ZzFWeWhVMjJZX1lIT3BsWXRyRnEtSnE1TmRTYUpnU3pEMW1R?oc=5",
+  "timestamp": 1796774610.2544026,
+  "published_ts": 1796773742.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.41) $29.46 Upside Target on $214M Bitcoin ETF Inflow Snap",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2JLTnJNcVBnUjREbzZkMjI2MHBUTUxXRmxPbG9MSlVBU2dlWnE5TnBxMFZELW1FS08zbDFmaDFPRHdLMWZVMTQtTDJSMzU4elZnN1Vvdzh6RXlveTBnXzhkMlRTSEcydHA5cV9KNU9IVzQwYnI3NVFOTEVETHJxbG9ZZ0s2SkpuY1hCdkt0QmlKVE1sOGRhYzhFa2hsLWRXVGJfeFFTdk9lYTdFb0xjZ2lueEF2WFgz?oc=5",
+  "timestamp": 1796774610.254654,
+  "published_ts": 1796764745.0
  }
 ]

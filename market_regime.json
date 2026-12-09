@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796770946.422678,
-  "score": -28.7,
+  "computed_at": 1796774615.2622561,
+  "score": -30.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -56.8,
-      "note": "1h ↑ RSI 54 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.4%",
+      "score": -57.8,
+      "note": "1h ↑ RSI 52 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -24.1,
-      "note": "143 headlines · 9 bullish / 18 bearish",
+      "score": -25.8,
+      "note": "141 headlines · 4 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 7.6,
+      "score": 7.3,
       "note": "S&P +0.5% · DXY +0.1% · VIX 22",
       "weight": 0.1
     },
@@ -25,32 +25,32 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -17.4,
-      "note": "Fear & Greed 7 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -24.2,
+      "note": "Fear & Greed 5 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -45.6,
-      "note": "mcap -3.0% 24h · BTC dom 54.4%",
+      "score": -51.6,
+      "note": "mcap -3.4% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.4,
-      "note": "funding -0.0005% · taker buy 48.9%",
+      "score": -0.6,
+      "note": "funding -0.0007% · taker buy 48.8%",
       "weight": 0.1
     }
   },
   "headlines": [
-    {
-      "title": "Bitcoin falls 22% in a week as ETF outflows and liquidations hit crypto market",
-      "impact": "Bearish"
-    },
     {
       "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
       "impact": "Bearish"
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
+      "impact": "Bearish"
+    },
+    {
+      "title": "4 Altcoins Worth Watching After the Crypto Market Crash",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -12.5
   },
   "intraday": {
-    "score": 32.6,
+    "score": 0.7,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 54.1,
-    "btc_3h_return_pct": -0.25,
-    "btc_4h_rsi": 48.0,
-    "btc_4h_above_ema20": true,
+    "btc_1h_rsi": 50.5,
+    "btc_3h_return_pct": -0.37,
+    "btc_4h_rsi": 46.3,
+    "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": false
   },
-  "fear_greed_value": 7
+  "fear_greed_value": 5
 }
