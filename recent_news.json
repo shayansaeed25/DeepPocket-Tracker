@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Blackrock Collegeadvantage 529 Plan - Ishares Core 1-5 Year USD Bond ETF (CIVJX)",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KY1NRV3J1LWs1bjhEYXZtY2dERWtkMlJBV0lIWGplTkxudm1rbjVrdnJZQlFnU0ljWEdQRW1sdmxSNDZKbmg0MDdMcDBCdm1xNDBQaWw0UUxETzdPVU1r?oc=5",
-  "timestamp": 1796540539.499894,
-  "published_ts": 1796505130.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin Slides as Liquidations and ETF Outflows Compound Quantum Fears",
@@ -1148,5 +1138,15 @@
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05LXVjNHdYYjFSWWt1UWxfLUk4RDg5eW1ZMFp3UWhtUXJYQmtlV2paNXJ5ZEZsbHV3TnpsN3h6U1ZPQXNpdWZsTURiUUhKaWtXSkZ3RHdvbzN6U3VDMExVM05HM3NDQ1JZQTFKaFJybWZtX1U0WVpV?oc=5",
   "timestamp": 1796797640.0192754,
   "published_ts": 1796796300.0
+ },
+ {
+  "coin": "SOL",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Solana Price Forecast: SOL struggles as ETF outflows return",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE9OMldGbzlXSlFDNTVTSVNPbWJSNjBZOFJMZFAzcjE1TEZ3MHJxQ1kyS19lZUhNUEFwdG9mMGUzSXBEa3pxSTd6VEZLeWFIQXVpNnZpVUQtUzRIX1JLNGI1blpUaWoxaUZJbUFldkNCVHRFcmkwR19TNTctT2NVRHdSX2Q1R0ZFUy1GM1U0OHZMcmNzREFycDJDN3ZUQTVKZFlTeWphOHBFUHRlbDFWRXhjQ1Y5dm1lYzc5NW8yTDVBbmpMQVE?oc=5",
+  "timestamp": 1796799741.8526921,
+  "published_ts": 1796797350.0
  }
 ]
