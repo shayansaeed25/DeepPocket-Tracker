@@ -381,19 +381,26 @@ def settle_open(fetch_klines):
         if not klines:
             still_open.append(trade)
             continue
-        latest_idx = max(0, len(klines.get("close", [])) - 2)
-        if klines.get("close"):
-            trade["last_price"] = klines["close"][latest_idx]
-            trade["last_checked_ts"] = klines.get("open_time", [0])[latest_idx]
+        open_times = klines.get("open_time", [])
+        highs = klines.get("high", [])
+        lows = klines.get("low", [])
+        closes = klines.get("close", [])
+        if closes:
+            latest_idx = max(0, len(closes) - 2)
+            trade["last_price"] = closes[latest_idx]
+            if latest_idx < len(open_times):
+                trade["last_checked_ts"] = open_times[latest_idx]
         entry_ts = trade.get("created_ts", 0)
         hits = []
         direction = trade.get("direction", "LONG")
         tp1, tp2 = (float(trade[k]) for k in ("take_profit_1", "take_profit_2"))
-        closed_count = max(0, len(klines.get("open_time", [])) - 1)  # ignore the in-progress candle
-        for i, candle_ts in enumerate(klines.get("open_time", [])[:closed_count]):
+        # ignore the in-progress candle and never index past the shortest OHLC array
+        closed_count = max(0, min(len(open_times), len(highs), len(lows), len(closes)) - 1)
+        for i in range(closed_count):
+            candle_ts = open_times[i]
             if candle_ts <= max(entry_ts, trade.get("checked_through_ts", 0)):
                 continue
-            hi, lo = klines["high"][i], klines["low"][i]
+            hi, lo = highs[i], lows[i]
             stop = float(trade["stop_loss"])
             entry_px = _number(trade.get("price"))
             if entry_px > 0:   # peak profit / worst drawdown since entry, in % of entry

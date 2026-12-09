@@ -136,17 +136,24 @@ def _adx_14(highs: list[float], lows: list[float], closes: list[float], period: 
             abs(float(lows[i]) - float(closes[i - 1])),
         )
         trs.append(tr)
+    # Wilder-smoothed running totals (seeded from the first `period` directional moves)
+    atr_sum = sum(trs[1 : period + 1])
+    p_sum = sum(plus_dm[1 : period + 1])
+    m_sum = sum(minus_dm[1 : period + 1])
     dx_vals: list[float] = []
-    for i in range(period, n):
-        atr_m = sum(trs[i - period + 1 : i + 1]) / period
-        p_m = sum(plus_dm[i - period + 1 : i + 1]) / period
-        m_m = sum(minus_dm[i - period + 1 : i + 1]) / period
-        p_di = 100.0 * p_m / (atr_m + 1e-9)
-        m_di = 100.0 * m_m / (atr_m + 1e-9)
+    for i in range(period + 1, n):
+        atr_sum = atr_sum - atr_sum / period + trs[i]
+        p_sum = p_sum - p_sum / period + plus_dm[i]
+        m_sum = m_sum - m_sum / period + minus_dm[i]
+        p_di = 100.0 * p_sum / (atr_sum + 1e-9)
+        m_di = 100.0 * m_sum / (atr_sum + 1e-9)
         dx_vals.append(100.0 * abs(p_di - m_di) / (p_di + m_di + 1e-9))
     if len(dx_vals) < period:
         return None
-    return round(sum(dx_vals[-period:]) / period, 2)
+    adx = sum(dx_vals[:period]) / period
+    for dx in dx_vals[period:]:
+        adx = (adx * (period - 1) + dx) / period
+    return round(adx, 2)
 
 
 def _detect_recent_smc(
@@ -191,19 +198,27 @@ def _detect_recent_smc(
 
 
 def _rsi(closes: list[float], period: int = 14) -> float | None:
-    if len(closes) <= period:
+    """Wilder's RSI(period) at the latest bar (matches screener.rsi)."""
+    n = len(closes)
+    if n <= period:
         return None
     gains = 0.0
     losses = 0.0
-    for i in range(len(closes) - period, len(closes)):
+    for i in range(1, period + 1):
         diff = float(closes[i]) - float(closes[i - 1])
         if diff > 0:
             gains += diff
         else:
             losses -= diff
-    if losses <= 1e-12:
+    avg_gain = gains / period
+    avg_loss = losses / period
+    for i in range(period + 1, n):
+        diff = float(closes[i]) - float(closes[i - 1])
+        avg_gain = (avg_gain * (period - 1) + (diff if diff > 0 else 0.0)) / period
+        avg_loss = (avg_loss * (period - 1) + (-diff if diff < 0 else 0.0)) / period
+    if avg_loss <= 1e-12:
         return 100.0
-    rs = (gains / period) / (losses / period)
+    rs = avg_gain / avg_loss
     return round(100.0 - (100.0 / (1.0 + rs)), 2)
 
 
@@ -1229,7 +1244,7 @@ def evaluate_at_index(
         and (lower_wick_ratio >= MIN_SWEEP_WICK_RATIO or price > open_p)
         and vol_ratio >= MIN_SWEEP_VOL_RATIO
         and max(buy_share_1, buy_share_2) >= BULLISH_CVD_MIN_BUY_SHARE
-        and (btc_bearish_bias is False)
+        and (btc_bearish_bias is not True)
         and price >= ema50 * 0.992
         and not oi_quad["blocks_long"]
     )
@@ -1351,7 +1366,7 @@ def evaluate_at_index(
         not (rsi_val is not None and rsi_val > 80.0 and price_chg_4b >= 4.5)
         and not oi_quad["blocks_long"]
     )
-    is_bullish_structure = price > ema20 >= ema50 and (btc_bearish_bias is False)
+    is_bullish_structure = price > ema20 >= ema50 and (btc_bearish_bias is not True)
     broke_resistance = price > resistance_ceiling and price > open_p
     strong_bull_displacement = (0.55 * atr_val <= body <= 1.85 * atr_val) and vol_ratio >= MIN_BREAKDOWN_VOL_RATIO
     aggressive_buyers = max(buy_share_1, buy_share_2) >= BULLISH_CVD_MIN_BUY_SHARE and cvd_z >= 1.1
@@ -1410,7 +1425,7 @@ def evaluate_at_index(
     # -------------------------------------------------------------------------
     prev_high = float(highs[idx - 1])
     prev_low = float(lows[idx - 1])
-    touched_ema20_short = max(high_p, prev_high) >= ema20 * 0.996 and max(high_p, prev_high) <= ema50 * 1.006
+    touched_ema20_short = max(high_p, prev_high) >= ema20 * 0.996 and max(high_p, prev_high) <= ema20 * 1.004
     bearish_pullback = (
         ema20 < ema50
         and touched_ema20_short
@@ -1469,7 +1484,7 @@ def evaluate_at_index(
                 },
             })
 
-    touched_ema20_long = min(low_p, prev_low) <= ema20 * 1.004 and min(low_p, prev_low) >= ema50 * 0.994
+    touched_ema20_long = min(low_p, prev_low) <= ema20 * 1.004 and min(low_p, prev_low) >= ema20 * 0.996
     bullish_pullback = (
         ema20 > ema50
         and touched_ema20_long
@@ -1479,7 +1494,7 @@ def evaluate_at_index(
         and vol_ratio >= 1.10
         and max(buy_share_1, buy_share_2) >= 0.515
         and (rsi_val is None or rsi_val >= 35.0)
-        and (btc_bearish_bias is False)
+        and (btc_bearish_bias is not True)
         and not oi_quad["blocks_long"]
     )
     if bullish_pullback:

@@ -51,6 +51,9 @@ RSS_FEEDS = [
     "https://www.theblock.co/rss.xml",
     "https://cryptopotato.com/feed/",
     "https://news.google.com/rss/search?q=cryptocurrency+OR+bitcoin+OR+ethereum+OR+crypto+etf+when:1d&hl=en-US&gl=US&ceid=US:en",
+    # US / world macro tape (Fed, inflation, tariffs, recession, geopolitics) - only headlines that also hit
+    # CRYPTO_OR_MACRO_RELEVANCE survive is_noise_headline(), so this widens macro coverage without adding noise.
+    "https://news.google.com/rss/search?q=federal+reserve+OR+inflation+OR+tariff+OR+recession+OR+stock+market+OR+geopolitics+when:1d&hl=en-US&gl=US&ceid=US:en",
 ]
 
 EXCLUDED_BASE_ASSETS = set()

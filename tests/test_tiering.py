@@ -74,7 +74,8 @@ class StateAndBoardTests(unittest.TestCase):
 
 
 def write_journal(path, rows):
-    cols = ["event_id", "event_time_utc", "symbol", "scanner", "outcome", "realized_pnl_usd"]
+    cols = ["event_id", "event_time_utc", "symbol", "scanner", "outcome", "realized_pnl_usd",
+            "cost_usd", "net_pnl_usd"]
     with open(path, "w", newline="", encoding="utf-8") as h:
         w = csv.DictWriter(h, fieldnames=cols)
         w.writeheader()
@@ -87,12 +88,14 @@ class JournalTests(unittest.TestCase):
             path = os.path.join(d, "j.csv")
             rows = [{"event_id": f"e{i}", "event_time_utc": "2026-10-10T05:00:00+00:00", "symbol": "XUSDT",
                      "scanner": "STRATEGY · WATCH ONLY · Smart Vector", "outcome": "SL_HIT",
-                     "realized_pnl_usd": "-3"} for i in range(4)]
+                     "realized_pnl_usd": "-3", "cost_usd": "0.30", "net_pnl_usd": "-3.30"} for i in range(4)]
             rows.append({"event_id": "old", "event_time_utc": "2026-10-09T05:00:00+00:00", "symbol": "YUSDT",
-                         "scanner": "WHALE FLOW · ON-CHAIN DEX", "outcome": "TP2_HIT", "realized_pnl_usd": "9"})
+                         "scanner": "WHALE FLOW · ON-CHAIN DEX", "outcome": "TP2_HIT", "realized_pnl_usd": "9",
+                         "cost_usd": "0.30", "net_pnl_usd": "8.70"})
             rows.append(dict(rows[0]))                                  # duplicate row must not double count
             write_journal(path, rows)
-            self.assertEqual(t.daily_realized_pnl(path, utc(12)), -12.0)
+            # The daily loss limit works on NET P&L (fee-adjusted), so 4 x -3.30 = -13.20, not the gross -12.0.
+            self.assertEqual(t.daily_realized_pnl(path, utc(12)), -13.2)
             self.assertIn("watch-only", t.loss_limit_reason(path, utc(12)))
             cards = {c["name"]: c for c in t.scorecard(path)}
             self.assertEqual(cards["FT · Smart Vector"]["trades"], 4)

@@ -554,7 +554,7 @@ def build_terminal(output_path: Path | None = None) -> Path:
     out = Path(output_path) if output_path else TERMINAL_OUT
     out.parent.mkdir(parents=True, exist_ok=True)
     data = collect_terminal_data()
-    data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\/")
+    data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     out.write_text(HTML_TEMPLATE.replace("__DATA_JSON__", data_json), encoding="utf-8")
     return out
 

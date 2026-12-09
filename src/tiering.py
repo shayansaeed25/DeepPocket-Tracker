@@ -146,6 +146,24 @@ def _num(value):
         return None
 
 
+FEE_ROUND_TRIP_PCT = 0.30   # fallback round-trip cost (%) for rows written before net_pnl_usd existed
+
+
+def _net_pnl(row):
+    """Fee-adjusted P&L for a closed row: the daily loss limit works on NET P&L, never gross.
+    Prefer the journal's own net_pnl_usd; otherwise gross minus the booked cost, or a fee fallback."""
+    net = _num(row.get("net_pnl_usd"))
+    if net is not None:
+        return net
+    gross = _num(row.get("realized_pnl_usd"))
+    if gross is None:
+        return None
+    cost = _num(row.get("cost_usd"))
+    if cost is None:
+        cost = (_num(row.get("position_size_usd")) or 100.0) * FEE_ROUND_TRIP_PCT / 100.0
+    return gross - cost
+
+
 def read_closed(journal_path, extra_rows=None):
     """Closed-trade rows (terminal outcome with a realized P&L), de-duplicated by event id + outcome."""
     rows, seen = [], set()
@@ -159,7 +177,7 @@ def read_closed(journal_path, extra_rows=None):
     for row in rows:
         if row.get("outcome") not in TERMINAL:
             continue
-        pnl = _num(row.get("realized_pnl_usd"))
+        pnl = _net_pnl(row)
         when = _parse(row.get("event_time_utc"))
         if pnl is None or when is None:
             continue

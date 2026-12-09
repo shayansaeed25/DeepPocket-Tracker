@@ -158,7 +158,7 @@ def score_btc_trend(k1h, k4h, k1d):
     """-100..+100 from EMA structure + RSI on three timeframes plus the 7-day return."""
     parts, weights, notes = [], [], []
     for name, k, w, slow in (("1h", k1h, 0.25, 50), ("4h", k4h, 0.35, 50), ("1d", k1d, 0.40, 200)):
-        closes = (k or {}).get("close") or []
+        closes = ((k or {}).get("close") or [])[:-1]  # closed candles only (no repaint)
         if len(closes) < slow + 5:
             slow = 50
         if len(closes) < 55:

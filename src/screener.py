@@ -18,11 +18,12 @@ four institutional pillars:
   4. Proven Institutional Execution Gates (Validated on Oct 17–27 Dataset:
      85.7% Win Rate, Profit Factor 4.90):
      - Blocks Asia Dead-Zone (`22:00–05:00 UTC` / `03:00–10:00 AM PKT`) entries.
-     - Enforces Spot Taker CVD Alignment (`SELL` requires `taker_buy_share <= 50.5%`,
-       `BUY` requires `taker_buy_share >= 52.0%`).
-     - Enforces Minimum Volume Expansion (`volume_ratio >= 1.15`).
-     - Blocks `MIXED` / `COUNTER-TREND` H4+D1 setups and blocks `BUY` setups when
-       BTC/Market Regime is Bearish (`score <= -8`).
+     - Enforces Spot Taker CVD Alignment (`SELL` requires `taker_buy_share <= 49.0%`,
+       `BUY` requires `taker_buy_share >= 51.0%`).
+     - Enforces Minimum Volume Expansion (`volume_ratio >= 1.20`).
+     - Blocks `MIXED` / `COUNTER-TREND` H4+D1 setups and only trades with a DECISIVE
+       BTC/Market Regime backdrop (`|score| >= 20`; `BUY` needs `score >= +20`,
+       `SHORT` needs `score <= -20`).
      - Strict 1-to-1 sync between Discord Alerts and Google Sheets `Positions`.
 """
 
@@ -55,11 +56,16 @@ ONCHAIN_DEX_LIVE_ENABLED = os.environ.get("ENABLE_ONCHAIN_DEX_LIVE", "0") == "1"
 MOVERS_LIVE_SCAN_ENABLED = os.environ.get("ENABLE_MOVERS_LIVE", "0") == "1"       # Disabled: prevents bottom-chasing
 ONLY_ALERT_TIER_AB = True
 LIVE_SCAN_TOP_N = 30           # Restrict live scan to Top 30 high-liquidity pairs
-MIN_STRATEGY_VOLUME_RATIO = 1.10
-SELL_MAX_TAKER_BUY_PCT = 49.5  # Require sellers in control (<49.5% taker buy) on SHORTs
-BUY_MIN_TAKER_BUY_PCT = 50.5   # Require buyers in control (>50.5% taker buy) on LONGs
-BEARISH_REGIME_NO_BUY_SCORE = -8.0
-BULLISH_REGIME_NO_SELL_SCORE = 10.0
+MIN_STRATEGY_VOLUME_RATIO = 1.20  # v8.1: require real volume expansion (a 1.1x blip is noise)
+SELL_MAX_TAKER_BUY_PCT = 49.0  # Require clearer sellers in control (<49.0% taker buy) on SHORTs
+BUY_MIN_TAKER_BUY_PCT = 51.0   # Require clearer buyers in control (>51.0% taker buy) on LONGs
+# DECISIVE regime backdrop - the single source of truth for directional gating. Data-backed: choppy
+# |score| < 20 regimes ran ~20% WR while an aligned regime at |score| >= 20 ran ~89% WR (86 live trades).
+# Both the dispatch gate AND the btc_bearish_bias flag below read this one value so the scanner can
+# never disagree with itself about which way the market is leaning.
+REGIME_DECISIVE_SCORE = 20.0
+BEARISH_REGIME_NO_BUY_SCORE = -REGIME_DECISIVE_SCORE
+BULLISH_REGIME_NO_SELL_SCORE = REGIME_DECISIVE_SCORE
 LIVE_REQUIRE_CONSENSUS = True      # v7.0: Solo signals had 40% SL rate (+$0.44) vs Consensus 26% SL (+$61.88)
 SHORT_MIN_RSI_FLOOR = 20.0         # v7.1 calibrated: only block extreme capitulation (<20), keep RSI 24-31 trend wins!
 LONG_MAX_RSI_CEILING = 80.0        # v7.1 calibrated: only block blow-off tops (>80)
@@ -398,10 +404,10 @@ def passes_institutional_v3_gates(
     # Validated on 86 live trades: choppy transition regimes (-20..+20) had 20% WR (-$7.63) vs <= -20 ALIGNED 88.9% WR.
     if isinstance(CURRENT_REGIME, dict) and CURRENT_REGIME.get("score") is not None:
         r_score = float(CURRENT_REGIME["score"])
-        if is_long and (not is_wz_reversal) and r_score < 20.0:
-            return False, f"BUY blocked outside decisive bullish regime ({r_score:+.1f} < +20.0)"
-        if (not is_long) and r_score > -20.0:
-            return False, f"SELL blocked outside decisive bearish regime ({r_score:+.1f} > -20.0)"
+        if is_long and (not is_wz_reversal) and r_score < REGIME_DECISIVE_SCORE:
+            return False, f"BUY blocked outside decisive bullish regime ({r_score:+.1f} < +{REGIME_DECISIVE_SCORE:.0f})"
+        if (not is_long) and r_score > -REGIME_DECISIVE_SCORE:
+            return False, f"SELL blocked outside decisive bearish regime ({r_score:+.1f} > -{REGIME_DECISIVE_SCORE:.0f})"
         if market_regime.yield_blocks_signal(CURRENT_REGIME, is_long):
             return False, "US 10Y Treasury Yield headwind moving against signal direction"
 
@@ -1432,7 +1438,10 @@ def load_recent_signals():
         for line in f:
             parts = line.strip().split(",")
             if len(parts) == 2:
-                out[parts[0]] = float(parts[1])
+                try:
+                    out[parts[0]] = float(parts[1])
+                except ValueError:
+                    continue
     return out
 
 
@@ -1461,7 +1470,8 @@ def prune_and_check_with_hours(state, key, cooldown_hours):
     for k in list(state.keys()):
         if now - state[k] > _cooldown_hours_for_key(k) * 3600:
             del state[k]
-    if key in state:
+    effective_hours = max(cooldown_hours, _cooldown_hours_for_key(key))
+    if key in state and now - state[key] <= effective_hours * 3600:
         return False
     state[key] = now
     return True
@@ -1574,6 +1584,7 @@ def send_discord_signal(signal):
     if signal.get("confluence"):
         fields.append({"name": "Multi-Timeframe", "value": "Confirmed on 2+ timeframes", "inline": True})
 
+    details = signal.get("details") if isinstance(signal.get("details"), dict) else {}
     cat_bias = details.get("news_catalyst_bias")
     cat_align = details.get("news_catalyst_alignment")
     cat_hl = details.get("news_catalyst_headline")
@@ -2202,6 +2213,8 @@ def main():
 
             except requests.RequestException as e:
                 print(f"Error on {symbol} ({timeframe}): {e}", file=sys.stderr)
+            except Exception as e:  # never let one bad symbol/timeframe abort the whole scan
+                print(f"Unexpected error on {symbol} ({timeframe}): {type(e).__name__}: {e}", file=sys.stderr)
             time.sleep(SLEEP_BETWEEN_CALLS)
         raw_coin_candidates.append((symbol, strategy_candidates))
 

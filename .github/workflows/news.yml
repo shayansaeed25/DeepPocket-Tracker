@@ -1,7 +1,11 @@
 name: DeepPocket Tracker News Watch
 
 on:
-  workflow_dispatch: {}   # Manual trigger only (news now runs bundled inside hourly scan.yml to save ~1,500 Actions mins/month)
+  schedule:
+    - cron: "15,45 * * * *"   # Global/US news re-checked every 30 min (:15/:45, offset from scan's :03)
+                              # so breaking macro headlines reach the signal gates sooner; scan.yml still
+                              # bundles a news run at :03 too. Matches the README cadence table.
+  workflow_dispatch: {}       # Manual trigger still supported
 
 permissions:
   contents: write
