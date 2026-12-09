@@ -1088,5 +1088,25 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2JLTnJNcVBnUjREbzZkMjI2MHBUTUxXRmxPbG9MSlVBU2dlWnE5TnBxMFZELW1FS08zbDFmaDFPRHdLMWZVMTQtTDJSMzU4elZnN1Vvdzh6RXlveTBnXzhkMlRTSEcydHA5cV9KNU9IVzQwYnI3NVFOTEVETHJxbG9ZZ0s2SkpuY1hCdkt0QmlKVE1sOGRhYzhFa2hsLWRXVGJfeFFTdk9lYTdFb0xjZ2lueEF2WFgz?oc=5",
   "timestamp": 1796774610.254654,
   "published_ts": 1796764745.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Franklin Bitcoin ETF (EZBC) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHBQeVpFeThzVDZKTk5kcEpTUXRRbF9zZjVqRkhGQlZpTG91aU5XMTZlaTVQQ1RPZDlnWG8tMUc0RVl6SUlKUmVtdEpkY0ZUTXBmN3BGUy1YTS1ORDVFZEZwZ0YtV1FPWk1XQmNnUklWVE5GQjhuZ2R2VDkzMlhiZHRIWjg?oc=5",
+  "timestamp": 1796781753.9759295,
+  "published_ts": 1796727841.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Log $214 Million in Net Inflows",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
+  "timestamp": 1796781753.9761705,
+  "published_ts": 1796763640.0
  }
 ]
