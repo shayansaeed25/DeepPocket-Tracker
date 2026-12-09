@@ -1218,5 +1218,55 @@
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZzd5UXN1ZkpyOFBvdkYxOFgydkNGOVFVTHd1dnlzcUNEMFllTDE2ZHEwN3BUNWpKNlN0ajhwLWY4Vk9ObGVEX1hUNFJXMGtZNE5qTXZENElLYUlJTzNyVDJkMEFCMkIz?oc=5",
   "timestamp": 1796821342.1498508,
   "published_ts": 1796808416.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+  "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+  "timestamp": 1796824940.5710382,
+  "published_ts": 1796823605.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+  "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+  "timestamp": 1796824940.5725315,
+  "published_ts": 1796821378.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Almost $400 Million in Liquidations as Bitcoin (BTC) Pushes $50K",
+  "link": "https://cryptopotato.com/almost-400-million-in-liquidations-as-bitcoin-btc-pushes-50k/",
+  "timestamp": 1796824941.479945,
+  "published_ts": 1796823757.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Draw $418 Million, Biggest Inflow Since Oct. 21",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYM2s4NG5wSnNSTDNMMk9MR19YOURZSlZvRkZSdmh4a21PcXNRT3JjS09OMlUyMHFiSlppcVVCNXNRRlk4c21zOXVsRlU1UmJCdHlrVWdhU3Z6OGtpNTljcS11QzhPRnU3bC01TjVrMGo4MWs?oc=5",
+  "timestamp": 1796824942.965736,
+  "published_ts": 1796824500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull In $632 Million in Two Days, Snapping Six-Week $7.8 Billion Drain",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMkZ6QUlKNkhnZ0NTcldLa25UaUFFZXE2WmcxOHJqcXA5N1FMYnYyeHgtYnhFOUVJQ2JiYlB2WkdkMkxpMUNSVU5pNTVZUEdCM2ZsbDR0bVlXSnNtVWY0RE5iMndZYTY3cDRqX1RIM2dWejUwSnc?oc=5",
+  "timestamp": 1796824943.567919,
+  "published_ts": 1796823300.0
  }
 ]

@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796821346.3400571,
-  "score": -19.5,
+  "computed_at": 1796824947.748866,
+  "score": -16.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -45.3,
-      "note": "1h ↑ RSI 72 · 4h ↓ RSI 58 · 1d ↓ RSI 33 · 7d -20.7%",
+      "score": -45.4,
+      "note": "1h ↑ RSI 72 · 4h ↓ RSI 58 · 1d ↓ RSI 32 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.8,
-      "note": "133 headlines · 11 bullish / 14 bearish",
+      "score": -13.5,
+      "note": "131 headlines · 12 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 6.4,
+      "score": 9.0,
       "note": "S&P +0.5% · DXY -0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": -12.5,
-      "note": "5.00% · +0 bps 1d · -5 bps 5d · flat",
+      "score": 17.9,
+      "note": "4.97% · -3 bps 1d · -10 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,44 +30,44 @@
       "weight": 0.1
     },
     "global": {
-      "score": -2.2,
+      "score": -2.1,
       "note": "mcap -0.1% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.6,
-      "note": "funding -0.0008% · taker buy 49.2%",
+      "score": 3.0,
+      "note": "funding +0.0006% · taker buy 50.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Fed poised to unveil rate hike, updated policymaker projections",
-      "impact": "Bearish"
-    },
-    {
       "title": "Trump berates Fed governors ahead of likely interest-rate hike",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rat",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Fed poised to unveil rate hike, updated policymaker projections",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1796799749.7071536,
+  "last_report_ts": 1796824950.431073,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.004,
-    "day_bps": 0.0,
-    "week_bps": -5.0,
-    "score": -12.5
+    "level": 4.973,
+    "day_bps": -3.1,
+    "week_bps": -10.3,
+    "score": 17.9
   },
   "intraday": {
-    "score": 78.1,
+    "score": 77.8,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 71.4,
-    "btc_3h_return_pct": 2.99,
+    "btc_1h_rsi": 71.2,
+    "btc_3h_return_pct": 2.13,
     "btc_4h_rsi": 53.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
