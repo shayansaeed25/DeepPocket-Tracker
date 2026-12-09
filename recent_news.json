@@ -3,36 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slides as Liquidations and ETF Outflows Compound Quantum Fears",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORzM5UmEtMW54cGMyaHZxMXRRaGdtNlhaSjdpZW4xRU5hdlVyWXdmT2dqdWxLNWVwMFZ5VWN3Rnhfbk1BSExCb0htWl95czctbkpZdkZRYkhJWllMTGdycmNIOXR5TXhWbm42TEdBbnRNSWtTdW5OSkYwUHcyVnVkU2xzM1RuY2lYOTlkV29xUWQyLWQzTXY3ck1qN1Z3QkhHeVZzd3A2NFZyb05CakthOWRWX1ZLMFFXU0l4SUxoN1ppWGpjNS1CcmJTTlFyQQ?oc=5",
-  "timestamp": 1796544164.398314,
-  "published_ts": 1796520780.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin crash \u2014 Crypto Drop Deepens as ETF Outflows and Margin Calls Spark Fresh Fears",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzFJZHBkUXU0WGJhYS14bExFdGdPTVpKX3pNdFdYbXhOeUdjSkZ6OXdwME5LekZSSnplSlFIVUhyWlZyZldCcEhZaEc3RjBIQS1hVG91REltRkkwcWdwcDN3cGEyVE0xaFB2NA?oc=5",
-  "timestamp": 1796544165.2114592,
-  "published_ts": 1796542904.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock's Bitcoin ETF shrank 16.5 times faster than its gold fund during November's selloff",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDFsb2xEekFhZ0VwZzkxQ1plYno5SjRUZDhOcTJTT0dwQkpZWldQZ0ZSOG56SEJTbHBSTENZcDRVc29jSG9obVlteTE0MURrUXI2ejYtSEZKX1dsblYtcU4ySmJnU1dhYmViSmRJMzRFbDM1RkVmNkxVWEk0OHpBV0hJYUhwRDdvVzdPazh1a3pkVW5mZXc?oc=5",
-  "timestamp": 1796547739.6391382,
-  "published_ts": 1796546452.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs face $35B in paper losses as Wall Street\u2019s crypto bet turns sour",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xc0Zrdno4dXo2dU1iN0txOE9ocXRTb0xEUk1NYzNpZk1ZTU16Nm81ZC1hOHNjc0pueWJZdUhTRkdON0NuSlRhNm1lLUF5YzY5dFVqem5kMy1KZ3pHMVdzNDNWZTVCU3h2V3NuaUQwSG9HT1ppY1FDQQ?oc=5",
@@ -1158,5 +1128,25 @@
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2JENWZ1aHVoQk1zSVBDUmZIYjBvZW9TcW1mZUkxSDdPMkJQUEtVY2UwZkY4ODQwcHB1N1QyMXB1U2IwbVhYX2owcy01UkliTm15V0c5MkR3MU5GMERxWUlOSkxYNERiWEsxclU4N09WNnh0UVZPbXRHM0FkN0pvRl91akRvd0VPc1VENUI5cWhkX3NmRG5GM1ExdXNDUXBpdVNr?oc=5",
   "timestamp": 1796803341.5470428,
   "published_ts": 1796799728.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+  "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1796806940.3281732,
+  "published_ts": 1796804400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ3BTeE1CNTNZdlpGaElQWl9ibFBMLU5ralg4X1NWREw3WkhSQ01ubmp3N19ORDRzNkRMdWVHMFVDM2RIWFBRNjFYRExnRl9idGhtWDRYYVd5Y0hsSUc0WHFZLTVDOXMwSW1rUFEzUjdobjJkQ3pnNWM3WXZmeHZfd2Q1RVlXS0xiaUprNjA4UF8xNjdEMnhOS0wyTUVxWkRvVHhDYTVQNE1jWmtzNjBTUnl2aUcxLXh4Vk1MakdNZjNMVUtUOEFsUlhFT0ViMTJ3V1F0bEVUUVBpNnBF?oc=5",
+  "timestamp": 1796806941.582919,
+  "published_ts": 1796804377.0
  }
 ]
