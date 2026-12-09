@@ -1148,5 +1148,35 @@
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ3BTeE1CNTNZdlpGaElQWl9ibFBMLU5ralg4X1NWREw3WkhSQ01ubmp3N19ORDRzNkRMdWVHMFVDM2RIWFBRNjFYRExnRl9idGhtWDRYYVd5Y0hsSUc0WHFZLTVDOXMwSW1rUFEzUjdobjJkQ3pnNWM3WXZmeHZfd2Q1RVlXS0xiaUprNjA4UF8xNjdEMnhOS0wyTUVxWkRvVHhDYTVQNE1jWmtzNjBTUnl2aUcxLXh4Vk1MakdNZjNMVUtUOEFsUlhFT0ViMTJ3V1F0bEVUUVBpNnBF?oc=5",
   "timestamp": 1796806941.582919,
   "published_ts": 1796804377.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+  "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+  "timestamp": 1796810538.832627,
+  "published_ts": 1796807791.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Wise Origin Bitcoin Fund (FBTC) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBES1ZiSENsR0pyTnh6QU1GSGNnMFFkeEFQbDNjSGJxOFZXUWY4WDJzc19KVm5oMWx4YjFvSFVBc3Q3Mk54aEUyRDZjWU9ZcUJ3SXc?oc=5",
+  "timestamp": 1796810540.5321918,
+  "published_ts": 1796804252.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Attract $632 Million in Two Days, BTC Eyes $50,000",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaU5VTjk1RHB6aW81SGVRa3p1RHFBUmFiSjk5NThNUS1pSkZMZHhBUVFGNDVkRHJ6cmtUNkRHaVRwRGNEU3hFYm9jaU9rbFA1TGh0Z01EWGxQMHZjbUs4RWhoR28xbjJGR1FOQ0s0Wlk2dUcxMG1GdGpZTjVWRzF0VDk1ZkhiSmxoSXdVRjB0NjNQR28?oc=5",
+  "timestamp": 1796810540.5323966,
+  "published_ts": 1796808510.0
  }
 ]
