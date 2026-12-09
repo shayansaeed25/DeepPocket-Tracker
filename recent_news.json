@@ -1378,5 +1378,35 @@
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUJ1dTJZM1l3b3dUblplY0dlZ0tmQmFhclVhcDVyem5WRS1FU2lZUU1hZjNVcGVqcEMxNTBNdjBvU0YzckNxV3dzRnpKLTg2R0JZT1Y1LVZFNkxReVFUTTBBVTN4WUZpUXM0OC1CN1ZsaWYxSXhUNldWTXBNY1JRUFRjYnFmMklQ?oc=5",
   "timestamp": 1796835739.7659526,
   "published_ts": 1796796319.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+  "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+  "timestamp": 1796839339.425229,
+  "published_ts": 1796836744.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Michael Burry\u2019s Tax-Loss Warning Puts BlackRock\u2019s $3.4 Billion Bitcoin ETF Outflows in Focus",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVZsbS1QeHdSRVJXZmlZVXZOalktSzdJdlJIVzUzZEk1SEk0VUs5MEYzT0N0d3djUmtnN0VZUE1HTXZDeWxxc0xCWnFHWDhPclN6VXRyU1lDMl9ObUYwTWFKejhBQWtoSEJ6VVhGSXdxSVlvb1dWTHE5SWd1eEFycG5OSlFWZllUdFpmS0FJSEU0RXlyQTM1RWRhYjJFbHdlQmZFbVNTOVdyNGZOWXJMTFRyQjVUS2tWUFRGM2ZlUTlHa2MydjhUWGdYWTVYQlds?oc=5",
+  "timestamp": 1796839341.3710732,
+  "published_ts": 1796836454.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Draw $632 Million in Two-Day Rebound",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUx4MTlXcXZzY0tWOVJqTVFWemdWandxLXlFc3ZaZkNmQWwzNDJaUFdnaHJaRnlWTXZzek9nQWgtbW1TR3JIZ3ZzUFhlRW9kOXVnYkZLam1NdlJrb2EyU21Pd0pOdU5YTEk4QUU1NThzYjRuMmQ1bUVEaDRyc00tOTV0d0gtb2UxRmlr?oc=5",
+  "timestamp": 1796839341.9018347,
+  "published_ts": 1796838260.0
  }
 ]

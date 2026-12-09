@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796835744.6498272,
-  "score": 0.6,
+  "computed_at": 1796839346.7834756,
+  "score": -2.2,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -23.0,
-      "note": "1h ↑ RSI 78 · 4h ↑ RSI 62 · 1d ↓ RSI 35 · 7d -20.7%",
+      "score": -22.6,
+      "note": "1h ↑ RSI 79 · 4h ↑ RSI 63 · 1d ↓ RSI 36 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 5.6,
-      "note": "108 headlines · 13 bullish / 7 bearish",
+      "score": -8.2,
+      "note": "118 headlines · 15 bullish / 11 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -0.3,
-      "note": "S&P -0.2% · DXY -0.1% · VIX 21",
+      "score": -1.6,
+      "note": "S&P -0.2% · DXY -0.0% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
-      "score": 19.0,
-      "note": "4.97% · -3 bps 1d · -11 bps 5d · flat",
+      "score": 23.3,
+      "note": "4.96% · -4 bps 1d · -11 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 54.9,
-      "note": "mcap +3.7% 24h · BTC dom 55.5%",
+      "score": 51.9,
+      "note": "mcap +3.5% 24h · BTC dom 55.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 14.2,
-      "note": "funding -0.0067% · taker buy 51.2%",
+      "score": 12.5,
+      "note": "funding -0.0093% · taker buy 50.7%",
       "weight": 0.1
     }
   },
@@ -46,28 +46,28 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Weekly: market plunges on encryption warning, AI risks persist",
+      "title": "Michael Burry’s Tax-Loss Warning Puts BlackRock’s $3.4 Billion Bitcoin ETF Outflows in Focus",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "title": "Crypto Weekly: market plunges on encryption warning, AI risks persist",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796828556.6259284,
   "last_report_label": "NEUTRAL",
   "us10y": {
-    "level": 4.971,
-    "day_bps": -3.3,
-    "week_bps": -10.5,
-    "score": 19.0
+    "level": 4.963,
+    "day_bps": -4.1,
+    "week_bps": -11.3,
+    "score": 23.3
   },
   "intraday": {
-    "score": 86.3,
+    "score": 75.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 77.5,
-    "btc_3h_return_pct": 2.17,
+    "btc_1h_rsi": 78.1,
+    "btc_3h_return_pct": 0.43,
     "btc_4h_rsi": 61.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
