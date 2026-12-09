@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796828553.8835626,
-  "score": -7.5,
+  "computed_at": 1796832146.5796905,
+  "score": -2.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -23.6,
-      "note": "1h ↑ RSI 76 · 4h ↑ RSI 61 · 1d ↓ RSI 35 · 7d -20.7%",
+      "score": -23.5,
+      "note": "1h ↑ RSI 76 · 4h ↑ RSI 62 · 1d ↓ RSI 35 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -24.7,
-      "note": "111 headlines · 8 bullish / 13 bearish",
+      "score": -3.2,
+      "note": "112 headlines · 15 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 7.7,
-      "note": "S&P +0.3% · DXY -0.1% · VIX 21",
+      "score": 5.4,
+      "note": "S&P +0.1% · DXY -0.1% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
-      "score": 10.2,
-      "note": "4.99% · -2 bps 1d · -9 bps 5d · flat",
+      "score": 15.6,
+      "note": "4.98% · -3 bps 1d · -10 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,45 +30,45 @@
       "weight": 0.1
     },
     "global": {
-      "score": 45.9,
-      "note": "mcap +3.1% 24h · BTC dom 55.2%",
+      "score": 47.1,
+      "note": "mcap +3.1% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.9,
-      "note": "funding +0.0001% · taker buy 51.0%",
+      "score": 6.5,
+      "note": "funding -0.0039% · taker buy 51.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Crypto Weekly: market plunges on encryption warning, AI risks persist",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Trump berates Fed governors ahead of likely interest-rate hike",
+      "impact": "Bearish"
+    },
+    {
       "title": "Trump urges Fed officials to lower borrowing costs amid looming rate hike",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed poised to unveil rate hike, updated policymakers' projections",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rat",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796828556.6259284,
   "last_report_label": "NEUTRAL",
   "us10y": {
-    "level": 4.987,
-    "day_bps": -1.7,
-    "week_bps": -8.9,
-    "score": 10.2
+    "level": 4.977,
+    "day_bps": -2.7,
+    "week_bps": -9.9,
+    "score": 15.6
   },
   "intraday": {
-    "score": 79.6,
+    "score": 86.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
     "btc_1h_rsi": 76.9,
-    "btc_3h_return_pct": 4.1,
-    "btc_4h_rsi": 53.0,
+    "btc_3h_return_pct": 1.93,
+    "btc_4h_rsi": 61.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false

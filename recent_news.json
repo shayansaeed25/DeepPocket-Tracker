@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "US Bitcoin ETFs Sit on $30 Billion in Unrealized Losses; Market Cap Falls Below Walmart",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mRGh1RC1hcDZmSVVEX3laTkVTVjVGYzk0Y1hON2NzbVd6eTlmM2ZjN0hjSlN6UUpUSTFsc1JFZXBjS05EY1NfcktCQzExS1I1NVM0dGNBUE9vNEFEQ1BFX2Y4N2dwdnZmQlNKLXFQMVNVS1h2ZGc?oc=5",
-  "timestamp": 1796572942.1625912,
-  "published_ts": 1796565900.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "Bitcoin ETFs Saw Second-Largest Weekly Outflow in History, while Ethereum Funds Posted 10th Straight Week of Losses",
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ240Z20tdV92bkg3VnZSd05UTlAwOFdwMHpseEgxeEhSWWdxWVpvbFdyZ1BMYlZSbXAtV2gxSW9yTHZIeWdGakhXV1lSSDJ6d3lFZUVIdUpZajFJSkExMmYyejQtcnlodm9kSnVDWF9LVWdUTk9tbGlKdUhHS1M1UWxWdi1ZOEpqMXJ4c242d3VvWGUxTzZ0TEgycjV5d0VYQWpwMVZzN0dUN29LbjByenZrR0V5bFEzbXBGdElUbk1vYmZZVG9kWlN0VjllRU9UVFh0T0RaWQ?oc=5",
   "timestamp": 1796572943.1879675,
@@ -1298,5 +1288,65 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc081MXBnek9LTF9zWkEtSVBIT2hCQ1FkVTlTMTVmOWVmWE5uNWFidi0tX254NC1LYm1fWUdud0JTTmhqcmxpalJTcmMwWTdUaFA1MGFiek1YUGFqajAxQk5GenZiQTlpZktLMmRfVFVMUDJPeHdHVmFaM1FQUHhyOEpFeXJXOThXR1JwS2V0ZUd3ajc1TW9FZHNMbVd3YVBlLXMwdGtnLU9uTUk5RVE?oc=5",
   "timestamp": 1796828548.2796428,
   "published_ts": 1796827947.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Going Up? $632M in ETF Inflows Help",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUElXMF9lR0VZTklUMHRFQng0ZjV2UlJ6NFIxQTh5RVRCblpWTzF5SDRqaW5heTY4MFQ4bVdOdzZuVnBwRGEydWo1M0E3R2p2OHZLQlpGQ1R1V2VMYS0tUExPeTRBWWVxWUZXSXVTLUk3UzJRdmJvdVA4SWt2WWtBX0VFU3NLV0FlTldqaDhOcmd5UnVoQ1ZNemtwOFRyY3N4NWFFN1dHY1RPczd4?oc=5",
+  "timestamp": 1796832139.6698034,
+  "published_ts": 1796830301.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Quantum Risk Puts BlackRock, Fidelity ETFs in Focus - iShares Bitcoin Trust (NASDAQ:IBIT)",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa2xCTEphWVhJRDZlY2FNQXVDTW41eEYzMm00R2NXbUczT1hIWEJjcmFfWHhXWnhHaEJ3UmxQa19WNUJ1QWgxbDhfelEzWXNuM3JWQ1pGa0Q5N1c4VTVzV0ZqNHlkSy1CWm1xa2ZBTDVrM0RMeUp0azIwdE1DTkdwSDhkN1ZRbmhwZHF2Wl9ZUi1vY3cxZUVKelRhLUJIX182LWJ6Q3lPOWRkTXpfaHREUU43bS1FZkx1UjQzWkNweE5KQlJmRW83QlNSeHlZOFk?oc=5",
+  "timestamp": 1796832140.430105,
+  "published_ts": 1796828717.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVVQS0pOY0hMaUxyQ0ZtNWRVbmJqWXRRSGxLcjdsQWQyRUgtVnYwNVVQZTF2Ul9RVlQtamlTNk80NGhST0ZocGl4dHdzeV96S0o0Tll5SWsweGNyZElaTnpOM0ZSeFpqbkdLb01NVGxzMjQ1RjRuSEd5cndVWVJVRTNJNWUzUGk3dkplSlpRXy1VRnV6bHkzWXpnRFU?oc=5",
+  "timestamp": 1796832140.4303544,
+  "published_ts": 1796830502.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Post $632.01 Million of Net Inflows Over Two Days",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ROTRNR0NJZmlUWi1CVVFPUmF0SGlCbDBqelcyZFFrZ3pFR0FmX2tWOVNoUkxXMk9DX1dyWW9NYUJHb2N1X1FFcHAxWGFpZFJHejBwVQ?oc=5",
+  "timestamp": 1796832140.4307501,
+  "published_ts": 1796831775.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkRnelZFLV8teC1jREpESEF3bVItU3l1SXlhQmZfcDFRWk1aYkx1aU5Rek93VXUzUkwyakRmanltc2pTRF9oSUlpV29pby1PZ1c4dVF1R2x1SzRHWWtINFpteEREcXo1bTFTc0RMMGJubllSZGVEUVp3eXUzY2ZtOGdENGk3dWNqdDY0WE1mTmVtUk1SR0UyOV9pSHE0OTdjT2VaVVJYcTRoOXk5d2c?oc=5",
+  "timestamp": 1796832141.1694844,
+  "published_ts": 1796825623.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF buyers return with $632M after a record November exodus",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fMVdDYnJqQV9HN2lyZF9jWGhRUTZfa19MakxnOU5qRzhGR3RpY3gtakNvNVlSbWhXeUtHX29nUzZHWEZBWlRjN01WQjY2Y0N5TExXMk1meGVDMGhZbS03dVhWdVRRbG0wRG5xZXg4c1VkbURKZDhGM1Rn?oc=5",
+  "timestamp": 1796832141.8072953,
+  "published_ts": 1796820609.0
  }
 ]
