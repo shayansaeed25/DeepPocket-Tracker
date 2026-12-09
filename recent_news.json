@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify (NYSEARCA:BITO)",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkdtTjJGUzF2VTBqT1FzSEgtaFJ4Q0lWVkMtcDVVVkppanlZS0JlTzlDaEdMakhFeVZYb19nQ3ZHUVlSSzFZd2RMaE1MWl9vaTJEb0dQSk5DbzVqR0NLX0lvNFlFMjdqMEtzVldqd1BMREF4MHR0c3M1M0MzRHRiQmhIbmU3VjYwM2xLYmM1dlFhZ2dhc0tKNy1yTFlPM2l2MlhnUnNxdl9jcVk?oc=5",
-  "timestamp": 1796594553.2473767,
-  "published_ts": 1796590865.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "BlackRock IBIT posts $5.24 billion net outflows in November, diverges from gold ETF",
@@ -1418,5 +1408,205 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpbV9Sd0d6ZzVYeUx4bTdrd0h5aHBzVkIzV1VLMmwyWThxbjd5QzhwdjFFWUZmNTJ3UlBiM0o3cy1EdXV5SWtZVFhHOHMwZmRBamk0SDlNYUpRVGJVY2djZk1MREJGcUFidVhkSXNsMlk5M3BoMlE?oc=5",
   "timestamp": 1796846543.9641528,
   "published_ts": 1796806278.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
+  "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+  "timestamp": 1796858098.5234299,
+  "published_ts": 1796852162.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+  "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+  "timestamp": 1796858099.1141624,
+  "published_ts": 1796854842.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding",
+  "link": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
+  "timestamp": 1796858099.2448628,
+  "published_ts": 1796850317.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnFuZHhSLWtNRmpJdV84V2V4N0RFZk42QnhWMDJZNC1kYTdEc0JfazR3MVdhVXJ2bldmSVliOXBYNENKeWJmYU4tVm8xbVlXb0VoZGl6OWd1MnZBaDVWUjNxNWQzN0VVVW1WWnM2VDRiTDI2Q1ZGZldPaUh0MDFIeHVOTTA1bThUNVNleXM5blNXZw?oc=5",
+  "timestamp": 1796858100.246707,
+  "published_ts": 1796853600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Lummis introduces HOLD Act to protect crypto ETF assets during network forks",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3dlX0toMjB3b01FZ1BCNkc2M0U5a3paTkFUSUtDOU50Z3hpSDJocHRtOU5RMlQzOVczajA0aTNBd1Z0ZnB1bEE1M2tJa0ZjR3k0Z04tTmdnQTJmUXpzOUNBb2R2VE9qdnhvVmp1bVBWbUR1b0FadGszcndMeVU2ZW1wOUcxRnZ2V0tWNWxHeTE2UDZiZzJ4cUloY2hfd3VoWDhUT0xB?oc=5",
+  "timestamp": 1796858100.2472663,
+  "published_ts": 1796853730.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
+  "timestamp": 1796858100.7896843,
+  "published_ts": 1796853213.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Chair Warsh Holds News Conference - C-SPAN",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdU5fbmtNLUVLOWdoTHk0NVBoUVd6NXRtaU4zVGIyckZvdlB6U242bVdQZEw5RHc4R3FWd2stY1FFZlRIeWNfT2l2YTFNYzRBNk83VXN6UlRpT0p6VmZteDlSM3pORjdNUkZlaGhZQWthT2ttVnlsYkJVbWtVeDJsNUFUczhhSUVDdmMtREJKMFVtd1E0aVZfbzBud3p1S29jUUJJ?oc=5",
+  "timestamp": 1796858101.273435,
+  "published_ts": 1796845130.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Federal Reserve raises interest rates in final meeting of the year",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+  "timestamp": 1796858101.2741277,
+  "published_ts": 1796854307.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises rates again, with another hike expected in January",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOakdnNXU0TC1fVjI0cFVrbk1JSk9RdlFnRmJkSmJRQ3UwSUo5VEViOU96VTN5ZnBkOC1RTGpMbXBGS2ZLQ25wUTUxdTlWd2pIR1dLcjVDXzJudVNzU3pnRzdOOGNrRlZNbl9Ea3BRMGVqZmlCWlJwdC00MHhYX1hrT0UxX3hsSXJTUm9rbU5ZVm52YUl2QlhwQlBBQkczZEZTMkRaOVFOdktsWXpRdmc?oc=5",
+  "timestamp": 1796858101.2747395,
+  "published_ts": 1796843925.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5",
+  "timestamp": 1796858101.275265,
+  "published_ts": 1796853491.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzJoeGkwRGhfU3BfTkd5TF9HOEVJemgzcldmRVRQTHZ3TzNYdzM0QW45SzRydTFvbEtUcXZsZTFOVm1LUDZMLVVESloxdWRDR3h3ZU1PMGdpZlF0S0NNd1ZudTZNMmNXRzNYQ2lobjVjc0hMWGoybHU4c0pLdm1xNnIyTzg0bVlhWXlkMTJoRm1VZ9IBlwFBVV95cUxPMGE3c2RqNVBRTzBTMmRQM29HUTZPYkFwY0U3Y2FjdGxFTU05RTZlOVJ2czhrMWpoXzZWeFFTNEVBVkg4WW9oTW0ta3lGRnJ4enQzSUtMdXJEWkNkV0RYdUZKU1g5Y1FxVGVpU0gxQ2VCZDFwVE1ESTAtMDh5NlpKOXlSNlgyeE9rSHZPMGR5VVZiWkg1Qmhz?oc=5",
+  "timestamp": 1796858101.2757668,
+  "published_ts": 1796852562.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve Raises Interest Rates Again, With More Hikes Expected in 2027",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnZzbDVlaGtYTHItYTRERHJNX0JKOHF1Ymwtbm5TamRlRFh1VDJJbFFQWERsOFhhalJfb1JvdHJGVy1NNXpqbzFtNW5PN0VTSnc4TmZDNmhYRkNIUDZOaWlzMjJuOFBPcXJJZnkyQm55MzlYdkd1OHFvemRRdG1kcnNGVkU1bnpsZkhyX21Zay1Pb1pQc0JXVS01T0J5bG9NeWxpd2R5SVdFbnNJd1VqT2hsMW9MN1ZBR0lkT2gxbUc?oc=5",
+  "timestamp": 1796858101.2762823,
+  "published_ts": 1796854021.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises key interest rate amid inflation concerns",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+  "timestamp": 1796858101.276899,
+  "published_ts": 1796850060.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming",
+  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbjdlbjFZV0ZUMFJfUWJQQTZNbzlDXzFwWU1qYnNfamRqbkpfNXVXaXN0NVp0N2tuUlQzOGtDY042UmtQd005RXMyM3ZjUEFLaDJQNTRLbHFleWF6cGNkdGZrNjNJV2hGTHJLV0pyN0ZPekh1Umc3b1BVOTlCbEE1Qm05aU53UFpPRm9rMUFYbmNiWFVQMHVCeGJRMjVUTFpfTnRqbDhQQVdwREJteFNfU1dzZzJlU290b2thMmZ4TDFJYU50TTF1bkRuYm1kUlpmamt0V18zNXZJaC1MM2ZNRlJKUzEwQmw2ZGZ0OERwbDNtTmFMc3Z0RTFTVlpxeU1fN01Vazc1TDl5QUhienJRTktBVkZ1ekU?oc=5",
+  "timestamp": 1796858101.2774837,
+  "published_ts": 1796848448.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x6dTBlS1h3MlgxV1l0ZGhpZmVReG5hWktrelVYNnhtT2w0S3ZRYUlSX0hPdHJFaHozNU1hOFlnWl9oLUZyZEU5NmxLNzJreFRwZWdZWEFrVG1KakVuVjhLRVVmXzdjNm94eEsxQ2RUYmRZU3RWc3laZExWc3B0d3pGUlZHSW9TQjlkTHlIWThrNENESnVTc3lMRHhsd1R6RldfcnVYZw?oc=5",
+  "timestamp": 1796858101.7477047,
+  "published_ts": 1796813400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0hxY1EweXZxTkRwVl9SSWVHYUFqc0ZMZHVnMzNIekF1dlhwSHEwODk5Rm5Bd2hiQk4tbi1nWklYV0YyQ2NrV3NNOElQRGo2NzNUa2p4SG44Mlh1ajBSd2piaWVNdUpRbFloblJEZ3ZGbWlha053Y2toaHRvVnlWTWwwTnR4QTZQSzA3NWxqMUozVmJuR0pwS090SGo1clVXSFN5NS0zREZkVUhOajRn?oc=5",
+  "timestamp": 1796858101.7484617,
+  "published_ts": 1796832602.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Stock Market Erases Losses After Hawkish Fed Hikes Rates; CPI Inflation Report Next",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUmZsaERCa0EyZFc5bnZSQkhnUzFnbFRJSzNDMjkwTUdiaGRzMWMzRXVkS3hzTDBkSlV0Sy1qQ1BBRjI3TjF5U19BVHZjU0NrU0ZPUmxlN29QLU5zZTBFMU0zTVR3THF5Z25HOWdPR29zX2tVMmhtVzhhcWFIM0RwZGFiR04zYW45SWJSNGJ2WWdTN1M0Zkg2T0FPQ0RkaVdqVGZN?oc=5",
+  "timestamp": 1796858101.7490296,
+  "published_ts": 1796856480.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US stocks drift as the countdown ticks toward the Federal Reserve\u2019s announcement on interest rates",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWG1tTWJ3c3RGeU00MlVvbnlHWWNQdWZUSUdxNzU3SGhDVmpja3lMOTBka1lrNm51N3lJeUxsWXRxRmdTbERDTXJab2hGN0xLNjZxLVIxSzdMdlBvNzg4TTBGZFo5Z3BNeFpldjluc0RGT2xxNmhlekRvNjAzY2ZEcGMyUUtTY2p4WXV6ODlpUkVxZw?oc=5",
+  "timestamp": 1796858101.7496824,
+  "published_ts": 1796840245.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Why the Federal Reserve has historically been independent of the White House",
+  "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUXFMRHUtVHBaZ0pqSDEzSjllRW40V3VkR2NSUHBBWW0wakZaMVppTEdGdXZ4N2Z2eTJKNXQ5VThuMG04S2tFWFVUc29CUVNvNXJkc21FX0RSempsMjJ2TVJLQTJxOG1tZW1OSmVVUzJZOEkzUlNxMU5UZWRHNHl4RHQwTXNsSFRVSElwZVMxVk5MUWRyQloyYVVIUHZtS1doNHM2Q29fX1VHa0pIQmxwWk5Tb2dYUTU4UUpxdTBVbGFLYm9wMFRqZEMtTi1xb1lLQ2FWT2M3c1p5TXVkdmJEX0FEMWdNRFRYQlFCS3hlYWVWZFFtaWszM1c5emdqQWV3VTNuRS02OA?oc=5",
+  "timestamp": 1796858101.7502344,
+  "published_ts": 1796837051.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHhSbEJZTmxfTERncExMX1FzZkJ1Wnp4ZktXOHpXN2JBWXJZeGRZR2llVUV6czNoYlZuZVR3NUR3Wl9TUmtqU3lVOVVUTE1xSFZkYWIxWnE2dzEwUnpKengzQlgxR19IU0hZeHBaVmNvZWZuMlE0UzJIV284bDNoc1ZwallqLU0?oc=5",
+  "timestamp": 1796858101.750789,
+  "published_ts": 1796842837.0
  }
 ]
