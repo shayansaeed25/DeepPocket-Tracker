@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796788949.0942276,
-  "score": -29.2,
+  "computed_at": 1796792553.7289085,
+  "score": -28.4,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -58.1,
-      "note": "1h ↑ RSI 51 · 4h ↓ RSI 47 · 1d ↓ RSI 26 · 7d -20.7%",
+      "score": -56.9,
+      "note": "1h ↑ RSI 53 · 4h ↓ RSI 48 · 1d ↓ RSI 26 · 7d -20.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.3,
-      "note": "141 headlines · 4 bullish / 17 bearish",
+      "score": -22.5,
+      "note": "140 headlines · 6 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 9.3,
-      "note": "S&P +0.5% · DXY +0.0% · VIX 22",
+      "score": 7.5,
+      "note": "S&P +0.5% · DXY +0.1% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -33.2,
-      "note": "mcap -2.2% 24h · BTC dom 54.4%",
+      "score": -36.2,
+      "note": "mcap -2.4% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.4,
-      "note": "funding +0.0031% · taker buy 48.2%",
+      "score": -2.6,
+      "note": "funding +0.0046% · taker buy 48.1%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
       "impact": "Bullish"
     },
     {
-      "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
+      "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-      "impact": "Bearish"
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1796778148.8430977,
@@ -63,11 +63,11 @@
     "score": -12.5
   },
   "intraday": {
-    "score": 8.8,
+    "score": 4.8,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 51.6,
-    "btc_3h_return_pct": 0.15,
+    "btc_1h_rsi": 53.1,
+    "btc_3h_return_pct": -0.35,
     "btc_4h_rsi": 46.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
