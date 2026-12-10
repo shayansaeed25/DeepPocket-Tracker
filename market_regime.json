@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796893354.858844,
-  "score": -28.9,
+  "computed_at": 1796896946.3807302,
+  "score": -26.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -70.9,
-      "note": "1h ↓ RSI 34 · 4h ↓ RSI 50 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -70.2,
+      "note": "1h ↓ RSI 37 · 4h ↓ RSI 50 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -14.8,
-      "note": "136 headlines · 12 bullish / 15 bearish",
+      "score": -2.1,
+      "note": "119 headlines · 14 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -8.4,
-      "note": "S&P +0.0% · DXY +0.3% · VIX 22",
+      "score": -4.2,
+      "note": "S&P +0.0% · DXY +0.1% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -49.9,
-      "note": "mcap -3.3% 24h · BTC dom 55.2%",
+      "score": -53.3,
+      "note": "mcap -3.6% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.2,
-      "note": "funding +0.0012% · taker buy 46.9%",
+      "score": -5.6,
+      "note": "funding +0.0017% · taker buy 47.1%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Here is how the latest rate hike will impact your money",
+      "title": "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments",
       "impact": "Bearish"
     },
     {
-      "title": "What a Fed rate hike means for your mortgage, car loan and credit cards",
-      "impact": "Bearish"
+      "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1796889753.8243315,
@@ -63,11 +63,11 @@
     "score": 37.7
   },
   "intraday": {
-    "score": -44.0,
+    "score": -40.9,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 34.4,
-    "btc_3h_return_pct": -2.13,
+    "btc_1h_rsi": 36.7,
+    "btc_3h_return_pct": -2.16,
     "btc_4h_rsi": 49.8,
     "btc_4h_above_ema20": true,
     "veto_short": false,

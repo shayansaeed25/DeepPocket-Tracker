@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "US Bitcoin and Ethereum ETFs Lose $606 Million as BlackRock Dominates Friday Outflows",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzUwclNsa25VazlodGlMbXZoQ015YVFqLXNHZnZ0Y2NSYlppXzVrc1V2SURxYkJQVDk2VE1PNGYtYUNyMjBTWUc2cjNuQ0xDd002b25zWjJaaHpUdWhaNXRpQXJMaUZtckdicFB5OG9aV1lsNWVpV05ZQ0N3Smx0RzhQalI4MWdQYi1iMDFrMUlneVYzU2pjdFlQaGZjOEZvX0xwcmdkbnMzWl95TWtZ?oc=5",
-  "timestamp": 1796635759.8073785,
-  "published_ts": 1796634678.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Lose $1.8 Billion in a Week as Market Confidence Crumbles",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdENHSU1wM2d5Yzh0VEo0ZmJLWVRhc2EwRFRfZnV3clpVQzd1TkgwRUppUWZZcGJ4VGVyYkVGMlhlNi1SQThuYUdwM3FiUkVzTFRtU09ETEhWbnljYzNRQjFPb0FNMExSbTlsYVlHUF8tckxzTFZ4a0hXb2piNmU2ZmFhSDFhOXZNYS1xMnJVTHdEcVluemRTVlVzX3JMZGc?oc=5",
-  "timestamp": 1796637739.8476386,
-  "published_ts": 1796636816.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "Bitcoin ETFs Shed $1.8 Billion in a Week as IBIT Drives 85% of Redemptions",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc1BFaXlDbTMzZ3JCNUhhQktPTE9Mckh4ZGJlTm1TcTVPOVVrSXlkN3hkT2c2VXVSY2hfSlFtRFNJSTV5ZWJibXd0Q1ltNFRFbGhhUTJVcXgwNzJKYW0zMXlUZWZaandld19VM28tblhPT2NRakE?oc=5",
   "timestamp": 1796641339.6632519,
@@ -1818,5 +1798,25 @@
   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmZwa3d1OHRiXy1STGJCbE9QTlVOem0zdUNfNFQ4ZU5jVE9PWVE3SWlBc0VWUjNoZ25QVkQ2ZUo1SFJrQVVjQTUwWV9fNU9XdTlDRVdsS3IzNm15aWpHUmUySzdSRWFyM1R4aURWQVdfRy1TNlc1THN5dDQ2aGVPZFRPb1JIRXNqLVJoU2F1R1Jhbkoxajd4em1pRE9QZ0gzb2w4Y0lVTWlsdVRLVUpMd2VZdks1bnhRQ01wQWN3clAwTWt5MGZFNg?oc=5",
   "timestamp": 1796889746.1682649,
   "published_ts": 1796888295.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXp1cVhqbW5iRWFBbm10X0ZvQ1lTRGZNOTE5R3J1azJtXzNVNWt4NDM0YVdQVTJQd3hnSFgxcl9OOUxUY2x4N092aURud2tZMDZacWVRYk43OEZvRF84OXFKWVV2UjYwVHdFcTBxYnM1anQyTWJnVjl5al9BcURyY2JCMTZ5cWUtLUpESEhmLUtZZTFQSWdFTUdsWHMxZFhKWTBQbGdVU3hyZw?oc=5",
+  "timestamp": 1796896940.4383984,
+  "published_ts": 1796896632.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdW91ekY2R096Y2tFR3NYRnlUTEhydTduUndxTHNqUTBvQzhtS28xSjg0ejNFTTJIQ0ZNNU44UlYtYWdLSFllRE9uWVMwQU5NdmVZWTQ4SEdTcmtuMWdPTXg2Wkd3UmxBbkxhekNITnVGWnA1eUpjX08zdXFQWnJTZ0FjczhJeVdKdWJWR09TSWVSckFOTXE2ZXc0LUVnbW4wQzIxZU1ZSkk1djBnYXVaU3BxYW1EcDFpZ2NGSTBmdXlqU1FpNVZzZmkzM2dFbGpMbWVqRGdn?oc=5",
+  "timestamp": 1796896941.640584,
+  "published_ts": 1796893322.0
  }
 ]
