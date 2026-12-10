@@ -1668,5 +1668,35 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejBSVGFoQzNCSGVhUWF6dVRpVzJIdG5SV0MzRHJ2QTZWNmxwYWpQd3VoV2ZTTmRWMmoxb3dsLUZLQ0hPU1JGMVd5U0RtclVjYWRtV25JamQtSHQ3TVpva090MDY0ZWJ1M1ZmYVdZeUJmbzYwSzNSWi1HdklLVlJkQ3FmekJUSGdYRXkzX1lqazE2eVRhaWY3VA?oc=5",
   "timestamp": 1796864546.0243313,
   "published_ts": 1796863773.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50NEZsWGZ5NVNWM3JTaVVXbXhLeDdTSmdOdVBITHJhSUtzZDZ0OVdNekc4cVlWcmtqNnphRFVQZzdTYkNSVVRsTGJUbGY3MmstQWxwNEIwOTJyZXl2alFZcEVaa0lrdGY5a2c?oc=5",
+  "timestamp": 1796868139.5524404,
+  "published_ts": 1796863064.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Climbs Back Above $50,000 Despite Hawkish Fed Rate Hike as 401(k) and SEC Rules Fuel Rally",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fMnh2bUEtRXA3dGx5aG5zY3hBTjVxVVc0NHlhRERSanR2Uzd6UE90aWxYUVd4amc3WFpiS3RYUVozYnZmOEdEZVlhMUtGNEp6VUhMdWJiTVVpRVZldlY3RU1MaFppeHFQT3JvZFpBOUJac212Y3c?oc=5",
+  "timestamp": 1796868140.0936177,
+  "published_ts": 1796865960.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzg4eHNjTkQ2RGlQVVpnODZMdVBKRkZ0U1U3bTV4OUpTVmdZY1NEYm1CSkZ6SVdoTHJVSkJfODE5MkNOVFJRYmdGSlRWZ2t6NE12bEwyd3hwWmVlVGJiODZiM2xKN3dScFJfbW4yMXM3MnIxNVFQaUpmaXNMQU12U19lM3dQTFdVLWF3THNUUFJuNUUzeWRXZC1DWVk0a05sYVVZUtIBqgFBVV95cUxNcG8wQTZCWUxDbERZMWk4eFowSGRkd2FyZTJEMGt6b2R5amw3cFlQVjFWX0FkRXFrOWlnQ1VucnFzMHdCNlpPRkNReF8xX2lFUVVTZTJpQzdrMVY0OVg1MlRjM0lTNEpHRlpSdW9UbEtMOWV1NzduRW84SjdPMDBIWDRVWEI3RzZfM2RyTzQ0TjRvMENzWmFtWVViYVh6aFBMM2lYWW1WblFJZw?oc=5",
+  "timestamp": 1796868141.272897,
+  "published_ts": 1796856060.0
  }
 ]
