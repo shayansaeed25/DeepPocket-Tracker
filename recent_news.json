@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Halogen lists Shariah Bitcoin ETF on Bursa Malaysia",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnJDWDJRb3ZiRnFaN1I1Q1lWdFR3ZVpFSG1qY0RwM241LTZ4V0swNkRBalBFaVNxM2xWWkpnZDR5aEViZk5qYnZLMW51VHhuY3V0dGplWDdSd0Znd3k3SDVzakt1WVh3SHJqT2VTV0hHOEtNQTRoQVRxR2wwLVp6UnhCR3V5Q0dTaXNOSQ?oc=5",
-  "timestamp": 1796626941.0455377,
-  "published_ts": 1796620117.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1818,5 +1808,25 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
   "timestamp": 1796882543.4776342,
   "published_ts": 1796877225.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "On the Chain: Bitcoin retreats below US$50,000 as Fed signals further rate hikes",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2p5aUNxTUFObzJIV0lESnRlaU1DWXFDTHdDbG5DYmZkWXBqUUhRV2dNZl85Tk5sYXBia1pscmg5ZmdGUllWNjV5Sndsc2xxYnNqaGpvRnZ2WHNZTE9DbmhXdDY1bFY2MTJJRWU1M2dkMzRrRC1NbWNxSzdBZ1Bxa1F2a1F2WFE?oc=5",
+  "timestamp": 1796886142.439841,
+  "published_ts": 1796869800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+  "timestamp": 1796886144.144096,
+  "published_ts": 1796877480.0
  }
 ]

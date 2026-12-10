@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796882548.460338,
-  "score": -21.7,
+  "computed_at": 1796886148.3599808,
+  "score": -20.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -54.3,
-      "note": "1h ↑ RSI 44 · 4h ↓ RSI 52 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -53.6,
+      "note": "1h ↑ RSI 46 · 4h ↓ RSI 52 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -29.0,
-      "note": "139 headlines · 10 bullish / 18 bearish",
+      "score": -24.0,
+      "note": "140 headlines · 10 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.3,
-      "note": "S&P +0.0% · DXY +0.0% · VIX 21",
+      "score": 3.2,
+      "note": "S&P +0.0% · DXY -0.0% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -13.0,
-      "note": "mcap -0.9% 24h · BTC dom 54.7%",
+      "score": -9.0,
+      "note": "mcap -0.6% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.7,
-      "note": "funding -0.0007% · taker buy 48.1%",
+      "score": -3.0,
+      "note": "funding +0.0001% · taker buy 48.0%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Falls Back Below $50,000 After Fed Rate Hike",
+      "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
       "impact": "Bearish"
     },
     {
@@ -63,11 +63,11 @@
     "score": 37.7
   },
   "intraday": {
-    "score": -20.4,
+    "score": -12.1,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.7,
-    "btc_3h_return_pct": -0.55,
+    "btc_1h_rsi": 46.3,
+    "btc_3h_return_pct": -0.11,
     "btc_4h_rsi": 51.8,
     "btc_4h_above_ema20": true,
     "veto_short": false,
