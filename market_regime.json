@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796889751.4258094,
-  "score": -26.8,
+  "computed_at": 1796893354.858844,
+  "score": -28.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.8,
-      "note": "1h ↓ RSI 42 · 4h ↓ RSI 50 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -70.9,
+      "note": "1h ↓ RSI 34 · 4h ↓ RSI 50 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -31.3,
-      "note": "118 headlines · 6 bullish / 16 bearish",
+      "score": -14.8,
+      "note": "136 headlines · 12 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 1.1,
-      "note": "S&P +0.0% · DXY +0.1% · VIX 21",
+      "score": -8.4,
+      "note": "S&P +0.0% · DXY +0.3% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
@@ -30,19 +30,19 @@
       "weight": 0.1
     },
     "global": {
-      "score": -12.7,
-      "note": "mcap -0.8% 24h · BTC dom 55.4%",
+      "score": -49.9,
+      "note": "mcap -3.3% 24h · BTC dom 55.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.8,
-      "note": "funding +0.0006% · taker buy 47.4%",
+      "score": -6.2,
+      "note": "funding +0.0012% · taker buy 46.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
+      "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency)",
       "impact": "Bearish"
     },
     {
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000",
+      "title": "What a Fed rate hike means for your mortgage, car loan and credit cards",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": 37.7
   },
   "intraday": {
-    "score": -25.8,
-    "status": "NEUTRAL",
+    "score": -44.0,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 42.1,
-    "btc_3h_return_pct": -0.69,
+    "btc_1h_rsi": 34.4,
+    "btc_3h_return_pct": -2.13,
     "btc_4h_rsi": 49.8,
     "btc_4h_above_ema20": true,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 5
 }

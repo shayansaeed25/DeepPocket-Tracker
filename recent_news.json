@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Saw Second-Worst Week in History",
-  "link": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
-  "timestamp": 1796630549.5326958,
-  "published_ts": 1796628938.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdndyYm5Ic2pYZGVvSklOSmQzQkFYdFEyVFFWNDJoUThWajdTemI5MGdZVzlGY3pXbUtMaG9OYU1yZmxKX3FiNEtaRVpHNkZMUjlabXJyVzk3cnd1bG1WYlRMTFRuNllCOG8zTGhuWW5WeHBKdnZuWUhRQ1pBRXBxelgxcllvZFhUSFctbEZUTUZKZE84a0M4dTN2aVRZVHpS?oc=5",
-  "timestamp": 1796630549.9226367,
-  "published_ts": 1796628390.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-  "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796634144.4592407,
-  "published_ts": 1796632822.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin rebounds as quantum fears ease ahead of FOMC",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGstMnJIR04taUhNT2hXX0E4d1ZOb1Z6WWVMVlVyMW1zLXJkSm9ZajdhVV8tUFROZFRkUG1oRE1ITldiVTB5aktEd3BCN2Q1Q0dXcU9peXEwNmNiVlM1TWhjSk5ibkVSakZfZlVMMzYxbW5WbHpFMHN3RTBoYk5LOXV3dEpnN1ZmY0pPbUhpaTF3bWtXMkJNb3lBSTBhSUtwTWROcW9DN2h5MnNpRHd5cjJB?oc=5",
-  "timestamp": 1796634145.9322417,
-  "published_ts": 1796631025.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "US Bitcoin and Ethereum ETFs Lose $606 Million as BlackRock Dominates Friday Outflows",
