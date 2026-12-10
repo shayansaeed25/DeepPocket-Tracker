@@ -1828,5 +1828,35 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
   "timestamp": 1796886144.144096,
   "published_ts": 1796877480.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Draw $632 Million in Two Sessions as Fidelity's FBTC Outpaces the Pack",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZHNra3psdnlnMXZ6UzRmZmozTURSdEF1RXB5YUNzRm15RWczeHRrbHJQRDFUc0tJMmtPZTNyNm5KT1NFWHBTRzdWbkY0Z284NFZId01valhZLXd4cHdIc0thaVM2V1Y2VmlBUjRjWlBuMjlTQ0E?oc=5",
+  "timestamp": 1796889744.4792554,
+  "published_ts": 1796889360.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
+  "timestamp": 1796889744.927731,
+  "published_ts": 1796853375.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Federal Reserve: Only one rate hike expected in 2027 - Rabobank",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmZwa3d1OHRiXy1STGJCbE9QTlVOem0zdUNfNFQ4ZU5jVE9PWVE3SWlBc0VWUjNoZ25QVkQ2ZUo1SFJrQVVjQTUwWV9fNU9XdTlDRVdsS3IzNm15aWpHUmUySzdSRWFyM1R4aURWQVdfRy1TNlc1THN5dDQ2aGVPZFRPb1JIRXNqLVJoU2F1R1Jhbkoxajd4em1pRE9QZ0gzb2w4Y0lVTWlsdVRLVUpMd2VZdks1bnhRQ01wQWN3clAwTWt5MGZFNg?oc=5",
+  "timestamp": 1796889746.1682649,
+  "published_ts": 1796888295.0
  }
 ]
