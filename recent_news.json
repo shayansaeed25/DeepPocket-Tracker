@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-  "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796677342.123237,
-  "published_ts": 1796673378.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Trades Below First-Day Close",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUxmTkVVaUg4UGRUWUtGSkZUNDU1TzdQei1YYXFXN1l3aVVpdzdZcDYxM09fWVJlalc1TmFiNlhmQWc3Ull6VWtzNnBGR3o0UVRQR2dnSUxUSUpCeTVxc25LSEtzWjRpMXZSWjRnWWRQTkRnLVhaN2J5X2loNWtVOEhRbEdRUnF6bzUwdDRpbnVKaW9QYS10UE5WV3phQnYtQVpZOUxkR214UQ?oc=5",
-  "timestamp": 1796677343.0769458,
-  "published_ts": 1796674560.0
- },
- {
   "coin": "HYPE",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1778,5 +1758,65 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5",
   "timestamp": 1796932943.3259542,
   "published_ts": 1796932440.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
+  "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+  "timestamp": 1796936541.066247,
+  "published_ts": 1796935256.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Senator Lummis Pushes New Crypto Bill as Quantum Fork Concerns Grow",
+  "link": "https://cryptopotato.com/senator-lummis-pushes-new-crypto-bill-as-quantum-fork-concerns-grow/",
+  "timestamp": 1796936542.1566508,
+  "published_ts": 1796934752.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTJKcDBvZUxfZDVVOFktQjhyNXlzbE9rSHBRRFhza0MtNVpFM1g4bnpMZEZ5V2p6SkpjODVfTy1ZdTVrV3FGSzBiU0lOOWFCZE1pWGVXdHBBalI3NFBLX0czSUJfekFObGFmZXEtMnU1UWFJNXU1V1ZRdDhWeG1HbWhobnM?oc=5",
+  "timestamp": 1796936542.6843705,
+  "published_ts": 1796932800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QY0FJbmdwbXJrOWg4Wk9DUHY2YzNsU2J1ODc3dlk1ZXRRVUxFSFlXYlJOV08yYm50SURudnBwZ1NTUl9tc0dUem5BUjJrWks4aDU3X1BLY2pCTEhIdEdlTXZR?oc=5",
+  "timestamp": 1796936542.684774,
+  "published_ts": 1796872171.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Spot ETFs Attract Over $800 million in 3 Consecutive Days",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTFlQ3BUaVJpN1Jzb01tUTJsUlBlcnozbUFYRFVLMmZjN3VScEkxdHpXX1gzeUFmNHVLQVk2bDZWYy0yUmRtUjN5RENtanpWajdYSHpZaGJlclNpLW8xRkpoYVozdWxKS3g5OGFENk9INlR0YVpJUmFOM1l0WmxTNHdURlk3WERYckRzOVlrNDE4NGltOVRUVVFSYU7SAZwBQVVfeXFMUGkxZUNwVGlSaTdSc29NbVEybFJQZXJ6M21BWERVSzJmYzd1UnBJMXR6V19YM3lBZjR1S0FZNmw2VmMtMlJkbVIzeURDbWp6Vmo3WEh6WWhiZXJTaS1vMUZKaGFaM3VsSkt4OThhRDZPSDZUdGFaSVJhTjNZdFpsUzR3VEZZN1hEWHJEczlZazQxODRpbTlUVFVRUmFO?oc=5",
+  "timestamp": 1796936542.68497,
+  "published_ts": 1796935403.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Trump Blasts Fed Rate Hike: Stock Market Wipes Out $2.3 Trillion, Says 1-Point Rate Cut Would Save $660 Billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aemg1S2p6dW56MGV3SWRMQWlSaTAzbnpyM1p5NTBTX2xMcUVVcFphb1UzUFR2dDBoLXVJdHh6VWpjTmVfNHl6WVJIbWpjdk40a2VvbGRxNTlzbFBralZOY04xbG1uU3Z3djYyYmRJWEpoU2pjeGc?oc=5",
+  "timestamp": 1796936543.2361302,
+  "published_ts": 1796934900.0
  }
 ]
