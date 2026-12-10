@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "BlackRock IBIT posts $5.24 billion net outflows in November, diverges from gold ETF",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVdaaTRILVBsb0dqNm9MUTV0eEFRRlREcEs3MS1XOVVfOENEdk5TbWFHT1I5YjZUTzJTaG5lRWZRSUZ2blJjRTJGMmVIR1ZoY3NaVXdDUUVIcDBOcDZaOXpQU0djQmhPWl9NR1VvYUE1WGlmQmhwS3B4SnFQYUh2ZmhERGRUTFBJbDRHNHQ2VHhjU0dRV3VPc3dfYkYtajY1Y0lvZkN1Q25uSGxKa25yR2pibWpPUzAzM1RDTzJrRGVRd3pKQWc?oc=5",
-  "timestamp": 1796605126.8220859,
-  "published_ts": 1796600747.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "U.S. Spot-Bitcoin ETFs Post $1.799 Billion in Weekly Net Outflows, Second-Largest on Record",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1na3FobG56a1N3RmVQcEZVNFJ6Rkw0T2NHZ0NKRlJSMlZQTHAxT2s4TVgydDdSUGdWMUNub3FERWFyQUJQMDNMazIzZVJWekszMW5HcQ?oc=5",
   "timestamp": 1796623338.9366817,
@@ -1648,5 +1638,35 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjBCRkNPT0p5Xy1DakxQQXJzejZUUmZvbm1Za0FHd3F5UFMwb09ZTU1kMll4cDRvOEZ3d0FXTnNybzF0Q1JYS2hxN19KcHRGaHoyVlFtQ1AwczJzaEpySWdHZ2c1OWJGS0FoSnRzVndfWF8yVWpUSUI3Q280QzFOY25xaHdac1FBS2pHVU90SEFIdE9rZUNwV3hvdGprRk9xNnZPTWE4d1d3WG9ialE?oc=5",
   "timestamp": 1796860944.4636288,
   "published_ts": 1796843605.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJamVFWHdfYUJqMGFzcXplUk50SjlqLUdtbmVlQzFTMkMxZUFiczhlYXB0M0t4ckdZcUpfendCMXhpV19JSVkyNy1BVEEwUVl4cjFOVm5zRUhRd1BGY3JkYm1vNU02RVJ6djdUcy04TGNBbUpM?oc=5",
+  "timestamp": 1796864545.5109432,
+  "published_ts": 1796863831.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve raises rates by 25 basis points; BTC market cap returns to $1 trillion.",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3hPRE4ySHV0eGpNallzMmY0Y1JUNlFZOGl4R0tWQjBkT2FraFBjMGd2enliZ3VyZE1DN1VvMWFPNHQxM1o5OU5RN1hRWDJVNzl1dVBtaXdKM3VkNnAwN2J4NjdQYW9YbHdIUUFkWExHVnZvQV8ycEt0aE9KcXF1bGRuMHl0TDhWQVhER2FteF9ZWjNyUmZ6XzRqeXQ4a2Yt?oc=5",
+  "timestamp": 1796864546.0231695,
+  "published_ts": 1796863295.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "CICC: The Federal Reserve is not yet ready to halt its tightening cycle.",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejBSVGFoQzNCSGVhUWF6dVRpVzJIdG5SV0MzRHJ2QTZWNmxwYWpQd3VoV2ZTTmRWMmoxb3dsLUZLQ0hPU1JGMVd5U0RtclVjYWRtV25JamQtSHQ3TVpva090MDY0ZWJ1M1ZmYVdZeUJmbzYwSzNSWi1HdklLVlJkQ3FmekJUSGdYRXkzX1lqazE2eVRhaWY3VA?oc=5",
+  "timestamp": 1796864546.0243313,
+  "published_ts": 1796863773.0
  }
 ]

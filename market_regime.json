@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796860948.92168,
-  "score": -8.8,
+  "computed_at": 1796864550.2187085,
+  "score": -13.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -26.8,
-      "note": "1h ↑ RSI 65 · 4h ↑ RSI 60 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -29.5,
+      "note": "1h ↑ RSI 55 · 4h ↑ RSI 60 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -26.1,
-      "note": "137 headlines · 10 bullish / 15 bearish",
+      "score": -37.1,
+      "note": "136 headlines · 9 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.7,
+      "score": 3.8,
       "note": "S&P +0.0% · DXY -0.1% · VIX 21",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 21.8,
-      "note": "mcap +1.5% 24h · BTC dom 55.3%",
+      "score": 11.9,
+      "note": "mcap +0.8% 24h · BTC dom 55.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.2,
-      "note": "funding -0.0037% · taker buy 48.9%",
+      "score": -1.0,
+      "note": "funding -0.0042% · taker buy 48.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Hawkish Fed rate hikes fail to prevent BTC from breaking $50,000; regulatory easing brings positive news from Wall Stree",
+      "impact": "Bearish"
+    },
+    {
       "title": "What a Fed rate hike means for your mortgage, car loan and credit cards",
       "impact": "Bearish"
     },
     {
-      "title": "Here is how the latest rate hike will impact your money",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Michael Burry’s Tax-Loss Warning Puts IBIT's $3.4B Outflows in Focus - iShares Bitcoin Trust (NASDAQ:IBIT",
+      "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash?",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 37.7
   },
   "intraday": {
-    "score": 65.9,
+    "score": 39.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 65.4,
-    "btc_3h_return_pct": 0.56,
+    "btc_1h_rsi": 55.3,
+    "btc_3h_return_pct": -0.57,
     "btc_4h_rsi": 60.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
