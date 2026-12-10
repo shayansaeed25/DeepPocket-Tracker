@@ -1718,5 +1718,35 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
   "timestamp": 1796871751.5042453,
   "published_ts": 1796835562.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Lummis Bill Would Force Bitcoin ETFs to Hold Forked Coins for 180 Days",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCRW1STWVIUUZySmdtOHhnTDhUVEoza2tHcEVpN3NSdVB4dnB4V0FCNGc4bF80SFVlczF2MHdyajNSREZQdElLS1I0RTFXOVRTU3JYNGtLRG01bk82ME83RHE1WFJrdmJuMWEwYVpMQTh4ZENQYlE?oc=5",
+  "timestamp": 1796875341.0853994,
+  "published_ts": 1796871900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Indian shares may open marginally lower after Fed rate hike",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
+  "timestamp": 1796875341.578728,
+  "published_ts": 1796869426.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises interest rates again: What it means for borrowers",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFZyUm14ZHh6ZG5XV09IWXNLd0JjVkhma3VRa1lmQVVIS2ptR19qMUItUE5JMlRsb2VGaUdtYXZyZnU5YzdGcThlMmswQlNxby1lV2lBRUluVWhFelpUYldGeVpibDM1R3RmeG1SWnFEMVNPT2tDRTNNT1VNUFNEV2tlNzY1Ym1JYzNud3AxeVA0MVNJY3FNNk1SNFJDa1hpbUE?oc=5",
+  "timestamp": 1796875342.4318318,
+  "published_ts": 1796863560.0
  }
 ]
