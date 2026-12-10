@@ -1818,5 +1818,25 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWi1aNGxBUVRKdzZiSUhnUXRwLU9IU0tUcnRSbXp3VlI3NU56WnZqODREZGpsclJaNFBuenNzSlpyZlU3XzdHb0tjbGhpdkpEeFNYSnExbE1MYnZoRTdpemZLNjFSTVNuNHh0VlZtWGpQVGh3OTZRdmhFVDhmSUpHMkFBSzFrcWVkaVpNRFlHOS1NTGEwdXF3?oc=5",
   "timestamp": 1796914949.6754012,
   "published_ts": 1796913030.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "ADX lists Abu Dhabi's first Bitcoin and Ethereum ETFs | Khaleej Times - newspaper",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlRBbGQ5Sm5vdDZ0UVZDU2dhbWEteV9uX3RrRDVRVFdBdnZ2OThxdFRpcl9ldWI2aG5YOTBCd0ZyMEJrS2xuODZ6ZTVmRFVzUDJidjg4RDd4clVlaDdwaTIxUGxfV085RFlvZFB5MW1iYmZJbnBybkduaU05MjluY2p0LVloemZwLU5uT0gxeGJKbG1VaE9VRnNPYnhDQ2NBRHRGdjJmYUZIV2tx?oc=5",
+  "timestamp": 1796918546.9101856,
+  "published_ts": 1796911048.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXlQSEVUcmdlSDBqcFNTS2p6NGJxNGp4ck9QWGY4ZU1mR0x2czFqTkhVT0llUnlGQkhhZWpQVm1ySDJIRDNCR0VqdG9wblVOdWNCTkhzXzdrdVZoYmFMTVItaEFBMHJTbjVVQTM2aVpMU1VXaXgxbjA5SHNPdnlBbzBzQkFTZF9LSklPWlQ0UkpET21pYW4yb1pzd0pubE5RZkRTNDA5WGN3cUc4STdPclYtMHdDUG9vOERWVlFn?oc=5",
+  "timestamp": 1796918548.1043556,
+  "published_ts": 1796913664.0
  }
 ]
