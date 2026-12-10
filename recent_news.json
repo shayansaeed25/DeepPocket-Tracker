@@ -2,76 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin, Ether ETFs Lose $606M as BlackRock IBIT Leads Exits",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzUwclNsa25VazlodGlMbXZoQ015YVFqLXNHZnZ0Y2NSYlppXzVrc1V2SURxYkJQVDk2VE1PNGYtYUNyMjBTWUc2cjNuQ0xDd002b25zWjJaaHpUdWhaNXRpQXJMaUZtckdicFB5OG9aV1lsNWVpV05ZQ0N3Smx0RzhQalI4MWdQYi1iMDFrMUlneVYzU2pjdFlQaGZjOEZvX0xwcmdkbnMzWl95TWtZ?oc=5",
-  "timestamp": 1796659348.7446933,
-  "published_ts": 1796634678.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Rebounds to $47,000 After $535.7M Spot ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm01MWV3Wmg3MnYwLTRORE90S3pHekR4cmNpVDhwdENlS0ZBRmlXSVpXZFhEREc0SDZSbHNBM2hlNjN3bXctZ1Z2RlYxeWRlQ2xmal91LTN1N1Rjc2IyY0o2NWswY3lMT05kNHhqMlczNEV1dExlZFl6SDVUajdfV2k3YUs0SW93LXFmRHdxdW1uQ2xrdzU4MldBLXBrLWM?oc=5",
-  "timestamp": 1796659349.9209847,
-  "published_ts": 1796629652.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-  "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-  "timestamp": 1796662942.3037937,
-  "published_ts": 1796661962.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock, Coinbase and Strategy back Bitcoin developers\u2019 quantum security push",
-  "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-  "timestamp": 1796662943.7285001,
-  "published_ts": 1796660274.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "BlackRock's IBIT Drives 85% of Record $1.8 Billion Bitcoin ETF Exodus",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc1BFaXlDbTMzZ3JCNUhhQktPTE9Mckh4ZGJlTm1TcTVPOVVrSXlkN3hkT2c2VXVSY2hfSlFtRFNJSTV5ZWJibXd0Q1ltNFRFbGhhUTJVcXgwNzJKYW0zMXlUZWZaandld19VM28tblhPT2NRakE?oc=5",
-  "timestamp": 1796662944.8571892,
-  "published_ts": 1796659929.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF IBIT slides below IPO close as crypto selloff weighs on fund",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0tPQTd0UXJ1ZVN6ekpScldtblVaRUtCdld6bmdEaFpUdmNFRWs4RFFFWkxsdmcxNzBGcFdSam5nalhaQTdVVXZDRnFCQ1RocEY4Zk00RlM3c3dnbGszNjN6NXlJUl9aX1NxQXhYMFJOU0pETld1V2lFaWlQM3k0ak9lLUYxS3pjWHhHOUN2aGktZ0FLX2xtQjNKOVJDam1JUjJzbmoySEtoYmh3VlhF?oc=5",
-  "timestamp": 1796662945.716916,
-  "published_ts": 1796660568.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock\u2019s IBIT logs $1.6B weekly outflow, its largest since launch",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRUU1neFVxLUJjQ2VSeDhTRm5nT2VPTzRDclg3U2tjVEMxQUxkdkdsQkZfbUxSQVNnVmIydlJidXBjbUNXdU5LQzJva01nOGl6cV9Xd0xld0xZZ0poVFhnelFUbFJWcnJNRVJaN1VOaUpEUQ?oc=5",
-  "timestamp": 1796662946.2502763,
-  "published_ts": 1796658928.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
@@ -1838,5 +1768,15 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXlQSEVUcmdlSDBqcFNTS2p6NGJxNGp4ck9QWGY4ZU1mR0x2czFqTkhVT0llUnlGQkhhZWpQVm1ySDJIRDNCR0VqdG9wblVOdWNCTkhzXzdrdVZoYmFMTVItaEFBMHJTbjVVQTM2aVpMU1VXaXgxbjA5SHNPdnlBbzBzQkFTZF9LSklPWlQ0UkpET21pYW4yb1pzd0pubE5RZkRTNDA5WGN3cUc4STdPclYtMHdDUG9vOERWVlFn?oc=5",
   "timestamp": 1796918548.1043556,
   "published_ts": 1796913664.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETF Assets Under Management Plunge 58% as Year-End Tax Selling Risk Builds",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44eTRfSG1kc3AxamRvbXlPSlJkOXl4SXM2UnlobEE1Z0QzMTVNb0trUzJWdE94M0UzZElIQmtlYk5rcFRqc05rWldZVWRHZV9sUno1Sg?oc=5",
+  "timestamp": 1796922146.4753003,
+  "published_ts": 1796918552.0
  }
 ]
