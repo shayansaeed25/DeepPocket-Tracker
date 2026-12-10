@@ -1608,5 +1608,45 @@
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHhSbEJZTmxfTERncExMX1FzZkJ1Wnp4ZktXOHpXN2JBWXJZeGRZR2llVUV6czNoYlZuZVR3NUR3Wl9TUmtqU3lVOVVUTE1xSFZkYWIxWnE2dzEwUnpKengzQlgxR19IU0hZeHBaVmNvZWZuMlE0UzJIV284bDNoc1ZwallqLU0?oc=5",
   "timestamp": 1796858101.750789,
   "published_ts": 1796842837.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETF Price Forecast \u2014 IBIT ($28.59) $30.10 Upside Target on $418M Inflow and Fed Hike",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3ZWTHZiU0tYQnBnbmVZSU1LcUFBUDY4blIwMUc4WXZyR2ktM1lXdzRQYVBXQnZGVHhLT1RUX2xGYW5JbWY5bEJtUjR0Vy04eDBVY2loUWwwSXQtV1NNclRKQllxT01KVzloWE82enIxTzh0TG5FeGM5U1h2Z0ZwcU1PWlMzR2s5LTNjbGN5U3ZCaERZMnVKMVc5SXR1RGVXaGZYU3lpTnp2RWVwTm5sSnR0ck1MWk1QdkIxUC1YYnYzaFljMEhmZnhtcw?oc=5",
+  "timestamp": 1796860942.7269387,
+  "published_ts": 1796851809.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF (BITO) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFBjYk9UM2RXbmVzUElXaDR1WWxxVHZIQXpFT3ZMdHVXLXFUWGtlUTZuY3lzanZZZUFpWEg5R1dBbVd3YlZNUERPTk84dDlLVnRLUGNwTVNob0NuUXo5S01EbjhQM081azFFQ05oUGVuUWNLOUJ2Y25vYm9NZkxtaHZsSEFrVGJLREFQOC1lVTlUZw?oc=5",
+  "timestamp": 1796860943.3135042,
+  "published_ts": 1796841915.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Here is how the latest rate hike will impact your money",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+  "timestamp": 1796860943.8299963,
+  "published_ts": 1796854303.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve hikes interest rates for second time this year",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjBCRkNPT0p5Xy1DakxQQXJzejZUUmZvbm1Za0FHd3F5UFMwb09ZTU1kMll4cDRvOEZ3d0FXTnNybzF0Q1JYS2hxN19KcHRGaHoyVlFtQ1AwczJzaEpySWdHZ2c1OWJGS0FoSnRzVndfWF8yVWpUSUI3Q280QzFOY25xaHdac1FBS2pHVU90SEFIdE9rZUNwV3hvdGprRk9xNnZPTWE4d1d3WG9ialE?oc=5",
+  "timestamp": 1796860944.4636288,
+  "published_ts": 1796843605.0
  }
 ]

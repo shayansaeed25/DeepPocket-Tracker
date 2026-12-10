@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796850144.985331,
-  "score": -16.5,
-  "label": "BEARISH",
+  "computed_at": 1796860948.92168,
+  "score": -8.8,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -46.8,
-      "note": "1h ↑ RSI 63 · 4h ↓ RSI 59 · 1d ↓ RSI 34 · 7d -20.7%",
+      "score": -26.8,
+      "note": "1h ↑ RSI 65 · 4h ↑ RSI 60 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -24.7,
-      "note": "91 headlines · 8 bullish / 11 bearish",
+      "score": -26.1,
+      "note": "137 headlines · 10 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 3.2,
-      "note": "S&P +0.0% · DXY -0.1% · VIX 22",
+      "score": 5.7,
+      "note": "S&P +0.0% · DXY -0.1% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
@@ -25,37 +25,37 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -24.2,
+      "score": -20.2,
       "note": "Fear & Greed 5 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": 6.8,
-      "note": "mcap +0.5% 24h · BTC dom 55.2%",
+      "score": 21.8,
+      "note": "mcap +1.5% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.0,
-      "note": "funding -0.0046% · taker buy 49.3%",
+      "score": -0.2,
+      "note": "funding -0.0037% · taker buy 48.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "✨ The global crypto market cap has slipped below $2 trillion, hitting a low of $1.7 trillion in December! ₿ Bitcoin is d",
+      "title": "What a Fed rate hike means for your mortgage, car loan and credit cards",
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Weekly: market plunges on encryption warning, AI risks persist",
+      "title": "Here is how the latest rate hike will impact your money",
       "impact": "Bearish"
     },
     {
-      "title": "SEC charges Russian man in connection to financial scheme",
+      "title": "Michael Burry’s Tax-Loss Warning Puts IBIT's $3.4B Outflows in Focus - iShares Bitcoin Trust (NASDAQ:IBIT",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1796846552.283642,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1796860951.8356113,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 4.937,
     "day_bps": -6.7,
@@ -63,15 +63,15 @@
     "score": 37.7
   },
   "intraday": {
-    "score": 41.0,
+    "score": 65.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 63.8,
-    "btc_3h_return_pct": -1.26,
-    "btc_4h_rsi": 57.9,
+    "btc_1h_rsi": 65.4,
+    "btc_3h_return_pct": 0.56,
+    "btc_4h_rsi": 60.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 5
 }
