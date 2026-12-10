@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-  "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-  "timestamp": 1796666544.434784,
-  "published_ts": 1796665564.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Deutsche Bank Flags Three More Bitcoin Threats Beyond Quantum: Rate Hikes, ETF Outflows and AI",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5V296UnJBT0dKUEM5M0ZRZFduYTBWM0xXdEZ1eVhUTXpkSklTd2RoZVRvRGhDTUFqTzVCb0lUZ19PRjI0M0Y2aXBMQTFJdncyWHNWN3J0cWthWElScVNpaHFkbjlfWjI2ell5cVFlcGZxWmJTa3c?oc=5",
-  "timestamp": 1796666545.7444475,
-  "published_ts": 1796661300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
   "timestamp": 1796670149.1324835,
@@ -1778,5 +1758,25 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44eTRfSG1kc3AxamRvbXlPSlJkOXl4SXM2UnlobEE1Z0QzMTVNb0trUzJWdE94M0UzZElIQmtlYk5rcFRqc05rWldZVWRHZV9sUno1Sg?oc=5",
   "timestamp": 1796922146.4753003,
   "published_ts": 1796918552.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+  "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+  "timestamp": 1796925742.0572214,
+  "published_ts": 1796924790.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
+  "timestamp": 1796925744.4059792,
+  "published_ts": 1796924760.0
  }
 ]
