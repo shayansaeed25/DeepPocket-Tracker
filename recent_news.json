@@ -1778,5 +1778,25 @@
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
   "timestamp": 1796925744.4059792,
   "published_ts": 1796924760.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+  "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+  "timestamp": 1796929340.17915,
+  "published_ts": 1796927764.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Exchange Traded Product on the Adaptivv Downside Control Bitcoin ETF Index (ADBI.SW) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wWlFibVRZN0JWWXNHeEFRc3BneWxqM1hvTmhXVEhRUFNnVE5ISExwU25oWm90bkZZUENTRUtSb2pVN1RCczREd1l2bGRYZmNWZEN1RS1hZGpEX2VON0E2TWFzU1RKUQ?oc=5",
+  "timestamp": 1796929341.163907,
+  "published_ts": 1796899053.0
  }
 ]
