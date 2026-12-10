@@ -1,6 +1,6 @@
 {
-  "computed_at": 1796904146.305634,
-  "score": -25.8,
+  "computed_at": 1796907749.9150293,
+  "score": -32.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,12 +10,12 @@
       "weight": 0.3
     },
     "news": {
-      "score": -6.8,
-      "note": "134 headlines · 12 bullish / 13 bearish",
+      "score": -28.9,
+      "note": "113 headlines · 3 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -4.8,
+      "score": -5.1,
       "note": "S&P +0.0% · DXY +0.2% · VIX 21",
       "weight": 0.1
     },
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -44.9,
-      "note": "mcap -3.0% 24h · BTC dom 55.4%",
+      "score": -67.1,
+      "note": "mcap -4.5% 24h · BTC dom 55.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -5.7,
-      "note": "funding +0.0009% · taker buy 47.1%",
+      "score": -6.9,
+      "note": "funding +0.0019% · taker buy 46.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "title": "Bitcoin falls as Fed signals more rate hikes and Nscale halts construction at Anthropic site",
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs",
+      "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency)",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
-      "impact": "Bullish"
+      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796889753.8243315,
@@ -63,14 +63,14 @@
     "score": 37.7
   },
   "intraday": {
-    "score": -26.4,
-    "status": "BULLISH_BOUNCE",
+    "score": -30.3,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
     "btc_1h_rsi": 43.3,
-    "btc_3h_return_pct": 1.29,
+    "btc_3h_return_pct": 0.96,
     "btc_4h_rsi": 48.6,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 5

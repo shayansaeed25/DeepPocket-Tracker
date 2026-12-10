@@ -1828,5 +1828,65 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
   "timestamp": 1796904141.7828612,
   "published_ts": 1796847183.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+  "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+  "timestamp": 1796907741.173765,
+  "published_ts": 1796905917.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
+  "timestamp": 1796907741.7780354,
+  "published_ts": 1796904105.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSG40S2JtcFJPT1FkX1FwTTNrRjB1T01GQWpZbjdKT09BX29qamRxckNQZmJEM2NCdDBvMkFYQUVhX0hla2szXzQ5dDVjMkxOa0NkQW15SHUyUjd4NzEybDJXSl83Uy05Q29CNl96Z2MtTDVxRHVNak8yckcwUEpWQWJJNEwxeHlENFF5a1JaWWRLYjhyU1V0VWh2QzNOT2s0bWZSc0VSRzExcUtyYlJuTW1HTWxfNlVyNmpEWEdOUEQ5RnVZ?oc=5",
+  "timestamp": 1796907742.587688,
+  "published_ts": 1796904000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Bleed $7 Billion in 2026 as Retail Holders Sit on Deep Losses",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZFdTNXZBbU5TV01jYUg1UzEycnlqRTF6WlNiem9MWlF1TlJEN1ZvRTR1ODc2bDlKMUpFMVV0bzlzY2thSUJOMnpSNmpfRVlFWVpMU2tXQmF4eVBIM1AxTmZ6cGhjXzVuOV9aczFCOTZTMWRwN0E?oc=5",
+  "timestamp": 1796907743.1056635,
+  "published_ts": 1796906100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
+  "timestamp": 1796907744.157558,
+  "published_ts": 1796898123.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5",
+  "timestamp": 1796907744.6709228,
+  "published_ts": 1796897340.0
  }
 ]
