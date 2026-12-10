@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796907749.9150293,
-  "score": -32.6,
+  "computed_at": 1796911350.468878,
+  "score": -32.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.9,
-      "note": "1h → RSI 43 · 4h ↓ RSI 49 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -69.2,
+      "note": "1h ↓ RSI 42 · 4h ↓ RSI 49 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -28.9,
-      "note": "113 headlines · 3 bullish / 12 bearish",
+      "score": -7.8,
+      "note": "132 headlines · 12 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -5.1,
-      "note": "S&P +0.0% · DXY +0.2% · VIX 21",
+      "score": -8.7,
+      "note": "S&P +0.0% · DXY +0.3% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": 37.7,
-      "note": "4.94% · -7 bps 1d · -14 bps 5d · falling (tailwind)",
+      "score": 7.6,
+      "note": "4.94% · +1 bps 1d · -13 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,48 +30,48 @@
       "weight": 0.1
     },
     "global": {
-      "score": -67.1,
-      "note": "mcap -4.5% 24h · BTC dom 55.4%",
+      "score": -69.7,
+      "note": "mcap -4.6% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.9,
-      "note": "funding +0.0019% · taker buy 46.7%",
+      "score": -7.9,
+      "note": "funding +0.0018% · taker buy 46.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin falls as Fed signals more rate hikes and Nscale halts construction at Anthropic site",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency)",
-      "impact": "Bearish"
-    },
-    {
       "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
       "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
+      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1796889753.8243315,
+  "last_report_ts": 1796911354.3049836,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.937,
-    "day_bps": -6.7,
-    "week_bps": -13.9,
-    "score": 37.7
+    "level": 4.943,
+    "day_bps": 0.6,
+    "week_bps": -13.3,
+    "score": 7.6
   },
   "intraday": {
-    "score": -30.3,
-    "status": "NEUTRAL",
+    "score": -37.2,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.3,
-    "btc_3h_return_pct": 0.96,
+    "btc_1h_rsi": 42.3,
+    "btc_3h_return_pct": 0.48,
     "btc_4h_rsi": 48.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 5
 }

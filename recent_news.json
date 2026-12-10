@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
-  "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
-  "timestamp": 1796648548.8648422,
-  "published_ts": 1796644180.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Deutsche Bank warns Bitcoin faces pressure from Fed, ETF outflows",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WLWVtNlEtYlRaQl9wSkhEV1JJN0k3ZDdFak9yVHp2TWxnbWpqNEF3U251TnV3b1VMYnppZ2kxS0lWeU1YazRoUWN4akEwcmJoYnAxRTl0Zy1TaXBQMzllRmIzTUd4YzFtMWU3UUpiRlRkc0U1?oc=5",
-  "timestamp": 1796648550.2762246,
-  "published_ts": 1796648220.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1888,5 +1868,55 @@
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5",
   "timestamp": 1796907744.6709228,
   "published_ts": 1796897340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Since BlackRock\u2019s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbXJybEhwNTFSWXdUcER5NDF5QUZOSkYyMmtvRFpOTUpjUmRjZ21hRU5jR3hTc0pVclBxZURoVHdDMENOMU55cHhvcENQR1FwQ2NsV2tycU5mam80cC1jWUtLLXpGSE5tb3JtOGdTOGNhOUxidDBEdTNOVW52dU1tR2FHWks4Q1JYeGctNldYbHdhdmRjUTZqWTRtSlIwN3psc0U1dURoaFVQejUtODB4WTdQLXlpejQzOTdpajJzVEVEZEdjRC1mdEQ3QkVaZkQwVzRpNmR3bFROdXh6UlBNQm1CVm1pQ0M2M2c5Vg?oc=5",
+  "timestamp": 1796911342.7309334,
+  "published_ts": 1796908072.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Senator Moves to Block Bitcoin ETF's Forfeiture of Forked Assets with New Quantum-Readiness Bill",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eGFKS0hnSHBheHZwTnBFUlVNVWJBdkdLdGtoUkt1NXk1dUhHbTFYRHNkei1pRXdubzNWSHVwVUNoYTVNUmRtcEdrYnpTVWdFWXYtSmFMRUY1bW15NlRJcUtoTHYwLUdyQjRYdWMtbXVETDh0QUE?oc=5",
+  "timestamp": 1796911342.7313254,
+  "published_ts": 1796909100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUVSU005NTBiRHZoWXQ5VzBOVDNjX2Q1bjAxMEpqYzJ2V0VCSkM2V3ljbjUyQW9BcmhPRjJxWEtIcFplWWswQkh4YzYyWjd6cjBhSVFBT3dmckpmNkNWOFE5T2VkNFhUWVQ3eTlueGp4OWR2UHF6bmdDMGx5NHV5VGZKTXBvTHlwbzVJM3N6QlNpaGxac05rN3VQUmxVVnY5SHhuaVFDakJpSWxncHc?oc=5",
+  "timestamp": 1796911342.7327836,
+  "published_ts": 1796909165.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin and Ether spot ETFs log inflows while Solana funds see outflows",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1d5OTU0YlpaOHB4OFhYWnBmaGJjMXdvaUh4bmpxM2p1R2pRdnJyMlFBQlNoOHNUUG0wYjc3Y3QtMmhXOC1GZFJnMlNKMjdxTE96UHVhenoyaHVKUlF0SUlQQ3drUHlBUjlvNEsxOEVQV1Z1R2l0WUd3cHZGYklBV193REVEUVR4QU05QTJtMGJNVDQwOVBNZjJkTWNKSlkyS09kSTdZZ0JrbG1KMXNPbXRiWlRTaTBEX1VrUjgwemdpYXF0QlhRbUlaTzJYRlBsLXc?oc=5",
+  "timestamp": 1796911343.3779776,
+  "published_ts": 1796904309.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+  "timestamp": 1796911344.6661649,
+  "published_ts": 1796909460.0
  }
 ]
