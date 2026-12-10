@@ -1698,5 +1698,25 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzg4eHNjTkQ2RGlQVVpnODZMdVBKRkZ0U1U3bTV4OUpTVmdZY1NEYm1CSkZ6SVdoTHJVSkJfODE5MkNOVFJRYmdGSlRWZ2t6NE12bEwyd3hwWmVlVGJiODZiM2xKN3dScFJfbW4yMXM3MnIxNVFQaUpmaXNMQU12U19lM3dQTFdVLWF3THNUUFJuNUUzeWRXZC1DWVk0a05sYVVZUtIBqgFBVV95cUxNcG8wQTZCWUxDbERZMWk4eFowSGRkd2FyZTJEMGt6b2R5amw3cFlQVjFWX0FkRXFrOWlnQ1VucnFzMHdCNlpPRkNReF8xX2lFUVVTZTJpQzdrMVY0OVg1MlRjM0lTNEpHRlpSdW9UbEtMOWV1NzduRW84SjdPMDBIWDRVWEI3RzZfM2RyTzQ0TjRvMENzWmFtWVViYVh6aFBMM2lYWW1WblFJZw?oc=5",
   "timestamp": 1796868141.272897,
   "published_ts": 1796856060.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+  "timestamp": 1796871751.5037587,
+  "published_ts": 1796850157.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed poised to unveil rate hike, updated policymakers' projections",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
+  "timestamp": 1796871751.5042453,
+  "published_ts": 1796835562.0
  }
 ]
