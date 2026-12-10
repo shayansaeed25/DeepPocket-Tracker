@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796929346.9281914,
-  "score": -42.8,
+  "computed_at": 1796932949.102592,
+  "score": -43.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.6,
-      "note": "1h ↓ RSI 37 · 4h ↓ RSI 44 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -84.8,
+      "note": "1h ↓ RSI 38 · 4h ↓ RSI 45 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": 5.6,
-      "note": "139 headlines · 17 bullish / 10 bearish",
+      "score": 0.8,
+      "note": "136 headlines · 18 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -71.4,
-      "note": "S&P -2.6% · DXY +0.8% · VIX 26",
+      "score": -73.0,
+      "note": "S&P -2.6% · DXY +1.0% · VIX 25",
       "weight": 0.1
     },
     "us10y": {
-      "score": 19.6,
-      "note": "4.92% · -2 bps 1d · -16 bps 5d · flat",
+      "score": 17.4,
+      "note": "4.93% · -1 bps 1d · -15 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -35,12 +35,16 @@
       "weight": 0.1
     },
     "derivatives": {
-      "score": -10.7,
-      "note": "funding +0.0030% · taker buy 45.4%",
+      "score": -10.2,
+      "note": "funding +0.0045% · taker buy 45.6%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+      "impact": "Bearish"
+    },
     {
       "title": "Here is how the latest rate hike will impact your money",
       "impact": "Bearish"
@@ -48,27 +52,23 @@
     {
       "title": "What the Fed rate hike means for credit cards, mortgages and savings",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1796918555.9563646,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
-    "level": 4.921,
-    "day_bps": -1.6,
-    "week_bps": -15.5,
-    "score": 19.6
+    "level": 4.925,
+    "day_bps": -1.2,
+    "week_bps": -15.1,
+    "score": 17.4
   },
   "intraday": {
-    "score": -48.3,
+    "score": -52.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 37.2,
-    "btc_3h_return_pct": 0.4,
-    "btc_4h_rsi": 44.0,
+    "btc_1h_rsi": 38.3,
+    "btc_3h_return_pct": -0.19,
+    "btc_4h_rsi": 45.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true

@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
-  "timestamp": 1796670149.1324835,
-  "published_ts": 1796669100.0
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-  "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-  "timestamp": 1796673741.458486,
-  "published_ts": 1796672023.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitwise CEO Hunter Horsley publishes Bitcoin ETF wallet addresses",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWNvbkptTGNoZW9xNGFXZ2wzbllOcnlYZFdGY3ZDMGJPcVhmUVUyTTNLUW9HbXJqUFMydHhDT2l4OXF0VmRiNy10V2NpLUk1V0hkNHFiclB2RXlUZzA1R1czS0pQSkpIN3lNZlUtR0RBVUFvQTU1U05aSDZTRWJEbVdhcExBdEJCMDd1WGt3QXI4XzFSMEUyS1NBSnNIdGRKalpUTENHbFlReVJSRnF2eFZsRTJvR01BdmxFdk9CZk9Lcnc5REdzRm1R?oc=5",
-  "timestamp": 1796673743.8419259,
-  "published_ts": 1796670483.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "timestamp": 1796677342.123237,
@@ -1798,5 +1768,15 @@
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wWlFibVRZN0JWWXNHeEFRc3BneWxqM1hvTmhXVEhRUFNnVE5ISExwU25oWm90bkZZUENTRUtSb2pVN1RCczREd1l2bGRYZmNWZEN1RS1hZGpEX2VON0E2TWFzU1RKUQ?oc=5",
   "timestamp": 1796929341.163907,
   "published_ts": 1796899053.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Dow plunges 1,300 points as inflation and rate hikes squeeze AI",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5",
+  "timestamp": 1796932943.3259542,
+  "published_ts": 1796932440.0
  }
 ]
