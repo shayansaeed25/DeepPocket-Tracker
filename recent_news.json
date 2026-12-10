@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Shed $1.8 Billion in a Week as IBIT Drives 85% of Redemptions",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc1BFaXlDbTMzZ3JCNUhhQktPTE9Mckh4ZGJlTm1TcTVPOVVrSXlkN3hkT2c2VXVSY2hfSlFtRFNJSTV5ZWJibXd0Q1ltNFRFbGhhUTJVcXgwNzJKYW0zMXlUZWZaandld19VM28tblhPT2NRakE?oc=5",
-  "timestamp": 1796641339.6632519,
-  "published_ts": 1796639100.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum rebounds 20% to near $1,500 after ETF outflows",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWVpfRFFoTFlBOGZvOGEtOVFOYW5tR1JBRmpuaFpBalpxNi1idW9hT1huVEhoRUtUdUJQdmlPUXUzLUtDNDdUVXFFLXFOZW9YOWpqdzk0b0VwYkZqcHMtSlpySm8xc0ZIR0pDdE0wUlJ6R2ZJ?oc=5",
-  "timestamp": 1796641340.5020843,
-  "published_ts": 1796639437.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Outflows Hit $1.8 Billion Last Week, Second-Highest on Record",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa1lMTXBlUnZCeUpkcW1PQVlSNW1HblhJdTByUzRzczA4LXU0czZaOVJlUE5PNmJURXREcV9QZGVWYnBmR0lsQmtVbDMwN082Q29keVl3b1hCazRHb3NQNklrc2FDenVFTEpkSjlyV3I2ekV5dUhZLVFON3ZtRmZzSTQ4SkpwZG1HYkNEUlIxdXJqNXBPRFpBa29rRENDQkk1cXBaWXU3WWV0V1pLRndDc1lBREttYWt0cG1Sb2RBWTNTNVRQVXhnRXY2dndSZ0k?oc=5",
-  "timestamp": 1796641341.182744,
-  "published_ts": 1796614860.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Nasdaq and NYSE Arca Introduce 23-Hour Trading, Opening a New Era for Bitcoin ETFs",
@@ -1818,5 +1788,25 @@
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdW91ekY2R096Y2tFR3NYRnlUTEhydTduUndxTHNqUTBvQzhtS28xSjg0ejNFTTJIQ0ZNNU44UlYtYWdLSFllRE9uWVMwQU5NdmVZWTQ4SEdTcmtuMWdPTXg2Wkd3UmxBbkxhekNITnVGWnA1eUpjX08zdXFQWnJTZ0FjczhJeVdKdWJWR09TSWVSckFOTXE2ZXc0LUVnbW4wQzIxZU1ZSkk1djBnYXVaU3BxYW1EcDFpZ2NGSTBmdXlqU1FpNVZzZmkzM2dFbGpMbWVqRGdn?oc=5",
   "timestamp": 1796896941.640584,
   "published_ts": 1796893322.0
+ },
+ {
+  "coin": "HYPE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Hyperliquid Price Forecast: HYPE eyes bullish reversal as ETF inflows return",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYndBeXBaSzNLWEVhYXg4cGxoYXp0TzFlcEtYSGMtanJHYlROQTdrSHFoUmpPT2FKdm1NaVQxV2s1dlFGblpBbnAwT3VyMmQ2bUZrcDd3Q0Iwd21QcWFabEl4Nnl4aTdWWG81WWVseVJCWHZ5QjRFNk9WcXozZUkycGZkUWNYS3pfTmh0NHFlaUY3cVJKOGJxYWd4Z2w1UnB5UmR5QWtIMklOVHBTck1hTmQyV2JUUXZ5Y0RaVWxqLVZYdkhCb0tBRGpDMTNQdW5JLXEtbkx4RjR0Vldu?oc=5",
+  "timestamp": 1796900540.1274042,
+  "published_ts": 1796898366.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve lifts benchmark rate by a quarter point - ROI-NJ",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXZNNllQTGdEaHZJV0FrWk1FQkhBbFd3QlZkTnpwMW1EdFh3QkY2amdST2NvNWEwa0tZVmR5bzFMWXlaMW1YdktoaHBVNmFfZ0xPTHZWWUUyNjYzWE94RnJHNWxaVVJkaXNmclNoeVdmSUM3UF8yR2JQWGctdzl4Wml0aWN4a2VZV1hfd0lVTDZjamgtWEUzQThSazAyT2M?oc=5",
+  "timestamp": 1796900541.3163702,
+  "published_ts": 1796898394.0
  }
 ]
