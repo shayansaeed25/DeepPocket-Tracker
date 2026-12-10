@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Physical Bitcoin, ASX Convenience: Inside iShares Bitcoin ETF (ASX:IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS095YTJtbC1KVWVoNlYycjRpck0zcWdnLVZwaTVzcFhQc0JkaFU2UUFJYlprdEZwYXYtY3JIUkZaX2tVVU9QYVlqZG9RSkFsXy1tS0VIX2liOXMxamkyTEh1bGxnNEttWURXbHc1X1ZPNmFHRXFkSVdnZzY5ZndHUEc4TG9qeWdUTU1VT0ZKZWN6Rm53RGJUdF9xSndfMy16TXpVNDNnMEU?oc=5",
-  "timestamp": 1796644940.9684258,
-  "published_ts": 1796642280.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hRUZzRmFwTlFHemYxdjBOaHNabXJ2T3kzSFZRQzFBM3ZZWVNnaUIzVXk5WUFxaWpEZTBIaXlfVE1yck5PZHB4cXdUTGg2ZHNZMFIwYzZveG9xdThiMUFFX1ZmS1pDNDFfODEwSzZrU21HcG5vUlJjTUhB?oc=5",
-  "timestamp": 1796644940.9685965,
-  "published_ts": 1796641989.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1798,5 +1778,55 @@
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXZNNllQTGdEaHZJV0FrWk1FQkhBbFd3QlZkTnpwMW1EdFh3QkY2amdST2NvNWEwa0tZVmR5bzFMWXlaMW1YdktoaHBVNmFfZ0xPTHZWWUUyNjYzWE94RnJHNWxaVVJkaXNmclNoeVdmSUM3UF8yR2JQWGctdzl4Wml0aWN4a2VZV1hfd0lVTDZjamgtWEUzQThSazAyT2M?oc=5",
   "timestamp": 1796900541.3163702,
   "published_ts": 1796898394.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Live updates: U.S. spot bitcoin ETFs attract $803 million over three days",
+  "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+  "timestamp": 1796904138.6641436,
+  "published_ts": 1796896359.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Lummis introduces bill to protect Bitcoin ETF investors from potential quantum-related network splits",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45YWd5MWJiTGJxZFVnWW5fa1lGdHlENjlYcVFiZDQtTFRDVE9CV0s3Nklnb0hhZ2dVUXpQMEEtMXB6RFo5TlJxQ1hVYU01X3VzUk44Vkg0amE4NlU1Q3N4S295S08zYXB6UnB6R2lR?oc=5",
+  "timestamp": 1796904140.181849,
+  "published_ts": 1796901636.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Early Bitcoin miner moves 568.23 BTC after more than 15 years, coins appear to land at Fidelity",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYWxralNDekt0MlZ2bmE2MWd2Z3JJbUZhZkhlNzlod1BtT1dmMnZsQ3RYTFJYeTdyQ0tmTEJpWHNZZ2JiWEIwZGNjdmUzLWlkS3R6QWNnVzRxSnVqRk1HbTFBRlVncEpKR0IxUUp0Z2VQUDJYbmlwZzgzdW9jdlJvT1RQU2pVX3M2Z1hKVU9zcTZDdHFkaTNRUXk3YnRhWjNMRzNtSG56dWJKYnUzZ0RuWnpLN1F4N0lpT1diTm9leXlGalBWUXlmM3BnYmF5QUQyT3hhU05ZLVd1czk0WWhsTlNZR3hvQnN4RXotQmVqXzI?oc=5",
+  "timestamp": 1796904140.182246,
+  "published_ts": 1796901280.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5",
+  "timestamp": 1796904140.7453573,
+  "published_ts": 1796896651.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+  "timestamp": 1796904141.7828612,
+  "published_ts": 1796847183.0
  }
 ]
