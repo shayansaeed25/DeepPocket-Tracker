@@ -1838,5 +1838,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
   "timestamp": 1796940142.3601031,
   "published_ts": 1796939212.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "What happens when Bitcoin keeps bouncing back but can't quite reach its previous high? The world's biggest cryptocurrency has faced a series of challenges, including a steep price drop and billions of dollars leaving US Bitcoin ETFs. Now, questions about th",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakk0SWF4bkY1djZiV2s5ejRpMUdVYlJsMWZGRThXS2Y2Z0pRUmZaekYtb3RkakNMY0lXLU5QTGowcDdCQkx5NmxXM0ZKZWxuU3J3SjQ5X0FOQzRIYi1jV1FYN3JyRkgwRHQwa3Nudk5jRW01Sld4LTlwb0cyYjJDekl4Z1hWX0xVWUxPSXhibG53d2NCSDRYT29pSWd2eF9kVF9MNFhEY1k0UDJxaG5UQjRXT1liaHpPYTc5R1ZB?oc=5",
+  "timestamp": 1796943739.835294,
+  "published_ts": 1796940194.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Lummis HOLD Act would make bitcoin ETFs keep forked coins for 180 days",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTBYa2VLQXNfTjBUdnNsZzh5WXpOUjJ2QmFqMDhOa1AyQzJaajRTRWY5cUlwNTFRdGFWWXQzQWt3c3E0VmJ0ZGdINVZLeTRFWm1KX0h6dlQtN2FQNnFMYkJSN2loYWY1Y3FEb1lXd21qNFV2cXptOU1nQTB6SHlyREhrXzRFcTlMNzdKVVNPbmdLM3lrQzFwQW5vTmE5UWc?oc=5",
+  "timestamp": 1796943739.8357556,
+  "published_ts": 1796943333.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2IyenFCdF8wbmJyc0o0TlBjQXo2U2ZaZFhPSkRiZnFtVUdHcGUwQXh1Rjh1d2MycjRFdTdjTWZoTjlEZFRyMHA3OXhJcFFpMUtNWlJpX1hhTDlDR3E1cUxrSWhJSEV2V0NVODd5dnVDMXBydjVQRDBmY29UR2lyRzFXZkhJNnhxeDhITFNaMVRtUDZGUFhCQkVINzlOdw?oc=5",
+  "timestamp": 1796943740.387442,
+  "published_ts": 1796940120.0
  }
 ]
