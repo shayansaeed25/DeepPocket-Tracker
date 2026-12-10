@@ -1818,5 +1818,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aemg1S2p6dW56MGV3SWRMQWlSaTAzbnpyM1p5NTBTX2xMcUVVcFphb1UzUFR2dDBoLXVJdHh6VWpjTmVfNHl6WVJIbWpjdk40a2VvbGRxNTlzbFBralZOY04xbG1uU3Z3djYyYmRJWEpoU2pjeGc?oc=5",
   "timestamp": 1796936543.2361302,
   "published_ts": 1796934900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "What Happens to Your Bitcoin ETF Shares if Bitcoin Splits in Two?",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmdWWEl3VE85NzY1RkhTaWg4YkJHdmR3YXVqa1hPUmllbHVfWXhLc2hDZUxPTHF3RTdMaFp5akhudWJvVHpmSnU0RmhPbk1BNlR2dkIzWHczanFubGtzMHN6cjVWbDlLSEVjTFBtc2VWUDZqMWJfM1N2anpOWWpaWmlvODNhVVFFYi1jUWw0OGxUYzlzaW1laHNFNkVPdlg4Q0Z1cVF4UEhMMFhHNHZjdUtYMWFXMUhveURCc0NuTEQ?oc=5",
+  "timestamp": 1796940141.3264124,
+  "published_ts": 1796937780.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+  "timestamp": 1796940142.3601031,
+  "published_ts": 1796939212.0
  }
 ]

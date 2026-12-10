@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796936548.8696675,
-  "score": -43.1,
+  "computed_at": 1796940148.4417832,
+  "score": -47.1,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.2,
+      "score": -85.1,
       "note": "1h ↓ RSI 37 · 4h ↓ RSI 45 · 1d ↓ RSI 34 · 7d -14.4%",
       "weight": 0.3
     },
     "news": {
-      "score": 2.0,
-      "note": "136 headlines · 17 bullish / 11 bearish",
+      "score": -14.6,
+      "note": "139 headlines · 13 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -73.6,
+      "score": -74.8,
       "note": "S&P -2.9% · DXY +1.0% · VIX 26",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -92.2,
-      "note": "mcap -6.1% 24h · BTC dom 54.2%",
+      "score": -98.7,
+      "note": "mcap -6.6% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.6,
-      "note": "funding +0.0039% · taker buy 46.1%",
+      "score": -7.7,
+      "note": "funding +0.0036% · taker buy 46.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+      "impact": "Bearish"
+    },
+    {
       "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board",
       "impact": "Bearish"
     },
     {
-      "title": "Here is how the latest rate hike will impact your money",
-      "impact": "Bearish"
-    },
-    {
-      "title": "What the Fed rate hike means for credit cards, mortgages and savings",
+      "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -56.9,
+    "score": -54.0,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 36.6,
-    "btc_3h_return_pct": -0.36,
+    "btc_1h_rsi": 37.0,
+    "btc_3h_return_pct": -0.15,
     "btc_4h_rsi": 45.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,
