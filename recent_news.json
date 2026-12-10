@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot-Bitcoin ETFs Post $1.799 Billion in Weekly Net Outflows, Second-Largest on Record",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1na3FobG56a1N3RmVQcEZVNFJ6Rkw0T2NHZ0NKRlJSMlZQTHAxT2s4TVgydDdSUGdWMUNub3FERWFyQUJQMDNMazIzZVJWekszMW5HcQ?oc=5",
-  "timestamp": 1796623338.9366817,
-  "published_ts": 1796620361.0
- },
- {
-  "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
   "severity": "HIGH",
@@ -1798,5 +1788,35 @@
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWVFVzh6cDVhVkxsTXlua0dlMV8wWDh1cmdLZzhqNnF1LWJ6UkVhQ1dRQU5vUU5yQ09KMVBaeHZsMVhlT3d6R1BSYXpFaEFKTHBOV1A4cFpNWVhNYldwdl93c2ZLQ1NLNlhkb3VqS1llczJMSldMRHdjeG5id0VLUWxwQmJEcG14T2pLQ3NMdkRDYkNRUi1fUEx6eUVCSWpISjhoZ1ZR?oc=5",
   "timestamp": 1796878952.2189023,
   "published_ts": 1796873439.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+  "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+  "timestamp": 1796882540.9972322,
+  "published_ts": 1796882104.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin price slips below $49,000 ahead of US CPI as ETF inflows top $809 million",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxUk41QzhRVVVPX01aTTZMTnVyRGtTbzBkYTFPVWpLRmQ0SmZUaG5XU0lpdHo1aWZGRTJldFVGdTlfOTZYUmUxMDcwczYzU0NCdHM0ZFlMWmRVaEVYRllyVWhaNUlSbnpoaF9OVXo4ak1saUxUVHNnUkV3?oc=5",
+  "timestamp": 1796882541.951958,
+  "published_ts": 1796882100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Indian shares inch lower after US rate hike; IT declines after recent gains",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
+  "timestamp": 1796882543.4776342,
+  "published_ts": 1796877225.0
  }
 ]
