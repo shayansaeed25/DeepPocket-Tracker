@@ -1858,5 +1858,65 @@
   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "timestamp": 1796950937.8885105,
   "published_ts": 1796950547.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT Price Forecast \u2014 NASDAQ:IBIT ($27.29) $31.20 Upside Target on $809M Three-Day Bitcoin ETF Inflow",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY2pBQ0ZpY0hKbmVnS2FRWG1zT2xyeWtTRlFoa3pDRXN2czJQblJYeEpFMHFpNFVrRVY1NlZ1TWExZk9EcDFFTzVROUZyMklnMnRuQThJaDlGYktWSGFpdDZLRGZiUGZUeXI0QXRkTWZKdUN1RWxLeWswSjJDeXhPNHA0VHJ3T1ltcThfTElRMWJIejZmcGp6bTN1YTY3VldZWGhQUjQxS2R2R21mMlZDSUNVNm5lakc3dGVqaVA0T0pyUk9fa3R5XzI5aFUzWGQ5LTE1QjNuLTk?oc=5",
+  "timestamp": 1796954540.6265094,
+  "published_ts": 1796938254.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull in $809.3 Million Over Three Days as CPI Report Looms After Fed Hike",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkM4LXVtR0dvTHVueUR3RDU4dXBuNVRoa09SWXNzbDVRdUktZkNvUHNtOGhiRmE1NkthZ1hZa0RJcE9yTzdkWTRFQlJ0Y0lZcVVZZnFhOTl1NjVsd09JZ3p6azdJUmg4RGptWmpFLTU0OGlPM2JFZzBtVHRHVjNMUnJjVHZ6blJIMDJuNlZwMGJLZ0RZdlJLMEd1dVhFWm5udVhzQTVRTEcwb3FzbmprbA?oc=5",
+  "timestamp": 1796954541.360225,
+  "published_ts": 1796951477.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock, Inc. (BLK) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4Y2RnYWZaTzVLY1dwLVRya213Y0pWMXdNQkNoZDltRmVIbnhCS2d5cVMzWENMU1o4S09kclZrU1FkeDQ1N3NuWWtBbmM?oc=5",
+  "timestamp": 1796954541.3614385,
+  "published_ts": 1796917627.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,473) $1,800 Upside Target on Hegot\u00e1 Fast-Track and First ETF Inflow",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUFRrWk1WRTB5TXlBd1I1bDE5SXoxcWhhWXZRbV9iM1ZhVWwweEIwY2JqaVJEYjJuSXRRZ3M2Ujl5M0ViRUdOUHhiUkZqT3NtdGZqd2hjcmtVc2I3VXVxdXVmMG9pYTZITUpLVGJiV2pTckpvdC1pVU42SkZUX1ZiZFp5RnMyVmhVV3VDREIxVnYwLXE4TXkwbGNFN3dnQ1hDc0g5SGM5bmFEeUd0SUM1SlF3T0hXd2h5V3FiNGFZN2hVak1SVl9DbE9nT1V0Q3FP?oc=5",
+  "timestamp": 1796954541.3616817,
+  "published_ts": 1796924154.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "U.S. listing looms for ETFs offering 3x exposure to bitcoin, ether daily moves",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejY1Uks4VUFISmllRnhNVDJIZnJVYmJlRmxQZTRreC1uVnEzQUNjdnhXUHUydElCbUtrMk9JSlk3SXpfTnE3TkdYQl9pNWZhM283UlZrSUJ4MVlvTnMyNzlRVWs2YXJadXdNOVhzOXBubDZWMDJxTFBRM01qRDg1eVhkY0xCSkZWQW1NSEJZTUZxUmNLV0MwRXQ0V3dOQQ?oc=5",
+  "timestamp": 1796954541.8293824,
+  "published_ts": 1796952483.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Get 3x Leverage: BITH and ETHK Start Trading on Cboe BZX Today",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFJLNEFHbWxVQm12UHJ0ZUV0ajBqMkg5SHRsQWZIUEdiVEtZaXdFbTZOanNZVEpCX1RHLWFzajJpaHpNeUtSelFZT0lLVGFlZFhBbXV6NFFwRnRUbkZORGhMU0xGc29qUWpfdDZaeUdNM09TQ3JNTi01VHNDMVI2UGR6Q05Id1M4WDB1d1hnOFp2ZXF0OXd1bTBrSk9oTTI0NlE?oc=5",
+  "timestamp": 1796954542.2961166,
+  "published_ts": 1796929541.0
  }
 ]
