@@ -1848,5 +1848,15 @@
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5",
   "timestamp": 1796947344.1589758,
   "published_ts": 1796916769.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+  "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1796950937.8885105,
+  "published_ts": 1796950547.0
  }
 ]
