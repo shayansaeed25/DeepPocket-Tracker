@@ -1,86 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-  "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-  "timestamp": 1796738538.1258576,
-  "published_ts": 1796735742.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-  "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-  "timestamp": 1796738538.3401346,
-  "published_ts": 1796735421.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "85% of US Spot Bitcoin ETF Holdings Are Underwater as Unrealized Losses Top $30 Billion",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Lb0piZDJLMHBYNDQ2ZzBRYnF4cTNRbThZd0pEcy01M3IyS3pIUmZoWkRSams5R2F4dnc0OERfNEVIVXlSWGp3cVdSUmZ3ZkxUSHZBZQ?oc=5",
-  "timestamp": 1796738540.0495229,
-  "published_ts": 1796736022.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot Bitcoin ETF Paper Losses Top $30B, Glassnode Says",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGJnSFFWSURyZllQcGpzcnFaZWM2NDM3OHluaFk1RlpoNVRrZ1c4dmotcm05YmdSMTZGVGVCU05VU0s2NEZFYjR6T3hnNlM1OXZwd2FjRGRpWm9PTXkxWVJobkRwRWhNdlQ2VXloWjNnWmY4VXRsb2lDc3d5aDdhLWxieFpIemFjOXA4Rk5BTXhEVzky?oc=5",
-  "timestamp": 1796738540.6308575,
-  "published_ts": 1796737052.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Rebound With $214 Million in Inflows as Fidelity Leads Institutional Buying",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUlfTmlvWm93VDJYTURWVld3ckNPUGRycVg5RmstZXkxYm1DU25EX3VFU2E2Z004aEVJQ00yVFNhYnQ5c25sQzYwblJ1TTFPN3pFdG9EaVhWVlZ0TWc1WFA0WUpnT25jRG9abTYxd3ZGXy1zSlRmZ21wTmpwN3I1MWFIVWktejliTlFVVkNSdlIwZDhDMnBwLXJsUnVRUk9lQUM5LTVJa3lqenNySUpVaTV6WQ?oc=5",
-  "timestamp": 1796738541.0725164,
-  "published_ts": 1796731445.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Wintermute Says Bitcoin Above $50,000 and Weekly Spot ETF Inflows Would Overturn Its Cautious View",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUnZMOUdYM2dlVU1rRWZvd0VFUlU0Z1NEaW5SeEZFSVZFRWFUUGNrN2V4clNPS0ZYN2wweDR4bWw2MG81X2dXQ2JSbHkzTjZ0LWlMMnR3eFJIcGd2NmozX1htR0JkaGtjVURJOElUVHBVNElpRHcySmFpTURPazdZcnYxaEU5czJCWjZsRGRwTWpOamFZUFRQbGVXOUJnNG1PRWJwZzF2UmxHQzBuTUJtODFoMWR0QlNWbzZ5WER5WnRQQVAtMHJTemVGSlF2T1M3Rkdia0JRTTVkcWhYd1lkeXYzNXpDSTg5V0JNb2Iwa01UZw?oc=5",
-  "timestamp": 1796738541.5112984,
-  "published_ts": 1796731021.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Peter Schiff Says Bitcoin ETFs May See Large-Scale Tax-Loss Selling at Year-End",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNellCX0VwNEFTc0p0TXUyb0ppTnZsSGpyaE80V2J2SzBHaU9FbVlFTHhUUWgyLXpMSC1aQ29SaF9NdFdDOFZpTHZESy1OS25CcW4zU1JwcGV1MzJ1UV9teTFwUmJfaVA3aVZleXVCbHNxUXNVVnlnYnNBU3F3V2MxeXpCQlF4LWJnaU9rMXpBdkdmT0ZSNHVQajhHVVd3NzRWQzVKU3VhMzUtUkZLUGVQLUxsejRPeUxQSGxjTllla1dCZU9iZTZmZEtodVk3QVc5WXBIelpaV3g2UQ?oc=5",
-  "timestamp": 1796738541.511731,
-  "published_ts": 1796732689.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "DWF Labs Says Wealth Advisers Hold Twice as Much in U.S. Spot Bitcoin ETFs as Hedge Funds",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1V4d1BSY2xRQm1EODBEYi1abEFCLURhb0g3UGNKWTBzaU05clR0MXNXWE1FS3otbVJNMW4weWdIUjNmRzhwZG1pSGd0c2xIbTNWSTl6QzRhdDNjUWtNN19KMjFMTVoyUWppOW5jNm9LeVF3eUtzWnFRQUpJUU1NNGhsaVRJa3g0akd3eDcwbG5ZbEpIeXdoaE1IY2NMaWFBYnNsNVRQRVZUbm9MM2p1aHRVX0RFUVlCeDFUM0Y1U01EUTh6UGd0eTlKRjFDSEhYRTlPcllEblJPNEFCblFLcG5wSEdUZw?oc=5",
-  "timestamp": 1796738541.5120773,
-  "published_ts": 1796733556.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
@@ -1938,5 +1858,25 @@
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5",
   "timestamp": 1796994142.770512,
   "published_ts": 1796990760.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Purpose Bitcoin ETF Non-Currency Hedged Units (BTCC-B.TO) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ScWpVenRNaDBodUJuNzJBQzNGZWtnN1RualByT2l0S3RkWm4wREh2MDdDb3JlRklWeUs2dHdrUDdlT3k3WTZRb2NUaUFyT2hLR29aNXhrODQ?oc=5",
+  "timestamp": 1796997740.4852421,
+  "published_ts": 1796961192.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings - \u0623\u0631\u0627\u062c\u064a\u0643",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
+  "timestamp": 1796997740.485606,
+  "published_ts": 1796992661.0
  }
 ]
