@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797004952.0401795,
-  "score": -34.0,
+  "computed_at": 1797008544.9015796,
+  "score": -35.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.6,
+      "score": -85.5,
       "note": "1h ↓ RSI 46 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -28.7,
-      "note": "127 headlines · 9 bullish / 24 bearish",
+      "score": -30.4,
+      "note": "141 headlines · 10 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 16.9,
-      "note": "S&P +0.6% · DXY -0.2% · VIX 24",
+      "score": 18.2,
+      "note": "S&P +0.7% · DXY -0.2% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -59.0,
-      "note": "mcap -3.9% 24h · BTC dom 54.1%",
+      "score": -65.6,
+      "note": "mcap -4.4% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.4,
-      "note": "funding -0.0003% · taker buy 49.1%",
+      "score": -1.0,
+      "note": "funding -0.0024% · taker buy 48.7%",
       "weight": 0.1
     }
   },
@@ -63,11 +63,11 @@
     "score": 35.9
   },
   "intraday": {
-    "score": -43.9,
+    "score": -38.1,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.7,
-    "btc_3h_return_pct": -0.1,
+    "btc_1h_rsi": 46.2,
+    "btc_3h_return_pct": 0.34,
     "btc_4h_rsi": 43.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,

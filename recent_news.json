@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Live updates: Bitcoin slips as quantum upgrade debated, markets brace for Fed rate hike",
-  "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-  "timestamp": 1796749338.8350887,
-  "published_ts": 1796733847.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1908,5 +1898,35 @@
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DZEh0eUlVOXZRaFlvYXZvRi1rRFNrcHpTRTE3aDM0VUJZRXkyWnllRE1pQVhwaXdrU0hzejJzQkJsNkhGZjA3SFJ5XzNIVHA1MUdVT3pRQzM2ckRWUzFnd1lmZW9kZnlidHp1U1YxZjhTTU80Xzh6Vg?oc=5",
   "timestamp": 1797004946.5429752,
   "published_ts": 1796925554.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETFs Turn Buyers After 95,000 BTC Exodus: What Is Going On?",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzRQOFA5SFBCX0ZRR3l0bUFpeXFWVUpWaGlFczhrVHN0bzd3TC1zZU41aW1lNWlnOTBVOG5TczVoSFJQVEFKTUhhRENBTFpzTXhyWTB4d0drSHBOM21CMnpIV3FTZnJrZWFMU2MyQ1dteXRuTUNpRl8tLTZWN0VLN0NhQ01GS0pwWXplUnZ2QU5XSjh6TlhPblNsVEtpYkZTVnA2bmFPUGVTNnRHRXFybGhZTTZvSENnX3dZX1U2Wlg2dXA1?oc=5",
+  "timestamp": 1797008538.467194,
+  "published_ts": 1797006560.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "What Bitcoin ETFs Reveal About Investor Pain Tolerance After a Brutal Month",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkxaY0lDcUlNVk4tcTFXaHNoSlBFU3Y5YW5UamNoYndOMk02cFJDNHY5Y3A5QVJ5RFV0aHVjM0diUGp6UnRHSVF0ZzdtYndNbG93ajByd0MwYUFIRWZ2M2ZlTEp3LTZzX2cxaE9YZldPOTF4R2hpYnJoRGI1cXBPUGRMcUowTFpUT2RCWGRGb0ZlUQ?oc=5",
+  "timestamp": 1797008539.3483324,
+  "published_ts": 1796991000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "What the Fed\u2019s Rate Hike Means for You",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjlJaTlDeEF2blVBSC1iMHdSMTV2ajRGTXl0MVo2NXVGcmR5R29VNnRFNGd2anB5Um96MThoX2JUbUE1WFJiVXVRdERvZXg0YTRIQ3dYcndRbnVyckgwZnBlcmRNQWxVUHVva2hMMXRfcW9EZG9VSzJZOEd0c2phcGxQRFU2NnZnM2FPRGVIS3RwaWRHeEE?oc=5",
+  "timestamp": 1797008539.8756237,
+  "published_ts": 1796974378.0
  }
 ]
