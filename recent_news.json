@@ -1918,5 +1918,35 @@
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFJLNEFHbWxVQm12UHJ0ZUV0ajBqMkg5SHRsQWZIUEdiVEtZaXdFbTZOanNZVEpCX1RHLWFzajJpaHpNeUtSelFZT0lLVGFlZFhBbXV6NFFwRnRUbkZORGhMU0xGc29qUWpfdDZaeUdNM09TQ3JNTi01VHNDMVI2UGR6Q05Id1M4WDB1d1hnOFp2ZXF0OXd1bTBrSk9oTTI0NlE?oc=5",
   "timestamp": 1796954542.2961166,
   "published_ts": 1796929541.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BITH - 3x Bitcoin ETF Stock Price and Quote",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE03MXVtdHFwMlYyRW4xMzV2aGltSmNnMmo1VUl4VXMxZWp3TUpKdmZqMkMxRzlWc1ZrU0dDZkdDSV9nOHBFLXc?oc=5",
+  "timestamp": 1796958138.0214102,
+  "published_ts": 1796953066.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BITH - 3x Bitcoin ETF Options",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oRVpjZzFxUFlkekFldGd3aW5jZEpNcTFFaWlveHlTWTV3QUFUbDlJM0RYdGR1eTRKZ2RXQUVWNEEtcHJxWkJHNXlsaTFFdw?oc=5",
+  "timestamp": 1796958138.0217144,
+  "published_ts": 1796955000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Senator Cynthia Lummis Introduces HOLD Act to Protect Bitcoin ETF Investors",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2N4TjdjUzU3VWlCcXB4V2U3TTJfb2xyX2FTczlMcl9BeDFyazcxMnNFREZnNVFoMmx4QXk4YmpfNEFsMXZDc0VCRTBVd1FiU3EySkRQa25kaXBFdVVfQTE1SHYycTZCVS1qdWNmdmowYjNQNl93TG9QNkJQU2NuRzdyeDJueFhQcFR1TThTZ1d2b29vVmZmWW56Z2lIREwxRFlCamZYZGRXNTZ3N01FWmcwWXdZUQ?oc=5",
+  "timestamp": 1796958138.0220587,
+  "published_ts": 1796917200.0
  }
 ]

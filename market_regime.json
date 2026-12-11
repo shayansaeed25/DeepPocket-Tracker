@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796954547.7818038,
-  "score": -46.3,
+  "computed_at": 1796958143.9180648,
+  "score": -47.3,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -87.3,
-      "note": "1h ↓ RSI 40 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -88.8,
+      "note": "1h ↓ RSI 34 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -12.4,
-      "note": "140 headlines · 15 bullish / 15 bearish",
+      "score": -28.1,
+      "note": "139 headlines · 13 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -72.2,
-      "note": "S&P -2.9% · DXY +0.9% · VIX 26",
+      "score": -53.6,
+      "note": "S&P -2.9% · DXY -0.1% · VIX 26",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -94.9,
-      "note": "mcap -6.3% 24h · BTC dom 54.3%",
+      "score": -87.1,
+      "note": "mcap -5.8% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.3,
-      "note": "funding +0.0039% · taker buy 47.6%",
+      "score": -4.5,
+      "note": "funding +0.0057% · taker buy 47.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions",
+      "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash",
       "impact": "Bearish"
     },
     {
-      "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+      "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -43.9,
+    "score": -62.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.6,
-    "btc_3h_return_pct": 0.6,
+    "btc_1h_rsi": 34.0,
+    "btc_3h_return_pct": -0.35,
     "btc_4h_rsi": 42.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
