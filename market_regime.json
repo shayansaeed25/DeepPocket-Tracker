@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797008544.9015796,
-  "score": -35.0,
+  "computed_at": 1797012149.157003,
+  "score": -33.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.5,
-      "note": "1h ↓ RSI 46 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -84.6,
+      "note": "1h ↓ RSI 49 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.4,
-      "note": "141 headlines · 10 bullish / 25 bearish",
+      "score": -28.0,
+      "note": "140 headlines · 10 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 18.2,
-      "note": "S&P +0.7% · DXY -0.2% · VIX 24",
+      "score": 18.6,
+      "note": "S&P +0.8% · DXY -0.1% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
-      "score": 35.9,
-      "note": "4.87% · -6 bps 1d · -15 bps 5d · falling (tailwind)",
+      "score": 33.6,
+      "note": "4.88% · -5 bps 1d · -15 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -65.6,
-      "note": "mcap -4.4% 24h · BTC dom 54.1%",
+      "score": -57.1,
+      "note": "mcap -3.8% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.0,
-      "note": "funding -0.0024% · taker buy 48.7%",
+      "score": -0.6,
+      "note": "funding -0.0041% · taker buy 48.8%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Michael Saylor’s Strategy Slides 4% Even as the Stock Market Rebounds, Leaving MSTR Down 49% in a Month After a Fed Rate",
+      "impact": "Bearish"
+    },
     {
       "title": "Bitcoin to Hit New All-Time High in 2027: 21shares",
       "impact": "Bullish"
@@ -48,30 +52,26 @@
     {
       "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797004955.124624,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.871,
-    "day_bps": -5.8,
-    "week_bps": -15.1,
-    "score": 35.9
+    "level": 4.875,
+    "day_bps": -5.4,
+    "week_bps": -14.7,
+    "score": 33.6
   },
   "intraday": {
-    "score": -38.1,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.2,
-    "btc_3h_return_pct": 0.34,
+    "score": 17.4,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 49.4,
+    "btc_3h_return_pct": 2.77,
     "btc_4h_rsi": 43.0,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
-    "veto_long": true
+    "veto_short": true,
+    "veto_long": false
   },
   "fear_greed_value": 5
 }
