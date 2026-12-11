@@ -1,21 +1,21 @@
 {
-  "computed_at": 1796943744.675853,
-  "score": -49.0,
+  "computed_at": 1796947349.0613391,
+  "score": -48.5,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -86.2,
-      "note": "1h ↓ RSI 33 · 4h ↓ RSI 45 · 1d ↓ RSI 34 · 7d -14.4%",
+      "score": -89.3,
+      "note": "1h ↓ RSI 32 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -22.1,
-      "note": "131 headlines · 11 bullish / 14 bearish",
+      "score": -14.6,
+      "note": "136 headlines · 12 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -74.4,
+      "score": -74.9,
       "note": "S&P -2.9% · DXY +1.0% · VIX 26",
       "weight": 0.1
     },
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -6.9% 24h · BTC dom 54.2%",
+      "note": "mcap -7.6% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.1,
-      "note": "funding +0.0028% · taker buy 46.3%",
+      "score": -8.4,
+      "note": "funding +0.0022% · taker buy 46.2%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike",
+      "title": "Trump blasts Fed over rate hike. What it means for mortgage rates",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -70.5,
+    "score": -70.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 32.8,
-    "btc_3h_return_pct": -1.1,
-    "btc_4h_rsi": 45.4,
+    "btc_1h_rsi": 32.3,
+    "btc_3h_return_pct": -0.88,
+    "btc_4h_rsi": 42.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true

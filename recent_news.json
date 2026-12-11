@@ -1,35 +1,5 @@
 [
  {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP\u2019s?",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5",
-  "timestamp": 1796684540.7586815,
-  "published_ts": 1796682660.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "VanEck Beats $178M Suit Over Scrapped Bitcoin ETF Deal",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVB5NkVfUmhtNV9VZ0VhMWFibnQtSGZ0Rk95RVpubGFlVjRSSWUyX3Q1WS1CNTNTa0tSMFFTOVR1YzJ1Wlp6a2ExeF83YWRSOWltQWt6WEJFRGppV3hvMGU2N3hhMkVFdjlSX2tVa3QtdXRhYXJOQzk1UHNHZHpQQmMtdnhnSTFZNEJwR0VNVFJpUUtVVnV0SnVwbjE5RGJkUDlvMTFyTDE1UWRQd2Zr0gFWQVVfeXFMT3gtQnBSdk1BRGFkemJwVk8xdm9vbDhEWHYtNFZ4WXN6bm1aZnhfanhGUU84MjNqd0FGUjhSS01XNkdneWRobjZReGNZZlczbUNYWE5WNlE?oc=5",
-  "timestamp": 1796688139.465523,
-  "published_ts": 1796685961.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.85) $29.67 Upside Target on Bitcoin Rebound",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONlRTeFdUVWdJRkc5VHlkVUpsbUtZTjZtdmY2RTA0dVAtcm5yMnZvZzhoR3ZheTlDNjYzTzNsX0dOT0d6bjdIOEVaekdxNjA5cWNjbzR3TDREcy1mOEJvLUc4UFlwRlliVVdJQ2h0a3FOeHIzZjVYbjhfVXo4cWVsR1Z0R0Nrb1BfVGxCMXBvR0ZXbVlLNE9BMXdkcFcwVG9oZmQ2Q25MOFdtRGJMMU9NYWo5Zlp1eW5feDZXWkNXTFZGeHY4M204?oc=5",
-  "timestamp": 1796688139.465826,
-  "published_ts": 1796679900.0
- },
- {
   "coin": "NEAR",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1868,5 +1838,15 @@
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2IyenFCdF8wbmJyc0o0TlBjQXo2U2ZaZFhPSkRiZnFtVUdHcGUwQXh1Rjh1d2MycjRFdTdjTWZoTjlEZFRyMHA3OXhJcFFpMUtNWlJpX1hhTDlDR3E1cUxrSWhJSEV2V0NVODd5dnVDMXBydjVQRDBmY29UR2lyRzFXZkhJNnhxeDhITFNaMVRtUDZGUFhCQkVINzlOdw?oc=5",
   "timestamp": 1796943740.387442,
   "published_ts": 1796940120.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5",
+  "timestamp": 1796947344.1589758,
+  "published_ts": 1796916769.0
  }
 ]
