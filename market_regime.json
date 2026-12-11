@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797026548.463757,
-  "score": -34.7,
+  "computed_at": 1797029670.737324,
+  "score": -33.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,12 +10,12 @@
       "weight": 0.3
     },
     "news": {
-      "score": -26.6,
-      "note": "120 headlines · 10 bullish / 24 bearish",
+      "score": -20.3,
+      "note": "133 headlines · 10 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.6,
+      "score": 12.7,
       "note": "S&P +0.3% · DXY -0.2% · VIX 23",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -56.1,
-      "note": "mcap -3.7% 24h · BTC dom 54.1%",
+      "score": -53.7,
+      "note": "mcap -3.6% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -3.1,
-      "note": "funding -0.0043% · taker buy 48.0%",
+      "note": "funding -0.0048% · taker buy 48.0%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bullish"
     },
     {
-      "title": "IBIT Price Forecast — NASDAQ:IBIT ($26.45) $28.85 Upside Target on $768M Weekly Bitcoin ETF Inflows",
-      "impact": "Bullish"
-    },
-    {
       "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
       "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin to Hit New All-Time High in 2027: 21shares",
+      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1797004955.124624,
+  "last_report_ts": 1797029673.7901227,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
