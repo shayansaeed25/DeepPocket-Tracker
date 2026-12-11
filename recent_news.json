@@ -1,25 +1,5 @@
 [
  {
-  "coin": "NEAR",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "ETF Inflows Near $2 Trillion as Investors Diversify",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdWZWF3TzZsRXdqTVRfVlVDMHk3Rlg3TVQ4MGhNZnZLSXhLQ2J4US14UnFJYWJPMUtRM3BDSXZPRnFlWlJZUzY0NUJ3VTVTT0NuN1BkY2ZPVUplNVNmZnRQZHczcWprNDQtMDQ1QXpWZnRsczlhTFJqRTh5alJET0lyVFRLVGlVS1M0OTdnM0ZkbGZWb1Fz?oc=5",
-  "timestamp": 1796702537.9895737,
-  "published_ts": 1796686761.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Investors rush to exit in Bitcoin ETFs",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWWNEaDZDbGloNDJKVkEweEdsYjhWdjk0Zkl1bHlsS3RjdTV1Q0FOUmR6OGdhZmhYS0xVN1d3R3VMMjBjWENpVEFlN3VxNUVMTFpLZDYyMS1ySDUxajdXSHY2YURWWFc1cEZCYVhOOUJDWXNRdUZuWUVVM01UTms?oc=5",
-  "timestamp": 1796702538.5958848,
-  "published_ts": 1796698905.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
@@ -1948,5 +1928,15 @@
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2N4TjdjUzU3VWlCcXB4V2U3TTJfb2xyX2FTczlMcl9BeDFyazcxMnNFREZnNVFoMmx4QXk4YmpfNEFsMXZDc0VCRTBVd1FiU3EySkRQa25kaXBFdVVfQTE1SHYycTZCVS1qdWNmdmowYjNQNl93TG9QNkJQU2NuRzdyeDJueFhQcFR1TThTZ1d2b29vVmZmWW56Z2lIREwxRFlCamZYZGRXNTZ3N01FWmcwWXdZUQ?oc=5",
   "timestamp": 1796958138.0220587,
   "published_ts": 1796917200.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Volatility Shares launches first US 3x crypto ETFs",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXFxS3VJbzQ2cHlzRE81ZEl0YU8yWGpUellNdUltWUVwNlBvc3hpQ3d2a0x4YnN6NGhQR2JoVnBDanpZLVFuX0prRU91dW83d0hBUHdyekp4aThYQnRtSkdxWWtGM3NnSXN1XzRQWHJiNXlBQ3VHX0ZpN1dfR01RUzU2cll5MGc?oc=5",
+  "timestamp": 1796961738.9262426,
+  "published_ts": 1796960238.0
  }
 ]
