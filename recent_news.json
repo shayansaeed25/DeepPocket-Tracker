@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Return to the Green as Fidelity Leads With $340M Inflows",
-  "link": "https://cryptopotato.com/bitcoin-etfs-return-to-the-green-as-fidelity-leads-with-340m-inflows/",
-  "timestamp": 1796742142.3172708,
-  "published_ts": 1796739927.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Unpacking The Bitcoin ETF Options Frenzy",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaE9QWG5QdTRpMGVwMF9OWDMxTk5wcklQLXZaOTE4TUZYZ0pic09KSUoxQjFDWVNXQzQ1c3hPcjFENjc2dFBKa1VSS3ZDZU9mZVFqXzZjMHhmRDBPc3F2MFE3bGJHb2swb082WTBHRG5vdW1YVkpPcE4zTm1ieGk4LVRYNWw5Y1lYdjRISGtLSVp4SHMxTFRHXzl5ajBWa2dRdHpHag?oc=5",
-  "timestamp": 1796745740.559981,
-  "published_ts": 1796743730.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Fidelity Bitcoin ETF Sees $340M Inflows as BTC Holds $48K Ahead of Fed Decision",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
-  "timestamp": 1796745740.5602105,
-  "published_ts": 1796730094.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Recovers to $47,286 as Quantum Security Backing and ETF Inflows Return",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUZUU29ndHd4RVh3WEpSRmFQcm1GTDRoZEZMYVNuUTRDdHhDby1wZW1FQ1dFdnk2ZDBJRG1sZTFyYUpfRUxndTNYeHU2VnVCSlZCRTcwMERqdVNuQS14SHVVZEQ4UGNQYVhWRm9fV1lhOTZQNHZsMjdJMDl1Y09INXBzMkl2WVl0VzB5YXJ0UWk1dEMtUF8zZHNHTDVNOUduX3JOQVhR?oc=5",
-  "timestamp": 1796745741.7129567,
-  "published_ts": 1796742133.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs End Two-Day Slide With $214M Inflow as Fidelity's FBTC Pulls In $340M",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RSHB6VVY4M3kxR0JpbjFOTWpmOFFhdUxUWFZkTjBlWDBWNktIMktLQU14WU9FVHdMQkNNTTdScEhOMjRIN2c4dGJOM3RBZHVSblItZEIwcWUwU2FNSlpWSWpNck00NUE5MDBhRkxKT1g3S3FLcGc?oc=5",
-  "timestamp": 1796745742.3212185,
-  "published_ts": 1796742300.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1908,5 +1858,55 @@
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmZ2QWlWeXM1djY2eU52eFBMNnlMY25aQ18zaUNyN2xmdFN5ZWppRWhGR1c5eTZqZmlKdkE3RkVFUHhvLWhKV0tWMkNkcEFBVFA5UmRPSENMQ2xqNmVjUXRpYlRXTWE3N3dJRDVBY1doMTJvdktkelNPbFJJQmFjR2hqcFlTdFowY1hPMk5NOEh3dw?oc=5",
   "timestamp": 1797001340.2721372,
   "published_ts": 1796988000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+  "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+  "timestamp": 1797004942.8430922,
+  "published_ts": 1797001417.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Goldman Sachs Bitcoin ETF Plans Pulled Before Launch",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZISElhWEJ0enkwc3ZfWjNpU0UxRFFmZmNHUVVXaVMwT3ZDa3RlMUhUUUhneGxNR1c2QnpYdXdVdVRSbG5IV29sRVZvV05QLXdZRy1rOHNuczZUdklncU8wRFNaYnRHVGRIanJuaVZaTmZqVVRONzZUMFcxaERPc0V2ZkFIalBaRUE1c19FRFJyZ3B1a3VnX29CcEcwZmNBTzlodHNsUEZ4a0F1YlZQc0Nn?oc=5",
+  "timestamp": 1797004944.3738294,
+  "published_ts": 1796996167.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Delisting",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Hedgeye Hedged Bitcoin ETF (HBIT) to Delist and Liquidate - Eagle-Tribune",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWsxaC1WQWo3UlE0OElsVGZjV2V0cWxBaUxVTzQ0TDVVSEh0OGRTeTFkUk85R21TeXIxR0dfMWlVUjFtYzh0R1pIdkpqNHNPbkV2ZS1ZNXJFWWVLTmc1SS1WcUpXa0dLbGRTT1pfZE1yWm8ybXJfcVNNeTlRNjBkYVhmS1FsdzBManpaVDFvdnpDNlZldHl6a19CZUhhU3VfVHVkd3BRTUpoTFB0ZGgwTklkQUNGYUo3R0ZXaTZpeGZQVzd4TWRLWUcxb2c1LUJKblBEdnhfczE?oc=5",
+  "timestamp": 1797004944.3740945,
+  "published_ts": 1797002234.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Face Renewed Outflows as Corporate Crypto Treasury Risks Mount",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aRU1RVXNsakc0Vnlnb3FBZDBWaWtDbDRjSjBJbFNsWnRBejZKYWRfMzVMTEJRMnpuYlJN?oc=5",
+  "timestamp": 1797004946.0018663,
+  "published_ts": 1797000560.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Diamond Hand Holders of Bitcoin ETFs",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DZEh0eUlVOXZRaFlvYXZvRi1rRFNrcHpTRTE3aDM0VUJZRXkyWnllRE1pQVhwaXdrU0hzejJzQkJsNkhGZjA3SFJ5XzNIVHA1MUdVT3pRQzM2ckRWUzFnd1lmZW9kZnlidHp1U1YxZjhTTU80Xzh6Vg?oc=5",
+  "timestamp": 1797004946.5429752,
+  "published_ts": 1796925554.0
  }
 ]
