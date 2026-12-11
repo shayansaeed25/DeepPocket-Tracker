@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmNVRE51aHJNRERXaEF4cnpDQVZZOGdsUkZVRG9pYUwzRWJGdl96Y3pQTC1aa1IzZHFra2t3NHhnQ20tOVBkSnNfX1VfazkyRk9LYmlMVzVIZ0RIM3RPMGFLd0JUNkJTZkhlTC0zTVk2MHFXcmgxcGE5UVphalgxSHU0UlZFWUxhbDlrX1dlZ3JxZFdIbm92VmV1UTJGRWhGRlE?oc=5",
-  "timestamp": 1796723571.4852643,
-  "published_ts": 1796710200.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs See $214 Million Rebound, but BlackRock Investors Keep Selling",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJsejFyUUJjVUdvNFN3T01XRU1fdnRiVW9NYndTMjdINkNjYS1icVdadllaUk1TeFplV25Xb2F3VzRvUmZtU1AzSjdLMFRzeDRnRHM5QVFuWm5LNDRlSUR4MmVYMEJrTjdRRjRkNXQxMF9xMFNmSDJFZTlmNG93UmkxUnpkb2FLZjFNVkRaZzFIR3FhcExubllma3FUVWxxNE9yY0x3?oc=5",
-  "timestamp": 1796723571.4854426,
-  "published_ts": 1796721750.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Investors In Top Crypto ETFs Took A $21.7 Billion \u2018Bath\u2019 Chasing Returns And Now \u2018It's Gotten Even Worse\u2019, Morningstar Says",
-  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUWpMTTFMMGV3Y2UxU3VITl8xU3hNTlNIQVdqTDladjNld0hRYmllSHRKQjQ3elBDcUJheXBfYkJRWW9SZDQ2OG9TVUNOOXdwU3dsS2t1NFk5NUVMQVNja0VYalR1UDJUOHZWX1JKWW8zc21FM3VEcF80OFYxOWNwWkxCWHlFclZMd19TSzJVemh2Rjl5NnFwN2ZLSkIzd2R1cWMydGpwa1A5WTZVeVp6TmtoQVFud09KcEM1YVkwQ3BpVkZNZU5BV3BiUC1yVG1TNWpaOVhfQmFDdXVXelZGOFdPUmlGX3RUVGVUSXZ1UnFWRkNPMU0tOEdvQ3E5a1lfTkstalpHTTRYUQ?oc=5",
-  "timestamp": 1796723571.486427,
-  "published_ts": 1796710620.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1908,5 +1878,55 @@
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRkk5a2RGbEg1UGpoNFFOR0dtcEFpOU83a1BMWXczeWxKMG50eXVfUEMyZ1NOQ0haSVV0MW1DSTRtdXItZTA2ZnNqYXNGdWV1NE1nUmhkSE4xMjUzVnFwdW00MGQxR3hjVURZdUFBcDRyejRoYlVaMlg5Z254SVR1M2txbjNuWkdQZmhzbWxOdGpYd25pMTFpUUNQclZTSGMtWHdzUjlKVnRJejFod0NTSVBSeVRYSTBCUnVFVURKR0diX05ZZ1BzVU93VVNreXA3c2xvWmlKTU5Ga3lTM2R5TFI0aGhpWUFfQjZRVTlxd1k?oc=5",
   "timestamp": 1796976211.273043,
   "published_ts": 1796974597.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "BlackRock Blames Hedge Fund Unwinds for Bitcoin ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWxFQVJILVQzV1VoZkFIdlViTHYzUTZweUVlTzJFdm1ETjhhOXdmWWlic3VDVk9aVzlMd3lqMkpJTnBnQnZ6ejNGZzJkQWRYUGxITlR5eDFheEF1ektJMk9TV3ZvY1ZjeDNuTWZ0bW4tTEhtXzhSaHZQU0wwSjMwUUczaHgtM3RMcmJqLWs0WjI?oc=5",
+  "timestamp": 1796983353.7460093,
+  "published_ts": 1796979717.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETFs Snap Inflow Streak as BTC Price Crashes Below $47,000",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0hGb2FJS2RIN0dlaGozUzJ3UzBldm0zUVJlZU5KOEIxY2xYUFlad0kwaFo1UUZlb0ZkSTNySk5BeWluNUs1UkJlV1pRdWE2eV9YYTBVeVBRbWw3U29JWXByRS1VYVJVd2g4WEE2d3dKV0hDajZqdlNvNEFoRy1xbjM0dnNKMk1MQVI0Nm9XcUdGYTNwMG9JQVdn?oc=5",
+  "timestamp": 1796983354.2774642,
+  "published_ts": 1796981855.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Weekly Forecast: BTC sell-off looks far from over despite renewed ETF inflows",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ2hfWWhuWFpXaVhSNFdVd1JDc040X0pHNmh2UjdhWGtQaDJObTQ1UXJRTE1EWHowWTNFT1lVc0JxNUgycWtKWDYtTXB6NUdDS1BILXJvSGxoWU9pYVM3UWNvR1hSMkVzMGpDdmV5QW1zTkFETjJQV2ZtLUNUblhtUnRBMHdXTEI1bGZQam5RVGdaOUlXb1c4aFNLd0VEdGRTbW1kdW1wMWVCN3FxN2NpVUlMbVl3dktoUFNLaVlmSlotNXBFTUZqcUZsVm9KSi14SUVNc29JYU5LZjB0?oc=5",
+  "timestamp": 1796983355.17838,
+  "published_ts": 1796981552.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVJFUGZzSnE3c0VWZ3Q2ZFVBdkIweXFacnhXQVdFYmJZZTNOTTBPdjRIQ1V5dGpXR2JxbnNxbmk4WVJqZ3dtU1phS2JQdUNCdW1UU1g1UnkxeVMzYmhSRmJpTlI2UXhLdjVQMm1SNVZfMEFvTDlkeFluTk40QjdscWpuR3E3X05YTnFTSGJKdEEza1RtSFlISTYxTkFxVzM4TlI2Q3Zia19tZzcyZjMzTXlfUkhvMWVIZGNQal9wdmxmanVMMXBHXzFzT1VRbUpvLW1reFpB?oc=5",
+  "timestamp": 1796983356.0888402,
+  "published_ts": 1796979902.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
+  "timestamp": 1796983356.0891383,
+  "published_ts": 1796979840.0
  }
 ]
