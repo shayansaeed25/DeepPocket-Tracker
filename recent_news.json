@@ -1938,5 +1938,25 @@
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXFxS3VJbzQ2cHlzRE81ZEl0YU8yWGpUellNdUltWUVwNlBvc3hpQ3d2a0x4YnN6NGhQR2JoVnBDanpZLVFuX0prRU91dW83d0hBUHdyekp4aThYQnRtSkdxWWtGM3NnSXN1XzRQWHJiNXlBQ3VHX0ZpN1dfR01RUzU2cll5MGc?oc=5",
   "timestamp": 1796961738.9262426,
   "published_ts": 1796960238.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+  "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+  "timestamp": 1796966367.2318547,
+  "published_ts": 1796965726.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See $41.05 Million of Net Outflows After Four Trading Days",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pWEo3YjJVM0FZSnBTamQtSXNORW5Nc09kUzZXV3lrVGlDQ2JMMnNSVWpkR0FYU1JCem5GcHJfNVU4Zk0wdGtkN21LdGhvT0I5N0s5MQ?oc=5",
+  "timestamp": 1796966445.2574296,
+  "published_ts": 1796965631.0
  }
 ]
