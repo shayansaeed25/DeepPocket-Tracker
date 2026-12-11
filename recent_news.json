@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitwise Bitcoin ETF (BITB) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTkoteGJVUDdrVW8xTGVzb2FWc0lDbHlwM1RTSndrOEk3cHpxR1l2Q1l2V01IR0FlVkNUakVrbjJKUXlDUDdTclRIZ1RFQ1dud3c?oc=5",
-  "timestamp": 1796753021.035703,
-  "published_ts": 1796722810.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "BTC Rebounds on ETF Inflows, ANT\u2019s October Crypto Break & ETH\u2019s Roadmap Update and ZEC Goes PQ",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
-  "timestamp": 1796753021.0362248,
-  "published_ts": 1796749718.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Proshares Ultra Bitcoin ETF (BITU) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mMVJDNDZrYmxhR2hmclp4VHNVUTJVa1h6QzNLcV9FQU15T0g0V193UmM3NjB0Tnd6bXRRMnZ2dDRNcUFQN2Q1M3hJVlNueDZPY1E?oc=5",
-  "timestamp": 1796753022.8908343,
-  "published_ts": 1796669463.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Pull $214M as Fidelity's FBTC Adds $340M",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUlfTmlvWm93VDJYTURWVld3ckNPUGRycVg5RmstZXkxYm1DU25EX3VFU2E2Z004aEVJQ00yVFNhYnQ5c25sQzYwblJ1TTFPN3pFdG9EaVhWVlZ0TWc1WFA0WUpnT25jRG9abTYxd3ZGXy1zSlRmZ21wTmpwN3I1MWFIVWktejliTlFVVkNSdlIwZDhDMnBwLXJsUnVRUk9lQUM5LTVJa3lqenNySUpVaTV6WQ?oc=5",
-  "timestamp": 1796756547.2427945,
-  "published_ts": 1796731445.0
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1958,5 +1918,35 @@
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHUyQUtUdWxTV1h0clhRcG5pV19oc21ZaG5TTjRHYTNhZS1rQ3pscmd1dHE1U1BHSE9XVlNSTGRsNFZvY2doODNfVHlMSEpLXzUzZWtvbENHMEk3d1E1TkNDZ0cxUnJTSkFEbVcyWGZYX2duckQwU0o5ODdGaHU1aDB2bWxYdDhfVS01Nm5kZnhJdk91cUZtUEsxVV9UQ3Zmeko3WGlJaFdETlBrQlc2ZlBrMXpzUzdOMjVaMFJTajA?oc=5",
   "timestamp": 1797012141.3996315,
   "published_ts": 1797009114.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin would recover \u2018pretty fast\u2019 if hackers stole and dumped Satoshi\u2019s coins, BitGo CEO says",
+  "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+  "timestamp": 1797015752.5920105,
+  "published_ts": 1797014361.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
+  "timestamp": 1797015755.2898474,
+  "published_ts": 1797012001.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+  "timestamp": 1797015755.290168,
+  "published_ts": 1797013048.0
  }
 ]

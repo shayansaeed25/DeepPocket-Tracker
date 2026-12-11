@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797012149.157003,
-  "score": -33.6,
+  "computed_at": 1797015759.4820194,
+  "score": -36.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -84.6,
-      "note": "1h ↓ RSI 49 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -85.2,
+      "note": "1h ↓ RSI 47 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -28.0,
-      "note": "140 headlines · 10 bullish / 23 bearish",
+      "score": -34.5,
+      "note": "137 headlines · 9 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 18.6,
-      "note": "S&P +0.8% · DXY -0.1% · VIX 23",
+      "score": 19.1,
+      "note": "S&P +0.7% · DXY -0.1% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
-      "score": 33.6,
-      "note": "4.88% · -5 bps 1d · -15 bps 5d · falling (tailwind)",
+      "score": 23.7,
+      "note": "4.89% · -4 bps 1d · -13 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,19 +30,19 @@
       "weight": 0.1
     },
     "global": {
-      "score": -57.1,
-      "note": "mcap -3.8% 24h · BTC dom 54.2%",
+      "score": -58.8,
+      "note": "mcap -3.9% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.6,
+      "score": -0.5,
       "note": "funding -0.0041% · taker buy 48.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Michael Saylor’s Strategy Slides 4% Even as the Stock Market Rebounds, Leaving MSTR Down 49% in a Month After a Fed Rate",
+      "title": "Opinion | The Working Man’s Interest Rate Hike",
       "impact": "Bearish"
     },
     {
@@ -57,21 +57,21 @@
   "last_report_ts": 1797004955.124624,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.875,
-    "day_bps": -5.4,
-    "week_bps": -14.7,
-    "score": 33.6
+    "level": 4.893,
+    "day_bps": -3.6,
+    "week_bps": -12.9,
+    "score": 23.7
   },
   "intraday": {
-    "score": 17.4,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 49.4,
-    "btc_3h_return_pct": 2.77,
+    "score": -38.2,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 47.2,
+    "btc_3h_return_pct": 0.22,
     "btc_4h_rsi": 43.0,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
-    "veto_long": false
+    "veto_short": false,
+    "veto_long": true
   },
   "fear_greed_value": 5
 }
