@@ -1,55 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
-  "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
-  "timestamp": 1796760235.9634662,
-  "published_ts": 1796757241.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity's $340M Boost Revives Bitcoin ETFs",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUpxZ0E2b2c4b0M1V0xpanpFQlR3b05QZXRzQ3YxcWpHU2xfSzRfT2o1YVJZc0x6SHBBNnNOWjVGMzl3U2ZJNHVDLXpwT0lkQXdiN1c2RG5uQWFGMUdkT3ZwY1ZMaUFuQjNwOHpDS1BoZ25VWnJ1bE1PMkhqRDhfQWRxR3dqTFdrXzJIbklKWnJVdw?oc=5",
-  "timestamp": 1796760236.6400578,
-  "published_ts": 1796759700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Spot Bitcoin ETFs Shed $1.8 Billion as the 401(k) Crypto Rule Lands",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVDJHYlczNXJiQ015RG9pLWx6X3BST0pWQ1NxUTBwanNTS3NZQnN0M0MweHFPd3U4SW4yd0dXTy1YTG9HNnoxM1FidHAxV1lWcmNueVdvbm1jY3dhbF9NcFVWOFVja2pnRTl6aFlYUDJ1SlRFWms2OFZLV2FBa1Q4ekx5b0VaQUUzV3BtWGJBcG0xaVJpYXc?oc=5",
-  "timestamp": 1796760236.6403992,
-  "published_ts": 1796756537.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Sam Price Points Out Bitcoin ETF Sees Net Inflow of $214 Million",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFhqeC1qM3RMaDdQQUt4ZVZjNGJ2N2E5eXUxMmtQa3prYmgwWjhRVUNOQ0xBQUoxRlJhaThBcjBPVkNhX2s2enlreVFXNC1DZS1UYmJoMGl4YkhjQ291Y01mUHdXYXliSGxsLVFmY0ltSE1hZG1hbWlPVXR6OFo5dWx1UUw1UGpYQ3E1Tml1eHZ3S0ZfQnVyelhXZ0RVWXIyRFFfVzd5N2ZENWkyWlZ1QzJxWi0yQWtrN0thM3ZR?oc=5",
-  "timestamp": 1796760236.64076,
-  "published_ts": 1796757874.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls 22% in a week as ETF outflows and liquidations hit crypto market",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGxOQWNkWUpzNXhkM2N1aDJZR0xvcXo4MGo2bFNTSUhuMXYwZFdnanBIUEx0LWNuSlFZMzZIRzJUVFpDZmtCdFUtVlNVMGRkQjdhSUhIR1dscS1wQ2V3R0l5OGpmc1pZUzZ3RlVQbTVGOE1NSTlVZ012ZjJQbWVHb0VLZXBmSkpEUnNqdEt4VWRxaTdiNVZvcG1MQ2xFWXJfTjhPaHp0WQ?oc=5",
-  "timestamp": 1796763740.4351742,
-  "published_ts": 1796760133.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
