@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-  "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-  "timestamp": 1796727744.9620097,
-  "published_ts": 1796727136.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalUwQzExYXNzMTh6dzBWbk1FNDBGWTJ0enU1SW1ScDk3TWJoRVpFZkVudWI1NFF0U3I1WTkyVmJjMWVENXBfZk13OUZxOVdPOWJ3Z2l6NFZKMGppb1ZQbWRIZzMxRDlWdGk2dVhieExrQ2Y5MXVvbVE3MURQZDBvME9hWTFoY3VqVGNMVEpkUV9DWm5qZ0xxSkVZbGZnVk9QTEd2MFhKQXZJbGxYZnJGOTNQX2NMMFFSMlByV3VaSFFTYUVDWDJ5VWZwUm9YS3dtajR0aA?oc=5",
-  "timestamp": 1796727749.2640712,
-  "published_ts": 1796724954.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMmJFVmE5Ny1MMC04WTlRWDVQbkpRV2J1cGpWazhfYkprajhPLTYzcHZpamdIS0tkdDZMakIxMGFDWTk5T2R5VzZoSU5wQUVuQzhxWGpYXzNVdlo5NUJYU21sMzFoS0gzampid0VaSUF0aTk1Z2c?oc=5",
-  "timestamp": 1796727749.7958515,
-  "published_ts": 1796724377.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here's What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
-  "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM09sWEdYRXRpZlo1SW5uX25vVkVKM3NpaUY4ODIwNkxpU1FDNkw4RjJIcEhEN2RKdjdKNUtXcmRmSWk1QzZoZldlSlZXM3J2NlVBbWZ5dGczZkp1bmZwZjI5cmxYZDlMOEpxS0phRUJnUnZWWUI1c3RuU1hWRE1FSWg1YTJiRTROUTF3TERQRkpSeVZYRGJTWHhjUV9rRHZKUGl1dDZiVXh2a3paMmRXd0RGLTJpcHJSLV9CVHRSVkx3ekRBVGdFRXFLbi0xVmUxMnFfSTdKa2JBQVVaUVZjSHF3ZXJZbUUyMElyOEVkRlZsckFTRUxmcXJLWmR6MzJKUlE5T2Q3eDZkWkZ5SC1Dd3ZGVXNyM0luUXBSMUl5RXFLbjF1cFlrTzFGZWZ5cGc2WGF3cTFpRUpydk9PQzZ5cXFVcFljRW8wSWNxMDBDd04?oc=5",
-  "timestamp": 1796727749.796272,
-  "published_ts": 1796726580.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
@@ -1928,5 +1888,25 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
   "timestamp": 1796983356.0891383,
   "published_ts": 1796979840.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Trump rages against Fed for \u2018killing\u2019 stock market after massive drop amid rate hike",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUVlSlJubGNQNjJHbWJXQUUzTXpoZnpKeHZ4bmR3XzdHM05CUFJLb0t3eWh3UWIzWkUyVmZwSno3ZDhFN2lqMVZKRmowb1p5RDRnSW0xb1dUaVRRX3l3UUphS1VCbi1ESXV1ZGRoeld2bDRUNG1QdWczdWlpMklSMXRnbTlCQWJ6R2hGQTRqSUdLVWFudjBjeTR3YWp2dFhlVHlxTVJTdFAwUXhCQkZZM216UjE1Y2dmNXc?oc=5",
+  "timestamp": 1796986949.6353068,
+  "published_ts": 1796984040.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYTctOGRKaEEtMjVmYVRPLVQ3WTVjajhxYmhDSVZ5cFlOQl9Zd3RMMFdxQUlBSDVjd1hBMWhxdVRxYzRFVTZ1MlBiNEJQNm9WUGo4NGwzZ1lBNHlqTzBxaVNJSFRkTWhkTENHN0RqZFdUeWVnNTlRUDBvd09CbUtMMlFqM3Z1cGdIU1pZTXVvWmtFcm1mUGIzUW9kbVVPM29HXzdQbV9uWkc1N2NaYUp4RUtVN3RzNEFibXliU3pOaXBXcGhXWnJOcS1HVQ?oc=5",
+  "timestamp": 1796986950.4720316,
+  "published_ts": 1796986175.0
  }
 ]
