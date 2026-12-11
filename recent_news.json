@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-  "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-  "timestamp": 1796731339.5449579,
-  "published_ts": 1796729820.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
-  "timestamp": 1796731341.9214795,
-  "published_ts": 1796730100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Wintermute Says Bitcoin Must Top $50,000 for Rebound to Gain Credibility as ETF Outflows Weigh",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LMmJrM2hMVThQdFNRYzUzdHhNZ1lRQTJRMEJpVzZIZzVTcUpvSFR5R1NzT2FYbkdGVVYzMHhHc21DLXZqQ0l3bzN5OUlTVzdVX0FyaA?oc=5",
-  "timestamp": 1796731341.921803,
-  "published_ts": 1796730350.0
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1908,5 +1878,25 @@
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYTctOGRKaEEtMjVmYVRPLVQ3WTVjajhxYmhDSVZ5cFlOQl9Zd3RMMFdxQUlBSDVjd1hBMWhxdVRxYzRFVTZ1MlBiNEJQNm9WUGo4NGwzZ1lBNHlqTzBxaVNJSFRkTWhkTENHN0RqZFdUeWVnNTlRUDBvd09CbUtMMlFqM3Z1cGdIU1pZTXVvWmtFcm1mUGIzUW9kbVVPM29HXzdQbV9uWkc1N2NaYUp4RUtVN3RzNEFibXliU3pOaXBXcGhXWnJOcS1HVQ?oc=5",
   "timestamp": 1796986950.4720316,
   "published_ts": 1796986175.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkJmMkNUWHY1VWhmcUZrUk9BR0RDLThVRXZVUzEtaENtVGJTRlkxSnRSOWcwVDVyZnpDcXdOeHlQel9pVFB2SklvZXdvWFUzcEZRdm9UZkF0VE01aXNqcTY4M2I0YV9sN3VTdTloRmpSRXRPcFhGWFA0MVBKUWN0R19wOFRHT2ZBZjZJa3dJWFJSTWt0YzlFbGJzeDdiZlJ6VXdTM3pfXzRFOEowNGdKaGc5cFdZNDc2TUE?oc=5",
+  "timestamp": 1796990543.7117202,
+  "published_ts": 1796978428.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs reflect signals regarding cryptocurrency investors\u2019 risk tolerance.",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUTZqc05QU3dORXFMQ1M5azJ0QUJGUlYzX2ZWaW1JZ3BDcFlNT0dqa0hKU1RIX1FEOS1fWjJYeDZQWEViUldkTGI5bEpBcVhrdE9jdlFfOGk4U2JnM19HbkhvM1JrWUdvaWlnNEJXRVBpS3BTZ29VYllUblFtcE1WQ0RPVEVfU05OUWdvSEZiZTM3M19ScGFxc0trLWRlVTF0OFV6U3BvbnRldl9oRm5oZkYyUEdjdXAzZHREX09B?oc=5",
+  "timestamp": 1796990545.0063422,
+  "published_ts": 1796977896.0
  }
 ]

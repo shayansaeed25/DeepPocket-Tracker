@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796986955.5595372,
-  "score": -44.6,
+  "computed_at": 1796990550.199137,
+  "score": -47.1,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -87.6,
-      "note": "1h ↓ RSI 42 · 4h ↓ RSI 40 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -85.5,
+      "note": "1h ↓ RSI 44 · 4h ↓ RSI 44 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -41.7,
-      "note": "139 headlines · 7 bullish / 25 bearish",
+      "score": -42.6,
+      "note": "126 headlines · 8 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -30.3,
-      "note": "S&P -2.9% · DXY -0.5% · VIX 26",
+      "score": -29.5,
+      "note": "S&P -2.9% · DXY -0.5% · VIX 25",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -65.8,
-      "note": "mcap -4.4% 24h · BTC dom 54.9%",
+      "score": -94.6,
+      "note": "mcap -6.3% 24h · BTC dom 55.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.3,
-      "note": "funding -0.0046% · taker buy 49.4%",
+      "score": -0.4,
+      "note": "funding -0.0038% · taker buy 48.9%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Opinion | The Working Man’s Interest Rate Hike",
+      "title": "Trump rages against Fed for ‘killing’ stock market after massive drop amid rate hike",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -35.7,
-    "status": "BULLISH_BOUNCE",
+    "score": -32.7,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 42.4,
-    "btc_3h_return_pct": 1.16,
-    "btc_4h_rsi": 40.0,
+    "btc_1h_rsi": 44.3,
+    "btc_3h_return_pct": 0.93,
+    "btc_4h_rsi": 44.2,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
-    "veto_long": true
+    "veto_short": false,
+    "veto_long": false
   },
   "fear_greed_value": 5
 }
