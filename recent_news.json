@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-  "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-  "timestamp": 1796709739.634618,
-  "published_ts": 1796707783.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-  "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796709740.5727038,
-  "published_ts": 1796709430.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs Post $214 Million of Net Inflows, Ending 3-Session Outflow Streak",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wRHhOQ3lCVW9IZW1hSm12cDdwVl9EMXo1VElscHlaaGtGM1FhYlNVWTM0MzBoWFAxdWsxQ2VCQV9lTV9nb0RveHBzVGpKYXFLeFhLOA?oc=5",
-  "timestamp": 1796709741.904647,
-  "published_ts": 1796707247.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Long-Term Holders Sent \u00a5800 Billion to Exchanges in Three Days; Quantum Fears Drive Second-Largest ETF Outflow on Record",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0djZ3WmNfc0JhTVRVY1ZvQ3VaNzl2RGpyam5OeW16Mkg4cFMyQ2lkQ0g1Ny13MTUzOVBlRFBwaEUwcUtfYnltRkttZkVINFJfOTB0dGdmN3lDcThqS0xVdHNpV2lQS1hleU5fRjdIRDEzVFJRcWc?oc=5",
-  "timestamp": 1796709742.3650625,
-  "published_ts": 1796687700.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1958,5 +1918,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pWEo3YjJVM0FZSnBTamQtSXNORW5Nc09kUzZXV3lrVGlDQ2JMMnNSVWpkR0FYU1JCem5GcHJfNVU4Zk0wdGtkN21LdGhvT0I5N0s5MQ?oc=5",
   "timestamp": 1796966445.2574296,
   "published_ts": 1796965631.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Turn Negative After Three Straight Inflows, Shed $41.05 Million in a Day as Price Slips Below $47,000",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbnVycjE2MUc1QzRoenZPSjJnNndBZl9pZnREdEZKQTFrQ1VUa0FvRER1MGhYbnBIUTg2aldUcDhXczd5YlpCMXNTYU9sU1RONGhMMzY1R0JpVTZSb1VWMTA4QlFPMVZaaDNYRlNNYUNySmhqY3c?oc=5",
+  "timestamp": 1796969017.024152,
+  "published_ts": 1796966700.0
  }
 ]

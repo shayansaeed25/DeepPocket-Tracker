@@ -1,36 +1,7 @@
 {
- "date": "2026-12-10",
- "entries": [
-  {
-   "key": "BTCUSDT|SHORT|STRATEGY",
-   "symbol": "BTCUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend, Global Core, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 47240.03,
-   "stop": 48169.70167639,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "16:04"
-  },
-  {
-   "key": "LINKUSDT|SHORT|STRATEGY",
-   "symbol": "LINKUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Elite Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 7.267,
-   "stop": 7.368738,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "16:04"
-  }
- ],
+ "date": "2026-12-11",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

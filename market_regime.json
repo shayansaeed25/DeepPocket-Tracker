@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796965347.8550735,
-  "score": -46.3,
+  "computed_at": 1796969023.1260002,
+  "score": -46.1,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -89.3,
-      "note": "1h ↓ RSI 34 · 4h ↓ RSI 42 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -89.5,
+      "note": "1h ↓ RSI 33 · 4h ↓ RSI 42 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -11.7,
-      "note": "139 headlines · 15 bullish / 17 bearish",
+      "score": -19.9,
+      "note": "136 headlines · 12 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -74.4,
-      "note": "S&P -2.9% · DXY +1.0% · VIX 26",
+      "score": -53.6,
+      "note": "S&P -2.9% · DXY -0.1% · VIX 26",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -88.6,
-      "note": "mcap -5.9% 24h · BTC dom 54.0%",
+      "score": -91.2,
+      "note": "mcap -6.1% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -3.3,
-      "note": "funding +0.0059% · taker buy 47.9%",
+      "score": -2.5,
+      "note": "funding +0.0032% · taker buy 48.2%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bullish"
     },
     {
-      "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash",
+      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
       "impact": "Bearish"
     },
     {
@@ -63,11 +63,11 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -73.0,
+    "score": -63.8,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 33.9,
-    "btc_3h_return_pct": -1.18,
+    "btc_1h_rsi": 33.0,
+    "btc_3h_return_pct": -0.3,
     "btc_4h_rsi": 41.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,
