@@ -1878,5 +1878,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
   "timestamp": 1796997740.485606,
   "published_ts": 1796992661.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWNGXzVGQ1haUkE0WTlwb2FZa2lSRWhXQ0RVa0loTWJwRVBxdnRxRE5VTWhOTWlnbUFoaVNZUVJwVmVkVjdKeWdUMFluYUg3Z2xpNS1OTzd5eVBZT3dHblJiMjJWeFo4MjViSXRDVE11S3FfTGw2MU9YMHVCb0N2MFBzLVBIZlVKMkk2SU13UEdhOTJzMUVTUGYzLU5OM3ZBcTNWUVNmZThKSTYtd01EanZSTklXZm9HckxIYUpHSWktYlQ5Zm1aOUFORS1idVJMT0RfWTlTQjZOQQ?oc=5",
+  "timestamp": 1797001339.7935843,
+  "published_ts": 1796998003.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "First 3x Leveraged Bitcoin ETF Sheds 16.5% on US Trading Debut",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmdKdUZieDYwbVBTUzdVcWl6dUZFLW9UWmRvZlJsaVdub0wzTHBHOVJaV1FCYmFqMzllN3I0OC1nX3pLdjhaN3ZFaDAxWVFUMDVkSTRlbDBYaEtLc1BLZHlZZEJYb29kajF4NTlnV1ZaeXRFNVlNVU5TemNZOVllYUY4dzM2ZFE0cDJ2R2ZRZTd2WGxOM0FKSDRoUQ?oc=5",
+  "timestamp": 1797001339.7938569,
+  "published_ts": 1796997631.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Hedge Funds, 13-F Timing and Who's Left Holding Losses in BlackRock's IBIT",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmZ2QWlWeXM1djY2eU52eFBMNnlMY25aQ18zaUNyN2xmdFN5ZWppRWhGR1c5eTZqZmlKdkE3RkVFUHhvLWhKV0tWMkNkcEFBVFA5UmRPSENMQ2xqNmVjUXRpYlRXTWE3N3dJRDVBY1doMTJvdktkelNPbFJJQmFjR2hqcFlTdFowY1hPMk5NOEh3dw?oc=5",
+  "timestamp": 1797001340.2721372,
+  "published_ts": 1796988000.0
  }
 ]

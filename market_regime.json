@@ -1,27 +1,27 @@
 {
-  "computed_at": 1796997746.3002968,
-  "score": -43.4,
+  "computed_at": 1797001346.552295,
+  "score": -40.0,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -86.9,
-      "note": "1h ↓ RSI 39 · 4h ↓ RSI 44 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -89.3,
+      "note": "1h ↓ RSI 30 · 4h ↓ RSI 44 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.5,
-      "note": "91 headlines · 6 bullish / 14 bearish",
+      "score": -19.9,
+      "note": "139 headlines · 9 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -33.9,
-      "note": "S&P -2.9% · DXY -0.4% · VIX 26",
+      "score": -4.2,
+      "note": "S&P -0.1% · DXY -0.2% · VIX 26",
       "weight": 0.1
     },
     "us10y": {
-      "score": 23.7,
-      "note": "4.89% · -4 bps 1d · -13 bps 5d · falling (tailwind)",
+      "score": 29.2,
+      "note": "4.88% · -5 bps 1d · -14 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,21 +30,17 @@
       "weight": 0.1
     },
     "global": {
-      "score": -80.3,
-      "note": "mcap -5.4% 24h · BTC dom 54.1%",
+      "score": -95.2,
+      "note": "mcap -6.3% 24h · BTC dom 53.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.5,
-      "note": "funding -0.0012% · taker buy 48.5%",
+      "score": -1.7,
+      "note": "funding +0.0010% · taker buy 48.4%",
       "weight": 0.1
     }
   },
   "headlines": [
-    {
-      "title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff",
-      "impact": "Bearish"
-    },
     {
       "title": "SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US Brokers",
       "impact": "Bearish"
@@ -52,22 +48,26 @@
     {
       "title": "A Bitcoin Recovery? 'Massive Quantitative Easing' Needed First, Expert Says",
       "impact": "Bullish"
+    },
+    {
+      "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1796986958.9702697,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
-    "level": 4.893,
-    "day_bps": -3.6,
-    "week_bps": -12.9,
-    "score": 23.7
+    "level": 4.883,
+    "day_bps": -4.6,
+    "week_bps": -13.9,
+    "score": 29.2
   },
   "intraday": {
-    "score": -56.7,
+    "score": -78.4,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.2,
-    "btc_3h_return_pct": -0.55,
+    "btc_1h_rsi": 30.0,
+    "btc_3h_return_pct": -2.61,
     "btc_4h_rsi": 44.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
