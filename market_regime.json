@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796990550.199137,
-  "score": -47.1,
+  "computed_at": 1796994148.6470249,
+  "score": -44.9,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.5,
-      "note": "1h ↓ RSI 44 · 4h ↓ RSI 44 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -86.3,
+      "note": "1h ↓ RSI 42 · 4h ↓ RSI 44 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -42.6,
-      "note": "126 headlines · 8 bullish / 23 bearish",
+      "score": -39.0,
+      "note": "138 headlines · 6 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -29.5,
-      "note": "S&P -2.9% · DXY -0.5% · VIX 25",
+      "score": -30.7,
+      "note": "S&P -2.9% · DXY -0.5% · VIX 26",
       "weight": 0.1
     },
     "us10y": {
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": -94.6,
-      "note": "mcap -6.3% 24h · BTC dom 55.0%",
+      "score": -75.9,
+      "note": "mcap -5.1% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.4,
-      "note": "funding -0.0038% · taker buy 48.9%",
+      "score": -0.9,
+      "note": "funding -0.0030% · taker buy 48.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike",
+      "title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff",
+      "title": "SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US Brokers",
       "impact": "Bearish"
     },
     {
@@ -63,15 +63,15 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -32.7,
-    "status": "NEUTRAL",
+    "score": -49.8,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 44.3,
-    "btc_3h_return_pct": 0.93,
+    "btc_1h_rsi": 41.6,
+    "btc_3h_return_pct": -0.23,
     "btc_4h_rsi": 44.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 5
 }
