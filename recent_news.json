@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Musk says bitcoin holders needn\u2019t panic over quantum threats, BlackRock and others back Bitcoin\u2019s security push, and more",
-  "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-  "timestamp": 1796713338.580253,
-  "published_ts": 1796708400.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
@@ -1928,5 +1918,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbnVycjE2MUc1QzRoenZPSjJnNndBZl9pZnREdEZKQTFrQ1VUa0FvRER1MGhYbnBIUTg2aldUcDhXczd5YlpCMXNTYU9sU1RONGhMMzY1R0JpVTZSb1VWMTA4QlFPMVZaaDNYRlNNYUNySmhqY3c?oc=5",
   "timestamp": 1796969017.024152,
   "published_ts": 1796966700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price falls below $47K after US CPI as ETF outflows return",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JdDlpUG1oZTQ3d0pLanVKcWs2YU9uSHVXNXJaTXliSW55WVJPMV9xUkZSeVBiN0dsUjRZQXRac29zUFZON3h6VkJGZW9WMldrV3V6aXFQVlJudm1vbzhMS1ZMNGIzY1ZLaDVOVVdDZHJ0TUxt?oc=5",
+  "timestamp": 1796972637.8991177,
+  "published_ts": 1796968920.0
  }
 ]
