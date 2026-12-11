@@ -1,22 +1,22 @@
 {
-  "computed_at": 1796976217.6583118,
-  "score": -44.1,
+  "computed_at": 1796979828.2589,
+  "score": -41.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -90.4,
-      "note": "1h ↓ RSI 32 · 4h ↓ RSI 40 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -89.2,
+      "note": "1h ↓ RSI 36 · 4h ↓ RSI 40 · 1d ↓ RSI 30 · 7d -11.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -19.2,
-      "note": "135 headlines · 10 bullish / 19 bearish",
+      "score": -35.1,
+      "note": "135 headlines · 8 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -47.9,
-      "note": "S&P -2.9% · DXY -0.4% · VIX 26",
+      "score": -33.1,
+      "note": "S&P -2.9% · DXY -0.5% · VIX 27",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -78.8,
-      "note": "mcap -5.3% 24h · BTC dom 54.0%",
+      "score": -46.9,
+      "note": "mcap -3.1% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.0,
-      "note": "funding +0.0027% · taker buy 49.0%",
+      "score": 9.4,
+      "note": "funding -0.0051% · taker buy 49.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin (BTC) ETF Inflows Signal Recovery Amid Extreme Market Fear",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+      "title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff",
       "impact": "Bearish"
     },
     {
-      "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions",
+      "title": "Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 15.3
   },
   "intraday": {
-    "score": -72.5,
+    "score": -59.8,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 32.0,
-    "btc_3h_return_pct": -0.83,
+    "btc_1h_rsi": 36.3,
+    "btc_3h_return_pct": -0.21,
     "btc_4h_rsi": 40.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,

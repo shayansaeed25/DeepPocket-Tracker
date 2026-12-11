@@ -131,7 +131,11 @@
     "created_ts": 1796976344423.9756,
     "position_size_usd": 100.0,
     "quantity": 0.5589714924538849,
-    "last_price": 178.9
+    "last_price": 179.5,
+    "checked_through_ts": 1796979780000,
+    "last_checked_ts": 1796979780000,
+    "max_favorable_pct": 0.0,
+    "max_adverse_pct": -1.2297372833985465
   },
   {
     "symbol": "BNBUSDT",
@@ -259,6 +263,10 @@
     "created_ts": 1796976345842.6807,
     "position_size_usd": 100.0,
     "quantity": 0.2286864251738017,
-    "last_price": 437.28
+    "last_price": 439.46,
+    "checked_through_ts": 1796979780000,
+    "last_checked_ts": 1796979780000,
+    "max_favorable_pct": 0.16008049762166188,
+    "max_adverse_pct": -1.0656787413099167
   }
 ]
