@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US Banks Load Up on Bitcoin ETFs: Wells Fargo Doubles Its Stake to $2.35 Billion",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpbV9Sd0d6ZzVYeUx4bTdrd0h5aHBzVkIzV1VLMmwyWThxbjd5QzhwdjFFWUZmNTJ3UlBiM0o3cy1EdXV5SWtZVFhHOHMwZmRBamk0SDlNYUpRVGJVY2djZk1MREJGcUFidVhkSXNsMlk5M3BoMlE?oc=5",
-  "timestamp": 1796846543.9641528,
-  "published_ts": 1796806278.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1698,5 +1688,45 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1c1Q3pzTmVqc2VaT1VQQ0RSQkZVNWwxNDFmYVNQaUNEOFNLV0FfYlptemg2bkFqSFc5S19FOGdabFd6OGtoZGtxaFNpbEVoZGlqQjFSbWJ5VkNsSEV1LTBSQVZ0QVBpMjNQVXlHYzF1TUs1YWZxUTVQSjZQMS1XZTMtbUJ3c3pYV3JKblVHdW4?oc=5",
   "timestamp": 1797105741.47204,
   "published_ts": 1797092100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Hyperliquid\u2019s entry into crypto ETFs reveals who decides which tokens investors own",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zNFZmMmpIODJHUFZ2bDAyUHR6Tlc4X25Bck03dkRoaHpGQXppZjdvUXQwbVhVU01sMUJfaENVckl2a0FZanQ4V3NDMDlaVTJpNFF2WmJwWWVtaHB3dHJTUWVPWm55UkdB?oc=5",
+  "timestamp": 1797109339.666357,
+  "published_ts": 1797106250.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Slides Below $47,000 as ETF Outflows Resume and Fed Tightening Weighs on Crypto",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTC16NGtKYUNZdmEyakEtVkFoWDJ3MnhrLW8xdkpTUnFSMC1TQ20tcnVXQ2p0S1M2UVJOb3l0cUVNdjJRcmtkb1RxaFlydHJGUkNOSkktWWVIM2xxNTdKMm5mbF90MHZoblh3dEM5eTZLSXp5M1E?oc=5",
+  "timestamp": 1797109339.6666827,
+  "published_ts": 1797105900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation (XLRE:NYSEARCA)",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnYwMHJPMnFBYi0yVDhxZ3FYVXdIWFlrOEFNUW1TdEhUWXhULWtqdDFPNDVlZG5yZUdsWHJzcVN0ZVROOVVNSmRibnpGVHJwbkRzRS1YazlqWl9fRnVfUzZFMEFQcVc5YkhUdXZnc1lkU0JZZUprODBpLWRfVWZhbEVkZkFpeGlQLVlpWG9nSzQtYm9GZWhpaXVnXzRlQTdLQnFieVBCQ0w5d25rbmpCb3ZyZGZYWjc3SnE2X1BLRQ?oc=5",
+  "timestamp": 1797109340.7566664,
+  "published_ts": 1797094859.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Trump says Federal Reserve is 'absolutely killing the market'",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTTdIVkNWaU90RFZtSlNsSlR0UmpIaGdGNlhFUDZpU0Q4NVFfVWRXT0dKYkctRnlpTEM2MkRZWWtaTnhmZF9ScW9DRDE4aTdBTTJTNFln?oc=5",
+  "timestamp": 1797109341.3068185,
+  "published_ts": 1797104283.0
  }
 ]
