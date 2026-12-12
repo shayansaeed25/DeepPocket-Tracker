@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Pull In $632 Million in Two Days, Snapping Six-Week $7.8 Billion Drain",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMkZ6QUlKNkhnZ0NTcldLa25UaUFFZXE2WmcxOHJqcXA5N1FMYnYyeHgtYnhFOUVJQ2JiYlB2WkdkMkxpMUNSVU5pNTVZUEdCM2ZsbDR0bVlXSnNtVWY0RE5iMndZYTY3cDRqX1RIM2dWejUwSnc?oc=5",
-  "timestamp": 1796824943.567919,
-  "published_ts": 1796823300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Institutional Money Starts Returning to Bitcoin ETFs -- Market Talk",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGNqN09CM3dOYVhUV0FkNkRacUtDN1UtUXhsVG5Ca0Ftb2pUbEgzbXVEekk2UHlUMzVlNFNmaUlnREZVVS02aXQyanpMMWhRdHpnZGNGOEZZaFlBNTJ0UE5mX2g3aVdBUHVrWEpBMmxzbU0yWjFnX0h1Z2tfbGJlZ2psWFJBRlRjeDFMbTBDT0JWN29jOHI1S25lNmxJc09sOFc5Z0YxckVjLU53?oc=5",
   "timestamp": 1796828548.2782555,
@@ -1788,5 +1778,15 @@
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hd0pibHh3Z0ZTUWxnWEFpM3M3UzdnUG5Gb0swNzE3S2JsbzlnNGxLT2JzQTNHRFdRbUZYYmZvQVhmVEw2WEJOQVpLdWM1N1BKNmJONUY0QXVFaFRXVF9BR3hBdkVwQ3A5?oc=5",
   "timestamp": 1797084142.7845647,
   "published_ts": 1797049857.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity MSCI Communication Services Index ETF (FCOM) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SdWQtOWxoVGhINUpLbDVaVEdQR1FiUGV5LVFHYWN2ZmVLMXRCRW9RUWxlRWxxVXlSQjhqZzdPU0RIR1MzYWp4TXBLRGgyd0d3dUE?oc=5",
+  "timestamp": 1797087740.4492624,
+  "published_ts": 1797076254.0
  }
 ]
