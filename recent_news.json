@@ -1,25 +1,5 @@
 [
  {
-  "coin": "SOL",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Solana Price Forecast: SOL struggles as ETF outflows return",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE9OMldGbzlXSlFDNTVTSVNPbWJSNjBZOFJMZFAzcjE1TEZ3MHJxQ1kyS19lZUhNUEFwdG9mMGUzSXBEa3pxSTd6VEZLeWFIQXVpNnZpVUQtUzRIX1JLNGI1blpUaWoxaUZJbUFldkNCVHRFcmkwR19TNTctT2NVRHdSX2Q1R0ZFUy1GM1U0OHZMcmNzREFycDJDN3ZUQTVKZFlTeWphOHBFUHRlbDFWRXhjQ1Y5dm1lYzc5NW8yTDVBbmpMQVE?oc=5",
-  "timestamp": 1796799741.8526921,
-  "published_ts": 1796797350.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin recovers to nearly $47,500 as ETF inflows rise ahead of Fed decision",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2JENWZ1aHVoQk1zSVBDUmZIYjBvZW9TcW1mZUkxSDdPMkJQUEtVY2UwZkY4ODQwcHB1N1QyMXB1U2IwbVhYX2owcy01UkliTm15V0c5MkR3MU5GMERxWUlOSkxYNERiWEsxclU4N09WNnh0UVZPbXRHM0FkN0pvRl91akRvd0VPc1VENUI5cWhkX3NmRG5GM1ExdXNDUXBpdVNr?oc=5",
-  "timestamp": 1796803341.5470428,
-  "published_ts": 1796799728.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1868,5 +1848,45 @@
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oMlltaTJlZzRBQUZHVmx0ZWI4RHhXaHVja09qQkpRbUhRdDdTT1hKS3FSNnBGQWVZZ2ZXU2wtV2pNNDkyeWEtOEdJa3dNcXVtcjV4NXB5OFd3ZHdFSlBZNVh6MVJ0Q1ZLOHA1MGJ4aFlGbnBSU0g2TjZyM05zdw?oc=5",
   "timestamp": 1797058940.6620343,
   "published_ts": 1797057120.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "What Would Happen to Bitcoin If Satoshi\u2019s 1 Million BTC Were Stolen and Dumped?",
+  "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
+  "timestamp": 1797062550.5682,
+  "published_ts": 1797059755.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oMlltaTJlZzRBQUZHVmx0ZWI4RHhXaHVja09qQkpRbUhRdDdTT1hKS3FSNnBGQWVZZ2ZXU2wtV2pNNDkyeWEtOEdJa3dNcXVtcjV4NXB5OFd3ZHdFSlBZNVh6MVJ0Q1ZLOHA1MGJ4aFlGbnBSU0g2TjZyM05zdw?oc=5",
+  "timestamp": 1797062551.514495,
+  "published_ts": 1797057120.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOdmpSWWhNTVF5NnhEWlB6WWNueWZ1T004aTR3U0JnWGl2MWJpUUhXWTFuaFRUNnlNakpFNm9uVjNPd3dWM21MNFlLTzNZbkM5OXN6LQ?oc=5",
+  "timestamp": 1797062551.514608,
+  "published_ts": 1797061569.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Return to $571.3M Weekly Inflows as Fidelity's FBTC Leads",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWliazIwZGNnNDBsNWVmUy1KX09xYmV1NXE4UjNqY0ZaN1ZzcXVWcmxCOVQ3d2VDYmFySDdHYW1sWDlnNENJUE5sbVBFMEhfNEN6WTBxVnU4N3h5VFlndkpMdEcxbzdvS0M4NHN6WGNjbzhMaXh0QldubS1UeVpvR3R2bHpMWXJDQmJYaFQwMnkzY19DU0dZR1I3MA?oc=5",
+  "timestamp": 1797062551.514819,
+  "published_ts": 1797058915.0
  }
 ]
