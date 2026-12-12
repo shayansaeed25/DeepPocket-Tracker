@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797051744.3112764,
-  "score": -17.6,
+  "computed_at": 1797055355.2446578,
+  "score": -18.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -40.2,
-      "note": "1h ↑ RSI 59 · 4h ↓ RSI 49 · 1d ↓ RSI 30 · 7d +3.2%",
+      "score": -40.8,
+      "note": "1h → RSI 57 · 4h ↓ RSI 49 · 1d ↓ RSI 30 · 7d +3.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -28.9,
-      "note": "130 headlines · 9 bullish / 25 bearish",
+      "score": -31.6,
+      "note": "127 headlines · 7 bullish / 24 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -19.8,
-      "note": "mcap -1.3% 24h · BTC dom 54.4%",
+      "score": -24.3,
+      "note": "mcap -1.6% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.4,
-      "note": "funding -0.0025% · taker buy 47.5%",
+      "score": -5.1,
+      "note": "funding -0.0012% · taker buy 47.3%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes",
+      "title": "How The Fed's Rate Hike Could Affect Wallets In California",
       "impact": "Bearish"
     },
     {
@@ -63,11 +63,11 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 45.0,
+    "score": 41.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 59.0,
-    "btc_3h_return_pct": 0.23,
+    "btc_1h_rsi": 56.8,
+    "btc_3h_return_pct": 0.15,
     "btc_4h_rsi": 48.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,

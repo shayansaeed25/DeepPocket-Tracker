@@ -1,36 +1,7 @@
 {
- "date": "2026-12-11",
- "entries": [
-  {
-   "key": "BCHUSDT|SHORT|STRATEGY",
-   "symbol": "BCHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Future Admiral, Global Core, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 178.9,
-   "stop": 182.03565133,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "08:05"
-  },
-  {
-   "key": "BNBUSDT|SHORT|STRATEGY",
-   "symbol": "BNBUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Elite Trend, Future Admiral, Global Core",
-   "score": 92.9,
-   "tier": "A",
-   "price": 437.28,
-   "stop": 444.49585339,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "08:05"
-  }
- ],
+ "date": "2026-12-12",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

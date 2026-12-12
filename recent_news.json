@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWluckxlUkdNb3FOWHk4YTVEdklkU0NFaDBwak9IR3NNNjl1T01XVHRGd0ZiU3Z3Q0JkaTdPdjVubG5PZF9tWHU5SlhBajJ2RFlIOGhrdHVIM1kwX0F0MlZ5a2dVRTNNaTJBaXNyYUZMVTRWcGtYcnI3QllJWW5hWGNNOC1TRFlxTTBTS3N1YUs2ak0yQjlaOEVPQWtPU3la?oc=5",
-  "timestamp": 1796796142.2641382,
-  "published_ts": 1796793000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin price eyes $50K as ETF inflows surge ahead of Fed decision",
@@ -1868,5 +1858,15 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnVzT0YzMm9YS1YxTGdocktRLVhGQktLZGFPbzhyOEVnNTJkeGRiOW40TWRadjdHdkdWOFh6Qk1PNHFoOWduX2FsdHpJVkhKRE01QTMtVE5aUHU4X25WeWFRRlBRa0lkanl3RUdzd1MyVjlxUXVCa01LUHBVa2QtQ2Yta2NsVFZpbkJRcWYwd08?oc=5",
   "timestamp": 1797048140.2531366,
   "published_ts": 1797033513.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs Post $197.19 Million in Net Outflows",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLXJOZ0dYUHpBR0tra0xrazlDaF8xczRjcjN3cXRpaFdSenI5MWFTWnQ1amZoY2FTSUg0SE8wXzI2SUhtcU1nLTFWTDRfeGRIc2xNcw?oc=5",
+  "timestamp": 1797055349.5955627,
+  "published_ts": 1797053159.0
  }
 ]
