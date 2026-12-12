@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
-  "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-  "timestamp": 1796821340.6381106,
-  "published_ts": 1796821322.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZzd5UXN1ZkpyOFBvdkYxOFgydkNGOVFVTHd1dnlzcUNEMFllTDE2ZHEwN3BUNWpKNlN0ajhwLWY4Vk9ObGVEX1hUNFJXMGtZNE5qTXZENElLYUlJTzNyVDJkMEFCMkIz?oc=5",
-  "timestamp": 1796821342.1498508,
-  "published_ts": 1796808416.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
