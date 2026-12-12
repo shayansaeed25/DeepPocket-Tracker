@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcWhsak55SzZVUUo1WGZhQ2wyc0NqQk4xNk55WG4wdmV1SUl3cHh1Y2FOYWpGbWc1R0NSTDJYeWY1QnE2YjdBR2dtSVZyZ0Vud3NtRFNpNTV5VVRpQWp2bjRicHdCX2ZNUXlGN3I4NHNIOF82RWNoZldobldlMkp5WG5aWVRTczR1Tl9nWk1EcWtLT3hmUUdWWXllNUlJS185b3U0SDVtYlRPcEVxYlBZdHBzUkQ5Q2NFbFczMkNSZXlIWUttRGUwWjQ2ZzFWeWhVMjJZX1lIT3BsWXRyRnEtSnE1TmRTYUpnU3pEMW1R?oc=5",
-  "timestamp": 1796774610.2544026,
-  "published_ts": 1796773742.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.41) $29.46 Upside Target on $214M Bitcoin ETF Inflow Snap",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd2JLTnJNcVBnUjREbzZkMjI2MHBUTUxXRmxPbG9MSlVBU2dlWnE5TnBxMFZELW1FS08zbDFmaDFPRHdLMWZVMTQtTDJSMzU4elZnN1Vvdzh6RXlveTBnXzhkMlRTSEcydHA5cV9KNU9IVzQwYnI3NVFOTEVETHJxbG9ZZ0s2SkpuY1hCdkt0QmlKVE1sOGRhYzhFa2hsLWRXVGJfeFFTdk9lYTdFb0xjZ2lueEF2WFgz?oc=5",
-  "timestamp": 1796774610.254654,
-  "published_ts": 1796764745.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Franklin Bitcoin ETF (EZBC) ETF Price and Holdings",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHBQeVpFeThzVDZKTk5kcEpTUXRRbF9zZjVqRkhGQlZpTG91aU5XMTZlaTVQQ1RPZDlnWG8tMUc0RVl6SUlKUmVtdEpkY0ZUTXBmN3BGUy1YTS1ORDVFZEZwZ0YtV1FPWk1XQmNnUklWVE5GQjhuZ2R2VDkzMlhiZHRIWjg?oc=5",
   "timestamp": 1796781753.9759295,
@@ -1918,5 +1898,15 @@
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
   "timestamp": 1797033739.502407,
   "published_ts": 1797032323.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity High Dividend ETF (FDVV) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Uk5faVlxalFkc2oySDFkckViMGFLY3FyRjd6b2c5RWJxd1lBdjY4SGFaenR5N0Vsejg5SER3SEtOa0k5RThGcUkwY0tNTEIxN0E?oc=5",
+  "timestamp": 1797037337.4867487,
+  "published_ts": 1797026333.0
  }
 ]
