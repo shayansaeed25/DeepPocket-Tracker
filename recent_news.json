@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tdWJ5Zm9vYjBBT0dvS0s1eU9lUGs0THJXc284MWNodmN2MnBFdHhwMG92Tkk4X0pia3ZMTDlfMzR0QVNrS0RGNXpDeGpXZXJwaUdIQmVkTXhYb3MyYi1GZ1hzcEJ4N2thT1A5VGhrLXR6eVZRblE?oc=5",
-  "timestamp": 1796788943.2113047,
-  "published_ts": 1796787300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ether Price Forecast: ETF Outflows and Quantum Concerns",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTI4VlNkMXJVVl9iaFgxYmZGci0wTi1SUkNCaFdkaHJ0VFRZVU1ueGd1bDNIWEUzTk1DSG5CTFZ5bDBuSVVyNURCdFFiTHNrU1gxaHV6TFVpMEZZZEM0SS1TSFdCWEdEM2hReTd3SXlWY2tXVWRoVURQSGtwX2dSekJkM180SHIwOW9aNmdSY05lWFh2elFHek5QeHdrMzhnRm9VMXVFMGN5YVhEam9CcWlSdw?oc=5",
-  "timestamp": 1796788943.9249241,
-  "published_ts": 1796788184.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitwise Bitcoin ETF (BITB) Options Chain - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlJMazlRSTZ5RGxoY25hVmg5a3hkWml1eGVHcUZpTW5vbEphcGdDeVBLMkVLbTdXc053RGFweDN5OTVmTnN0MmJCMVVqbklaXzVEb2RESllTU25qSTY3YUFRZS1WVzJ4U1hGbVVfMmxsaXFOUmk0c2U0Q05pOW5OdmZ6aHpEQUZFZFBwTHg1aTlCZw?oc=5",
-  "timestamp": 1796788944.4437826,
-  "published_ts": 1796756570.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",

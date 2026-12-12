@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797048147.239707,
-  "score": -16.2,
+  "computed_at": 1797051744.3112764,
+  "score": -17.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -40.6,
-      "note": "1h → RSI 57 · 4h ↓ RSI 49 · 1d ↓ RSI 30 · 7d +3.2%",
+      "score": -40.2,
+      "note": "1h ↑ RSI 59 · 4h ↓ RSI 49 · 1d ↓ RSI 30 · 7d +3.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -18.7,
-      "note": "128 headlines · 14 bullish / 23 bearish",
+      "score": -28.9,
+      "note": "130 headlines · 9 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.7,
+      "score": 12.4,
       "note": "S&P +0.3% · DXY -0.2% · VIX 23",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -26.2,
-      "note": "mcap -1.7% 24h · BTC dom 54.3%",
+      "score": -19.8,
+      "note": "mcap -1.3% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -3.2,
-      "note": "funding -0.0017% · taker buy 47.9%",
+      "score": -4.4,
+      "note": "funding -0.0025% · taker buy 47.5%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts",
-      "impact": "Bullish"
+      "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes",
+      "impact": "Bearish"
     },
     {
       "title": "What the Fed rate hike means for credit cards, mortgages and savings",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797029673.7901227,
+  "last_report_ts": 1797051747.1638262,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
@@ -63,11 +63,11 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 47.3,
+    "score": 45.0,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.4,
-    "btc_3h_return_pct": 0.6,
+    "btc_1h_rsi": 59.0,
+    "btc_3h_return_pct": 0.23,
     "btc_4h_rsi": 48.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
