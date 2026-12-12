@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin price eyes $50K as ETF inflows surge ahead of Fed decision",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05LXVjNHdYYjFSWWt1UWxfLUk4RDg5eW1ZMFp3UWhtUXJYQmtlV2paNXJ5ZEZsbHV3TnpsN3h6U1ZPQXNpdWZsTURiUUhKaWtXSkZ3RHdvbzN6U3VDMExVM05HM3NDQ1JZQTFKaFJybWZtX1U0WVpV?oc=5",
-  "timestamp": 1796797640.0192754,
-  "published_ts": 1796796300.0
- },
- {
   "coin": "SOL",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1868,5 +1858,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLXJOZ0dYUHpBR0tra0xrazlDaF8xczRjcjN3cXRpaFdSenI5MWFTWnQ1amZoY2FTSUg0SE8wXzI2SUhtcU1nLTFWTDRfeGRIc2xNcw?oc=5",
   "timestamp": 1797055349.5955627,
   "published_ts": 1797053159.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs draw $527M as Bitcoin funds return to inflows",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oMlltaTJlZzRBQUZHVmx0ZWI4RHhXaHVja09qQkpRbUhRdDdTT1hKS3FSNnBGQWVZZ2ZXU2wtV2pNNDkyeWEtOEdJa3dNcXVtcjV4NXB5OFd3ZHdFSlBZNVh6MVJ0Q1ZLOHA1MGJ4aFlGbnBSU0g2TjZyM05zdw?oc=5",
+  "timestamp": 1797058940.6620343,
+  "published_ts": 1797057120.0
  }
 ]
