@@ -1818,5 +1818,25 @@
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnVEcVVaMG1WM1p5QUJobEpGcmxsTHlrZHVWNzJNVmVkTUVDZ2NBUTA0dzFiY2RzdUdUVzZVWWI1ckV6VDN6Z1ZCUzZOVzVyVF9XdmhRdkltdU56QWw4ZWd2c3AyMWJ4cUo4V0hZTlVoeEUzdmRZTEdObjdjZlRYOTNOeFY4dVZkODQ4eGxRZUJHYW1oQmNXMzdjZ2Y?oc=5",
   "timestamp": 1797069740.7008,
   "published_ts": 1797021900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTNTM3R6V2F2Y1lSUGdrVjJDZXp6SDc4SmxSUXY5QzgwVFRDdTZqOW9ZUzY1MWszX0ppbmQwQ0t3STU0RnZneVU0MWsxczhtT2lEQWgwV2ZTZk51RVhWY2tvUkc4LVBOWEVpZkl4NUc5TmNsazJsQTZfNE8xZzJjSmZMRDBwejFkbHBSM0ttRWE3cWJiRWphRlNpMGN4X0U?oc=5",
+  "timestamp": 1797076305.2584167,
+  "published_ts": 1797073731.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger'",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYzVUUFJVODlBcHdUckRqSk01VEpaVWc4Wkp4RGcydEViN0ozSHIzOEl6VEFMVFFNR20tMFRING9JbjBnWXk2NFBJcGwtNGlXRXE3bzhPX1VDcEljWDdVTS1paHdxQUpYWjFKR29EVzdIb0N5NHc?oc=5",
+  "timestamp": 1797076305.9003828,
+  "published_ts": 1797075300.0
  }
 ]
