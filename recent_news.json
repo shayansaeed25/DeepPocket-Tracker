@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-  "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796835737.7278492,
-  "published_ts": 1796833670.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin\u2019s Quantum Computing Risk Raises New Questions for BlackRock, Fidelity ETF Investors",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPelF2ZVBDY2ZzblNrdVM5OUVaZV9mVlRDR2FpMUttLWlpdl9wQ0ljc2tocXhrbnkwRGgyRUFVSTdvVk9uLWs1OWN5SmhqeDlZQkpfZms2TTN1MW9HajA4MGJqQ09qay1mRkRMMVJJS01RaS1jTld3NC14MkRVaHh0ZkktMl83ZEtqQ3dWbGt2bEl2T245dGpXU21QNGgtUGQtQjBnREVSNm1ENTIyUGJobnB3LTNWc3ppRURQbHZfNkQyUGF0X0UxdmR0ZGVJVVM5Qko0M2tJMU1QcTQ5aVhwR0lHNA?oc=5",
-  "timestamp": 1796835739.1153991,
-  "published_ts": 1796828717.0
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "\u2728 The global crypto market cap has slipped below $2 trillion, hitting a low of $1.7 trillion in December! \u20bf Bitcoin is down from its $96,000 peak in January, with AI and quantum fears, ETF outflows and record hacks weighing on the market. Manisha Gupta explai",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGRqY0tjb2d4RVlVa2RDenlNUWVtN0lvbUR1OUdEWWVnSHE3TzZlbVd2OER5dUpoWndhbDNMOEtRXzRwZHpFNjlUMjlWcGJham5aekVSQXpZNGdYVDRZcl9VUjFjY0s4eWQ4LS1Xd1pTb3lhZ2EtREZnUW4zQ1d3TUFXcGRmOGREZUtnZENqNlNfVktoV2FZbEI2aUlTWDVqSHo0?oc=5",
-  "timestamp": 1796835739.1157393,
-  "published_ts": 1796834915.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Draw Wealth Managers in First Q3 Filings",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUJ1dTJZM1l3b3dUblplY0dlZ0tmQmFhclVhcDVyem5WRS1FU2lZUU1hZjNVcGVqcEMxNTBNdjBvU0YzckNxV3dzRnpKLTg2R0JZT1Y1LVZFNkxReVFUTTBBVTN4WUZpUXM0OC1CN1ZsaWYxSXhUNldWTXBNY1JRUFRjYnFmMklQ?oc=5",
-  "timestamp": 1796835739.7659526,
-  "published_ts": 1796796319.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1688,5 +1648,35 @@
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SdWQtOWxoVGhINUpLbDVaVEdQR1FiUGV5LVFHYWN2ZmVLMXRCRW9RUWxlRWxxVXlSQjhqZzdPU0RIR1MzYWp4TXBLRGgyd0d3dUE?oc=5",
   "timestamp": 1797087740.4492624,
   "published_ts": 1797076254.0
+ },
+ {
+  "coin": "SOL",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+  "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+  "timestamp": 1797094938.9248023,
+  "published_ts": 1797091953.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
+  "timestamp": 1797094941.475613,
+  "published_ts": 1797089342.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve retirement savings data shows 7% of U.S. families have $1 million or more: How they did it",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTRfakJVSVJmT08yVjRETFlSWWtRNXJ6eHJKdjVONzBIUWxHd3h3bjhvbWdCRjlSQXhZREtwTHVJU3VFU1FLQ2RZZVc2WTVvN1hOQUJsYTdyRnI2VFM0cGhjX3VZZkpLYU9VZUd3MXVrZmhtRVp4ZVJ1WjNUNk9ZNm04U0JxWmhCTDBWcUhkcm9meTMzZnJZSjhlSXFpREFzRkMydmVvZzJrQVAwZmtWaXFIM0dtdWhvSTRUX1pfQktKTlV4YjdVNU5JQVRxOUdPb1d1dzBJSlBiUlJiMVRUZGdRd0tTMlZxNmfSAeoBQVVfeXFMTy00X2pCVUlSZk9PMlY0RExZUllrUTVyenhySnY1TjcwSFFsR3d4d244b21nQkY5UkF4WURLcEx1SVN1RVNRS0NkWWVXNlk1bzdYTkFCbGE3ckZyNlRTNHBoY191WWZKS2FPVWVHdzF1a2ZobUVaeGVSdVozVDZPWTZtOFNCcVpoQkwwVnFIZHJvZnkzM2ZyWUo4ZUlxaURBc0ZDMnZlb2cya0FQMGZrVmlxSDNHbXVob0k0VF9aX0JLSk5VeGI3VTVOSUFUcTlHT29XdXcwSUpQYlJSYjFUVGRnUXdLUzJWcTZn?oc=5",
+  "timestamp": 1797094942.0052364,
+  "published_ts": 1797091058.0
  }
 ]
