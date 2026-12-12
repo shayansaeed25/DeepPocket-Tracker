@@ -1,25 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZUtpSkNJVHZIRjBlbk9qSXZtSmdxZ3dHb1psRm9PVEJzRFAxMWpCU0NOTGdEY3VjSElsV0pfQkp1d0NXZ1hBN0xzMWZlSjh1SkZlNFNJTHZZR05wbloxZEtVemRGZ2N5U1VpVENodWhral93S0RCVzlaeU44V3lGUXpNb3ItMFoyakg1d2gyTUhuWE4tR1VrX2tzQmtjbUdiazREMzdIVjFkLUk?oc=5",
-  "timestamp": 1796817742.4947693,
-  "published_ts": 1796814127.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Spot Bitcoin ETFs pull in $418 million, their biggest day since October 21",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWllfcFRLRzRCWjNpdWxkbkZSc0lUckl2Nm93MTE5UUdoMGxKamE3V3F3dEJoRHNMUkQyZGNBRjlkMXVrQ3FZQXMyaXhaMi0wUVpPUWVfX1ZJWFNGLS0teWFlNUdQWEJKSkpkZjB0bzF3VzVSUDZ2d2xhUi1YUmN6TXNfWnJIblpxSXJWZkxUN3k2RXM1czZlaU9XSllvQnpNbFJyT3J1NFN0ZDRmbjhNYkdfcU1sN2xrbXVrUGh5alZBaTJ1U0stZVlkUVFIS1VGcG5J?oc=5",
-  "timestamp": 1796817743.5058243,
-  "published_ts": 1796815483.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
