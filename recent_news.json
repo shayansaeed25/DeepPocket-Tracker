@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-  "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1796806940.3281732,
-  "published_ts": 1796804400.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision",
@@ -1888,5 +1878,15 @@
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWliazIwZGNnNDBsNWVmUy1KX09xYmV1NXE4UjNqY0ZaN1ZzcXVWcmxCOVQ3d2VDYmFySDdHYW1sWDlnNENJUE5sbVBFMEhfNEN6WTBxVnU4N3h5VFlndkpMdEcxbzdvS0M4NHN6WGNjbzhMaXh0QldubS1UeVpvR3R2bHpMWXJDQmJYaFQwMnkzY19DU0dZR1I3MA?oc=5",
   "timestamp": 1797062551.514819,
   "published_ts": 1797058915.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWxEMHNwamV5WUpENDF6cWU0U1hqaXVHOE5GRElSMFhkbjlSaEhlQ1hwcnhGUHdqTHNIRGxac2ctVXFDZHcycmpseEMyWWxmakh0dHJ1bTduTlFfaThaNkNPX05IbGo4eHVRdWFvbV9wZGktUUZwSXg3TUloS252QzVrRWxmeTJ3MHRqeTNtYXZGMFpyQVB6bw?oc=5",
+  "timestamp": 1797066140.291075,
+  "published_ts": 1797059187.0
  }
 ]
