@@ -4,46 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-  "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-  "timestamp": 1796824940.5710382,
-  "published_ts": 1796823605.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-  "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-  "timestamp": 1796824940.5725315,
-  "published_ts": 1796821378.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Almost $400 Million in Liquidations as Bitcoin (BTC) Pushes $50K",
-  "link": "https://cryptopotato.com/almost-400-million-in-liquidations-as-bitcoin-btc-pushes-50k/",
-  "timestamp": 1796824941.479945,
-  "published_ts": 1796823757.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Draw $418 Million, Biggest Inflow Since Oct. 21",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYM2s4NG5wSnNSTDNMMk9MR19YOURZSlZvRkZSdmh4a21PcXNRT3JjS09OMlUyMHFiSlppcVVCNXNRRlk4c21zOXVsRlU1UmJCdHlrVWdhU3Z6OGtpNTljcS11QzhPRnU3bC01TjVrMGo4MWs?oc=5",
-  "timestamp": 1796824942.965736,
-  "published_ts": 1796824500.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs Pull In $632 Million in Two Days, Snapping Six-Week $7.8 Billion Drain",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMkZ6QUlKNkhnZ0NTcldLa25UaUFFZXE2WmcxOHJqcXA5N1FMYnYyeHgtYnhFOUVJQ2JiYlB2WkdkMkxpMUNSVU5pNTVZUEdCM2ZsbDR0bVlXSnNtVWY0RE5iMndZYTY3cDRqX1RIM2dWejUwSnc?oc=5",
   "timestamp": 1796824943.567919,
@@ -1808,5 +1768,25 @@
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qYnBLRjdSWXFjU0xDUE1pZkd0UGY1Tm5TTUJCcG83Vm8xN2hNZXM1ZXBTX0RxM2JUWGRIRWZBWk9ldzNrMlBBajZlUGJvR3NyM3UzSmFaZDNqN282MTdXTEVhdHBybTNkdHUzV0dzRQ?oc=5",
   "timestamp": 1797076939.2049344,
   "published_ts": 1797071205.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Key facts: BTCUSD falls to $43,000; ETF outflows; TD Cowen cuts target",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUp4bHJ5Qi1jeFRWT1VBWXpZWnMyNDJ1QnVvLWFGOHN5bVBtLVM4MmJEb2lOc1phYU10Zl8tbVM5TTM5NUM5U21NMFA0Ymw0MXNPUzVqNUk0SHRFaGx4cVBmMWl2NWtvT0UyS1JPd001Q0xmOWxiVHM5eHpiUnZQcVlXTzlneG5Za291OWI5aGx1T1NTMzNCSld4cUZnX2lRZm9ybk1VNEt4MFgxMzJRcEdvekJJVlcwdUJTMVo1Q2ZLd1JnanJF?oc=5",
+  "timestamp": 1797084142.017335,
+  "published_ts": 1797076800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "CI Galaxy Bitcoin ETF C$ Unhedged Series Units (BTCX-B.TO) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hd0pibHh3Z0ZTUWxnWEFpM3M3UzdnUG5Gb0swNzE3S2JsbzlnNGxLT2JzQTNHRFdRbUZYYmZvQVhmVEw2WEJOQVpLdWM1N1BKNmJONUY0QXVFaFRXVF9BR3hBdkVwQ3A5?oc=5",
+  "timestamp": 1797084142.7845647,
+  "published_ts": 1797049857.0
  }
 ]
