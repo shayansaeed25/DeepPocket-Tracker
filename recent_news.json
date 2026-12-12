@@ -1728,5 +1728,45 @@
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTTdIVkNWaU90RFZtSlNsSlR0UmpIaGdGNlhFUDZpU0Q4NVFfVWRXT0dKYkctRnlpTEM2MkRZWWtaTnhmZF9ScW9DRDE4aTdBTTJTNFln?oc=5",
   "timestamp": 1797109341.3068185,
   "published_ts": 1797104283.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+  "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+  "timestamp": 1797112938.9625125,
+  "published_ts": 1796823605.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Ethereum (ETH): BlackRock Ethereum ETF Draws $242.7M in 5 Straight Days",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVU9aM1JwMGtwME94S0RkTXJ3UVZ2alUwWklLOGl0bVNLdXRsU0UyM0JDOFFsM0tva1AxdTJjcTJVWHhsdU96Sm54MEZSR05kOGJhYkFQV0s4UQ?oc=5",
+  "timestamp": 1797112940.0358129,
+  "published_ts": 1797111008.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fidelity's FBTC Led $197.2 Million in Bitcoin (BTC) ETF Outflows on Friday",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zeGlFS0FEaHQxNF9FVE9iMmhlYUhicElDejlPS3daRXlTZGp0c1pCNW50X2tWc2RheUliWEZMcE16em9NMDdyemZDdWdjRXVlVHhXa1V0b2Q?oc=5",
+  "timestamp": 1797112940.0361493,
+  "published_ts": 1797112908.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
+  "timestamp": 1797112941.0489242,
+  "published_ts": 1797111300.0
  }
 ]
