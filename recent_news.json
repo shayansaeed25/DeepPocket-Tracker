@@ -1888,5 +1888,15 @@
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Uk5faVlxalFkc2oySDFkckViMGFLY3FyRjd6b2c5RWJxd1lBdjY4SGFaenR5N0Vsejg5SER3SEtOa0k5RThGcUkwY0tNTEIxN0E?oc=5",
   "timestamp": 1797037337.4867487,
   "published_ts": 1797026333.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnVzT0YzMm9YS1YxTGdocktRLVhGQktLZGFPbzhyOEVnNTJkeGRiOW40TWRadjdHdkdWOFh6Qk1PNHFoOWduX2FsdHpJVkhKRE01QTMtVE5aUHU4X25WeWFRRlBRa0lkanl3RUdzd1MyVjlxUXVCa01LUHBVa2QtQ2Yta2NsVFZpbkJRcWYwd08?oc=5",
+  "timestamp": 1797048140.2531366,
+  "published_ts": 1797033513.0
  }
 ]

@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797044557.5991309,
-  "score": -15.0,
+  "computed_at": 1797048147.239707,
+  "score": -16.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -42.2,
-      "note": "1h → RSI 57 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d +3.2%",
+      "score": -40.6,
+      "note": "1h → RSI 57 · 4h ↓ RSI 49 · 1d ↓ RSI 30 · 7d +3.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -8.7,
-      "note": "132 headlines · 16 bullish / 23 bearish",
+      "score": -18.7,
+      "note": "128 headlines · 14 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -38.0,
-      "note": "mcap -2.5% 24h · BTC dom 54.3%",
+      "score": -26.2,
+      "note": "mcap -1.7% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.0,
-      "note": "funding -0.0052% · taker buy 48.2%",
+      "score": -3.2,
+      "note": "funding -0.0017% · taker buy 47.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
+      "impact": "Bearish"
+    },
     {
       "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts",
       "impact": "Bullish"
@@ -48,10 +52,6 @@
     {
       "title": "What the Fed rate hike means for credit cards, mortgages and savings",
       "impact": "Bearish"
-    },
-    {
-      "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797029673.7901227,
@@ -63,14 +63,14 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 22.9,
-    "status": "NEUTRAL",
+    "score": 47.3,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.5,
-    "btc_3h_return_pct": 0.94,
-    "btc_4h_rsi": 45.0,
-    "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "btc_1h_rsi": 57.4,
+    "btc_3h_return_pct": 0.6,
+    "btc_4h_rsi": 48.5,
+    "btc_4h_above_ema20": true,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 7
