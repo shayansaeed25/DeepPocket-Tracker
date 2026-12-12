@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Franklin Bitcoin ETF (EZBC) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHBQeVpFeThzVDZKTk5kcEpTUXRRbF9zZjVqRkhGQlZpTG91aU5XMTZlaTVQQ1RPZDlnWG8tMUc0RVl6SUlKUmVtdEpkY0ZUTXBmN3BGUy1YTS1ORDVFZEZwZ0YtV1FPWk1XQmNnUklWVE5GQjhuZ2R2VDkzMlhiZHRIWjg?oc=5",
-  "timestamp": 1796781753.9759295,
-  "published_ts": 1796727841.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Log $214 Million in Net Inflows",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
-  "timestamp": 1796781753.9761705,
-  "published_ts": 1796763640.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion",
