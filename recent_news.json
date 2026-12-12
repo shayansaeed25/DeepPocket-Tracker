@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-  "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-  "timestamp": 1796839339.425229,
-  "published_ts": 1796836744.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Michael Burry\u2019s Tax-Loss Warning Puts BlackRock\u2019s $3.4 Billion Bitcoin ETF Outflows in Focus",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVZsbS1QeHdSRVJXZmlZVXZOalktSzdJdlJIVzUzZEk1SEk0VUs5MEYzT0N0d3djUmtnN0VZUE1HTXZDeWxxc0xCWnFHWDhPclN6VXRyU1lDMl9ObUYwTWFKejhBQWtoSEJ6VVhGSXdxSVlvb1dWTHE5SWd1eEFycG5OSlFWZllUdFpmS0FJSEU0RXlyQTM1RWRhYjJFbHdlQmZFbVNTOVdyNGZOWXJMTFRyQjVUS2tWUFRGM2ZlUTlHa2MydjhUWGdYWTVYQlds?oc=5",
-  "timestamp": 1796839341.3710732,
-  "published_ts": 1796836454.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Draw $632 Million in Two-Day Rebound",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUx4MTlXcXZzY0tWOVJqTVFWemdWandxLXlFc3ZaZkNmQWwzNDJaUFdnaHJaRnlWTXZzek9nQWgtbW1TR3JIZ3ZzUFhlRW9kOXVnYkZLam1NdlJrb2EyU21Pd0pOdU5YTEk4QUU1NThzYjRuMmQ1bUVEaDRyc00tOTV0d0gtb2UxRmlr?oc=5",
-  "timestamp": 1796839341.9018347,
-  "published_ts": 1796838260.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1678,5 +1648,55 @@
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTRfakJVSVJmT08yVjRETFlSWWtRNXJ6eHJKdjVONzBIUWxHd3h3bjhvbWdCRjlSQXhZREtwTHVJU3VFU1FLQ2RZZVc2WTVvN1hOQUJsYTdyRnI2VFM0cGhjX3VZZkpLYU9VZUd3MXVrZmhtRVp4ZVJ1WjNUNk9ZNm04U0JxWmhCTDBWcUhkcm9meTMzZnJZSjhlSXFpREFzRkMydmVvZzJrQVAwZmtWaXFIM0dtdWhvSTRUX1pfQktKTlV4YjdVNU5JQVRxOUdPb1d1dzBJSlBiUlJiMVRUZGdRd0tTMlZxNmfSAeoBQVVfeXFMTy00X2pCVUlSZk9PMlY0RExZUllrUTVyenhySnY1TjcwSFFsR3d4d244b21nQkY5UkF4WURLcEx1SVN1RVNRS0NkWWVXNlk1bzdYTkFCbGE3ckZyNlRTNHBoY191WWZKS2FPVWVHdzF1a2ZobUVaeGVSdVozVDZPWTZtOFNCcVpoQkwwVnFIZHJvZnkzM2ZyWUo4ZUlxaURBc0ZDMnZlb2cya0FQMGZrVmlxSDNHbXVob0k0VF9aX0JLSk5VeGI3VTVOSUFUcTlHT29XdXcwSUpQYlJSYjFUVGRnUXdLUzJWcTZn?oc=5",
   "timestamp": 1797094942.0052364,
   "published_ts": 1797091058.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0l4ZkoxVllxc3dKcDJtS1FVWDV4T1FsekNEYmZzalNsM3pHNjdORUctWUJMdk5wQncteGNreWNhdDYwZzN5VFJZWmNGNVVNTVVSbTdHbndmUnR2d1h2NEd3clhGejNzbnVMMS1nbXBOeGxTN1VtOTFHNjZ5QVpCVkRXeXo?oc=5",
+  "timestamp": 1797098631.7822852,
+  "published_ts": 1797091232.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Triple-Leveraged Bitcoin ETF Drops 16.5% on Debut",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUV9UTGlKN3RsVHRPNkhLR2FJU3RnWE11blN1YnI4SFpPVWRzR19lNWRMZFNaWm9rUXN6SWFDYXFMNVEzLWZHZG9KMUQyZWNjTnQ3UUowZmFHdjI5RVpNaTBPRDRYYWh1aGxnbzFkRWE5OXJaTGxnRk5MVGt4OVlmTHhR?oc=5",
+  "timestamp": 1797098631.7824445,
+  "published_ts": 1797090720.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF BITH counts the 72-hour weekend as one day",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmxWQUlLY1hCWlhPNnRURDIxQmprNGJRd3dVTkgyX0RNS2QzbFR3Wk16dTk2Rjd6SWQwUW1HR2NUOHF4YVZzVHp0S01TazlLVHdjblN4S0xFM0NwM3JTSTNhUGxvRWtXU0lUWU9PUERVcFZwakdlc2NCVjBZV1NhcWlJemtSUjRTbFp3eQ?oc=5",
+  "timestamp": 1797098632.2942579,
+  "published_ts": 1797094931.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Goldman Shelves Bitcoin ETF; NEOS Payouts Drop",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2hxOU1hS0ZTcHpXNmhfV1RXd3liOS1zckdZbzlhYXJDYzVXZFVfWUFjTTA1ejFBbmlyOG5mVDNlLVhKZHFhaTFJZGpXNG90Y0dkU3N0SnhhcmtpWUc4aFl2aDhEeWM3R1VVVkVEcDk1aXlmMTg1TFh2bTR0UE9Dc2FXUDM5X0FHMUFZSGM1dks?oc=5",
+  "timestamp": 1797098632.2945583,
+  "published_ts": 1797093420.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Net $809M Inflows",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1c1Q3pzTmVqc2VaT1VQQ0RSQkZVNWwxNDFmYVNQaUNEOFNLV0FfYlptemg2bkFqSFc5S19FOGdabFd6OGtoZGtxaFNpbEVoZGlqQjFSbWJ5VkNsSEV1LTBSQVZ0QVBpMjNQVXlHYzF1TUs1YWZxUTVQSjZQMS1XZTMtbUJ3c3pYV3JKblVHdW4?oc=5",
+  "timestamp": 1797098632.29476,
+  "published_ts": 1797092100.0
  }
 ]
