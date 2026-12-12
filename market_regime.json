@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797029670.737324,
-  "score": -33.2,
+  "computed_at": 1797033744.5846894,
+  "score": -23.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -85.4,
-      "note": "1h ↓ RSI 47 · 4h ↓ RSI 43 · 1d ↓ RSI 30 · 7d -11.2%",
+      "score": -57.1,
+      "note": "1h ↓ RSI 50 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d +3.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -20.3,
-      "note": "133 headlines · 10 bullish / 23 bearish",
+      "score": -25.0,
+      "note": "132 headlines · 10 bullish / 24 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -25,33 +25,33 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -20.2,
-      "note": "Fear & Greed 5 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -15.4,
+      "note": "Fear & Greed 7 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -53.7,
-      "note": "mcap -3.6% 24h · BTC dom 54.1%",
+      "score": -42.2,
+      "note": "mcap -2.8% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -3.1,
-      "note": "funding -0.0048% · taker buy 48.0%",
+      "score": 6.1,
+      "note": "funding -0.0061% · taker buy 48.5%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "What the Fed rate hike means for credit cards, mortgages and savings",
+      "impact": "Bearish"
+    },
+    {
       "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut",
       "impact": "Bullish"
     },
     {
-      "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
+      "title": "‘That impacts our consumers’: What the Federal Reserve interest rate hike means for your wallet",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin to Hit New All-Time High in 2027: 21shares",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797029673.7901227,
@@ -63,15 +63,15 @@
     "score": 29.2
   },
   "intraday": {
-    "score": -43.3,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.9,
-    "btc_3h_return_pct": -0.17,
-    "btc_4h_rsi": 42.7,
+    "score": 15.1,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 50.5,
+    "btc_3h_return_pct": 0.95,
+    "btc_4h_rsi": 45.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
-  "fear_greed_value": 5
+  "fear_greed_value": 7
 }

@@ -1,25 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum Price Faces Risk Amid 16-Day ETF Outflow Streak",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9peEpOSFlGZ0Y4RDhfUU85QnNZeVBya2c5RUtxU055ZDZVRXVlVV9yTTZQRWpUdTRtaDNfNENnX0VwLWdwMWd0QlFsSm52NGdIUUN4NEM4N0lOZw?oc=5",
-  "timestamp": 1796770940.4037356,
-  "published_ts": 1796770769.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Spot Bitcoin ETF Outflows Hit $1.8 Billion, Second-Largest Weekly Withdrawal Signals Growing Investor Caution",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckZjc1hXWjlsalR5SS1Rak9vV3k5ZUlfU0MyNEo5ZGYwMy0xcDk1eEk4RDVfcS00bmdfWHBKQ1hvNHIzaEEzSTY0UEEyVGJZSkwxaDJhR2tSX3pVOFlGUFM5SXF1dTVETVJQMndZa0J6aEpSV2t4bklYeWk4QkNnVllVTXV1NVdYS2w0dFJSWFN5b3pYNXlOMndIcEhnbU03Y3RTcjZWNllYVUJmd1MyblhSdVlsX1ZTWmdkQWdYM0lyUWk1MjA1VXlsRVVsOUZJcTU2SVpnZkphS1IzQU9PbDk4b0FlQ2Q1eFlXaA?oc=5",
-  "timestamp": 1796770941.0744517,
-  "published_ts": 1796767352.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1928,5 +1908,15 @@
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1pXRFpETTlPcllPZUR4RFhmdDFfWHJESldJSnpGRk10SUtDaWN5NUJTOXJLTnJRR09taWFpdlFFN1ZqSFVQbzQ2MURiYzFYaVpDQmRMSXFBRzBwektSb2FfNEswWHF4bWJNTlJTOUlmaFVJWW54dHEtLTBrX1VpZWJZRW1sTUNEMGpBQUstVTAzaTA4UXBVd2ExalhhVTBuWWhQY0RR?oc=5",
   "timestamp": 1797029664.9274657,
   "published_ts": 1797029364.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
+  "timestamp": 1797033739.502407,
+  "published_ts": 1797032323.0
  }
 ]
