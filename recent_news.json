@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-  "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-  "timestamp": 1796925742.0572214,
-  "published_ts": 1796924790.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
-  "timestamp": 1796925744.4059792,
-  "published_ts": 1796924760.0
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "severity": "LOW",

@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797181351.9361112,
-  "score": -22.5,
-  "label": "BEARISH",
-  "coverage": 1.0,
+  "computed_at": 1797184985.9952645,
+  "score": -11.5,
+  "label": "NEUTRAL",
+  "coverage": 0.8,
   "components": {
     "btc_momentum": {
-      "score": -28.8,
-      "note": "1h → RSI 45 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
+      "score": -13.4,
+      "note": "1h ↑ RSI 53 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -38.4,
-      "note": "97 headlines · 10 bullish / 20 bearish",
+      "score": null,
+      "note": "not enough headlines",
       "weight": 0.2
     },
     "macro": {
@@ -30,32 +30,19 @@
       "weight": 0.1
     },
     "global": {
-      "score": -71.0,
-      "note": "mcap -4.7% 24h · BTC dom 55.2%",
+      "score": -62.6,
+      "note": "mcap -4.2% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -12.7,
-      "note": "funding -0.0027% · taker buy 44.8%",
+      "score": -11.4,
+      "note": "funding -0.0029% · taker buy 45.2%",
       "weight": 0.1
     }
   },
-  "headlines": [
-    {
-      "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
-      "impact": "Bearish"
-    }
-  ],
-  "last_report_ts": 1797174149.6754947,
-  "last_report_label": "BEARISH",
+  "headlines": [],
+  "last_report_ts": 1797185034.7012687,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 4.883,
     "day_bps": -4.6,
@@ -63,14 +50,14 @@
     "score": 29.2
   },
   "intraday": {
-    "score": -18.7,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 44.9,
-    "btc_3h_return_pct": -0.46,
+    "score": 36.4,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 52.7,
+    "btc_3h_return_pct": 0.06,
     "btc_4h_rsi": 50.6,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 7
