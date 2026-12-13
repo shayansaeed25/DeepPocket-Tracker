@@ -1,7 +1,7 @@
 {
-  "computed_at": 1797188544.1800432,
-  "score": -14.5,
-  "label": "NEUTRAL",
+  "computed_at": 1797191494.8698008,
+  "score": -15.7,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -30.7,
-      "note": "92 headlines · 9 bullish / 17 bearish",
+      "score": -35.9,
+      "note": "91 headlines · 8 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -56.1,
-      "note": "mcap -3.7% 24h · BTC dom 55.3%",
+      "score": -56.9,
+      "note": "mcap -3.8% 24h · BTC dom 55.2%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -9.6,
-      "note": "funding -0.0031% · taker buy 45.8%",
+      "note": "funding -0.0017% · taker buy 45.8%",
       "weight": 0.1
     }
   },
@@ -50,12 +50,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
+      "title": "Fed Officials Signal More Rate Hikes as Inflation Persists",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797185034.7012687,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1797191497.7792583,
+  "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
     "day_bps": -4.6,
