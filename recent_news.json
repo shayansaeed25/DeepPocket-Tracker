@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Draw $632 Million in Two Sessions as Fidelity's FBTC Outpaces the Pack",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZHNra3psdnlnMXZ6UzRmZmozTURSdEF1RXB5YUNzRm15RWczeHRrbHJQRDFUc0tJMmtPZTNyNm5KT1NFWHBTRzdWbkY0Z284NFZId01valhZLXd4cHdIc0thaVM2V1Y2VmlBUjRjWlBuMjlTQ0E?oc=5",
-  "timestamp": 1796889744.4792554,
-  "published_ts": 1796889360.0
- },
- {
-  "coin": "NEAR",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
-  "timestamp": 1796889744.927731,
-  "published_ts": 1796853375.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Federal Reserve: Only one rate hike expected in 2027 - Rabobank",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbmZwa3d1OHRiXy1STGJCbE9QTlVOem0zdUNfNFQ4ZU5jVE9PWVE3SWlBc0VWUjNoZ25QVkQ2ZUo1SFJrQVVjQTUwWV9fNU9XdTlDRVdsS3IzNm15aWpHUmUySzdSRWFyM1R4aURWQVdfRy1TNlc1THN5dDQ2aGVPZFRPb1JIRXNqLVJoU2F1R1Jhbkoxajd4em1pRE9QZ0gzb2w4Y0lVTWlsdVRLVUpMd2VZdks1bnhRQ01wQWN3clAwTWt5MGZFNg?oc=5",
-  "timestamp": 1796889746.1682649,
-  "published_ts": 1796888295.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
@@ -1438,5 +1408,15 @@
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSlZCRTVUWnFIZ1V3UF9mQW1lakdUZ0k3am5DRFRJbnRSc1FJdWQ4bHg5Y21WM042eFAtclRSSV9TQ1RNYnUtRDZOcElPc3liSWsydFgxUmRvU2tuRlBaQ2d5bUhYcWQ0ME9vNjFnN2NDaHM3V3dMeTlFNG51Zw?oc=5",
   "timestamp": 1797148939.8595808,
   "published_ts": 1797147900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs lose $197 million as the price sits under $50,000",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWZqazhDR1IxdXBlQVoxWUE4TThDM2hvWG55WWxaek5JcWNycGQ2OUxuSk5fZ3hxSkZESWFUN2NpSVZncURkTVlRdUxseUstTGRVVjJEc3E0czF5ck81UjkzdUdXb1loN0ZELTJVeW8xQjBvVXkzTm5vbXVSbklQUFFVYmxWVkZEOHBnSnN1dWc?oc=5",
+  "timestamp": 1797152541.1746151,
+  "published_ts": 1797149220.0
  }
 ]
