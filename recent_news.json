@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-  "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-  "timestamp": 1796929340.17915,
-  "published_ts": 1796927764.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Exchange Traded Product on the Adaptivv Downside Control Bitcoin ETF Index (ADBI.SW) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wWlFibVRZN0JWWXNHeEFRc3BneWxqM1hvTmhXVEhRUFNnVE5ISExwU25oWm90bkZZUENTRUtSb2pVN1RCczREd1l2bGRYZmNWZEN1RS1hZGpEX2VON0E2TWFzU1RKUQ?oc=5",
-  "timestamp": 1796929341.163907,
-  "published_ts": 1796899053.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1418,5 +1398,15 @@
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtTdGlpNDBzMUVST2ZpdUdRRVRnRFNrUWR3TVAwMzFtTDhaWF9zNndhNUlVOUFwaThMVDUtQWE1dkVnOXRWWVBTQXZuUi10cl9TOGJTQTlnZ3BDRWc4Sm1wZk1ncXRHNWV1T3NfUTBMRFN6eC1yNzRoVFppWGdaYlR2eDFfbVhkX19ocXY1SlZEbXhKZzRwbkpJZm9IWUxHanZHbDBEemo2ckhOdW9QMw?oc=5",
   "timestamp": 1797188538.9549496,
   "published_ts": 1797184290.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed rate hike tests investor bets on stock market support",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTBoSWRORlVmWVpxMkY1SThacWhqV0cwamh3WWM3ZDlMZk1VdVlvZFY2Mm1MbmVwbklkNkRJQXdRd0ZPd0VLQVNnZDF2R3pLUmFSdFhpTi10X3NFN3FBMU85aVhicXhGbDFTRjBKaDNoVWNjNUx1V2tPQVMzcTRjOHJKQk5iSjIweF9BU0YwRzFlWmFUQ3c?oc=5",
+  "timestamp": 1797190326.5033035,
+  "published_ts": 1797188963.0
  }
 ]
