@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Continue for Third Day, But BTC Price Faces a Critical Test",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXp1cVhqbW5iRWFBbm10X0ZvQ1lTRGZNOTE5R3J1azJtXzNVNWt4NDM0YVdQVTJQd3hnSFgxcl9OOUxUY2x4N092aURud2tZMDZacWVRYk43OEZvRF84OXFKWVV2UjYwVHdFcTBxYnM1anQyTWJnVjl5al9BcURyY2JCMTZ5cWUtLUpESEhmLUtZZTFQSWdFTUdsWHMxZFhKWTBQbGdVU3hyZw?oc=5",
-  "timestamp": 1796896940.4383984,
-  "published_ts": 1796896632.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Federal Reserve's Initial December Inflation Forecast Has Arrived, and There's a Subtle Silver Lining for Wall Street",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdW91ekY2R096Y2tFR3NYRnlUTEhydTduUndxTHNqUTBvQzhtS28xSjg0ejNFTTJIQ0ZNNU44UlYtYWdLSFllRE9uWVMwQU5NdmVZWTQ4SEdTcmtuMWdPTXg2Wkd3UmxBbkxhekNITnVGWnA1eUpjX08zdXFQWnJTZ0FjczhJeVdKdWJWR09TSWVSckFOTXE2ZXc0LUVnbW4wQzIxZU1ZSkk1djBnYXVaU3BxYW1EcDFpZ2NGSTBmdXlqU1FpNVZzZmkzM2dFbGpMbWVqRGdn?oc=5",
-  "timestamp": 1796896941.640584,
-  "published_ts": 1796893322.0
- },
- {
   "coin": "HYPE",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1418,5 +1398,25 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWZqazhDR1IxdXBlQVoxWUE4TThDM2hvWG55WWxaek5JcWNycGQ2OUxuSk5fZ3hxSkZESWFUN2NpSVZncURkTVlRdUxseUstTGRVVjJEc3E0czF5ck81UjkzdUdXb1loN0ZELTJVeW8xQjBvVXkzTm5vbXVSbklQUFFVYmxWVkZEOHBnSnN1dWc?oc=5",
   "timestamp": 1797152541.1746151,
   "published_ts": 1797149220.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
+  "timestamp": 1797156142.50299,
+  "published_ts": 1797155346.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF BITH falls 16.5% on debut",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WWhfbUlvLTRIM09jRVVqY2Rxc3l3cEFhUThVdmxNVllvOEpqLXV1VFBvWmtBZUZnWEhZdkFVOVdFX0wydGw5Z3U0S0lpTXFrcVZJYTUxQXYyVm9DRENpeXVxME1Bc1ZMMHc?oc=5",
+  "timestamp": 1797156143.6542726,
+  "published_ts": 1797153717.0
  }
 ]
