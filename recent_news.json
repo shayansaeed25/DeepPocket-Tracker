@@ -1,25 +1,5 @@
 [
  {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Hyperliquid Price Forecast: HYPE eyes bullish reversal as ETF inflows return",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYndBeXBaSzNLWEVhYXg4cGxoYXp0TzFlcEtYSGMtanJHYlROQTdrSHFoUmpPT2FKdm1NaVQxV2s1dlFGblpBbnAwT3VyMmQ2bUZrcDd3Q0Iwd21QcWFabEl4Nnl4aTdWWG81WWVseVJCWHZ5QjRFNk9WcXozZUkycGZkUWNYS3pfTmh0NHFlaUY3cVJKOGJxYWd4Z2w1UnB5UmR5QWtIMklOVHBTck1hTmQyV2JUUXZ5Y0RaVWxqLVZYdkhCb0tBRGpDMTNQdW5JLXEtbkx4RjR0Vldu?oc=5",
-  "timestamp": 1796900540.1274042,
-  "published_ts": 1796898366.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve lifts benchmark rate by a quarter point - ROI-NJ",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXZNNllQTGdEaHZJV0FrWk1FQkhBbFd3QlZkTnpwMW1EdFh3QkY2amdST2NvNWEwa0tZVmR5bzFMWXlaMW1YdktoaHBVNmFfZ0xPTHZWWUUyNjYzWE94RnJHNWxaVVJkaXNmclNoeVdmSUM3UF8yR2JQWGctdzl4Wml0aWN4a2VZV1hfd0lVTDZjamgtWEUzQThSazAyT2M?oc=5",
-  "timestamp": 1796900541.3163702,
-  "published_ts": 1796898394.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1418,5 +1398,15 @@
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WWhfbUlvLTRIM09jRVVqY2Rxc3l3cEFhUThVdmxNVllvOEpqLXV1VFBvWmtBZUZnWEhZdkFVOVdFX0wydGw5Z3U0S0lpTXFrcVZJYTUxQXYyVm9DRENpeXVxME1Bc1ZMMHc?oc=5",
   "timestamp": 1797156143.6542726,
   "published_ts": 1797153717.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW5GMVZRMXZZMXlSV181ZkstMTZtNl9xNFNOMlY0VWhWeEdZYjhMMzNocHFFejRTTUROZ2s0VjYxaUtvUFQ5U0hrc2ZmekNOVVVOSzFmaUxpd0x6V3U3bVlXYzY3Q3cyQURXWUlFMlQzNDlBQWJDMDVkNWdXalZvSw?oc=5",
+  "timestamp": 1797159748.7847688,
+  "published_ts": 1797150487.0
  }
 ]

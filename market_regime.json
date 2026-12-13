@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797156148.6649227,
-  "score": -10.0,
-  "label": "NEUTRAL",
+  "computed_at": 1797159753.6184525,
+  "score": -19.3,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -9.9,
-      "note": "1h ↑ RSI 57 · 4h ↓ RSI 57 · 1d ↓ RSI 32 · 7d +10.6%",
+      "score": -26.2,
+      "note": "1h → RSI 45 · 4h ↓ RSI 57 · 1d ↓ RSI 32 · 7d +10.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.2,
-      "note": "106 headlines · 10 bullish / 17 bearish",
+      "score": -42.1,
+      "note": "105 headlines · 8 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -25.1,
-      "note": "mcap -1.7% 24h · BTC dom 54.4%",
+      "score": -38.4,
+      "note": "mcap -2.6% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -13.6,
-      "note": "funding +0.0019% · taker buy 44.5%",
+      "score": -14.4,
+      "note": "funding +0.0027% · taker buy 44.2%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Undeterred by Market Sell-Offs and Trump’s Pressure? Multiple Fed Officials Strike Hawkish Tone: Inflation Risks Persist",
+      "impact": "Bearish"
+    },
     {
       "title": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook",
       "impact": "Bearish"
@@ -48,14 +52,10 @@
     {
       "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak",
-      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797141749.7191646,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1797159755.700074,
+  "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
     "day_bps": -4.6,
@@ -63,15 +63,15 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 42.3,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.7,
-    "btc_3h_return_pct": -0.32,
+    "score": -23.9,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 45.5,
+    "btc_3h_return_pct": -1.99,
     "btc_4h_rsi": 57.2,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
-    "veto_long": false
+    "veto_short": false,
+    "veto_long": true
   },
   "fear_greed_value": 7
 }
