@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETF Assets Under Management Plunge 58% as Year-End Tax Selling Risk Builds",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44eTRfSG1kc3AxamRvbXlPSlJkOXl4SXM2UnlobEE1Z0QzMTVNb0trUzJWdE94M0UzZElIQmtlYk5rcFRqc05rWldZVWRHZV9sUno1Sg?oc=5",
-  "timestamp": 1796922146.4753003,
-  "published_ts": 1796918552.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1358,5 +1348,45 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
   "timestamp": 1797177752.2035766,
   "published_ts": 1797170400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWNiZUhFc1RzWkV5Z2JkN0E3Zk1UQkMyVWxOU3lWWHN0NFJOSVIweWJtTlJZNThoc1EwSkM0UjlwemFCT3VjRV80UFJkYTh4a3NiY1pUWTAzb3d0d0JsWmd4ajlGd1VIb1d1RnpqWkMzSFhfa2lYZU1oY3RHV3FmdkpRSXZCSTU0Ty1BbTM1RG0xTi1nRGE2bTM2UEdEd01nR0dQeUpRSC1Hdw?oc=5",
+  "timestamp": 1797181344.197297,
+  "published_ts": 1797180817.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Finally Break Painful Streak, but Ethereum Funds Keep Bleeding",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGNQZUJhTUM3Vm84MlcxLU9KbEZCTlZjNWRzNDMxUDNoX2F3OUM2bjFkcFBWR2cwZGo0bG94bGJnWVFQSGJSbUN6WDJ2Qzk5Y09JUVNGaVFLRW1naFduc2tlc3BUNHRBT1FQSTYxQ29qNzMzS1FZYlhlYnZQdkZrV2VIRFh5Ty13cFJSUkVpY3dYbFdaZ1QzbjV2RkRDamU3cGc?oc=5",
+  "timestamp": 1797181345.3280115,
+  "published_ts": 1797179880.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock's IBIT Forms Second Death Cross as Holders Face 40% Losses",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2Q5T2gtWEpocmxINmE3Sl9qMmptd1V4Q0dMTFpzOHFfQldtdVF0T2l6Q05MYmhjcUxGdVpzbHBhblA1dzFKeDZyVXlUMHdGVmpNcWxmc3lYZVlMcGtrYXNOc3lqdlU3c3BqWWFzU2xGT1l1REJMQk9VYndYUE1CZ2xDdFpmVHpySEdzc3ZuaFZodWp4aE9fbkZWZmdFNHc0LUlwcFF4TUh0cVhUR1lGU1pTM2NVV2ZEa0d5dm14WUdMQkhmamlRNUFR?oc=5",
+  "timestamp": 1797181345.9212837,
+  "published_ts": 1797164805.0
+ },
+ {
+  "coin": "SKY",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Week Ahead: Inflation Data, IPOs And Listings, Global Central Banks\u2019 Decisions In Focus",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVJKSDY0X0xYLWhHZzNXWml0WjJZc2hZeFV1RlkzWUJUMHQybUd2N2xZVTBSMk1ELVUxQjBTWk9HM1M5dW5qeHhkd3dGdko1MEQyU0VSWXc5X083S2xETUdPMTM1TEhtWmptZFZfcVZzTmgweXhkM1EtVkwyRGRwZjRNZGRHdXR4Vng1Q3V4aVpvSXMtb2gyUmFRcWFsWGltS2ZfdXVUNnFvdUtl?oc=5",
+  "timestamp": 1797181346.8539186,
+  "published_ts": 1797165675.0
  }
 ]

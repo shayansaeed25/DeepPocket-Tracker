@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797177756.930616,
-  "score": -16.4,
+  "computed_at": 1797181351.9361112,
+  "score": -22.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -14.3,
-      "note": "1h ↑ RSI 49 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
+      "score": -28.8,
+      "note": "1h → RSI 45 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -31.7,
-      "note": "95 headlines · 10 bullish / 18 bearish",
+      "score": -38.4,
+      "note": "97 headlines · 10 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -66.8,
-      "note": "mcap -4.5% 24h · BTC dom 55.2%",
+      "score": -71.0,
+      "note": "mcap -4.7% 24h · BTC dom 55.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -13.1,
-      "note": "funding -0.0035% · taker buy 44.6%",
+      "score": -12.7,
+      "note": "funding -0.0027% · taker buy 44.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
+      "impact": "Bearish"
+    },
+    {
       "title": "Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus",
       "impact": "Bearish"
     },
     {
-      "title": "‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027",
+      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 29.2
   },
   "intraday": {
-    "score": -5.4,
+    "score": -18.7,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 49.3,
-    "btc_3h_return_pct": 0.2,
+    "btc_1h_rsi": 44.9,
+    "btc_3h_return_pct": -0.46,
     "btc_4h_rsi": 50.6,
     "btc_4h_above_ema20": true,
     "veto_short": false,
