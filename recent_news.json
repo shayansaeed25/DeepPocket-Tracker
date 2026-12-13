@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWi1aNGxBUVRKdzZiSUhnUXRwLU9IU0tUcnRSbXp3VlI3NU56WnZqODREZGpsclJaNFBuenNzSlpyZlU3XzdHb0tjbGhpdkpEeFNYSnExbE1MYnZoRTdpemZLNjFSTVNuNHh0VlZtWGpQVGh3OTZRdmhFVDhmSUpHMkFBSzFrcWVkaVpNRFlHOS1NTGEwdXF3?oc=5",
-  "timestamp": 1796914949.6754012,
-  "published_ts": 1796913030.0
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "ADX lists Abu Dhabi's first Bitcoin and Ethereum ETFs | Khaleej Times - newspaper",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlRBbGQ5Sm5vdDZ0UVZDU2dhbWEteV9uX3RrRDVRVFdBdnZ2OThxdFRpcl9ldWI2aG5YOTBCd0ZyMEJrS2xuODZ6ZTVmRFVzUDJidjg4RDd4clVlaDdwaTIxUGxfV085RFlvZFB5MW1iYmZJbnBybkduaU05MjluY2p0LVloemZwLU5uT0gxeGJKbG1VaE9VRnNPYnhDQ2NBRHRGdjJmYUZIV2tx?oc=5",
-  "timestamp": 1796918546.9101856,
-  "published_ts": 1796911048.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXlQSEVUcmdlSDBqcFNTS2p6NGJxNGp4ck9QWGY4ZU1mR0x2czFqTkhVT0llUnlGQkhhZWpQVm1ySDJIRDNCR0VqdG9wblVOdWNCTkhzXzdrdVZoYmFMTVItaEFBMHJTbjVVQTM2aVpMU1VXaXgxbjA5SHNPdnlBbzBzQkFTZF9LSklPWlQ0UkpET21pYW4yb1pzd0pubE5RZkRTNDA5WGN3cUc4STdPclYtMHdDUG9vOERWVlFn?oc=5",
-  "timestamp": 1796918548.1043556,
-  "published_ts": 1796913664.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Crypto ETF Assets Under Management Plunge 58% as Year-End Tax Selling Risk Builds",
@@ -1368,5 +1338,25 @@
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM01MWHpPR1VTVTVncmtnbThPUURaNDJmUjQtaDdxN1JaaGV0cW45eFUwMEJ1WDk2VHExM1VtWGpnLXk0ZkJxZEpsc1hPQUpLVVRQdUxWVVJCYUpNRUUwcnpHRXF1R0tLSmtxc1c0M05xTGk0dmdObnhxMkpjTWF3NzNURFhQWmZxeTd6WkRXSTVkdUluZEtsMkVIN05iSFR1WnlN?oc=5",
   "timestamp": 1797174141.4407415,
   "published_ts": 1797171747.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs take in $571 million as Fidelity concentrates the flows",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkVQX0VRM2VKNjZFX2JfRk40cDg2Y2hCSzdDcm81QjNhVy13cXFNa0pfOU1rMHpFOGJidFozY1Y3UDAxT2wyYzhqSnZIaHg1eGlZdDdqY0VlNzNXdTZUYjVablU4U2V4UnhKeXJhVU5Fb1pibWZqc3VPaHg2WWxabEJhcktLMS1NYVMya09JVnA?oc=5",
+  "timestamp": 1797177751.7877939,
+  "published_ts": 1797148800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans\u2019 buying power",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
+  "timestamp": 1797177752.2035766,
+  "published_ts": 1797170400.0
  }
 ]
