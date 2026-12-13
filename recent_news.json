@@ -2,86 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Bleed $7 Billion in 2026 as Retail Holders Sit on Deep Losses",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZFdTNXZBbU5TV01jYUg1UzEycnlqRTF6WlNiem9MWlF1TlJEN1ZvRTR1ODc2bDlKMUpFMVV0bzlzY2thSUJOMnpSNmpfRVlFWVpMU2tXQmF4eVBIM1AxTmZ6cGhjXzVuOV9aczFCOTZTMWRwN0E?oc=5",
-  "timestamp": 1796907743.1056635,
-  "published_ts": 1796906100.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-  "timestamp": 1796907744.157558,
-  "published_ts": 1796898123.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzBfemNDcHNBLVQ0Z2hWelB2SHFCdDRHWU1IeS1HcDcwSnNhbG9iSzdiamJvOG1QWTRSRGtxZ0J2SFlvaVhfWXFWaVl3ZTZhNUhmZW9LYVdhUnJsTXBEVjFEU1NTd0FaVGJyVTUxWFpxQWdhQTVZRkFLRmJJdnFkQzllZFlzNUhVN2QtZlp5dVhyWk9Wdk5mc3NSak1QVUJiWGJfMnpsMWJ1ZGs5Z2VNZWhwdmdNVmxwVXpsWmMwM2Vjai1aZ2ttalNERjZpeEFubGhBTU5WOGp6eUk?oc=5",
-  "timestamp": 1796907744.6709228,
-  "published_ts": 1796897340.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Since BlackRock\u2019s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbXJybEhwNTFSWXdUcER5NDF5QUZOSkYyMmtvRFpOTUpjUmRjZ21hRU5jR3hTc0pVclBxZURoVHdDMENOMU55cHhvcENQR1FwQ2NsV2tycU5mam80cC1jWUtLLXpGSE5tb3JtOGdTOGNhOUxidDBEdTNOVW52dU1tR2FHWks4Q1JYeGctNldYbHdhdmRjUTZqWTRtSlIwN3psc0U1dURoaFVQejUtODB4WTdQLXlpejQzOTdpajJzVEVEZEdjRC1mdEQ3QkVaZkQwVzRpNmR3bFROdXh6UlBNQm1CVm1pQ0M2M2c5Vg?oc=5",
-  "timestamp": 1796911342.7309334,
-  "published_ts": 1796908072.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US Senator Moves to Block Bitcoin ETF's Forfeiture of Forked Assets with New Quantum-Readiness Bill",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eGFKS0hnSHBheHZwTnBFUlVNVWJBdkdLdGtoUkt1NXk1dUhHbTFYRHNkei1pRXdubzNWSHVwVUNoYTVNUmRtcEdrYnpTVWdFWXYtSmFMRUY1bW15NlRJcUtoTHYwLUdyQjRYdWMtbXVETDh0QUE?oc=5",
-  "timestamp": 1796911342.7313254,
-  "published_ts": 1796909100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUVSU005NTBiRHZoWXQ5VzBOVDNjX2Q1bjAxMEpqYzJ2V0VCSkM2V3ljbjUyQW9BcmhPRjJxWEtIcFplWWswQkh4YzYyWjd6cjBhSVFBT3dmckpmNkNWOFE5T2VkNFhUWVQ3eTlueGp4OWR2UHF6bmdDMGx5NHV5VGZKTXBvTHlwbzVJM3N6QlNpaGxac05rN3VQUmxVVnY5SHhuaVFDakJpSWxncHc?oc=5",
-  "timestamp": 1796911342.7327836,
-  "published_ts": 1796909165.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin and Ether spot ETFs log inflows while Solana funds see outflows",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1d5OTU0YlpaOHB4OFhYWnBmaGJjMXdvaUh4bmpxM2p1R2pRdnJyMlFBQlNoOHNUUG0wYjc3Y3QtMmhXOC1GZFJnMlNKMjdxTE96UHVhenoyaHVKUlF0SUlQQ3drUHlBUjlvNEsxOEVQV1Z1R2l0WUd3cHZGYklBV193REVEUVR4QU05QTJtMGJNVDQwOVBNZjJkTWNKSlkyS09kSTdZZ0JrbG1KMXNPbXRiWlRTaTBEX1VrUjgwemdpYXF0QlhRbUlaTzJYRlBsLXc?oc=5",
-  "timestamp": 1796911343.3779776,
-  "published_ts": 1796904309.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-  "timestamp": 1796911344.6661649,
-  "published_ts": 1796909460.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
@@ -1398,5 +1318,45 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDhWUW9lMjNRU1ozeUxFeVZoN2gwVVlxbXV0NkNPMndob0FJR21QT3F6N1FVazhreTkyTlZOdjBlVW40RHpVT21tRF93eWQ3eXZHelRxRUJfYXFpSmVlMVdUTC0tbXo5OWd0VzFWX2JObnd5WktWaFFncUVHMmFta1Q0VG5JRFB2VzFPOVY1YU1fQU03N2xRX193amJBd2R3dHN0WnhjQjlWMzF1QzJVak5MNWxJbU1rb0l6UkFfWmcteEtoN1E?oc=5",
   "timestamp": 1797166941.5795527,
   "published_ts": 1797162896.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
+  "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+  "timestamp": 1797170551.0517447,
+  "published_ts": 1796852162.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Wall Street\u2019s Bitcoin ETF Holdings Hit Record High Before December\u2019s Brutal Selloff: Report",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXoxNUZGVHhMQW1JTjZ6YUxuLU11dFVLa0FJanZkZ2dXbzZ4SUZtTWpteEJTMkI1UU9CT2dKb1cxaC1aT0NKMEtXMXRobzBRekJ1cUsxdE5xdWVOSV9icXUxYVdMLWxXWHFrZVMyZmpFWkREX0lubGFSU1VaQmhhMHY2TUp6SDRtRkltN1JrTFRMSEpjTTJlZ00yZDdYdw?oc=5",
+  "timestamp": 1797170552.751467,
+  "published_ts": 1797158870.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeEJrY3FIZ0lGOUE5WWtnS1VjazBhZURaZGt3SHJrUTJRZTFRZzdjUHN4NHpnY0xZcUh6NWtiNVhER3ByMWF3V0tyTGhiTkhMTHlScXV5RldDWVN3M1FTWmF4VHc4dmNNRjZqZFgyUmZpd2xsVkpjdjktVm5pZkNscDc4R003QkZ2cVBPU25fU3oxOG5XZXBhYg?oc=5",
+  "timestamp": 1797170553.2593553,
+  "published_ts": 1797167739.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPczd0bU94bi0zNGZVZG8yZjZlVVZ2RVgwWll4a1dRWnpnY0lFZ2V2dFE1ekdleWpfZm90OW0zRXU0enNhdjRaNEpkVURCZk1RZmlDRTF0U2VIRkdoZkFoWTJaaFBuNk41Q1V0Y09FVEYwODNVRm1SUWtvYWlqRGFrRUxqbUNqOXlXMFJNWWQ1MzA1c2o2bE5vbTVrZTFzTnJLSUZYVGF6REUzSWpPbnRsamZvUnVKSVhTTEhQRlB2a0VaanRMQUp2dmgwWHNJSE50WlFV?oc=5",
+  "timestamp": 1797170554.1532018,
+  "published_ts": 1797166802.0
  }
 ]
