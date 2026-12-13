@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797145370.711989,
-  "score": -3.6,
+  "computed_at": 1797148946.1973464,
+  "score": -9.1,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -9.6,
-      "note": "1h ↑ RSI 65 · 4h ↓ RSI 52 · 1d ↓ RSI 32 · 7d +10.6%",
+      "score": -6.5,
+      "note": "1h ↑ RSI 69 · 4h ↓ RSI 57 · 1d ↓ RSI 32 · 7d +10.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 0.0,
-      "note": "3 headlines · 0 bullish / 0 bearish",
+      "score": -33.4,
+      "note": "107 headlines · 7 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,30 @@
       "weight": 0.1
     },
     "global": {
-      "score": -19.6,
-      "note": "mcap -1.3% 24h · BTC dom 54.5%",
+      "score": -16.4,
+      "note": "mcap -1.1% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -9.7,
-      "note": "funding -0.0007% · taker buy 45.8%",
+      "score": -10.2,
+      "note": "funding -0.0000% · taker buy 45.6%",
       "weight": 0.1
     }
   },
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
+      "impact": "Bearish"
+    }
+  ],
   "last_report_ts": 1797141749.7191646,
   "last_report_label": "NEUTRAL",
   "us10y": {
@@ -50,12 +63,12 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 62.1,
+    "score": 75.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 64.6,
-    "btc_3h_return_pct": 0.83,
-    "btc_4h_rsi": 52.1,
+    "btc_1h_rsi": 69.4,
+    "btc_3h_return_pct": 1.15,
+    "btc_4h_rsi": 57.2,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false

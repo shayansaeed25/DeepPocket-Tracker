@@ -1408,5 +1408,35 @@
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0c3lscGtURWZ5VU13R1NZRjhOTEFlQm9NV2tHVXFTYTZvdHlreW5Yc2xQZ0MxUmhWM01ubW5EY3dVNnppU0NYTFVxMmRUWjdXSmVkS0s4LURzWENDM0dXaXBlLU8yX1FIelJFZVIxaE0wMXoyYWNBWkNSaGU?oc=5",
   "timestamp": 1797141741.731009,
   "published_ts": 1797084418.0
+ },
+ {
+  "coin": "SOL",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+  "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1797148937.3137662,
+  "published_ts": 1797145620.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTEzWUZyQnpGNkJEU0FhZnZORm9GRF8wckJZTm9GLVl2UXlMNmZiemtYN0RfSjhmYVNIR1VtSEFWakRuX0dOQmZrM0FJZTVTZVVKUExVZ3hTV21qWjVHT0szRDJxSnhuczBMTTNiVDdjZEpPXzkyaTlJX2RNZW5NdGdnclNoRTFBcjVKaGh5QUQ1NmJlckVTb3JJaW5lSVdm?oc=5",
+  "timestamp": 1797148939.39891,
+  "published_ts": 1797145500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Why is Bitcoin price up today as ETF inflows return despite $2 billion in whale selling?",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSlZCRTVUWnFIZ1V3UF9mQW1lakdUZ0k3am5DRFRJbnRSc1FJdWQ4bHg5Y21WM042eFAtclRSSV9TQ1RNYnUtRDZOcElPc3liSWsydFgxUmRvU2tuRlBaQ2d5bUhYcWQ0ME9vNjFnN2NDaHM3V3dMeTlFNG51Zw?oc=5",
+  "timestamp": 1797148939.8595808,
+  "published_ts": 1797147900.0
  }
 ]
