@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
-  "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-  "timestamp": 1796907741.173765,
-  "published_ts": 1796905917.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
-  "timestamp": 1796907741.7780354,
-  "published_ts": 1796904105.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSG40S2JtcFJPT1FkX1FwTTNrRjB1T01GQWpZbjdKT09BX29qamRxckNQZmJEM2NCdDBvMkFYQUVhX0hla2szXzQ5dDVjMkxOa0NkQW15SHUyUjd4NzEybDJXSl83Uy05Q29CNl96Z2MtTDVxRHVNak8yckcwUEpWQWJJNEwxeHlENFF5a1JaWWRLYjhyU1V0VWh2QzNOT2s0bWZSc0VSRzExcUtyYlJuTW1HTWxfNlVyNmpEWEdOUEQ5RnVZ?oc=5",
-  "timestamp": 1796907742.587688,
-  "published_ts": 1796904000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs Bleed $7 Billion in 2026 as Retail Holders Sit on Deep Losses",
@@ -1388,5 +1358,45 @@
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
   "timestamp": 1797163347.9836187,
   "published_ts": 1797159606.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWdBM0JabnlVOFZESFhrX2JsTnNtRGdRZFRzaFNZUjJZenk5M1FmeWZoa1FVSFhRLXRidGkteVgtWEYteGotaldlb2xfVUFuaFczM3VESEJtYjZxM0pESVRRYk43ajktc3hrZDNMNTJuQUtQa0VWd1c0MUY1U1JCN2hVU1VIYWhBTDBDSl9SakZ0ZjdWV2xyMXk4MXFPWDFmdVE?oc=5",
+  "timestamp": 1797166940.8142583,
+  "published_ts": 1797162494.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The 5 Best Crypto ETFs to Buy for 2027",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3Jpdjc0al9xSHltOEtXY1RyaWdtaUNGRDRpeDRQTnBfU3VqRDA3WkxWOEtOQ0hYX0FVRU9ldndvVkExUmkzbWVWejdFZW53N3RKXzlwNHJscUowVTlaaGVKVmtZejNjczZxd1luQXhQU3JhUFVnaXlVRm81TVdvMmRWRQ?oc=5",
+  "timestamp": 1797166940.8150895,
+  "published_ts": 1797165122.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Stalls Below $49,000 as ETF Inflows Return and Whales Sell Nearly $2 Billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lc01ZMkdYbTVveVBlV3llRDktS3BvMmxXOHVDWjZTSnNLNUExQzdKM015TnFtblhlbDlxOWtUblFXdXc4blU2T0puQVNGM25zRV9xZGRwSGY5ZG54a2Ixc3hFNW9mcDNJMmdqT3JheElBNmlDQkE?oc=5",
+  "timestamp": 1797166940.8152602,
+  "published_ts": 1797164700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Pulled in $570 Million after Six Weeks of Outflows, while Ethereum Funds Stayed \"in the Red\"",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDhWUW9lMjNRU1ozeUxFeVZoN2gwVVlxbXV0NkNPMndob0FJR21QT3F6N1FVazhreTkyTlZOdjBlVW40RHpVT21tRF93eWQ3eXZHelRxRUJfYXFpSmVlMVdUTC0tbXo5OWd0VzFWX2JObnd5WktWaFFncUVHMmFta1Q0VG5JRFB2VzFPOVY1YU1fQU03N2xRX193amJBd2R3dHN0WnhjQjlWMzF1QzJVak5MNWxJbU1rb0l6UkFfWmcteEtoN1E?oc=5",
+  "timestamp": 1797166941.5795527,
+  "published_ts": 1797162896.0
  }
 ]
