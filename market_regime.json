@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797184985.9952645,
-  "score": -11.5,
+  "computed_at": 1797188544.1800432,
+  "score": -14.5,
   "label": "NEUTRAL",
-  "coverage": 0.8,
+  "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -13.4,
-      "note": "1h ↑ RSI 53 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
+      "score": -13.5,
+      "note": "1h ↑ RSI 52 · 4h ↓ RSI 51 · 1d ↓ RSI 32 · 7d +10.6%",
       "weight": 0.3
     },
     "news": {
-      "score": null,
-      "note": "not enough headlines",
+      "score": -30.7,
+      "note": "92 headlines · 9 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,30 @@
       "weight": 0.1
     },
     "global": {
-      "score": -62.6,
-      "note": "mcap -4.2% 24h · BTC dom 55.3%",
+      "score": -56.1,
+      "note": "mcap -3.7% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -11.4,
-      "note": "funding -0.0029% · taker buy 45.2%",
+      "score": -9.6,
+      "note": "funding -0.0031% · taker buy 45.8%",
       "weight": 0.1
     }
   },
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "Credit card debt more costly with rate hike",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes",
+      "impact": "Bearish"
+    },
+    {
+      "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
+      "impact": "Bearish"
+    }
+  ],
   "last_report_ts": 1797185034.7012687,
   "last_report_label": "NEUTRAL",
   "us10y": {
@@ -50,11 +63,11 @@
     "score": 29.2
   },
   "intraday": {
-    "score": 36.4,
+    "score": 38.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 52.7,
-    "btc_3h_return_pct": 0.06,
+    "btc_1h_rsi": 52.2,
+    "btc_3h_return_pct": 0.26,
     "btc_4h_rsi": 50.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,
