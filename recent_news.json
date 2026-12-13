@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Indian shares may open marginally lower after Fed rate hike",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-  "timestamp": 1796875341.578728,
-  "published_ts": 1796869426.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve raises interest rates again: What it means for borrowers",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFZyUm14ZHh6ZG5XV09IWXNLd0JjVkhma3VRa1lmQVVIS2ptR19qMUItUE5JMlRsb2VGaUdtYXZyZnU5YzdGcThlMmswQlNxby1lV2lBRUluVWhFelpUYldGeVpibDM1R3RmeG1SWnFEMVNPT2tDRTNNT1VNUFNEV2tlNzY1Ym1JYzNud3AxeVA0MVNJY3FNNk1SNFJDa1hpbUE?oc=5",
-  "timestamp": 1796875342.4318318,
-  "published_ts": 1796863560.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
