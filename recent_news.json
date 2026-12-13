@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "What Happens to Your Bitcoin ETF Shares if Bitcoin Splits in Two?",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmdWWEl3VE85NzY1RkhTaWg4YkJHdmR3YXVqa1hPUmllbHVfWXhLc2hDZUxPTHF3RTdMaFp5akhudWJvVHpmSnU0RmhPbk1BNlR2dkIzWHczanFubGtzMHN6cjVWbDlLSEVjTFBtc2VWUDZqMWJfM1N2anpOWWpaWmlvODNhVVFFYi1jUWw0OGxUYzlzaW1laHNFNkVPdlg4Q0Z1cVF4UEhMMFhHNHZjdUtYMWFXMUhveURCc0NuTEQ?oc=5",
-  "timestamp": 1796940141.3264124,
-  "published_ts": 1796937780.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-  "timestamp": 1796940142.3601031,
-  "published_ts": 1796939212.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "What happens when Bitcoin keeps bouncing back but can't quite reach its previous high? The world's biggest cryptocurrency has faced a series of challenges, including a steep price drop and billions of dollars leaving US Bitcoin ETFs. Now, questions about th",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakk0SWF4bkY1djZiV2s5ejRpMUdVYlJsMWZGRThXS2Y2Z0pRUmZaekYtb3RkakNMY0lXLU5QTGowcDdCQkx5NmxXM0ZKZWxuU3J3SjQ5X0FOQzRIYi1jV1FYN3JyRkgwRHQwa3Nudk5jRW01Sld4LTlwb0cyYjJDekl4Z1hWX0xVWUxPSXhibG53d2NCSDRYT29pSWd2eF9kVF9MNFhEY1k0UDJxaG5UQjRXT1liaHpPYTc5R1ZB?oc=5",
   "timestamp": 1796943739.835294,
@@ -1378,5 +1358,15 @@
   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5",
   "timestamp": 1797195744.7610028,
   "published_ts": 1797192352.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US bitcoin ETFs take in $571 million for the week despite Friday withdrawals",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVlGMjBMaGJVWjRuLXA0Y1lJdGJ3bHZlajE3YkhvYWxyamIwdzNlazgyUDRCRU1xTm9PT3JKS3lyY19CSkczaTVBbWQ1LTNES3c5cmVXLU1xajhkOTI2NVJnQ2xaam50WmdfeXRzMzhiNHVSbzhsTkdYUU5YMHdobQ?oc=5",
+  "timestamp": 1797199341.935079,
+  "published_ts": 1797153231.0
  }
 ]
