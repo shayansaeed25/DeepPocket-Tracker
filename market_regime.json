@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797224547.055148,
-  "score": -31.4,
+  "computed_at": 1797228144.0506997,
+  "score": -31.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -59.6,
-      "note": "1h ↓ RSI 41 · 4h ↓ RSI 47 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -58.6,
+      "note": "1h ↓ RSI 45 · 4h ↓ RSI 47 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -34.1,
-      "note": "80 headlines · 1 bullish / 9 bearish",
+      "score": -31.5,
+      "note": "105 headlines · 6 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.4,
-      "note": "S&P +0.3% · DXY -0.2% · VIX 23",
+      "score": 9.1,
+      "note": "S&P +0.3% · DXY +0.0% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -77.5,
-      "note": "mcap -5.2% 24h · BTC dom 55.0%",
+      "score": -79.8,
+      "note": "mcap -5.3% 24h · BTC dom 55.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -9.1,
-      "note": "funding +0.0007% · taker buy 46.0%",
+      "score": -10.7,
+      "note": "funding +0.0015% · taker buy 45.4%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+      "title": "Bitcoin Crash Pauses as 9-Week Losing Streak Ends",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+      "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797206544.072522,
+  "last_report_ts": 1797228147.0528514,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
@@ -63,11 +63,11 @@
     "score": 29.2
   },
   "intraday": {
-    "score": -42.4,
+    "score": -46.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 41.2,
-    "btc_3h_return_pct": 0.3,
+    "btc_1h_rsi": 45.0,
+    "btc_3h_return_pct": -0.45,
     "btc_4h_rsi": 46.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,

@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-  "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-  "timestamp": 1796966367.2318547,
-  "published_ts": 1796965726.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs See $41.05 Million of Net Outflows After Four Trading Days",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pWEo3YjJVM0FZSnBTamQtSXNORW5Nc09kUzZXV3lrVGlDQ2JMMnNSVWpkR0FYU1JCem5GcHJfNVU4Zk0wdGtkN21LdGhvT0I5N0s5MQ?oc=5",
-  "timestamp": 1796966445.2574296,
-  "published_ts": 1796965631.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
@@ -1248,5 +1228,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
   "timestamp": 1797224540.959726,
   "published_ts": 1797221469.0
+ },
+ {
+  "coin": "HYPE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "INSIGHTS | Why HYPE is Getting Added to Crypto ETFs",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU9ZU3g2RkhaRVdqeGhYRUllZm84R21lcGlwaVJ1MmlEVFlJOUlDSFJEZDBSXzJfRXQyakJQb0dLOXY2QnQ0WUJFMGw3LWxJMldra1hTcTZZRk9GamR4VFZCWkwwUU1OdVU0Vno5amdDdzVfT09JUlNYd2xYMjNRa3U1ZXV2dw?oc=5",
+  "timestamp": 1797228138.743326,
+  "published_ts": 1797220843.0
  }
 ]
