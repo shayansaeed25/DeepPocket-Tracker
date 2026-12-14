@@ -1238,5 +1238,15 @@
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaHBlSlVGUGU0UzItb0ZSRkxsTFA5TGNSeU0wa3JIdmhGc01iZTVxUG5SVHJxSHlLZFRXTTlsc2ZsUVlrSWx0dFpweWhCMG5vU2tyUTlhdHdTODh1N2pETklOaVRwVnF2UGo5aVZuZkFGVWlOWEFMeXlaWkZjZEl4RTNHX01uS2dwM0NRMWlMYUFuUzlDYmxSQkRzQ2pmaGw3SUxhcklXbGRRaDdNVm9KVHZDb0JBNEVMd2MxdGlSMTloc1J0RTVjRjh4UGJYQ2F2dlYwNlpLQ0JrUlc2eTgwR25iMHNwZ1hN?oc=5",
   "timestamp": 1797220938.4120688,
   "published_ts": 1797220671.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
+  "timestamp": 1797224540.959726,
+  "published_ts": 1797221469.0
  }
 ]
