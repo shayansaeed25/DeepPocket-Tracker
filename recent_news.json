@@ -4,26 +4,6 @@
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "Trump rages against Fed for \u2018killing\u2019 stock market after massive drop amid rate hike",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUVlSlJubGNQNjJHbWJXQUUzTXpoZnpKeHZ4bmR3XzdHM05CUFJLb0t3eWh3UWIzWkUyVmZwSno3ZDhFN2lqMVZKRmowb1p5RDRnSW0xb1dUaVRRX3l3UUphS1VCbi1ESXV1ZGRoeld2bDRUNG1QdWczdWlpMklSMXRnbTlCQWJ6R2hGQTRqSUdLVWFudjBjeTR3YWp2dFhlVHlxTVJTdFAwUXhCQkZZM216UjE1Y2dmNXc?oc=5",
-  "timestamp": 1796986949.6353068,
-  "published_ts": 1796984040.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYTctOGRKaEEtMjVmYVRPLVQ3WTVjajhxYmhDSVZ5cFlOQl9Zd3RMMFdxQUlBSDVjd1hBMWhxdVRxYzRFVTZ1MlBiNEJQNm9WUGo4NGwzZ1lBNHlqTzBxaVNJSFRkTWhkTENHN0RqZFdUeWVnNTlRUDBvd09CbUtMMlFqM3Z1cGdIU1pZTXVvWmtFcm1mUGIzUW9kbVVPM29HXzdQbV9uWkc1N2NaYUp4RUtVN3RzNEFibXliU3pOaXBXcGhXWnJOcS1HVQ?oc=5",
-  "timestamp": 1796986950.4720316,
-  "published_ts": 1796986175.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkJmMkNUWHY1VWhmcUZrUk9BR0RDLThVRXZVUzEtaENtVGJTRlkxSnRSOWcwVDVyZnpDcXdOeHlQel9pVFB2SklvZXdvWFUzcEZRdm9UZkF0VE01aXNqcTY4M2I0YV9sN3VTdTloRmpSRXRPcFhGWFA0MVBKUWN0R19wOFRHT2ZBZjZJa3dJWFJSTWt0YzlFbGJzeDdiZlJ6VXdTM3pfXzRFOEowNGdKaGc5cFdZNDc2TUE?oc=5",
   "timestamp": 1796990543.7117202,
@@ -1308,5 +1288,45 @@
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RWd2NUs1WFE4UzZvWl9kVUtqWTlRaDZmMVMwNjVRM3ozT25pUWVzZ0ViZkpTeU5saFpqckFuVl96bTBUVHFmQjMxVmNxNjZZSWltaGdqMXRjVjFKcTllZktjWmdlcG56RjJGSmszYUIzV2tMYUJTcmtuWWFGZw?oc=5",
   "timestamp": 1797246140.754722,
   "published_ts": 1797212100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+  "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+  "timestamp": 1797249739.6959314,
+  "published_ts": 1797247717.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "On the Chain: Bitcoin approaches US$48,000 as ETF inflows return and Australian crypto platform collapses",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWGgza1FDWHNTa2J4dDZjdmxjQjhnSkJCdmU3UDRVRDZhSk9Wckw1TnlFckFjWWFaT1MycTR4SS1jNUliNUNEel9NNmIwSWVGbDdmQnhWSzg1TmpWVGdsUk9Kcmh4X2Q2THIzVFV3cFMxZFZYbXJxRllpU2hXcFRqYjRLdUZwckdPVTlhemdZeGRYU3RNRW4yakJEWEE5Y1ljZWY2eTk3Q1pmQ05yOHpBc2xVTWtxWjdOamNVYXZoWjJLRER1VjQxZkpQdnY2NVp4V3ByYTdDMXMzQlVmam1yeThLbFRXajlMZzJVeUNmUmFSdVd5RFZORm1mVE44UTFac2xPTWFB?oc=5",
+  "timestamp": 1797249741.4347854,
+  "published_ts": 1797210000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Spot Bitcoin ETF Holders Show 'Diamond Hands' as BTC Sinks 60%",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzI4djJ3TXRoQkdxTzIyRHkyUVJ0TDJxVXVJTVdJQjNNSS1GbGNwWjNuT0xXRnc0WHZRc04ySW9DZ1A2d2lkYkpTRzlvZ2ljMGVCWFBmdnh4VFFiZFRJZ3lDNVRtVlNIdTYwc2t1a2xHVVJncWdkRGtaN2JkcUdub00yelZLYTRxU2dQOVFXeUkxZw?oc=5",
+  "timestamp": 1797249742.1834924,
+  "published_ts": 1797228000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
+  "timestamp": 1797249742.1838546,
+  "published_ts": 1797220859.0
  }
 ]
