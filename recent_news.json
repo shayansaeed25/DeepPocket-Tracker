@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
-  "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOYXRPeUZURHNGRV9maEl5LVdPWDFOQVJRZVdLbm52eUpzNWIxX2UyUHJwQnlNQzhPZVdQR1pnTVgxNDk5V1dpWHpJWHJzcGl4bjAzb2pxcmh4VlIyZksyNU1YdEJHUVV5OG90dmhIdDdZblBDV3ctN3VSS3JkTHBRUEZFV1dycXdxWlhxUl9SMnY2cUhrVHpDYmczTklGTkY2QnRFcVlOalctTW1GVGljbERLLXo5cmQ2dGtselJUd1FrYzF5WGduTE5ibEg2TkdmOXhzeTV0M0JpU0pIc2lKZTFrQlZUSDFjX0c5bTNWR2dJcFhxR2xINjJicmdwSnBScXd0WUI5RDUydjdnTUE0b2NMajJlaUpCUUNLYmJJclBaUUV2NnNMNkpIb2hicG5NWHFDSmFRS2x3dw?oc=5",
-  "timestamp": 1797012141.3984234,
-  "published_ts": 1796989094.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmFLTG1sQVlndkRWQVVxZndWWm04d0diX3hHNFVMeGVjc3hObzFYa1FyY3poQ3FfZXBicjJ3OUx5eGFsdi1GZFBoX1B2OTU3cXR5SUNGamlvTFpHc3JaLVJESGJCOUxtWUZfeHB1MVJDcm04TFk4b1dhdXp0Wll0N0ZQdFNkcERXOFBXdkdhdUJVZTFULXBiYXZjZEgydS1oRTRWY29B?oc=5",
-  "timestamp": 1797012141.3987935,
-  "published_ts": 1797008401.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Before the bell: Goldman Sachs hits pause on new Bitcoin ETF",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjZycE1uZW1KRzB5LUhBRE9POUtVZ3UxNE5YT0lYWDBkM25hQlpyTlFPMnNoUTNUQzVsenVUQi1SbEFWV3J3dWRvUVktZElWU2VacExNN05iUlBUZ2pvZEtaVEhXNElzMVpTVnhBdF80TU4yZmJmVVJBZ21mQWx6RXRCaDBab01Na0NBWVk0c0xkOUFYLThqenZ3?oc=5",
-  "timestamp": 1797012141.3991773,
-  "published_ts": 1797004703.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($48,324) $55,100 Upside Target on Fed Hike and $809M ETF Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHUyQUtUdWxTV1h0clhRcG5pV19oc21ZaG5TTjRHYTNhZS1rQ3pscmd1dHE1U1BHSE9XVlNSTGRsNFZvY2doODNfVHlMSEpLXzUzZWtvbENHMEk3d1E1TkNDZ0cxUnJTSkFEbVcyWGZYX2duckQwU0o5ODdGaHU1aDB2bWxYdDhfVS01Nm5kZnhJdk91cUZtUEsxVV9UQ3Zmeko3WGlJaFdETlBrQlc2ZlBrMXpzUzdOMjVaMFJTajA?oc=5",
-  "timestamp": 1797012141.3996315,
-  "published_ts": 1797009114.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1278,5 +1238,25 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0FJbEt0bE9QYjhYb29PaFJRUGtoZC1XRC1vUC12RXhkZ3pmYTdZYy05ak1jZER3cWhoSFFEY2JKZFVtWkVNM3dScXZFV242dmxUcTdQeDdqZ25HdkRjZENqNl9hdWdXM0RTb01mX2c4Q0lNdHF4cjZrR3ZzRHdWcUlTZE9BM21IZkNGaGZ6VVZpOEQzQlEyZElzSUNfTmpRXzc0c0NPenBkOXdhMV83S0MzZw?oc=5",
   "timestamp": 1797267743.601741,
   "published_ts": 1797266245.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+  "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+  "timestamp": 1797271345.8710542,
+  "published_ts": 1797270363.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($46,749) $51,000 Upside Target on $571.3M ETF Inflows and Fear Index at 6",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0o4dEM5NEZDUzVBRjVnbEI3QmVwQlRlc2VjVXY1WlVfZ0pFaTJ5dXdMc3RVQW1jaFRSN0hBSjBkc2JuN2VLS296d3I0WmFocVRkOUNsYzdhdzYxWWcteWVTbDMyWUZISjJrMVpMd2p1TjZoLVhvZmFlLTBXYVVQeHlNX3hJOXF4OWR6enNFcVhWSlR5cHVpcTFncjZKTUROSnZEOHZEbjY3bzBYN2YtNE9nWUhhbFFqQUFpY21JZw?oc=5",
+  "timestamp": 1797271347.657579,
+  "published_ts": 1797268166.0
  }
 ]

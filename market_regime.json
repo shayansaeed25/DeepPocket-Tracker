@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797267748.2478547,
-  "score": -28.0,
+  "computed_at": 1797271353.8200774,
+  "score": -29.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -61.0,
-      "note": "1h ↓ RSI 40 · 4h ↓ RSI 44 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -62.3,
+      "note": "1h ↓ RSI 35 · 4h ↓ RSI 44 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -25.6,
-      "note": "130 headlines · 6 bullish / 14 bearish",
+      "score": -27.6,
+      "note": "104 headlines · 6 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -10.6,
-      "note": "S&P -0.2% · DXY +0.3% · VIX 23",
+      "score": -19.1,
+      "note": "S&P -0.7% · DXY +0.4% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
-      "score": 25.8,
-      "note": "4.85% · -3 bps 1d · -15 bps 5d · falling (tailwind)",
+      "score": 23.5,
+      "note": "4.86% · -3 bps 1d · -15 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": -48.3,
-      "note": "mcap -3.2% 24h · BTC dom 54.0%",
+      "score": -39.7,
+      "note": "mcap -2.6% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.4,
-      "note": "funding +0.0001% · taker buy 52.1%",
+      "score": 8.6,
+      "note": "funding +0.0013% · taker buy 51.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "S&P 500 could fall to 7,000 in 2027 as Stifel warns of fresh Fed rate hikes and higher interest rates | Hindustan Times",
+      "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
       "impact": "Bearish"
     },
     {
-      "title": "Fed Rate Hikes Not Over: Musalem Expects Tightening to Continue Into Next Spring",
+      "title": "S&P 500 could fall to 7,000 in 2027 as Stifel warns of fresh Fed rate hikes and higher interest rates | Hindustan Times",
       "impact": "Bearish"
     },
     {
@@ -54,20 +54,20 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797249751.1830885,
+  "last_report_ts": 1797271356.5477135,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.851,
-    "day_bps": -3.2,
-    "week_bps": -15.3,
-    "score": 25.8
+    "level": 4.855,
+    "day_bps": -2.8,
+    "week_bps": -14.9,
+    "score": 23.5
   },
   "intraday": {
-    "score": -50.7,
+    "score": -59.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.8,
-    "btc_3h_return_pct": -0.08,
+    "btc_1h_rsi": 34.8,
+    "btc_3h_return_pct": -0.26,
     "btc_4h_rsi": 43.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
