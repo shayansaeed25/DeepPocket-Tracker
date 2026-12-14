@@ -1,66 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkJmMkNUWHY1VWhmcUZrUk9BR0RDLThVRXZVUzEtaENtVGJTRlkxSnRSOWcwVDVyZnpDcXdOeHlQel9pVFB2SklvZXdvWFUzcEZRdm9UZkF0VE01aXNqcTY4M2I0YV9sN3VTdTloRmpSRXRPcFhGWFA0MVBKUWN0R19wOFRHT2ZBZjZJa3dJWFJSTWt0YzlFbGJzeDdiZlJ6VXdTM3pfXzRFOEowNGdKaGc5cFdZNDc2TUE?oc=5",
-  "timestamp": 1796990543.7117202,
-  "published_ts": 1796978428.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs reflect signals regarding cryptocurrency investors\u2019 risk tolerance.",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUTZqc05QU3dORXFMQ1M5azJ0QUJGUlYzX2ZWaW1JZ3BDcFlNT0dqa0hKU1RIX1FEOS1fWjJYeDZQWEViUldkTGI5bEpBcVhrdE9jdlFfOGk4U2JnM19HbkhvM1JrWUdvaWlnNEJXRVBpS3BTZ29VYllUblFtcE1WQ0RPVEVfU05OUWdvSEZiZTM3M19ScGFxc0trLWRlVTF0OFV6U3BvbnRldl9oRm5oZkYyUEdjdXAzZHREX09B?oc=5",
-  "timestamp": 1796990545.0063422,
-  "published_ts": 1796977896.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto ETF Outflows Wipe Out Post-Peak Gains",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDlscVpnUERDTGd5T0ZRWnBOVzE3cmFfM05oaXZlNkNOZktoUjVfT0U4ajR4TVp5aDBQMGNRbnFQT1Q5WUhDVXVvaDFObm1YWGlaZDhWbkx3TmNpY2pqYkdWOG5WY2V4TWRQSGZfSWR3dExpeXZ3TTFYOFRvdHF6cXZsUHNkQ2hBRTZVU3Nn?oc=5",
-  "timestamp": 1796994139.8774915,
-  "published_ts": 1796993400.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Key facts: Bitcoin's 21% November drop; $41,000 low; ETF inflows end",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOanVocWFHYmdXYXBfMWFrYndudUpGZ3ZPUkxqNGhUeEFzdnBUN0xOOXYwRGFMT0VtS0RuMUxuOHpMOVBwZmloNGJaM3U0R2ZIa0t2SmJvTFg0Ny1yLU5tSHdZQndMS3lwOHR3V1d5QTZBc0VGT2lGb3gwQjhaZnZpUXhRdW9DSDlWQXNPX1dFWlJlZjlRZkFpMmNyMHpDbzlodnhHeV9hVDhFVzM1d3E2clZ6NG9vNEZVWlc4Q2tjY0pkZmM?oc=5",
-  "timestamp": 1796994141.755667,
-  "published_ts": 1796990400.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Reveal Investor Pain After 50% Drop",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkxaY0lDcUlNVk4tcTFXaHNoSlBFU3Y5YW5UamNoYndOMk02cFJDNHY5Y3A5QVJ5RFV0aHVjM0diUGp6UnRHSVF0ZzdtYndNbG93ajByd0MwYUFIRWZ2M2ZlTEp3LTZzX2cxaE9YZldPOTF4R2hpYnJoRGI1cXBPUGRMcUowTFpUT2RCWGRGb0ZlUQ?oc=5",
-  "timestamp": 1796994142.256074,
-  "published_ts": 1796991000.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bill Ackman is worried the Fed\u2019s rate hike is a recession-sized mistake\u2014and some on Wall Street are inclined to agree",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5",
-  "timestamp": 1796994142.770512,
-  "published_ts": 1796990760.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1328,5 +1268,25 @@
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
   "timestamp": 1797249742.1838546,
   "published_ts": 1797220859.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Saw $571M in Inflows: Why Is BTC Not Going Up?",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3k2eG9oVHBCZ1psQ1pQOUdZLVZmdXBFbHNOamVXMnRMZzdTWGpCMWU2SHRpazlkYTR2cFdwMzAwTlpaaTdUbFh6NHlJNGZJcTlZeGd1SXIyR3RQQVhuRHFSOTR0VWd4aUtBeno4UjlremJ3UkJWcGhpRnhnZzhiMUN4UVU3Z05wTlgtU0NiUE5rbDZWRmtBOVNvTXBVVFI1c0xSeW5scmF1MEUyNlRVUUwyOWh6c2RETGc?oc=5",
+  "timestamp": 1797253342.8126698,
+  "published_ts": 1797251340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Snap 6-Week, $7.8B Outflow Run With $571M",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INE9tVjJkMHRBOVJRY0p3cDFyOUcwODNub2QyamhlekhJR21fYTNuamRnTlJMMGwtTjdnMnJFVkdkaWhDdHBrTEE3b19IdXBxb2RpQkx2eVRzc2lqMjVuSzVSdC1WaGdySTgzR1VvZFRRUnMwVWp5cHhEdlg0MjQ?oc=5",
+  "timestamp": 1797253344.4569755,
+  "published_ts": 1797247656.0
  }
 ]
