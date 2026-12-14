@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETFs Turn Buyers After 95,000 BTC Exodus: What Is Going On?",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzRQOFA5SFBCX0ZRR3l0bUFpeXFWVUpWaGlFczhrVHN0bzd3TC1zZU41aW1lNWlnOTBVOG5TczVoSFJQVEFKTUhhRENBTFpzTXhyWTB4d0drSHBOM21CMnpIV3FTZnJrZWFMU2MyQ1dteXRuTUNpRl8tLTZWN0VLN0NhQ01GS0pwWXplUnZ2QU5XSjh6TlhPblNsVEtpYkZTVnA2bmFPUGVTNnRHRXFybGhZTTZvSENnX3dZX1U2Wlg2dXA1?oc=5",
-  "timestamp": 1797008538.467194,
-  "published_ts": 1797006560.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "What Bitcoin ETFs Reveal About Investor Pain Tolerance After a Brutal Month",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkxaY0lDcUlNVk4tcTFXaHNoSlBFU3Y5YW5UamNoYndOMk02cFJDNHY5Y3A5QVJ5RFV0aHVjM0diUGp6UnRHSVF0ZzdtYndNbG93ajByd0MwYUFIRWZ2M2ZlTEp3LTZzX2cxaE9YZldPOTF4R2hpYnJoRGI1cXBPUGRMcUowTFpUT2RCWGRGb0ZlUQ?oc=5",
-  "timestamp": 1797008539.3483324,
-  "published_ts": 1796991000.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "What the Fed\u2019s Rate Hike Means for You",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjlJaTlDeEF2blVBSC1iMHdSMTV2ajRGTXl0MVo2NXVGcmR5R29VNnRFNGd2anB5Um96MThoX2JUbUE1WFJiVXVRdERvZXg0YTRIQ3dYcndRbnVyckgwZnBlcmRNQWxVUHVva2hMMXRfcW9EZG9VSzJZOEd0c2phcGxQRFU2NnZnM2FPRGVIS3RwaWRHeEE?oc=5",
-  "timestamp": 1797008539.8756237,
-  "published_ts": 1796974378.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
@@ -1298,5 +1268,15 @@
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnk1djlYX2ltd0htazlyWHlJZXlON1UyQ3Y2U0xJOWVCSGVwZFl2VUV1b0FJTTVwRkdzbWcxLVQ5cTJhX3hwdlNPYWhFYXhhbGxtSTlaUmU5OGFsLVRUNHpuREVWdk1qemJ3R1Bzd2MzdFVtdUd1TTF2VGowLVE0Y0tFVnZ4am42QVN2M2t4T09Md3N0eklmemdkLXIwSWNzTk9XZmtLcW4xb0l2aXV1OF92UFZ3Y0FhLVE?oc=5",
   "timestamp": 1797264145.0401423,
   "published_ts": 1797261382.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Trump accuses Federal Reserve of stifling US economic growth",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0FJbEt0bE9QYjhYb29PaFJRUGtoZC1XRC1vUC12RXhkZ3pmYTdZYy05ak1jZER3cWhoSFFEY2JKZFVtWkVNM3dScXZFV242dmxUcTdQeDdqZ25HdkRjZENqNl9hdWdXM0RTb01mX2c4Q0lNdHF4cjZrR3ZzRHdWcUlTZE9BM21IZkNGaGZ6VVZpOEQzQlEyZElzSUNfTmpRXzc0c0NPenBkOXdhMV83S0MzZw?oc=5",
+  "timestamp": 1797267743.601741,
+  "published_ts": 1797266245.0
  }
 ]
