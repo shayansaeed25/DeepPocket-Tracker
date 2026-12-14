@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2IyenFCdF8wbmJyc0o0TlBjQXo2U2ZaZFhPSkRiZnFtVUdHcGUwQXh1Rjh1d2MycjRFdTdjTWZoTjlEZFRyMHA3OXhJcFFpMUtNWlJpX1hhTDlDR3E1cUxrSWhJSEV2V0NVODd5dnVDMXBydjVQRDBmY29UR2lyRzFXZkhJNnhxeDhITFNaMVRtUDZGUFhCQkVINzlOdw?oc=5",
-  "timestamp": 1796943740.387442,
-  "published_ts": 1796940120.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
