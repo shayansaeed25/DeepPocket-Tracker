@@ -1,26 +1,26 @@
 {
-  "computed_at": 1797260547.4098446,
-  "score": -32.7,
+  "computed_at": 1797264152.162103,
+  "score": -30.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -63.3,
-      "note": "1h ↓ RSI 33 · 4h ↓ RSI 43 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -60.2,
+      "note": "1h ↓ RSI 43 · 4h ↓ RSI 44 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.0,
-      "note": "127 headlines · 7 bullish / 16 bearish",
+      "score": -34.8,
+      "note": "131 headlines · 6 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.6,
-      "note": "S&P +0.6% · DXY +0.4% · VIX 22",
+      "score": -1.9,
+      "note": "S&P +0.3% · DXY +0.4% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": 1.5,
+      "score": 3.8,
       "note": "4.89% · +1 bps 1d · -11 bps 5d · flat",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -66.8,
-      "note": "mcap -4.5% 24h · BTC dom 53.9%",
+      "score": -40.5,
+      "note": "mcap -2.7% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.8,
-      "note": "funding +0.0048% · taker buy 49.3%",
+      "score": 9.9,
+      "note": "funding +0.0009% · taker buy 52.3%",
       "weight": 0.1
     }
   },
@@ -46,29 +46,29 @@
       "impact": "Bullish"
     },
     {
-      "title": "Small Rate Hike, Mountain of Uncertainty - Palisadian-Post",
+      "title": "S&P 500 could fall to 7,000 in 2027 as Stifel warns of fresh Fed rate hikes and higher interest rates | Hindustan Times",
       "impact": "Bearish"
     },
     {
-      "title": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices",
+      "title": "Fed Rate Hikes Not Over: Musalem Expects Tightening to Continue Into Next Spring",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797249751.1830885,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.895,
-    "day_bps": 1.2,
-    "week_bps": -10.9,
-    "score": 1.5
+    "level": 4.891,
+    "day_bps": 0.8,
+    "week_bps": -11.3,
+    "score": 3.8
   },
   "intraday": {
-    "score": -65.3,
+    "score": -41.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 32.9,
-    "btc_3h_return_pct": -0.49,
-    "btc_4h_rsi": 42.7,
+    "btc_1h_rsi": 42.6,
+    "btc_3h_return_pct": 0.37,
+    "btc_4h_rsi": 43.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true

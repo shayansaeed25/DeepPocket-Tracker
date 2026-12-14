@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-  "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-  "timestamp": 1797004942.8430922,
-  "published_ts": 1797001417.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Bitcoin ETF Plans Pulled Before Launch",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdUZISElhWEJ0enkwc3ZfWjNpU0UxRFFmZmNHUVVXaVMwT3ZDa3RlMUhUUUhneGxNR1c2QnpYdXdVdVRSbG5IV29sRVZvV05QLXdZRy1rOHNuczZUdklncU8wRFNaYnRHVGRIanJuaVZaTmZqVVRONzZUMFcxaERPc0V2ZkFIalBaRUE1c19FRFJyZ3B1a3VnX29CcEcwZmNBTzlodHNsUEZ4a0F1YlZQc0Nn?oc=5",
-  "timestamp": 1797004944.3738294,
-  "published_ts": 1796996167.0
- },
- {
-  "coin": "BTC",
-  "category": "Delisting",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Hedgeye Hedged Bitcoin ETF (HBIT) to Delist and Liquidate - Eagle-Tribune",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWsxaC1WQWo3UlE0OElsVGZjV2V0cWxBaUxVTzQ0TDVVSEh0OGRTeTFkUk85R21TeXIxR0dfMWlVUjFtYzh0R1pIdkpqNHNPbkV2ZS1ZNXJFWWVLTmc1SS1WcUpXa0dLbGRTT1pfZE1yWm8ybXJfcVNNeTlRNjBkYVhmS1FsdzBManpaVDFvdnpDNlZldHl6a19CZUhhU3VfVHVkd3BRTUpoTFB0ZGgwTklkQUNGYUo3R0ZXaTZpeGZQVzd4TWRLWUcxb2c1LUJKblBEdnhfczE?oc=5",
-  "timestamp": 1797004944.3740945,
-  "published_ts": 1797002234.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Face Renewed Outflows as Corporate Crypto Treasury Risks Mount",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aRU1RVXNsakc0Vnlnb3FBZDBWaWtDbDRjSjBJbFNsWnRBejZKYWRfMzVMTEJRMnpuYlJN?oc=5",
-  "timestamp": 1797004946.0018663,
-  "published_ts": 1797000560.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Diamond Hand Holders of Bitcoin ETFs",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DZEh0eUlVOXZRaFlvYXZvRi1rRFNrcHpTRTE3aDM0VUJZRXkyWnllRE1pQVhwaXdrU0hzejJzQkJsNkhGZjA3SFJ5XzNIVHA1MUdVT3pRQzM2ckRWUzFnd1lmZW9kZnlidHp1U1YxZjhTTU80Xzh6Vg?oc=5",
-  "timestamp": 1797004946.5429752,
-  "published_ts": 1796925554.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1308,5 +1258,45 @@
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
   "timestamp": 1797260542.3928146,
   "published_ts": 1797256844.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+  "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+  "timestamp": 1797264142.9031594,
+  "published_ts": 1796927764.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+  "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+  "timestamp": 1797264142.9035244,
+  "published_ts": 1796924790.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUdoVUhXaWdueVBtMExYSjI1WklRSmhPQlR6WFl5dDhGWmUybklhNVlZTERFWlZVbDRNbWEtdUI5T3ZmcEFKekNaY1hYbktkcDFfdjNaOUtud1kyeUJnNkYzYU53UHJkVjktNXpDb0x4dkhsaHZ0bE5jSXN1dHkwQWNrQnQ0Vl9VVUpfQk8xTE83OXFCMUQzaQ?oc=5",
+  "timestamp": 1797264144.503485,
+  "published_ts": 1797263236.0
+ },
+ {
+  "coin": "HYPE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Hyperliquid (HYPE) ETF Inflows Return as Price Holds Flat",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnk1djlYX2ltd0htazlyWHlJZXlON1UyQ3Y2U0xJOWVCSGVwZFl2VUV1b0FJTTVwRkdzbWcxLVQ5cTJhX3hwdlNPYWhFYXhhbGxtSTlaUmU5OGFsLVRUNHpuREVWdk1qemJ3R1Bzd2MzdFVtdUd1TTF2VGowLVE0Y0tFVnZ4am42QVN2M2t4T09Md3N0eklmemdkLXIwSWNzTk9XZmtLcW4xb0l2aXV1OF92UFZ3Y0FhLVE?oc=5",
+  "timestamp": 1797264145.0401423,
+  "published_ts": 1797261382.0
  }
 ]
