@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797256950.520659,
-  "score": -28.1,
+  "computed_at": 1797260547.4098446,
+  "score": -32.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -62.2,
-      "note": "1h ↓ RSI 37 · 4h ↓ RSI 43 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -63.3,
+      "note": "1h ↓ RSI 33 · 4h ↓ RSI 43 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -10.7,
-      "note": "129 headlines · 10 bullish / 14 bearish",
+      "score": -27.0,
+      "note": "127 headlines · 7 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -1.5,
-      "note": "S&P +0.3% · DXY +0.2% · VIX 23",
+      "score": 2.6,
+      "note": "S&P +0.6% · DXY +0.4% · VIX 22",
       "weight": 0.1
     },
     "us10y": {
-      "score": 8.1,
-      "note": "4.88% · +0 bps 1d · -12 bps 5d · flat",
+      "score": 1.5,
+      "note": "4.89% · +1 bps 1d · -11 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -56.5,
-      "note": "mcap -3.8% 24h · BTC dom 54.0%",
+      "score": -66.8,
+      "note": "mcap -4.5% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.3,
-      "note": "funding +0.0045% · taker buy 48.6%",
+      "score": 0.8,
+      "note": "funding +0.0048% · taker buy 49.3%",
       "weight": 0.1
     }
   },
@@ -46,28 +46,28 @@
       "impact": "Bullish"
     },
     {
-      "title": "Fed rate hike will hit those with credit card debt hardest",
+      "title": "Small Rate Hike, Mountain of Uncertainty - Palisadian-Post",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery",
-      "impact": "Bullish"
+      "title": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797249751.1830885,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.883,
-    "day_bps": 0.0,
-    "week_bps": -12.1,
-    "score": 8.1
+    "level": 4.895,
+    "day_bps": 1.2,
+    "week_bps": -10.9,
+    "score": 1.5
   },
   "intraday": {
-    "score": -54.7,
+    "score": -65.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 36.7,
-    "btc_3h_return_pct": -0.0,
+    "btc_1h_rsi": 32.9,
+    "btc_3h_return_pct": -0.49,
     "btc_4h_rsi": 42.7,
     "btc_4h_above_ema20": false,
     "veto_short": false,

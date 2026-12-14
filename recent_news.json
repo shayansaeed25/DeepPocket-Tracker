@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWNGXzVGQ1haUkE0WTlwb2FZa2lSRWhXQ0RVa0loTWJwRVBxdnRxRE5VTWhOTWlnbUFoaVNZUVJwVmVkVjdKeWdUMFluYUg3Z2xpNS1OTzd5eVBZT3dHblJiMjJWeFo4MjViSXRDVE11S3FfTGw2MU9YMHVCb0N2MFBzLVBIZlVKMkk2SU13UEdhOTJzMUVTUGYzLU5OM3ZBcTNWUVNmZThKSTYtd01EanZSTklXZm9HckxIYUpHSWktYlQ5Zm1aOUFORS1idVJMT0RfWTlTQjZOQQ?oc=5",
-  "timestamp": 1797001339.7935843,
-  "published_ts": 1796998003.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "First 3x Leveraged Bitcoin ETF Sheds 16.5% on US Trading Debut",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmdKdUZieDYwbVBTUzdVcWl6dUZFLW9UWmRvZlJsaVdub0wzTHBHOVJaV1FCYmFqMzllN3I0OC1nX3pLdjhaN3ZFaDAxWVFUMDVkSTRlbDBYaEtLc1BLZHlZZEJYb29kajF4NTlnV1ZaeXRFNVlNVU5TemNZOVllYUY4dzM2ZFE0cDJ2R2ZRZTd2WGxOM0FKSDRoUQ?oc=5",
-  "timestamp": 1797001339.7938569,
-  "published_ts": 1796997631.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Hedge Funds, 13-F Timing and Who's Left Holding Losses in BlackRock's IBIT",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmZ2QWlWeXM1djY2eU52eFBMNnlMY25aQ18zaUNyN2xmdFN5ZWppRWhGR1c5eTZqZmlKdkE3RkVFUHhvLWhKV0tWMkNkcEFBVFA5UmRPSENMQ2xqNmVjUXRpYlRXTWE3N3dJRDVBY1doMTJvdktkelNPbFJJQmFjR2hqcFlTdFowY1hPMk5NOEh3dw?oc=5",
-  "timestamp": 1797001340.2721372,
-  "published_ts": 1796988000.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1298,5 +1268,45 @@
   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSFFfZ1lIZDhEZG1ieTd2MFllNk5NUHhrZE1yWkd1TXc2SFVyZjFGRkY0dV9PZHh6OFE3blFhaUttZ01xcDNGOGN0STVoOVljWGlIZFBXQWZVdGZ2Zk1RbVBGVXVsRy1XRDhuRW9wY3h3ZE9QWkhzWjlxTjZSdkF0Q3J0dnpqZmMtSHBMYnhzekFrdHBmdDQ5bmpLVUNLVFotZHhmYTVoTUpuU3c0OUVCSGcxRXVhOTVaUjk5NnpEM21zM1d1a2hmNE9RRmxoRHlYVGl0S1hzRDVBS0RWT3NRV0tzUFZmZFF0NEdlTTZXbFA1XzBiN1UwVkJXSmZNaDVrdjgtWXBIVXd4V04zcnh5N21R0gGXAkFVX3lxTE9NcElQNmpoOENnLXNVYmd6NE9GbDFsaHJoQ1lsNzlUU2g2WHZvcmtlSGNidlRNaWFLdTVsLThSRUVVY1NuMUpkQndhMWNTcXhTT1N6QjRDNFdHM0RXY0JDRnhmdkNBMVVyT3ZaUHdnUjN5TFFCcXpqaEtlSHBKdnE3S3JCSnBEaTg3WlVaM2piVEVCOEpfcFd1WDVZY240ajk3SHpNVDQxZ1dLNWxfaHRzLV8yaUNuOW0wV0FWdUYxRUF4YTJFZ2RUcDlWTmlxd0FVTkEwZWdjbjVMS1RzZS1fM2R3dFhTdkUyWVgzN2lrREdvRUY0WVduR1haZG5MckVtUEgzWG5CNG02eDZyb0tMTlNkTHNadw?oc=5",
   "timestamp": 1797256945.2061598,
   "published_ts": 1797254413.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ARK 21Shares Bitcoin ETF (ARKB) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVA2b0szTGxyRXRUdS16eWdHZXBLRGc3WU1kQ1M4c2tvZ0NUdmNhXzE3Yk9WSllSZmJRc1lKSVhhRURhV3NEMDJtWFF4YVpNT0RUUTZmekNiZ2wtU0g1LU8ybFp4U1BGSE5PMFVRRWRmeXZKS1ZqSW41S3M1c0NabjlscWpIZ1ZzeHc?oc=5",
+  "timestamp": 1797260541.2039828,
+  "published_ts": 1797223615.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin\u2019s Link to Stocks Grew Before U.S. Spot ETFs",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pSDNLcEhXVVJkM2x0REtwdXlDYkJJSkN6bGNtQTVTTi1xLXY2RGlHeDZDZXdDM0V6bDJkcTJJdVdXWHljME1LVzI5N1NFbTlKMEtzU2huNmZKM2FOd3Q3VEppMlBSSS11czJ6RDhwbTNlSDFNcmZweg?oc=5",
+  "timestamp": 1797260541.2046988,
+  "published_ts": 1797258756.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Weekly Recap: BlackRock arranges $14 billion deal and AI partnership raises about $15 billion",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOHJNUi01dlN3TG1DOEdvODdsNXBxWXdURFYyc3dBc01Bc2s5cVpwMF9LcVhuTHN3ZFBZbnRtUmUxSHBjWmJoRFM2YmpfaG5BcXFGMFpkRi1nZEU2THhSVTQ2WGhMMVI2YUNOTU90M1hTV2dEd3FaUXNLazNtM2Q5Q3hlMVc3S2o2d2dpYlFqMVFTZVRCZnowTFpNcW1ZYl8td3l4UVJLWGFHZXdzMVpKdVJQSjVvLThXM1BTMHJULTRlSlY1empHclhkOGJmYjdQZ290aFlPYmVfUGx2cmx6bmpXRnNZOFk?oc=5",
+  "timestamp": 1797260541.206171,
+  "published_ts": 1797246000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
+  "timestamp": 1797260542.3928146,
+  "published_ts": 1797256844.0
  }
 ]
