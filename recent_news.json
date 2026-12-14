@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Volatility Shares launches first US 3x crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZXFxS3VJbzQ2cHlzRE81ZEl0YU8yWGpUellNdUltWUVwNlBvc3hpQ3d2a0x4YnN6NGhQR2JoVnBDanpZLVFuX0prRU91dW83d0hBUHdyekp4aThYQnRtSkdxWWtGM3NnSXN1XzRQWHJiNXlBQ3VHX0ZpN1dfR01RUzU2cll5MGc?oc=5",
-  "timestamp": 1796961738.9262426,
-  "published_ts": 1796960238.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1238,5 +1228,15 @@
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5",
   "timestamp": 1797210142.9764838,
   "published_ts": 1797206698.0
+ },
+ {
+  "coin": "ZEC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Zcash Price Forecast: Bearish trend persists as ETF outflows weigh on fragile support",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaHBlSlVGUGU0UzItb0ZSRkxsTFA5TGNSeU0wa3JIdmhGc01iZTVxUG5SVHJxSHlLZFRXTTlsc2ZsUVlrSWx0dFpweWhCMG5vU2tyUTlhdHdTODh1N2pETklOaVRwVnF2UGo5aVZuZkFGVWlOWEFMeXlaWkZjZEl4RTNHX01uS2dwM0NRMWlMYUFuUzlDYmxSQkRzQ2pmaGw3SUxhcklXbGRRaDdNVm9KVHZDb0JBNEVMd2MxdGlSMTloc1J0RTVjRjh4UGJYQ2F2dlYwNlpLQ0JrUlc2eTgwR25iMHNwZ1hN?oc=5",
+  "timestamp": 1797220938.4120688,
+  "published_ts": 1797220671.0
  }
 ]
