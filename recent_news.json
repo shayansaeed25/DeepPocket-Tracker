@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin would recover \u2018pretty fast\u2019 if hackers stole and dumped Satoshi\u2019s coins, BitGo CEO says",
-  "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-  "timestamp": 1797015752.5920105,
-  "published_ts": 1797014361.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
-  "timestamp": 1797015755.2898474,
-  "published_ts": 1797012001.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-  "timestamp": 1797015755.290168,
-  "published_ts": 1797013048.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1268,5 +1238,15 @@
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRktkdHg1aWsxVEpfU2M3YVN2Ui1NRjM5WHp6aTl5eUNMTlJlQ18yUmJCX1ZZaWZGVWFzdFVNemJFZDd0UWdqV3cwT2RRaUxqN1RNSXAyUFhjRlZWbXZvbUVHbU9BVnVEOWlzbnFxek1zMWxkS3Y1UE5sd0JrSHdBaUUteVFmaDlTRW9XUjF1MDdLSURyeTdMNzJVMmllaG84aVFFYTMybUhIdmhQempZcVBLNEZSVVBUTzE1ZWRQa2VROFhwUzMtM1hiREM?oc=5",
   "timestamp": 1797274943.9247332,
   "published_ts": 1797272269.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Why Do Bitcoin ETF Flow Dashboards Disagree?",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cE05ZThOMmdOMjdLZE14REJ2SG9ENUR0VWVqdXBoWkhNbEcwX3hPekd6TWZBSS0xN3JJZEY2VVNHXzVULWJIcEZtak5KTTc3VHR5UVNiLWNhcGYweTlsWVdPbDlzVEtjSFM2YWQxTWFfMWItNlE?oc=5",
+  "timestamp": 1797278538.9731915,
+  "published_ts": 1797228524.0
  }
 ]
