@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797285746.3584378,
-  "score": -31.7,
+  "computed_at": 1797289348.6450799,
+  "score": -32.8,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -62.9,
-      "note": "1h ↓ RSI 35 · 4h ↓ RSI 42 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -65.5,
+      "note": "1h ↓ RSI 24 · 4h ↓ RSI 42 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -29.0,
-      "note": "130 headlines · 5 bullish / 16 bearish",
+      "score": -16.9,
+      "note": "138 headlines · 9 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -26.2,
+      "score": -25.9,
       "note": "S&P -1.2% · DXY +0.4% · VIX 25",
       "weight": 0.1
     },
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": -56.6,
-      "note": "mcap -3.8% 24h · BTC dom 54.0%",
+      "score": -82.8,
+      "note": "mcap -5.5% 24h · BTC dom 53.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.9,
-      "note": "funding +0.0055% · taker buy 53.3%",
+      "score": 11.3,
+      "note": "funding +0.0027% · taker buy 52.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals",
+      "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
       "impact": "Bearish"
     },
     {
-      "title": "Federal Reserve: Rate hikes seen in January and March - Deutsche Bank",
+      "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals",
       "impact": "Bearish"
     },
     {
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -65.5,
+    "score": -83.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 35.0,
-    "btc_3h_return_pct": -0.71,
+    "btc_1h_rsi": 23.8,
+    "btc_3h_return_pct": -3.15,
     "btc_4h_rsi": 42.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,

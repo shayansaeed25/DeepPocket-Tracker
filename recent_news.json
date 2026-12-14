@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Under Pressure: ETF Outflows and Quantum Fears",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1pXRFpETTlPcllPZUR4RFhmdDFfWHJESldJSnpGRk10SUtDaWN5NUJTOXJLTnJRR09taWFpdlFFN1ZqSFVQbzQ2MURiYzFYaVpDQmRMSXFBRzBwektSb2FfNEswWHF4bWJNTlJTOUlmaFVJWW54dHEtLTBrX1VpZWJZRW1sTUNEMGpBQUstVTAzaTA4UXBVd2ExalhhVTBuWWhQY0RR?oc=5",
-  "timestamp": 1797029664.9274657,
-  "published_ts": 1797029364.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
