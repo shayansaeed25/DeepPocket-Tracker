@@ -1288,5 +1288,65 @@
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjJuS1lYRjFXZ2lmbnhueWQwTzY4ZlEwQ2FyRWFPZi1SclNHUnJodEtha1NpR1RBSmsxTk5OcFBBVE81NHZiazBVUl9DRE00ZWNhSlpFMGlwMGlNQkhnVUFTRVpaY1d0eGRCNF9MRDJLY0JROXMyLXlaMEFWcGxabUlfRE5BTkc0elBERUlYMV9JYXNSdlNsT0VzYw?oc=5",
   "timestamp": 1797238945.9276006,
   "published_ts": 1797235319.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed.",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3g1azJkeFp3VXlmRE45M056dWZDMjlCcUk2SjU3WDJfbkUxalBJZ1J6OFljUm5Vb0FNZk1EQWxibC13Sk42UFpBc042dnZmWGJsVXdRblYzZ3JJYWZqblF3S1ZMQTBtMHZNNzhpNU01YkpQNFE1U25UMVF3ZEJISW1mVEdKLWdISW1pQmxJZXEwd25IdHpNNDY3d1oyZzNyQlJVaksyTXd1LXZINXFWdg?oc=5",
+  "timestamp": 1797242542.804128,
+  "published_ts": 1797236328.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUdYYWtPYTdEeE92NERGZlB1REp3LTI3U1FaSWhJNG9EZ1JvY2J6blJ2R3M1cWhhYXc2SVJRb19rZTB0TXpPOGdqWXZyZThrSnYtZlJXS2tudG9wVVJSMTQ0TXBZMmZGa2RaZjVtcl8tX0NIRjNCWi1rcGprNkFzYUlzUEl0UHNhdDVrOE95VW05VVNxa3hvUmlXSDZBRnY5TzQ3UEd1ekpubmZsbU5YczZVd1h0X2xHYVNFMDdNTXY3RjFsMjAwMTYwaDlBQmFKQ1l5V0J1dlk?oc=5",
+  "timestamp": 1797242543.4098961,
+  "published_ts": 1797241162.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Holds $47K as $571M ETF Inflows Meet Fed Hike",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbV9xekFLQVRnQy1INE1tb01xYV9IQTV3TU9MaHRDRHlUWXZhc1JsMmd0Q3R6a01kSzlLRHNScm5FUk9ucUtvVkEwbU9HWFJaRWVybXRVZzVabjZaOFpVdFFYREhXTjBKSVV1R054YTRxbEY0eHpLWFRzRzdZcXQ5djNHRlo2MkdzWW05UUg1OE9EWS1MZ2FtcTFrVG5GZU1DRU5oWG1vZlA0Q2ROTXdsbDBn?oc=5",
+  "timestamp": 1797242543.9699218,
+  "published_ts": 1797236378.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $197 Million on Friday but End Six-Week Outflow Streak With $571 Million in Weekly Inflows",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOelI5V3haaDBJZWlJVXJGVm9ycDU3T2pVWlN6TkNMZmVkaDh3TkJEd19BZ1V2ZktTUWR6OWkyU0E5MkU4eEVSbko5NVhpSHpuY0x2TjhSbUNIR0l5WGtVUlU1c0FOMHVKd3FDYmZJNmZBcUJsRElwN3BrNVhhNDdQQm5HRFJFSFc4cDJlOGdPZGxDRVljcWlsWFBqYmFsSW9CRkUydDRJZVN6OFZXZS1ZWUc1N25uSVNycmI1ZXN5VE94VFpyZHFqcTFlNW4?oc=5",
+  "timestamp": 1797242544.6603768,
+  "published_ts": 1797236956.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Fidelity Drives $571 Million Weekly Inflow Into US Spot Bitcoin ETFs",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0dmT0g4M2tsYWtuanlJWkZTYVVSOW9aNVFXX2lyT2hSNHhBNUI2QlVXTjBtNFRiVFNISnViYlF6THlYZGh3LW5KWExUUHVVWW9ZUkMxSjdfUVVOVm9Ca0RRaE1SY3FjNHFVbk15SFU5X0syV0FrZE5BOXBuRXF6QzZSVGx3N1pPR1dXUjE0UnA2cnY0SEJvNXl3?oc=5",
+  "timestamp": 1797242545.4590647,
+  "published_ts": 1797238930.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Record $570.9M Inflows, Ending Six-Week Outflow Streak",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnUtbm93WGdsd3lTNHkzZEh3aTAtTjV6ZWRSTURObl9WOVZqNXRxRUJQdnhuVjFPeWQzcWROdGdVNXFpaDVoTzVjM3JXTlZSM0VWOXNtY0Y3bDd5WTFFUVlvOVlORmJ6QU5INmV3VWp3WlU1TVpsX3hYTHk0b0Y4OWRn?oc=5",
+  "timestamp": 1797242545.4593196,
+  "published_ts": 1797216710.0
  }
 ]
