@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797253349.7687163,
-  "score": -32.6,
+  "computed_at": 1797256950.520659,
+  "score": -28.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -62.7,
-      "note": "1h ↓ RSI 35 · 4h ↓ RSI 43 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -62.2,
+      "note": "1h ↓ RSI 37 · 4h ↓ RSI 43 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -29.1,
-      "note": "99 headlines · 7 bullish / 16 bearish",
+      "score": -10.7,
+      "note": "129 headlines · 10 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -1.6,
-      "note": "S&P +0.3% · DXY +0.2% · VIX 24",
+      "score": -1.5,
+      "note": "S&P +0.3% · DXY +0.2% · VIX 23",
       "weight": 0.1
     },
     "us10y": {
-      "score": 29.2,
-      "note": "4.88% · -5 bps 1d · -14 bps 5d · falling (tailwind)",
+      "score": 8.1,
+      "note": "4.88% · +0 bps 1d · -12 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,44 +30,44 @@
       "weight": 0.1
     },
     "global": {
-      "score": -82.1,
-      "note": "mcap -5.5% 24h · BTC dom 54.9%",
+      "score": -56.5,
+      "note": "mcap -3.8% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -3.0,
-      "note": "funding +0.0046% · taker buy 48.0%",
+      "score": -1.3,
+      "note": "funding +0.0045% · taker buy 48.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery",
+      "title": "Bitcoin reels from 30% monthly decline despite ETF inflows; is a recovery towards $50,000 possible?",
       "impact": "Bullish"
     },
     {
-      "title": "Gold falls as rising oil prices stoke rate hike fears",
+      "title": "Fed rate hike will hit those with credit card debt hardest",
       "impact": "Bearish"
     },
     {
-      "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand",
-      "impact": "Bearish"
+      "title": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797249751.1830885,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.883,
-    "day_bps": -4.6,
-    "week_bps": -13.9,
-    "score": 29.2
+    "day_bps": 0.0,
+    "week_bps": -12.1,
+    "score": 8.1
   },
   "intraday": {
-    "score": -57.9,
+    "score": -54.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 34.7,
-    "btc_3h_return_pct": -0.06,
+    "btc_1h_rsi": 36.7,
+    "btc_3h_return_pct": -0.0,
     "btc_4h_rsi": 42.7,
     "btc_4h_above_ema20": false,
     "veto_short": false,

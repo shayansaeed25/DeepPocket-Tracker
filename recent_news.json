@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Purpose Bitcoin ETF Non-Currency Hedged Units (BTCC-B.TO) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ScWpVenRNaDBodUJuNzJBQzNGZWtnN1RualByT2l0S3RkWm4wREh2MDdDb3JlRklWeUs2dHdrUDdlT3k3WTZRb2NUaUFyT2hLR29aNXhrODQ?oc=5",
-  "timestamp": 1796997740.4852421,
-  "published_ts": 1796961192.0
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings - \u0623\u0631\u0627\u062c\u064a\u0643",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
-  "timestamp": 1796997740.485606,
-  "published_ts": 1796992661.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWNGXzVGQ1haUkE0WTlwb2FZa2lSRWhXQ0RVa0loTWJwRVBxdnRxRE5VTWhOTWlnbUFoaVNZUVJwVmVkVjdKeWdUMFluYUg3Z2xpNS1OTzd5eVBZT3dHblJiMjJWeFo4MjViSXRDVE11S3FfTGw2MU9YMHVCb0N2MFBzLVBIZlVKMkk2SU13UEdhOTJzMUVTUGYzLU5OM3ZBcTNWUVNmZThKSTYtd01EanZSTklXZm9HckxIYUpHSWktYlQ5Zm1aOUFORS1idVJMT0RfWTlTQjZOQQ?oc=5",
   "timestamp": 1797001339.7935843,
@@ -1288,5 +1268,35 @@
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INE9tVjJkMHRBOVJRY0p3cDFyOUcwODNub2QyamhlekhJR21fYTNuamRnTlJMMGwtTjdnMnJFVkdkaWhDdHBrTEE3b19IdXBxb2RpQkx2eVRzc2lqMjVuSzVSdC1WaGdySTgzR1VvZFRRUnMwVWp5cHhEdlg0MjQ?oc=5",
   "timestamp": 1797253344.4569755,
   "published_ts": 1797247656.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+  "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1797256943.3053868,
+  "published_ts": 1797254574.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+  "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+  "timestamp": 1797256943.945314,
+  "published_ts": 1797254916.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin reels from 30% monthly decline despite ETF inflows; is a recovery towards $50,000 possible?",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSFFfZ1lIZDhEZG1ieTd2MFllNk5NUHhrZE1yWkd1TXc2SFVyZjFGRkY0dV9PZHh6OFE3blFhaUttZ01xcDNGOGN0STVoOVljWGlIZFBXQWZVdGZ2Zk1RbVBGVXVsRy1XRDhuRW9wY3h3ZE9QWkhzWjlxTjZSdkF0Q3J0dnpqZmMtSHBMYnhzekFrdHBmdDQ5bmpLVUNLVFotZHhmYTVoTUpuU3c0OUVCSGcxRXVhOTVaUjk5NnpEM21zM1d1a2hmNE9RRmxoRHlYVGl0S1hzRDVBS0RWT3NRV0tzUFZmZFF0NEdlTTZXbFA1XzBiN1UwVkJXSmZNaDVrdjgtWXBIVXd4V04zcnh5N21R0gGXAkFVX3lxTE9NcElQNmpoOENnLXNVYmd6NE9GbDFsaHJoQ1lsNzlUU2g2WHZvcmtlSGNidlRNaWFLdTVsLThSRUVVY1NuMUpkQndhMWNTcXhTT1N6QjRDNFdHM0RXY0JDRnhmdkNBMVVyT3ZaUHdnUjN5TFFCcXpqaEtlSHBKdnE3S3JCSnBEaTg3WlVaM2piVEVCOEpfcFd1WDVZY240ajk3SHpNVDQxZ1dLNWxfaHRzLV8yaUNuOW0wV0FWdUYxRUF4YTJFZ2RUcDlWTmlxd0FVTkEwZWdjbjVMS1RzZS1fM2R3dFhTdkUyWVgzN2lrREdvRUY0WVduR1haZG5MckVtUEgzWG5CNG02eDZyb0tMTlNkTHNadw?oc=5",
+  "timestamp": 1797256945.2061598,
+  "published_ts": 1797254413.0
  }
 ]
