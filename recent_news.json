@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Turn Negative After Three Straight Inflows, Shed $41.05 Million in a Day as Price Slips Below $47,000",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbnVycjE2MUc1QzRoenZPSjJnNndBZl9pZnREdEZKQTFrQ1VUa0FvRER1MGhYbnBIUTg2aldUcDhXczd5YlpCMXNTYU9sU1RONGhMMzY1R0JpVTZSb1VWMTA4QlFPMVZaaDNYRlNNYUNySmhqY3c?oc=5",
-  "timestamp": 1796969017.024152,
-  "published_ts": 1796966700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin price falls below $47K after US CPI as ETF outflows return",
@@ -1238,5 +1228,25 @@
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU9ZU3g2RkhaRVdqeGhYRUllZm84R21lcGlwaVJ1MmlEVFlJOUlDSFJEZDBSXzJfRXQyakJQb0dLOXY2QnQ0WUJFMGw3LWxJMldra1hTcTZZRk9GamR4VFZCWkwwUU1OdVU0Vno5amdDdzVfT09JUlNYd2xYMjNRa3U1ZXV2dw?oc=5",
   "timestamp": 1797228138.743326,
   "published_ts": 1797220843.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin spot ETFs pull in $571M while Ether, Solana and XRP funds see outflows",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PczZUODhNYVp3cF91OFNJWk41ZTFsT3EySjFUN3RfR2pLVDdOSTFYOGRqckxTQW8wRl9aYlVOZWtxNTF0NVhYeXdGeEhkN0d6STBSS08wQ2Q?oc=5",
+  "timestamp": 1797231741.5302315,
+  "published_ts": 1797229354.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+  "timestamp": 1797231742.9563053,
+  "published_ts": 1797230970.0
  }
 ]
