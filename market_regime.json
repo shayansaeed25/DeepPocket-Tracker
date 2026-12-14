@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797278543.6271648,
-  "score": -27.3,
+  "computed_at": 1797282145.886956,
+  "score": -25.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -61.1,
-      "note": "1h ↓ RSI 42 · 4h ↓ RSI 42 · 1d ↓ RSI 32 · 7d +2.5%",
+      "score": -62.3,
+      "note": "1h ↓ RSI 37 · 4h ↓ RSI 42 · 1d ↓ RSI 32 · 7d +2.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -18.7,
-      "note": "131 headlines · 8 bullish / 13 bearish",
+      "score": -0.6,
+      "note": "108 headlines · 5 bullish / 6 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.1,
-      "note": "S&P -0.5% · DXY +0.4% · VIX 24",
+      "score": -25.2,
+      "note": "S&P -1.2% · DXY +0.4% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -46.6,
-      "note": "mcap -3.1% 24h · BTC dom 54.0%",
+      "score": -51.8,
+      "note": "mcap -3.5% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 10.9,
-      "note": "funding +0.0054% · taker buy 52.6%",
+      "score": 12.9,
+      "note": "funding +0.0068% · taker buy 53.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Federal Reserve: Rate hikes seen in January and March - Deutsche Bank",
+      "title": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
+      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
       "impact": "Bearish"
     },
     {
-      "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
-      "impact": "Bearish"
+      "title": "Hyperliquid ETFs Attract Inflows as XRP, Ethereum and Solana Funds Lose $68 Million",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797271356.5477135,
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -49.5,
+    "score": -55.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 41.8,
-    "btc_3h_return_pct": -0.09,
+    "btc_1h_rsi": 36.9,
+    "btc_3h_return_pct": -0.05,
     "btc_4h_rsi": 42.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,

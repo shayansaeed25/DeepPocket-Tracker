@@ -1,6 +1,20 @@
 {
  "date": "2026-12-14",
- "entries": [],
+ "entries": [
+  {
+   "key": "ONDOUSDT|SHORT|STRATEGY",
+   "symbol": "ONDOUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money EMA20 Pullback, Elite Trend, Smart Vector, Global Core, Apex Trend",
+   "score": 100.0,
+   "tier": "A",
+   "price": 0.2102,
+   "stop": 0.2169264,
+   "timeframe": "4h",
+   "session": "SESSION_TRANSITION",
+   "time": "21:04"
+  }
+ ],
  "posted_slots": [
   6,
   12,
