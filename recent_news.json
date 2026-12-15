@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTNTM3R6V2F2Y1lSUGdrVjJDZXp6SDc4SmxSUXY5QzgwVFRDdTZqOW9ZUzY1MWszX0ppbmQwQ0t3STU0RnZneVU0MWsxczhtT2lEQWgwV2ZTZk51RVhWY2tvUkc4LVBOWEVpZkl4NUc5TmNsazJsQTZfNE8xZzJjSmZMRDBwejFkbHBSM0ttRWE3cWJiRWphRlNpMGN4X0U?oc=5",
-  "timestamp": 1797076305.2584167,
-  "published_ts": 1797073731.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger'",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYzVUUFJVODlBcHdUckRqSk01VEpaVWc4Wkp4RGcydEViN0ozSHIzOEl6VEFMVFFNR20tMFRING9JbjBnWXk2NFBJcGwtNGlXRXE3bzhPX1VDcEljWDdVTS1paHdxQUpYWjFKR29EVzdIb0N5NHc?oc=5",
-  "timestamp": 1797076305.9003828,
-  "published_ts": 1797075300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qYnBLRjdSWXFjU0xDUE1pZkd0UGY1Tm5TTUJCcG83Vm8xN2hNZXM1ZXBTX0RxM2JUWGRIRWZBWk9ldzNrMlBBajZlUGJvR3NyM3UzSmFaZDNqN282MTdXTEVhdHBybTNkdHUzV0dzRQ?oc=5",
-  "timestamp": 1797076939.2049344,
-  "published_ts": 1797071205.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Key facts: BTCUSD falls to $43,000; ETF outflows; TD Cowen cuts target",
@@ -1268,5 +1238,35 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDB2ZXZUNWwxZUlVY0xOODJhY1ZrRUMtSWoxdFRHdnhGMGFKZEtsclpjYjI5SVlveE1pcVU4TElxVm52aWdxNVU4b0hxV0lQYVVOb3ZHOFQ4TjFzaUJRZ0FvMmxscU1seUFCdGpLdnBJMkVaWUJPWkxwUFZWSkF0MUhPWjh2cGNRUVY1V3l6a0RoOEFJaGIxNWowWmNUY3ZGa3lGd1FnZ0x3bUxVanJHTVRFaFhReXBXeHQyc3NBSWljZw?oc=5",
   "timestamp": 1797332539.9436665,
   "published_ts": 1797324443.0
+ },
+ {
+  "coin": "BNB",
+  "category": "Mainnet / Upgrade",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+  "link": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+  "timestamp": 1797336140.7379465,
+  "published_ts": 1797332702.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto ETF Outflows Hit $339M as Bitcoin Drops Below $45K",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2hvRU53MUlWUl9KN2tZMnZ3S2t3ZFoyR2NHU2VxdlVHUGNIWGVIb2VpbVVFeFltaE5jUzJCUy1Ja2NrS1RqdndWbW5DdjVsNFFmbHg4dVV0N1Z4Y00xS1ZTNlVoUEY0N1Y1QmZKcEs5cExlTWZnU0JpUVIxMWFPVzVDMVZlSHNGYWpPTEhpV0hHdklubVJ5U3pGSkJRQQ?oc=5",
+  "timestamp": 1797336141.9014733,
+  "published_ts": 1797325059.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFhRcGMyVnpVdlI4NTRmTEZJdjUwSGxHX05lVlpBUDE4RzJraDlVcU9EZUlDR2V5YVJmTDhyamQ3ZXlPU3VpUGVMRk95LXVHTWFlXy1DMVNLQjMtMEJPM2ZMeHFEU0ExamFqMzVDZ2I0a25fRmV1eHJoa2NmVE1ZSmhuMmJhaldfN094WW1fOUFtbkpjMnlwT3U5SFd5bjJzSm9tOUxxUkdvSFZyRlE?oc=5",
+  "timestamp": 1797336142.9273794,
+  "published_ts": 1797330602.0
  }
 ]

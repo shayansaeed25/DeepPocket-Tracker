@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797332545.3280952,
-  "score": -43.6,
+  "computed_at": 1797336147.657908,
+  "score": -40.4,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -79.4,
-      "note": "1h ↓ RSI 45 · 4h ↓ RSI 26 · 1d ↓ RSI 29 · 7d -3.6%",
+      "score": -74.7,
+      "note": "1h ↓ RSI 45 · 4h ↓ RSI 39 · 1d ↓ RSI 29 · 7d -3.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -53.2,
-      "note": "131 headlines · 8 bullish / 28 bearish",
+      "score": -43.5,
+      "note": "126 headlines · 10 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -14.8,
-      "note": "S&P -1.2% · DXY +0.0% · VIX 24",
+      "score": -16.3,
+      "note": "S&P -1.2% · DXY +0.1% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -85.6,
-      "note": "mcap -5.7% 24h · BTC dom 54.7%",
+      "score": -85.3,
+      "note": "mcap -5.7% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.9,
-      "note": "funding -0.0005% · taker buy 52.3%",
+      "score": 9.6,
+      "note": "funding -0.0024% · taker buy 52.2%",
       "weight": 0.1
     }
   },
@@ -50,11 +50,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+      "title": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797310955.0883965,
+  "last_report_ts": 1797336150.8499682,
   "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 4.859,
@@ -63,15 +63,15 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -40.2,
+    "score": -30.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.0,
-    "btc_3h_return_pct": 2.68,
-    "btc_4h_rsi": 26.4,
+    "btc_1h_rsi": 45.4,
+    "btc_3h_return_pct": 1.73,
+    "btc_4h_rsi": 38.5,
     "btc_4h_above_ema20": false,
     "veto_short": true,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 5
 }
