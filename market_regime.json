@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797339746.4772775,
-  "score": -38.2,
+  "computed_at": 1797343343.4985216,
+  "score": -38.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -73.0,
-      "note": "1h ↓ RSI 52 · 4h ↓ RSI 39 · 1d ↓ RSI 29 · 7d -3.6%",
+      "score": -73.2,
+      "note": "1h ↓ RSI 51 · 4h ↓ RSI 39 · 1d ↓ RSI 29 · 7d -3.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -42.8,
-      "note": "129 headlines · 12 bullish / 23 bearish",
+      "score": -38.3,
+      "note": "126 headlines · 8 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -15.0,
-      "note": "S&P -1.2% · DXY +0.1% · VIX 23",
+      "score": -15.1,
+      "note": "S&P -1.2% · DXY +0.1% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
-      "score": 21.3,
-      "note": "4.86% · -2 bps 1d · -14 bps 5d · falling (tailwind)",
+      "score": 5.2,
+      "note": "4.87% · +1 bps 1d · -13 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -70.8,
-      "note": "mcap -4.7% 24h · BTC dom 54.7%",
+      "score": -69.8,
+      "note": "mcap -4.7% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.3,
-      "note": "funding -0.0032% · taker buy 52.1%",
+      "score": 9.2,
+      "note": "funding -0.0034% · taker buy 52.1%",
       "weight": 0.1
     }
   },
@@ -57,17 +57,17 @@
   "last_report_ts": 1797339749.0744867,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.859,
-    "day_bps": -2.4,
-    "week_bps": -14.5,
-    "score": 21.3
+    "level": 4.871,
+    "day_bps": 1.2,
+    "week_bps": -13.3,
+    "score": 5.2
   },
   "intraday": {
-    "score": 17.4,
+    "score": 12.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 52.1,
-    "btc_3h_return_pct": 2.1,
+    "btc_1h_rsi": 51.2,
+    "btc_3h_return_pct": 1.08,
     "btc_4h_rsi": 38.5,
     "btc_4h_above_ema20": false,
     "veto_short": true,
