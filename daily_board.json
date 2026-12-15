@@ -26,6 +26,32 @@
    "timeframe": "1h",
    "session": "SESSION_TRANSITION",
    "time": "06:04"
+  },
+  {
+   "key": "LINKUSDT|SHORT|STRATEGY",
+   "symbol": "LINKUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 6.747,
+   "stop": 6.87874248,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "07:04"
+  },
+  {
+   "key": "ETHUSDT|SHORT|STRATEGY",
+   "symbol": "ETHUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 1356.66,
+   "stop": 1383.43013194,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "07:04"
   }
  ],
  "posted_slots": [
