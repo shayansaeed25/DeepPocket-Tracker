@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
-  "timestamp": 1797033739.502407,
-  "published_ts": 1797032323.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1218,5 +1208,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cE05ZThOMmdOMjdLZE14REJ2SG9ENUR0VWVqdXBoWkhNbEcwX3hPekd6TWZBSS0xN3JJZEY2VVNHXzVULWJIcEZtak5KTTc3VHR5UVNiLWNhcGYweTlsWVdPbDlzVEtjSFM2YWQxTWFfMWItNlE?oc=5",
   "timestamp": 1797278538.9731915,
   "published_ts": 1797228524.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.53) $28.85 Upside Target on $571.3M Weekly Bitcoin ETF Inflows",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3FnQmFDZ0IxdGFlMVM2N1lSdkRhZmpYV0NBUTBXSXlmTzBNMUV0QVkzamM1RTIyMWxJc0RuMXNBXzk4NzRiOVI2aGRORHVDS2VwbXprZ0pwX1dvVE9Ib2x1V1p0TVItUnJKVV9qREhYN3BiVEdyZEhYcG85cTdGX2tpV1lHRm4yb2x2UkJ5Sjc5NkkzRmYtcVR4V2F2ZGZXUDdmOTdKcmw3ZjdiWVJBRUdRcWFmU0VhelpsSlZMWQ?oc=5",
+  "timestamp": 1797292939.0786395,
+  "published_ts": 1797283298.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Inverse Bitcoin ETFs: BITI vs SBIT and the Daily-Reset Trap",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1WVNjSE1RRkllUVpRZDcxcFhmSlY5bklDSFU5SlVyNnFJb0tncmlKcHVJb3dYNWJodmI0NWxtVXJJalRNY1FNN0s3Y3YxLWNzQkx2cUVOaTZjMy1yam9nWHQxNGpDTS1WbkE?oc=5",
+  "timestamp": 1797292939.72777,
+  "published_ts": 1797282402.0
  }
 ]
