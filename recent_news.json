@@ -2,56 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs draw $527M as Bitcoin funds return to inflows",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oMlltaTJlZzRBQUZHVmx0ZWI4RHhXaHVja09qQkpRbUhRdDdTT1hKS3FSNnBGQWVZZ2ZXU2wtV2pNNDkyeWEtOEdJa3dNcXVtcjV4NXB5OFd3ZHdFSlBZNVh6MVJ0Q1ZLOHA1MGJ4aFlGbnBSU0g2TjZyM05zdw?oc=5",
-  "timestamp": 1797058940.6620343,
-  "published_ts": 1797057120.0
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "What Would Happen to Bitcoin If Satoshi\u2019s 1 Million BTC Were Stolen and Dumped?",
-  "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
-  "timestamp": 1797062550.5682,
-  "published_ts": 1797059755.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oMlltaTJlZzRBQUZHVmx0ZWI4RHhXaHVja09qQkpRbUhRdDdTT1hKS3FSNnBGQWVZZ2ZXU2wtV2pNNDkyeWEtOEdJa3dNcXVtcjV4NXB5OFd3ZHdFSlBZNVh6MVJ0Q1ZLOHA1MGJ4aFlGbnBSU0g2TjZyM05zdw?oc=5",
-  "timestamp": 1797062551.514495,
-  "published_ts": 1797057120.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Pulled Bitcoin ETF Plan After Buying Manager of Similar Fund",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOdmpSWWhNTVF5NnhEWlB6WWNueWZ1T004aTR3U0JnWGl2MWJpUUhXWTFuaFRUNnlNakpFNm9uVjNPd3dWM21MNFlLTzNZbkM5OXN6LQ?oc=5",
-  "timestamp": 1797062551.514608,
-  "published_ts": 1797061569.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Return to $571.3M Weekly Inflows as Fidelity's FBTC Leads",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWliazIwZGNnNDBsNWVmUy1KX09xYmV1NXE4UjNqY0ZaN1ZzcXVWcmxCOVQ3d2VDYmFySDdHYW1sWDlnNENJUE5sbVBFMEhfNEN6WTBxVnU4N3h5VFlndkpMdEcxbzdvS0M4NHN6WGNjbzhMaXh0QldubS1UeVpvR3R2bHpMWXJDQmJYaFQwMnkzY19DU0dZR1I3MA?oc=5",
-  "timestamp": 1797062551.514819,
-  "published_ts": 1797058915.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends",
