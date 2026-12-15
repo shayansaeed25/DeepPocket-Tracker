@@ -13,7 +13,22 @@
    "timeframe": "1h",
    "session": "SESSION_TRANSITION",
    "time": "05:03"
+  },
+  {
+   "key": "BCHUSDT|SHORT|STRATEGY",
+   "symbol": "BCHUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Elite Trend, Global Core",
+   "score": 82.8,
+   "tier": "A",
+   "price": 178.6,
+   "stop": 181.34809993,
+   "timeframe": "1h",
+   "session": "SESSION_TRANSITION",
+   "time": "06:04"
   }
  ],
- "posted_slots": []
+ "posted_slots": [
+  6
+ ]
 }
