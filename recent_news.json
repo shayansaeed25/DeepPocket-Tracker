@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs Post $197.19 Million in Net Outflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLXJOZ0dYUHpBR0tra0xrazlDaF8xczRjcjN3cXRpaFdSenI5MWFTWnQ1amZoY2FTSUg0SE8wXzI2SUhtcU1nLTFWTDRfeGRIc2xNcw?oc=5",
-  "timestamp": 1797055349.5955627,
-  "published_ts": 1797053159.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Crypto ETFs draw $527M as Bitcoin funds return to inflows",
@@ -1268,5 +1258,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54TjlBMmpKaENtUlgxTXZDMGNZWVdaN1lwNWgxanpIMGoycXJna0hmc0JicDdHTjZWRHdDRlI2NEpPc25TeVR3UElGTDhpRVo4S1NFMQ?oc=5",
   "timestamp": 1797314542.0376139,
   "published_ts": 1797312482.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "U.S. St. Louis Fed President Musalem: To bring inflation down to 2%, we need \"several\" rate hikes",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0g5RnlaS2Rhd2V6cjlBMFVkX2xrbkk2SFlmV1cyc09nanZRSkxDdnkzektmZWN5Q0k1S1NZUTJyeWY0QXB0WEZWT2xJc2Y1UFk5Y0dQYUdIUGQ5RzNBWEMtRUZsd1JhVGQtYlFqc3BBOVQwYW44ODJUeUZZb3JiSXRBMW5DbUFzcEg0NFRVS2dzM1JTQ1hSZnNxY2V3a0gxS3g2SzN2ZHhaTm93WjVVc1pkNjFnZDlH?oc=5",
+  "timestamp": 1797314941.6624982,
+  "published_ts": 1797305099.0
  }
 ]
