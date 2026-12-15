@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-  "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-  "timestamp": 1797116539.8657103,
-  "published_ts": 1796821378.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1348,5 +1338,25 @@
   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMGp5di1kV19LM1dTWnhmSlg0b2xuWm5PZzZyOW5QS2p6ejU2dXZnT1hTR1JkRTNmUkhncTJsdkNiUXRmbXMxMjFqOFN4alVWa0tzRlg0MjdXeGRlRkxtMm9FbVRhSGNzNVJXeVEyN0MyY1ljcnhPRDkwV2FBWHdxSnc3VjFnSnZPVzZlRzdScldic01KUDlaVnZRZDRuS3EtVllPdmZvMzFJeXhQWW43R1hNSkZDVkRPVm1rWndza3hqZnlmaERkOENKN3RYUk8wQXRKNVUtb1VQQV9vMWItSzgycF8yaUg0RUhORWFuSjgxR3BJNWdDc3NBeUJRRzJpX3NXX3NYamdOR0ExWWxRLVptR3hQTEtPRlEwWlZJWHRVSXFLWVVKSEx5RmRfbXVRWjVuaDZyZTd5NnVubktnaUxlUUcwQ19rUnJ4czdxMDFROHFzTUpURTFuZmdsZXBf?oc=5",
   "timestamp": 1797372150.4009132,
   "published_ts": 1797368460.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "2x Bitcoin ETF (BITX) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HQy1wSGVhOFFGaV9yNFJFcC1NV25XallKbHQxd3lCT2NGd3JlNVhrREhrVGZnOElGRmQzNk5BRktnOUhTSVhXQ3Z6WDNLLUpueWRPdUlkdU1SaGd4TUE?oc=5",
+  "timestamp": 1797375740.0577767,
+  "published_ts": 1797371279.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
+  "timestamp": 1797375740.0580509,
+  "published_ts": 1797372120.0
  }
 ]
