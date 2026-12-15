@@ -1398,5 +1398,25 @@
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yeXpSZlhFcDl0VGFKZlhsNko5X0lCVEhhdVFOTjBpdXYzU2xmRHZfR3dDeTlGaGlKT0NIcDRFY2QxQ3ZfbVFrOTNEYl9MZ0FFUXZRdVJUWDkwTmU1OWVtVDZvLWw5Y1RYdVRzSVRQM2hOVHlZZVVyN21mbw?oc=5",
   "timestamp": 1797354147.6553,
   "published_ts": 1797346889.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin Trust ETF (IBIT) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zdVh2bVo0bDFzNGdLOUJkYVBxMW1Fa0pkcnZyTHktRnFaZ0hIWWFCdXR6cHlGZm9mOERJeG1vbU9HZmVqVE9hbmVXREZtQTUwOXc?oc=5",
+  "timestamp": 1797357743.5264237,
+  "published_ts": 1797296659.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($45,843) $51,800 Upside Target on Fed Hike Fears and $289M ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1Z6ZFZrR3ZBcm51QjN4X283VnpCeUY2QUFOajV1MXZPZkV6QzNrdkRtR0E2cEJkT0RZel96WWR3Z0VTNTBpaVJHX1ZZeWNmMXRKdXg5UERsUE1abml4RzhEUXRKZjQwa0k2SFdYX2R5YnVDV0VZLTZqTjZ6QmRILVl1RWFXSFVGT0RkQTB0S3hIRDFmYzJnODBYSjRQM29kempBSDFDQnZULWw4RW9kSExBSFM?oc=5",
+  "timestamp": 1797357743.5267992,
+  "published_ts": 1797354621.0
  }
 ]
