@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797321779.7925553,
+  "computed_at": 1797325345.798319,
   "score": -41.3,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -84.3,
-      "note": "1h ↓ RSI 26 · 4h ↓ RSI 26 · 1d ↓ RSI 29 · 7d -3.6%",
+      "score": -82.3,
+      "note": "1h ↓ RSI 34 · 4h ↓ RSI 26 · 1d ↓ RSI 29 · 7d -3.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -24.4,
-      "note": "17 headlines · 0 bullish / 1 bearish",
+      "score": -35.3,
+      "note": "137 headlines · 13 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -19.3,
-      "note": "S&P -1.2% · DXY +0.0% · VIX 25",
+      "score": -13.9,
+      "note": "S&P -1.2% · DXY +0.0% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,19 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -99.8,
-      "note": "mcap -6.7% 24h · BTC dom 53.3%",
+      "score": -90.7,
+      "note": "mcap -6.0% 24h · BTC dom 53.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.1,
-      "note": "funding +0.0062% · taker buy 52.0%",
+      "score": 9.7,
+      "note": "funding +0.0042% · taker buy 52.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "title": "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks",
+      "impact": "Bearish"
+    },
+    {
+      "title": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern",
       "impact": "Bearish"
     }
   ],
@@ -55,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -95.3,
+    "score": -67.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 26.5,
-    "btc_3h_return_pct": -1.38,
+    "btc_1h_rsi": 34.2,
+    "btc_3h_return_pct": 0.27,
     "btc_4h_rsi": 26.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,

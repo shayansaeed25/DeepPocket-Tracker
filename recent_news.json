@@ -3,16 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "How to Read Bitcoin and Ethereum ETF Outflows to Spot Market Trends",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWxEMHNwamV5WUpENDF6cWU0U1hqaXVHOE5GRElSMFhkbjlSaEhlQ1hwcnhGUHdqTHNIRGxac2ctVXFDZHcycmpseEMyWWxmakh0dHJ1bTduTlFfaThaNkNPX05IbGo4eHVRdWFvbV9wZGktUUZwSXg3TUloS252QzVrRWxmeTJ3MHRqeTNtYXZGMFpyQVB6bw?oc=5",
-  "timestamp": 1797066140.291075,
-  "published_ts": 1797059187.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Ether ETF Flows Turn Negative as Fidelity\u2019s FETH Sheds $43.0 Million",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUhlX1dIMEYzMkwyWFEya2tlMnBJV3JnQk9KdVh3RF81NS1IRjItRm91cjExNndHVk00NXdCcmxoY3AxZ3ZGUHN1TTRXMXNXUUktcEh2SGhQcTVneTYzcVFQUmQ1eTVMUjhYaDQ1UjEyRURQN3Z4dmVFTzRJUFVvM2lJOTE1NHdwSUpGTUJYLU96dllqcHVIVw?oc=5",
@@ -1218,5 +1208,15 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0g5RnlaS2Rhd2V6cjlBMFVkX2xrbkk2SFlmV1cyc09nanZRSkxDdnkzektmZWN5Q0k1S1NZUTJyeWY0QXB0WEZWT2xJc2Y1UFk5Y0dQYUdIUGQ5RzNBWEMtRUZsd1JhVGQtYlFqc3BBOVQwYW44ODJUeUZZb3JiSXRBMW5DbUFzcEg0NFRVS2dzM1JTQ1hSZnNxY2V3a0gxS3g2SzN2ZHhaTm93WjVVc1pkNjFnZDlH?oc=5",
   "timestamp": 1797314941.6624982,
   "published_ts": 1797305099.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "XRP price drops 6% as ETF outflows mount, can it recover?",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82c2ZsVjJjT2lfQUlnRUs1ZUtiWGFKY1JwSmx2SC1STG9ZRFBFOG9LaHl0NzNvSVZERVRaRFlwVDJISDhXUGdMWktqZ3pCRlhtMDhpXzh3Q3lRZ3RqWUNIYndNZHJqaDFYMm9DMEZkRmFiVmo5SzdCb0JNMA?oc=5",
+  "timestamp": 1797325339.5662556,
+  "published_ts": 1797324016.0
  }
 ]

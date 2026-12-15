@@ -123,11 +123,11 @@
     "created_ts": 1797314643874.4053,
     "position_size_usd": 100.0,
     "quantity": 0.5599104143337066,
-    "last_price": 178.3,
-    "checked_through_ts": 1797321720000,
-    "last_checked_ts": 1797321720000,
+    "last_price": 179.1,
+    "checked_through_ts": 1797325260000,
+    "last_checked_ts": 1797325260000,
     "max_favorable_pct": 0.8958566629339249,
-    "max_adverse_pct": -0.3919372900335949
+    "max_adverse_pct": -0.4479283314669624
   },
   {
     "symbol": "LINKUSDT",
@@ -255,11 +255,11 @@
     "created_ts": 1797318263445.106,
     "position_size_usd": 100.0,
     "quantity": 14.821402104639098,
-    "last_price": 6.796,
-    "checked_through_ts": 1797321720000,
-    "last_checked_ts": 1797321720000,
+    "last_price": 6.849,
+    "checked_through_ts": 1797325260000,
+    "last_checked_ts": 1797325260000,
     "max_favorable_pct": 0.0,
-    "max_adverse_pct": -1.215354972580407
+    "max_adverse_pct": -1.5562472209871059
   },
   {
     "symbol": "ETHUSDT",
@@ -384,10 +384,10 @@
     "created_ts": 1797318264422.5378,
     "position_size_usd": 100.0,
     "quantity": 0.07371043592351804,
-    "last_price": 1365.05,
-    "checked_through_ts": 1797321720000,
-    "last_checked_ts": 1797321720000,
-    "max_favorable_pct": 0.0,
-    "max_adverse_pct": -1.1484085916884101
+    "last_price": 1371.13,
+    "checked_through_ts": 1797325260000,
+    "last_checked_ts": 1797325260000,
+    "max_favorable_pct": 0.4024589801424061,
+    "max_adverse_pct": -1.4344050830716437
   }
 ]
