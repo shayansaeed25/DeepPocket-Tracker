@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797346961.052493,
-  "score": -40.4,
-  "label": "STRONG BEARISH",
+  "computed_at": 1797350545.9229531,
+  "score": -40.0,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -75.4,
-      "note": "1h ↓ RSI 43 · 4h ↓ RSI 39 · 1d ↓ RSI 29 · 7d -3.6%",
+      "score": -76.0,
+      "note": "1h ↓ RSI 43 · 4h ↓ RSI 37 · 1d ↓ RSI 29 · 7d -3.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -39.0,
-      "note": "127 headlines · 10 bullish / 21 bearish",
+      "score": -30.7,
+      "note": "131 headlines · 11 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 4.0,
-      "note": "S&P +0.1% · DXY -0.1% · VIX 24",
+      "score": -16.2,
+      "note": "S&P -0.5% · DXY -0.0% · VIX 25",
       "weight": 0.1
     },
     "us10y": {
-      "score": 3.0,
-      "note": "4.88% · +2 bps 1d · -13 bps 5d · flat",
+      "score": 9.6,
+      "note": "4.86% · +0 bps 1d · -14 bps 5d · flat",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -90.0,
-      "note": "mcap -6.0% 24h · BTC dom 53.5%",
+      "score": -85.3,
+      "note": "mcap -5.7% 24h · BTC dom 53.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.2,
-      "note": "funding +0.0009% · taker buy 50.7%",
+      "score": 3.8,
+      "note": "funding +0.0037% · taker buy 50.3%",
       "weight": 0.1
     }
   },
@@ -54,21 +54,21 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797346964.3804853,
-  "last_report_label": "STRONG BEARISH",
+  "last_report_ts": 1797350549.2593927,
+  "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.875,
-    "day_bps": 1.6,
-    "week_bps": -12.9,
-    "score": 3.0
+    "level": 4.863,
+    "day_bps": 0.4,
+    "week_bps": -14.1,
+    "score": 9.6
   },
   "intraday": {
-    "score": -57.3,
+    "score": -67.4,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
     "btc_1h_rsi": 42.8,
-    "btc_3h_return_pct": -0.63,
-    "btc_4h_rsi": 38.5,
+    "btc_3h_return_pct": -1.77,
+    "btc_4h_rsi": 37.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true

@@ -1398,5 +1398,25 @@
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9nV2FoTmgxWHpNZ01GVU51QTdRcjZVYklaekVoUDRkdXhsN1ZYUkQyb19zY2J3QkJsLURvTDZldHE0MjJsRnJCcjdSYkw0Y0V2dDdKQTVjSXZ3YzJYaFJQVmtKdmNVY3ZXVHl6dU9RTXYwaFp4c0MxOU5U?oc=5",
   "timestamp": 1797346955.9634798,
   "published_ts": 1797346140.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin fell below $44,000 while Nasdaq\u2019s options on BlackRock\u2019s Bitcoin ETF were closed",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWVnVlZZMElhTU9lY0NfZ0RPdjMyY1JqY2lkYzFYck5ZVDFBcDRsWWpCa1JtSW1vRXBTWlpGdURhMnIxMGVTOGhVT29HMU8wLVo2bGRScTJZS1lfdTRMbW95T3lEeUpadUVKclJpZTE4SXdNVmg5R1NJTDlxMDRzYWttbV8zZVRnMkZpMm81bUlUQQ?oc=5",
+  "timestamp": 1797350538.9431984,
+  "published_ts": 1797346810.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
+  "timestamp": 1797350539.4671519,
+  "published_ts": 1797345290.0
  }
 ]
