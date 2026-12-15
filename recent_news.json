@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-  "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-  "timestamp": 1797102139.5884407,
-  "published_ts": 1797102062.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot Bitcoin ETFs See $809 Million Inflow After Six Weeks of Outflows",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1c1Q3pzTmVqc2VaT1VQQ0RSQkZVNWwxNDFmYVNQaUNEOFNLV0FfYlptemg2bkFqSFc5S19FOGdabFd6OGtoZGtxaFNpbEVoZGlqQjFSbWJ5VkNsSEV1LTBSQVZ0QVBpMjNQVXlHYzF1TUs1YWZxUTVQSjZQMS1XZTMtbUJ3c3pYV3JKblVHdW4?oc=5",
-  "timestamp": 1797105741.47204,
-  "published_ts": 1797092100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Hyperliquid\u2019s entry into crypto ETFs reveals who decides which tokens investors own",
@@ -1388,5 +1368,25 @@
   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0JhbTdIS1ZSRWFzU2o1aUdFeXpEejF1bnBKZHVGZDh3QVhEYlozU3o5bUxyc25Kc1RBRHJMeENYZnZJbWxpaHZwazVHcUN5d2dQQlRrNmJtankzYlI4SlpIRGM5UzJ2Z1VEb1pVb0E2R2R1NFpJWDhhQVduMVNBWjdYTkgydy11aXJ0cVVSS1hQcV9tb1V1d3hHQTlRS0VlMEVicW1aODRia3BWZTVjeXpuZWtLZEstNmJKaWtqTzFhVm9EZHhWVnhHajhqUGE5LWlWc0tlamx5QkkwY0cyQTBXQjN5MlJkSjFtVlE2UG5mS0EwelJMbEJaWV9xR1Fac3pFNDZYSExUY3VvOE1BVnlGNk9aNVIx0gGeAkFVX3lxTE14VGdQUDhSRUloVmg3U0RXSUVfelJqMElEVVgwV3FQQUJJTFBITGloTUJiaWtLeldJSFZqZnZBVFkxWGU0NnR4cUhsY1FtSk9hVXBzbjFDUTlULVpPR21UV19US3FrWEZEMDQ5aXl0SFhTY2k1TkJjenRoMk9Kdy1wcklvalA5MEJHY0dQVjRqYWJyeVNuVlJjZ0dma2V5SmdIalJIel9xSmtnZHFFTWhFeHhNT2JLdUoxaXpSVXZmLThrdnNxRHR0ZVdhSFowekFFQnRsNGU2UGpYQ21pSl9Pd2htamZHdWpqV2psZi1tUGdDSWdlWlhnZjZ2UWlUSGM4V1Q1TVNvRHFPd0lHUm55Qks1X3JCc2tmWTJnUlE?oc=5",
   "timestamp": 1797361338.5215027,
   "published_ts": 1797359550.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum Slides to $1,388 as Spot ETF Outflows Top $300 Million in December",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RZ0pzREV4WEd0UGg1X0FnTnliVlFjT2p5VldhMEloQlRiWC1tMDBRYm9CQmN2Xzl3QUp4dUo3SzBYanN0YkVacW5OZ1ZwUkNhb0JabEtQa2llVnktLVBHQ0xSMnFQejktbU4xTzVWbWdURWVJUlE?oc=5",
+  "timestamp": 1797364939.9035034,
+  "published_ts": 1797356100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer.",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
+  "timestamp": 1797364942.220095,
+  "published_ts": 1797363902.0
  }
 ]
