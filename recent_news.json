@@ -1238,5 +1238,25 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5",
   "timestamp": 1797300143.45758,
   "published_ts": 1797274805.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "A closer look at the iShares Bitcoin ETF (ASX:IBIT) and the trust sitting inside it",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1N4SzdhaXVNZmIxQlc0bVY0UTlRN0tHR2dvUWZlRnkyTkNRYVdaZE1XQzZldHljSlp2TXBCRkV0R1RXWERybGFzN1BNeUdLczJuLVpIcUp6NHRBbTNiejQyRnFiYXY4RHQ0aUY4c29aUVpjREtOdjJnRVFJU3N3TThUbEUxVW9nM0pMWG9YWnctLUY4LWlaX3FkYkNJTUk1NU9UbTFxdlQyRHZDWGpnZERkSjZwSWhuSFE?oc=5",
+  "timestamp": 1797310948.5472014,
+  "published_ts": 1797306540.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Why Is Bitcoin Down Today? Bitcoin Falls 5.4% to $44,693 as Fed Rate Fears Hit Crypto",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalN3VXNhOUlfclRLSzdQMXJOU3hxeEx6VVd4MWQ5VGZTVU9tcVFRSWVFd3FXSzY5Y1JfbV8zdWN6VGIwQzkxaE5DWjVRZC1TakxheTREekpCVkxjRnpBc1AxZm1xRVI4Nm1XcWpPNTVFbEhFV25MQ2NTMzhqT0plcTRYVFFWSTVBWmZGOHRnT3VUc2phWWtVaEpnN1lfNDUwU00weFI1SkRUOE5ON0Zn?oc=5",
+  "timestamp": 1797310948.547473,
+  "published_ts": 1797307887.0
  }
 ]

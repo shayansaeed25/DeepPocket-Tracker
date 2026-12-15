@@ -1,23 +1,19 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "entries": [
   {
-   "key": "ONDOUSDT|SHORT|STRATEGY",
-   "symbol": "ONDOUSDT",
+   "key": "BNBUSDT|SHORT|STRATEGY",
+   "symbol": "BNBUSDT",
    "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money EMA20 Pullback, Elite Trend, Smart Vector, Global Core, Apex Trend",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Future Admiral, Global Core",
    "score": 100.0,
    "tier": "A",
-   "price": 0.2102,
-   "stop": 0.2169264,
-   "timeframe": "4h",
+   "price": 429.33,
+   "stop": 436.03684017,
+   "timeframe": "1h",
    "session": "SESSION_TRANSITION",
-   "time": "21:04"
+   "time": "05:03"
   }
  ],
- "posted_slots": [
-  6,
-  12,
-  18
- ]
+ "posted_slots": []
 }
