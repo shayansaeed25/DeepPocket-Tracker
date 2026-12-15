@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797292944.5789893,
-  "score": -37.7,
+  "computed_at": 1797296547.7819102,
+  "score": -38.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -79.6,
-      "note": "1h ↓ RSI 33 · 4h ↓ RSI 35 · 1d ↓ RSI 29 · 7d -3.6%",
+      "score": -79.7,
+      "note": "1h ↓ RSI 32 · 4h ↓ RSI 35 · 1d ↓ RSI 29 · 7d -3.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -26.3,
-      "note": "135 headlines · 9 bullish / 18 bearish",
+      "score": -30.9,
+      "note": "131 headlines · 9 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -26.3,
+      "score": -26.7,
       "note": "S&P -1.2% · DXY +0.4% · VIX 25",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -70.7,
-      "note": "mcap -4.7% 24h · BTC dom 54.0%",
+      "score": -70.0,
+      "note": "mcap -4.7% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.6,
-      "note": "funding +0.0010% · taker buy 53.2%",
+      "score": 13.4,
+      "note": "funding +0.0001% · taker buy 53.5%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market Is Next",
+      "title": "Global Re-Tightening Domino: U.S. Followed by Japan, U.K., Eurozone Rate Hikes Expected",
       "impact": "Bearish"
     },
     {
-      "title": "[2026 Year in Review] Patrik Ferrer on Navigating Local Crypto Bans and Landing Global Gaming Clients",
+      "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market Is Next",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797271356.5477135,
+  "last_report_ts": 1797296550.6401188,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.859,
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -82.4,
+    "score": -82.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 32.7,
-    "btc_3h_return_pct": -1.68,
+    "btc_1h_rsi": 32.4,
+    "btc_3h_return_pct": -1.46,
     "btc_4h_rsi": 34.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,

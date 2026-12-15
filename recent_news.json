@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity High Dividend ETF (FDVV) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Uk5faVlxalFkc2oySDFkckViMGFLY3FyRjd6b2c5RWJxd1lBdjY4SGFaenR5N0Vsejg5SER3SEtOa0k5RThGcUkwY0tNTEIxN0E?oc=5",
-  "timestamp": 1797037337.4867487,
-  "published_ts": 1797026333.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin Price Outlook: ETF Outflows, Yields and $80K Support",
@@ -1228,5 +1218,25 @@
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1WVNjSE1RRkllUVpRZDcxcFhmSlY5bklDSFU5SlVyNnFJb0tncmlKcHVJb3dYNWJodmI0NWxtVXJJalRNY1FNN0s3Y3YxLWNzQkx2cUVOaTZjMy1yam9nWHQxNGpDTS1WbkE?oc=5",
   "timestamp": 1797292939.72777,
   "published_ts": 1797282402.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares Bitcoin ETF Updates Name and Trading Ticker",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGdIRjNzbTFDNV9nNUFJMFBMRGZlNklCS2hYRTkwT1UwYUNOekk5LUVtOHpNRG9vc3RBX0daczVZdm9wUXloVHExR2dWNnpod1diVXQtbHlRcXRDclhOVzROY3ZSMTZjUXdvVko3Y1pLeDdlRThjQ2U2TjdfOVY2Y0NzUWdvM0lFOXhucVR3Q2tFV3JnbnBmdllJb2pVOWFuSGNwMGJveHljQzlVZjJteFk4Unh2XzI2R20zdU9HSXZNZzV6Sk5LMTQtRGxwczl6SjhrOVBfQW43YWlLVkNZ?oc=5",
+  "timestamp": 1797296541.8671525,
+  "published_ts": 1797294265.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin (BTC) Slides Lower As ETF Outflows Gather Steam",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOUZUZ19BMnZhU1VhdmZuYlpIUEtmeHY2bFJkU0dmUzF0cUpfMFhVWm9JZmNXTW5rZlRXbTNwM0treHRoc2tfTHM1YjhfWTJpbUtMdGF2NTlwME9PZVZNRE41cDkyQTA4dnhnb3JLcFVvbVM2VFdsNndVaEJOenQ4SkNOc0MtZVVfYkJj?oc=5",
+  "timestamp": 1797296541.8673866,
+  "published_ts": 1797272767.0
  }
 ]
