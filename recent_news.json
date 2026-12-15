@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Ether ETF Flows Turn Negative as Fidelity\u2019s FETH Sheds $43.0 Million",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUhlX1dIMEYzMkwyWFEya2tlMnBJV3JnQk9KdVh3RF81NS1IRjItRm91cjExNndHVk00NXdCcmxoY3AxZ3ZGUHN1TTRXMXNXUUktcEh2SGhQcTVneTYzcVFQUmQ1eTVMUjhYaDQ1UjEyRURQN3Z4dmVFTzRJUFVvM2lJOTE1NHdwSUpGTUJYLU96dllqcHVIVw?oc=5",
-  "timestamp": 1797069739.4579523,
-  "published_ts": 1797062524.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed's Cook says central bank has more rate hikes ahead of it",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnVEcVVaMG1WM1p5QUJobEpGcmxsTHlrZHVWNzJNVmVkTUVDZ2NBUTA0dzFiY2RzdUdUVzZVWWI1ckV6VDN6Z1ZCUzZOVzVyVF9XdmhRdkltdU56QWw4ZWd2c3AyMWJ4cUo4V0hZTlVoeEUzdmRZTEdObjdjZlRYOTNOeFY4dVZkODQ4eGxRZUJHYW1oQmNXMzdjZ2Y?oc=5",
-  "timestamp": 1797069740.7008,
-  "published_ts": 1797021900.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
@@ -1218,5 +1198,45 @@
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82c2ZsVjJjT2lfQUlnRUs1ZUtiWGFKY1JwSmx2SC1STG9ZRFBFOG9LaHl0NzNvSVZERVRaRFlwVDJISDhXUGdMWktqZ3pCRlhtMDhpXzh3Q3lRZ3RqWUNIYndNZHJqaDFYMm9DMEZkRmFiVmo5SzdCb0JNMA?oc=5",
   "timestamp": 1797325339.5662556,
   "published_ts": 1797324016.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDRxZl9zalhvTGw0VjYzWDhoeTNFdE42b3lPSHJjT1dtdXZiUno5a2UwTkFGQjZ0emdQNXJWWlN5RzAyWklfSG9McUo1N0l1OFFuazR5WEdzMjZKcGtsSHIwRkZvQzNEa19CNmhSWEhRV1BnYk1CWnVsampXOFB6bXkyRkh4QlU2Y3VYWEp6NDZJVEF4dmU2cw?oc=5",
+  "timestamp": 1797328939.711727,
+  "published_ts": 1797327073.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Wise Origin Bitcoin Fund (FBTC) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBES1ZiSENsR0pyTnh6QU1GSGNnMFFkeEFQbDNjSGJxOFZXUWY4WDJzc19KVm5oMWx4YjFvSFVBc3Q3Mk54aEUyRDZjWU9ZcUJ3SXc?oc=5",
+  "timestamp": 1797328940.5567286,
+  "published_ts": 1797286515.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin falls below $45,000 as the dollar climbs and ETF outflows extend",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWlfYURuWlBJdDgwWTA3Yms4eW5scjlTdFhHaGxMZndCcG9tZGZHb2RnYWVDSHVhMXJDZHdvMm9YSGJZbjFLQzZ5TUZUS3ZaS05Jb2ItSmkwYjJEWEhqeW1wVUdiQU5WZWtyNnR4ZU5lREdCbjJOQ3dkTEZYZGxUeFJFdi0wbkV5RldJMVlhak9fU1AzV2c?oc=5",
+  "timestamp": 1797328940.5570204,
+  "published_ts": 1797327832.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next.",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ012Ni1YRWM5T3NRbXkzQXREVXpLdjNEZDdGTi1UanUtb2NHMUF4TzBxdVhBcjJvbU1scGgwdlVKT3hXWThWcmJETGRQbG14aklJbXBFenpoSTI2Ry1BZVp1b1ZVMzFBRUU3cUZkSzliU1V1WXEya2RIMU4tM1JwUDNFNUY4M3Q3LVNUUTlVenFnUHh2QktNd25zTDJrRk4tOW5hYmV2cXNEX0JGd0JySjRwYnNlTFR0ZGhQMi1IdEFLWFc5ZHJwWWRvZXVKdXhvSlQ0cFlpcUgxSGRjSmhiS3hwblhVaE0zamdXYUNqbFEwa0xJYmZ5c0lzdEJKeEhPSXhBOGR1VXN3SnhPQnc?oc=5",
+  "timestamp": 1797328941.600391,
+  "published_ts": 1797327302.0
  }
 ]
