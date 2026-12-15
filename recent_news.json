@@ -1,35 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Key facts: BTCUSD falls to $43,000; ETF outflows; TD Cowen cuts target",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUp4bHJ5Qi1jeFRWT1VBWXpZWnMyNDJ1QnVvLWFGOHN5bVBtLVM4MmJEb2lOc1phYU10Zl8tbVM5TTM5NUM5U21NMFA0Ymw0MXNPUzVqNUk0SHRFaGx4cVBmMWl2NWtvT0UyS1JPd001Q0xmOWxiVHM5eHpiUnZQcVlXTzlneG5Za291OWI5aGx1T1NTMzNCSld4cUZnX2lRZm9ybk1VNEt4MFgxMzJRcEdvekJJVlcwdUJTMVo1Q2ZLd1JnanJF?oc=5",
-  "timestamp": 1797084142.017335,
-  "published_ts": 1797076800.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "CI Galaxy Bitcoin ETF C$ Unhedged Series Units (BTCX-B.TO) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hd0pibHh3Z0ZTUWxnWEFpM3M3UzdnUG5Gb0swNzE3S2JsbzlnNGxLT2JzQTNHRFdRbUZYYmZvQVhmVEw2WEJOQVpLdWM1N1BKNmJONUY0QXVFaFRXVF9BR3hBdkVwQ3A5?oc=5",
-  "timestamp": 1797084142.7845647,
-  "published_ts": 1797049857.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity MSCI Communication Services Index ETF (FCOM) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SdWQtOWxoVGhINUpLbDVaVEdQR1FiUGV5LVFHYWN2ZmVLMXRCRW9RUWxlRWxxVXlSQjhqZzdPU0RIR1MzYWp4TXBLRGgyd0d3dUE?oc=5",
-  "timestamp": 1797087740.4492624,
-  "published_ts": 1797076254.0
- },
- {
   "coin": "SOL",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -1358,5 +1328,75 @@
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
   "timestamp": 1797343338.626122,
   "published_ts": 1797337808.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21SHARES BITCOIN ETF (TBIT) Stock Price | Quotes & News",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyNGxGQVVRcmNtaDFCRWhlWEFLWnRQUnc3SE1BTlRoWTBUZEhDOHFoMVVuX3RjaHpoOVBtMjYzWGRkSEdlODdGUWJ6MA?oc=5",
+  "timestamp": 1797346952.3664293,
+  "published_ts": 1797342988.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $293M, Erasing Over Half of Last Week\u2019s Inflows",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaThVc3I3SnlxVXhkUXVLVTFSTXhXZl9BQXVrTHFUUzRPRTBfQVVTZUd5Tkp2Nkk4NFhIM3NqUV9NUTRDSnhjdzUyeWUxQXc0LTlWeHctY1NOUDNQTEhuNURSSjYwX0RqTXJMVkVXekswSjNBX1dWVHdyYURDZFprdG5Qb21GNWt1VXlFVWhLWGJldDdzT2E1VTV5TktIZw?oc=5",
+  "timestamp": 1797346952.3666368,
+  "published_ts": 1797345675.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "21Shares drops ARK branding from US spot Bitcoin ETF, switches ticker to TBIT",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzQ1lfbGpGS2FYTUZleHo5bDltRzl2TkxfSU03VmR3aHc1TlREVWRES296NkgyTVJPUm5pWHc4NlM2YjZaMGZOOVE0V19XNzNDdGxEWnFyYU94ekdCb2g2UUVkTzRvZk1uY1E3TC1YcjhKLU1yU3B5djJR?oc=5",
+  "timestamp": 1797346954.225761,
+  "published_ts": 1797343694.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ether Slips Below $1,365 as ETF Outflow Streak Hits Record 11 Weeks",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vd0ZFbWd4MlJ6M09lMTJaZ3htX1NSTW9KMm9RR3NLVEZscXpDQ1g5cTk2QUM5NUQtYlNkSVQ3M1NILWZ3aXVqajVscjREQ3o0OGNtZXpNUkhsOHViY010enZINng4VjJnRUFUR1k0M0htUmRta1E?oc=5",
+  "timestamp": 1797346954.8328586,
+  "published_ts": 1797320160.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Tracker: The Federal Reserve\u2019s Balance Sheet Assets",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2NrRDdoQ1MwS0paZFliV01BelV0MS1tQkNMSEdJYmYweWctanpzZU5hMllmVUtjQWR2cXBPSVhFeFluSFlMbi1ZVTg1ZS1TYzRMam81MFlRbWxockRRN2RpeEk2OGhpYWVXUVpsX3lvcUx4QUFERERGQVdkeVRndHJNeExJTU9DLS1GRW9GTW0?oc=5",
+  "timestamp": 1797346955.9627264,
+  "published_ts": 1797333340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Weekly market commentary",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+  "timestamp": 1797346955.963056,
+  "published_ts": 1797296977.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Kevin Warsh\u2019s Interest Rate Hikes Just Pushed Wall Street\u2019s Most Famous Recession Indicator to a 2-Year Extreme",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9nV2FoTmgxWHpNZ01GVU51QTdRcjZVYklaekVoUDRkdXhsN1ZYUkQyb19zY2J3QkJsLURvTDZldHE0MjJsRnJCcjdSYkw0Y0V2dDdKQTVjSXZ3YzJYaFJQVmtKdmNVY3ZXVHl6dU9RTXYwaFp4c0MxOU5U?oc=5",
+  "timestamp": 1797346955.9634798,
+  "published_ts": 1797346140.0
  }
 ]
