@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-  "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-  "timestamp": 1797112938.9625125,
-  "published_ts": 1796823605.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Ethereum (ETH): BlackRock Ethereum ETF Draws $242.7M in 5 Straight Days",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVU9aM1JwMGtwME94S0RkTXJ3UVZ2alUwWklLOGl0bVNLdXRsU0UyM0JDOFFsM0tva1AxdTJjcTJVWHhsdU96Sm54MEZSR05kOGJhYkFQV0s4UQ?oc=5",
-  "timestamp": 1797112940.0358129,
-  "published_ts": 1797111008.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fidelity's FBTC Led $197.2 Million in Bitcoin (BTC) ETF Outflows on Friday",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zeGlFS0FEaHQxNF9FVE9iMmhlYUhicElDejlPS3daRXlTZGp0c1pCNW50X2tWc2RheUliWEZMcE16em9NMDdyemZDdWdjRXVlVHhXa1V0b2Q?oc=5",
-  "timestamp": 1797112940.0361493,
-  "published_ts": 1797112908.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
-  "timestamp": 1797112941.0489242,
-  "published_ts": 1797111300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -1358,5 +1318,35 @@
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
   "timestamp": 1797368541.1665473,
   "published_ts": 1797366176.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+  "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+  "timestamp": 1797372147.9479349,
+  "published_ts": 1797371813.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "IBIT Price Forecast \u2014 IBIT ($25.83) $29.30 Upside Target as Bitcoin ETFs Lose $289M After a $571M Week",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUjBKUE9rTDRBbE9aekRQTGllTWM4d1VsbTB6cXBnbXlrVTg4Z2VGclFWV2VzUm1DeHJpb0tCa3g2emhPMkhhLWQ4anNla284NzZ2THJ1UG5ZV2thcm9FcUdaRGh4MHAwOW5hUzlkYkhMcFUxWE0wSS15dkFPcE9xcVBic0o5MnpHS3NSQVJWWHAxT0Y5WWlMbUQ4RjNMcGF2R0t6WjNRQU50WDJpNlQ0Q3NMVk11ZUYwWjVTSg?oc=5",
+  "timestamp": 1797372149.408253,
+  "published_ts": 1797369909.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "While He Ran the Federal Reserve, Ben Bernanke's Two Largest Financial Assets Were Annuities. Each Was Worth Between $500,001 and $1 Million Most Years, and Both Came From His Years Teaching at Princeton",
+  "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMGp5di1kV19LM1dTWnhmSlg0b2xuWm5PZzZyOW5QS2p6ejU2dXZnT1hTR1JkRTNmUkhncTJsdkNiUXRmbXMxMjFqOFN4alVWa0tzRlg0MjdXeGRlRkxtMm9FbVRhSGNzNVJXeVEyN0MyY1ljcnhPRDkwV2FBWHdxSnc3VjFnSnZPVzZlRzdScldic01KUDlaVnZRZDRuS3EtVllPdmZvMzFJeXhQWW43R1hNSkZDVkRPVm1rWndza3hqZnlmaERkOENKN3RYUk8wQXRKNVUtb1VQQV9vMWItSzgycF8yaUg0RUhORWFuSjgxR3BJNWdDc3NBeUJRRzJpX3NXX3NYamdOR0ExWWxRLVptR3hQTEtPRlEwWlZJWHRVSXFLWVVKSEx5RmRfbXVRWjVuaDZyZTd5NnVubktnaUxlUUcwQ19rUnJ4czdxMDFROHFzTUpURTFuZmdsZXBf?oc=5",
+  "timestamp": 1797372150.4009132,
+  "published_ts": 1797368460.0
  }
 ]
