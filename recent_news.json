@@ -1,35 +1,5 @@
 [
  {
-  "coin": "SOL",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-  "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-  "timestamp": 1797094938.9248023,
-  "published_ts": 1797091953.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
-  "timestamp": 1797094941.475613,
-  "published_ts": 1797089342.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve retirement savings data shows 7% of U.S. families have $1 million or more: How they did it",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLTRfakJVSVJmT08yVjRETFlSWWtRNXJ6eHJKdjVONzBIUWxHd3h3bjhvbWdCRjlSQXhZREtwTHVJU3VFU1FLQ2RZZVc2WTVvN1hOQUJsYTdyRnI2VFM0cGhjX3VZZkpLYU9VZUd3MXVrZmhtRVp4ZVJ1WjNUNk9ZNm04U0JxWmhCTDBWcUhkcm9meTMzZnJZSjhlSXFpREFzRkMydmVvZzJrQVAwZmtWaXFIM0dtdWhvSTRUX1pfQktKTlV4YjdVNU5JQVRxOUdPb1d1dzBJSlBiUlJiMVRUZGdRd0tTMlZxNmfSAeoBQVVfeXFMTy00X2pCVUlSZk9PMlY0RExZUllrUTVyenhySnY1TjcwSFFsR3d4d244b21nQkY5UkF4WURLcEx1SVN1RVNRS0NkWWVXNlk1bzdYTkFCbGE3ckZyNlRTNHBoY191WWZKS2FPVWVHdzF1a2ZobUVaeGVSdVozVDZPWTZtOFNCcVpoQkwwVnFIZHJvZnkzM2ZyWUo4ZUlxaURBc0ZDMnZlb2cya0FQMGZrVmlxSDNHbXVob0k0VF9aX0JLSk5VeGI3VTVOSUFUcTlHT29XdXcwSUpQYlJSYjFUVGRnUXdLUzJWcTZn?oc=5",
-  "timestamp": 1797094942.0052364,
-  "published_ts": 1797091058.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1418,5 +1388,15 @@
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
   "timestamp": 1797350539.4671519,
   "published_ts": 1797345290.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs post $293 million in outflows, $532 million over three days",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yeXpSZlhFcDl0VGFKZlhsNko5X0lCVEhhdVFOTjBpdXYzU2xmRHZfR3dDeTlGaGlKT0NIcDRFY2QxQ3ZfbVFrOTNEYl9MZ0FFUXZRdVJUWDkwTmU1OWVtVDZvLWw5Y1RYdVRzSVRQM2hOVHlZZVVyN21mbw?oc=5",
+  "timestamp": 1797354147.6553,
+  "published_ts": 1797346889.0
  }
 ]
