@@ -4,46 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Hyperliquid\u2019s entry into crypto ETFs reveals who decides which tokens investors own",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zNFZmMmpIODJHUFZ2bDAyUHR6Tlc4X25Bck03dkRoaHpGQXppZjdvUXQwbVhVU01sMUJfaENVckl2a0FZanQ4V3NDMDlaVTJpNFF2WmJwWWVtaHB3dHJTUWVPWm55UkdB?oc=5",
-  "timestamp": 1797109339.666357,
-  "published_ts": 1797106250.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slides Below $47,000 as ETF Outflows Resume and Fed Tightening Weighs on Crypto",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTC16NGtKYUNZdmEyakEtVkFoWDJ3MnhrLW8xdkpTUnFSMC1TQ20tcnVXQ2p0S1M2UVJOb3l0cUVNdjJRcmtkb1RxaFlydHJGUkNOSkktWWVIM2xxNTdKMm5mbF90MHZoblh3dEM5eTZLSXp5M1E?oc=5",
-  "timestamp": 1797109339.6666827,
-  "published_ts": 1797105900.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation (XLRE:NYSEARCA)",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnYwMHJPMnFBYi0yVDhxZ3FYVXdIWFlrOEFNUW1TdEhUWXhULWtqdDFPNDVlZG5yZUdsWHJzcVN0ZVROOVVNSmRibnpGVHJwbkRzRS1YazlqWl9fRnVfUzZFMEFQcVc5YkhUdXZnc1lkU0JZZUprODBpLWRfVWZhbEVkZkFpeGlQLVlpWG9nSzQtYm9GZWhpaXVnXzRlQTdLQnFieVBCQ0w5d25rbmpCb3ZyZGZYWjc3SnE2X1BLRQ?oc=5",
-  "timestamp": 1797109340.7566664,
-  "published_ts": 1797094859.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Trump says Federal Reserve is 'absolutely killing the market'",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTTdIVkNWaU90RFZtSlNsSlR0UmpIaGdGNlhFUDZpU0Q4NVFfVWRXT0dKYkctRnlpTEM2MkRZWWtaTnhmZF9ScW9DRDE4aTdBTTJTNFln?oc=5",
-  "timestamp": 1797109341.3068185,
-  "published_ts": 1797104283.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
   "timestamp": 1797112938.9625125,
@@ -1388,5 +1348,15 @@
   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
   "timestamp": 1797364942.220095,
   "published_ts": 1797363902.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
+  "timestamp": 1797368541.1665473,
+  "published_ts": 1797366176.0
  }
 ]
