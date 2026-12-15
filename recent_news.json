@@ -2,56 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0l4ZkoxVllxc3dKcDJtS1FVWDV4T1FsekNEYmZzalNsM3pHNjdORUctWUJMdk5wQncteGNreWNhdDYwZzN5VFJZWmNGNVVNTVVSbTdHbndmUnR2d1h2NEd3clhGejNzbnVMMS1nbXBOeGxTN1VtOTFHNjZ5QVpCVkRXeXo?oc=5",
-  "timestamp": 1797098631.7822852,
-  "published_ts": 1797091232.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Triple-Leveraged Bitcoin ETF Drops 16.5% on Debut",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUV9UTGlKN3RsVHRPNkhLR2FJU3RnWE11blN1YnI4SFpPVWRzR19lNWRMZFNaWm9rUXN6SWFDYXFMNVEzLWZHZG9KMUQyZWNjTnQ3UUowZmFHdjI5RVpNaTBPRDRYYWh1aGxnbzFkRWE5OXJaTGxnRk5MVGt4OVlmTHhR?oc=5",
-  "timestamp": 1797098631.7824445,
-  "published_ts": 1797090720.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF BITH counts the 72-hour weekend as one day",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmxWQUlLY1hCWlhPNnRURDIxQmprNGJRd3dVTkgyX0RNS2QzbFR3Wk16dTk2Rjd6SWQwUW1HR2NUOHF4YVZzVHp0S01TazlLVHdjblN4S0xFM0NwM3JTSTNhUGxvRWtXU0lUWU9PUERVcFZwakdlc2NCVjBZV1NhcWlJemtSUjRTbFp3eQ?oc=5",
-  "timestamp": 1797098632.2942579,
-  "published_ts": 1797094931.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Shelves Bitcoin ETF; NEOS Payouts Drop",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2hxOU1hS0ZTcHpXNmhfV1RXd3liOS1zckdZbzlhYXJDYzVXZFVfWUFjTTA1ejFBbmlyOG5mVDNlLVhKZHFhaTFJZGpXNG90Y0dkU3N0SnhhcmtpWUc4aFl2aDhEeWM3R1VVVkVEcDk1aXlmMTg1TFh2bTR0UE9Dc2FXUDM5X0FHMUFZSGM1dks?oc=5",
-  "timestamp": 1797098632.2945583,
-  "published_ts": 1797093420.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "US Spot Bitcoin ETFs Net $809M Inflows",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1c1Q3pzTmVqc2VaT1VQQ0RSQkZVNWwxNDFmYVNQaUNEOFNLV0FfYlptemg2bkFqSFc5S19FOGdabFd6OGtoZGtxaFNpbEVoZGlqQjFSbWJ5VkNsSEV1LTBSQVZ0QVBpMjNQVXlHYzF1TUs1YWZxUTVQSjZQMS1XZTMtbUJ3c3pYV3JKblVHdW4?oc=5",
-  "timestamp": 1797098632.29476,
-  "published_ts": 1797092100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
@@ -1418,5 +1368,25 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1Z6ZFZrR3ZBcm51QjN4X283VnpCeUY2QUFOajV1MXZPZkV6QzNrdkRtR0E2cEJkT0RZel96WWR3Z0VTNTBpaVJHX1ZZeWNmMXRKdXg5UERsUE1abml4RzhEUXRKZjQwa0k2SFdYX2R5YnVDV0VZLTZqTjZ6QmRILVl1RWFXSFVGT0RkQTB0S3hIRDFmYzJnODBYSjRQM29kempBSDFDQnZULWw4RW9kSExBSFM?oc=5",
   "timestamp": 1797357743.5267992,
   "published_ts": 1797354621.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QT0d0VWQ4R05FZXNsVVp0MmtqSUdpdTRiN3UxelQyaXNOY0NETEotbDVMdk5iU2M1RUdwQ3VFaS1aZXJTWWNERlU3T3k3NkpKYXRPUkhvcW5FeFJuQnZQUTAzMG45UDNKczd5MXNmRQ?oc=5",
+  "timestamp": 1797361338.5211215,
+  "published_ts": 1797352515.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Own a Bitcoin ETF instead of actual Bitcoin? Why the crypto tax loophole doesn't cover you, and the costly",
+  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0JhbTdIS1ZSRWFzU2o1aUdFeXpEejF1bnBKZHVGZDh3QVhEYlozU3o5bUxyc25Kc1RBRHJMeENYZnZJbWxpaHZwazVHcUN5d2dQQlRrNmJtankzYlI4SlpIRGM5UzJ2Z1VEb1pVb0E2R2R1NFpJWDhhQVduMVNBWjdYTkgydy11aXJ0cVVSS1hQcV9tb1V1d3hHQTlRS0VlMEVicW1aODRia3BWZTVjeXpuZWtLZEstNmJKaWtqTzFhVm9EZHhWVnhHajhqUGE5LWlWc0tlamx5QkkwY0cyQTBXQjN5MlJkSjFtVlE2UG5mS0EwelJMbEJaWV9xR1Fac3pFNDZYSExUY3VvOE1BVnlGNk9aNVIx0gGeAkFVX3lxTE14VGdQUDhSRUloVmg3U0RXSUVfelJqMElEVVgwV3FQQUJJTFBITGloTUJiaWtLeldJSFZqZnZBVFkxWGU0NnR4cUhsY1FtSk9hVXBzbjFDUTlULVpPR21UV19US3FrWEZEMDQ5aXl0SFhTY2k1TkJjenRoMk9Kdy1wcklvalA5MEJHY0dQVjRqYWJyeVNuVlJjZ0dma2V5SmdIalJIel9xSmtnZHFFTWhFeHhNT2JLdUoxaXpSVXZmLThrdnNxRHR0ZVdhSFowekFFQnRsNGU2UGpYQ21pSl9Pd2htamZHdWpqV2psZi1tUGdDSWdlWlhnZjZ2UWlUSGM4V1Q1TVNvRHFPd0lHUm55Qks1X3JCc2tmWTJnUlE?oc=5",
+  "timestamp": 1797361338.5215027,
+  "published_ts": 1797359550.0
  }
 ]
