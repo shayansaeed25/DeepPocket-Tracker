@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US bitcoin ETFs take in $571 million for the week despite Friday withdrawals",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVlGMjBMaGJVWjRuLXA0Y1lJdGJ3bHZlajE3YkhvYWxyamIwdzNlazgyUDRCRU1xTm9PT3JKS3lyY19CSkczaTVBbWQ1LTNES3c5cmVXLU1xajhkOTI2NVJnQ2xaam50WmdfeXRzMzhiNHVSbzhsTkdYUU5YMHdobQ?oc=5",
-  "timestamp": 1797199341.935079,
-  "published_ts": 1797153231.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1498,5 +1488,25 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObURFVTVDeHhFSVJCa2xSYVFOdk04aGFFQTlxd2trUjhwNTlhVlVVOXRUNUl2RGVWRnlvWDRjR3hIU0FtWndSMU5wbEN3OFRseHplOFdsdUJzOVBJNEhTMnpDVl9RRE5wTEN0eUcybnM0ZnJyOUppeWlLQnJva2gwYklzRXF0d2RIMHNGR0dCTFlNaVAySEJ0d21zSlJfOGYtT0REcXlrS1JkSmRWemN4YURMZjByaUVzbng2cEdR?oc=5",
   "timestamp": 1797458210.1097393,
   "published_ts": 1797456125.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs\u2019 $809 million rebound",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ1ZtUzlleV80TU83MUFVdVg2M3FtM0tjQ090cElPdi1sUGZTOGdNT21SNkNpYThZZ1hUZ2xzS2NaMmlxOVVUbmZCaEg4SmE2Szd2RmFjRzhVT1pEYmdrbWszYlNtakVuU1FnVlNIQklyaVMxbkZWcmdJbk9fZEFWSzFlMkNTV3U2VjZ2SDB1T3NINDF2bGlxbU5kdVZaVk5venBlcVpR?oc=5",
+  "timestamp": 1797462137.6777465,
+  "published_ts": 1797460222.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
+  "timestamp": 1797462138.1811907,
+  "published_ts": 1797396868.0
  }
 ]

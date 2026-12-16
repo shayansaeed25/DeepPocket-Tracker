@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797458544.2344012,
-  "score": -39.1,
+  "computed_at": 1797462144.2261286,
+  "score": -38.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -80.8,
-      "note": "1h ↓ RSI 48 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -81.0,
+      "note": "1h ↓ RSI 47 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -18.3,
-      "note": "133 headlines · 10 bullish / 18 bearish",
+      "score": -16.1,
+      "note": "133 headlines · 10 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.5,
+      "score": 2.8,
       "note": "S&P +1.2% · DXY +0.8% · VIX 24",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -78.5,
-      "note": "mcap -5.2% 24h · BTC dom 53.3%",
+      "score": -77.0,
+      "note": "mcap -5.1% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.0,
-      "note": "funding +0.0093% · taker buy 51.7%",
+      "score": 8.7,
+      "note": "funding +0.0084% · taker buy 51.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
+      "impact": "Bearish"
+    },
+    {
       "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
-      "impact": "Bearish"
-    },
-    {
-      "title": "IBIT Price Forecast — IBIT ($24.92) $28.85 Upside Target on $777.8M Four-Day Bitcoin ETF Outflow",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -26.1
   },
   "intraday": {
-    "score": 10.8,
-    "status": "BULLISH_BOUNCE",
+    "score": -2.4,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 48.1,
-    "btc_3h_return_pct": 1.33,
+    "btc_1h_rsi": 47.3,
+    "btc_3h_return_pct": 0.29,
     "btc_4h_rsi": 37.6,
     "btc_4h_above_ema20": false,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 6
