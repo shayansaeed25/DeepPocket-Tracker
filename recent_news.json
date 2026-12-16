@@ -2,76 +2,6 @@
  {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-  "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-  "timestamp": 1797163347.062718,
-  "published_ts": 1796843407.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF BITH fell 16.5% on debut; issuer warns a 33% daily drop could wipe it out",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WWhfbUlvLTRIM09jRVVqY2Rxc3l3cEFhUThVdmxNVllvOEpqLXV1VFBvWmtBZUZnWEhZdkFVOVdFX0wydGw5Z3U0S0lpTXFrcVZJYTUxQXYyVm9DRENpeXVxME1Bc1ZMMHc?oc=5",
-  "timestamp": 1797163347.5857334,
-  "published_ts": 1797153717.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
-  "timestamp": 1797163347.9836187,
-  "published_ts": 1797159606.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWdBM0JabnlVOFZESFhrX2JsTnNtRGdRZFRzaFNZUjJZenk5M1FmeWZoa1FVSFhRLXRidGkteVgtWEYteGotaldlb2xfVUFuaFczM3VESEJtYjZxM0pESVRRYk43ajktc3hrZDNMNTJuQUtQa0VWd1c0MUY1U1JCN2hVU1VIYWhBTDBDSl9SakZ0ZjdWV2xyMXk4MXFPWDFmdVE?oc=5",
-  "timestamp": 1797166940.8142583,
-  "published_ts": 1797162494.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The 5 Best Crypto ETFs to Buy for 2027",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3Jpdjc0al9xSHltOEtXY1RyaWdtaUNGRDRpeDRQTnBfU3VqRDA3WkxWOEtOQ0hYX0FVRU9ldndvVkExUmkzbWVWejdFZW53N3RKXzlwNHJscUowVTlaaGVKVmtZejNjczZxd1luQXhQU3JhUFVnaXlVRm81TVdvMmRWRQ?oc=5",
-  "timestamp": 1797166940.8150895,
-  "published_ts": 1797165122.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Stalls Below $49,000 as ETF Inflows Return and Whales Sell Nearly $2 Billion",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lc01ZMkdYbTVveVBlV3llRDktS3BvMmxXOHVDWjZTSnNLNUExQzdKM015TnFtblhlbDlxOWtUblFXdXc4blU2T0puQVNGM25zRV9xZGRwSGY5ZG54a2Ixc3hFNW9mcDNJMmdqT3JheElBNmlDQkE?oc=5",
-  "timestamp": 1797166940.8152602,
-  "published_ts": 1797164700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Pulled in $570 Million after Six Weeks of Outflows, while Ethereum Funds Stayed \"in the Red\"",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDhWUW9lMjNRU1ozeUxFeVZoN2gwVVlxbXV0NkNPMndob0FJR21QT3F6N1FVazhreTkyTlZOdjBlVW40RHpVT21tRF93eWQ3eXZHelRxRUJfYXFpSmVlMVdUTC0tbXo5OWd0VzFWX2JObnd5WktWaFFncUVHMmFta1Q0VG5JRFB2VzFPOVY1YU1fQU03N2xRX193amJBd2R3dHN0WnhjQjlWMzF1QzJVak5MNWxJbU1rb0l6UkFfWmcteEtoN1E?oc=5",
-  "timestamp": 1797166941.5795527,
-  "published_ts": 1797162896.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
@@ -1488,5 +1418,75 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudzZKdVRtN1NXMmRmN2ZfYV9KMzFPa2RHeVVxWHFGb2pBQTlrbndBMWNESU9RVnphVkFNaDBKeVJZZ3oxV0FCX05HeExLcEFFRnU1OWFKNnU?oc=5",
   "timestamp": 1797422538.548102,
   "published_ts": 1797420256.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+  "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+  "timestamp": 1797426142.5125985,
+  "published_ts": 1797426000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase launches tokens tracking BlackRock\u2019s IBIT and 10 other iShares ETFs on Base",
+  "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+  "timestamp": 1797426142.803225,
+  "published_ts": 1797426000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
+  "timestamp": 1797426143.7310658,
+  "published_ts": 1797424968.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US spot Bitcoin ETFs shed $777.8M in four sessions, erasing most of prior inflows",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDU4UTFsRUpnYmZ6amZPNHNQSnExWWJYb2xhV1ZfejZWUXlLeFBDSkZGNUwwOFpIT1A0aDZmLUxJMWFnNElxbkpJQlFNV2lQSHNZVXF6SzFYdzBzMFowd2hqNkszaVUxNmtoOXdCZUVXUHhRcFdMOVhUbk5mTXZWNldQR1VRTGROT0lXSVdhR0RRa1AzaUFuc3VDdFdnMDRESHBERDh5RVlHUQ?oc=5",
+  "timestamp": 1797426144.22053,
+  "published_ts": 1797415335.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin Trust ETF (IBIT) options chain",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3d3ZThpdm4tOU9tbmVaVXpQdFpRMUFYZ0huOWlacmJXNUdDWjdIai1SRmVkLTAxWnRFNC1mYVRuTDhITTJQUnN3b1pfcnUtUWwyZUpBcFRtcTdkdF8wVjNfZ2FKMEMtUElXRmUzZkNxRkFyUXoxTmZNUnUzN3VmZ2otc19FZ1RuZU5TX3RpcFZBZw?oc=5",
+  "timestamp": 1797426144.7400255,
+  "published_ts": 1797409098.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price drop coincides with $777.8M in ETF outflows over four sessions",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6S1N5aWhIeGFVbFRtdUgwN2p3VDVPVENaXzkxNndYVGZJTWdyRUNRZzlYbXBRTlNKVHBwNU5XTEN5TVowRFphdHpuNTkyMWRqYkZHTnJsQ21qdnkxS3FodnJQN0ltNWJIN1Zn?oc=5",
+  "timestamp": 1797426144.7403443,
+  "published_ts": 1797419990.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WY1cydmNtVkVSLW11cjJnei1md2NBV0pHMVZ5ajkyaXRjVU5GTFBmSWZyLV8xcVJKTUNyc2p0cE53OGtZU2NEQXA4WXNhMHNtZzlRb0VSVkxPNjV5MDB2LUR5VlJFby1DdkpLV25iTFVyMjZOeUxz?oc=5",
+  "timestamp": 1797426145.357245,
+  "published_ts": 1797423547.0
  }
 ]
