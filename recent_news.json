@@ -1498,5 +1498,25 @@
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3RzT1p5TTFaeVFCdzNuYmVhc0FwXzVQZ195UDZDaGRmNll1TWJaSHNkcFV2RVppbnBjSFNuMldTRi1nZ0k5Z3YtU2t5eUZad1VkTk5CdElrU2FKdlpHeTJGMU1fNXV4czhyczRNUHVjS0ZkcDNCNVVEajA4S0dNaVFiNVczMFVUc3UyWjEtMmhQRG8?oc=5",
   "timestamp": 1797451339.5084608,
   "published_ts": 1797440534.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVy1yYzIwcExXLWUxWGJQUjZ2TFpmMEo2TWYyRzJ0TFNkTHVBZVp3U2N2RVlEYmoyS1h2Vy1sUGVlQ2dGOWVuWVctd0NOSE5veW9NbEFyWEdXY1MyQ1Y4Zl93WS02M3VBZW93VW5ZN1Zxd3R3cHFOLXRPVWVnT0U0MWVfQUtTd2pwZXJ3S1JwdUE2RVptSFBLQVFISV93ejRtTVkwcFhMNDQwMzFMVUFuZw?oc=5",
+  "timestamp": 1797454939.8620815,
+  "published_ts": 1797434895.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+  "timestamp": 1797454941.0817866,
+  "published_ts": 1797447412.0
  }
 ]
