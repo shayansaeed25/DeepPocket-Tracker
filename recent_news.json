@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
-  "link": "https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/",
-  "timestamp": 1797188538.056018,
-  "published_ts": 1797186319.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "10 Best Crypto ETFs to Buy in 2026: Bitcoin, Ether & More",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSMkk5YjdOZC1kcXZ4cV9JeGxwdW1OUFFnSzhDLXZrWWhQMFB6Wk1uc091N3VOQWFhZDA2ZXJadG5YbktLTEIybDN3cmZiSzNmMEJZ0gFTQVVfeXFMUFIySTliN05kLWRxdnhxX0l4bHB1bU5QUWdLOEMtdmtZaFAwUHpaTW5zT3U3dU5BYWFkMDZlclp0blhuS0tMQjJsM3dyZmJLM2YwQlk?oc=5",
-  "timestamp": 1797188538.5416706,
-  "published_ts": 1797177990.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0pHbnVNVnphTU5kWUstZmVxMTdXUGtVZXZxd3NmZXgtTndRTGItQk1zSDMyNUVhNmJlX2hzS0dDeUNXNC1Yd0ZEVE9MVE5QbURzV3FUUUpucEl2VVZwVkhsaXMxUUhXX2VES1dOSUN0c29IT1pCV2FsaE5kYXVEYnNvWDVPUFRZTFNtZ1BRWW1Kdw?oc=5",
-  "timestamp": 1797188538.5418766,
-  "published_ts": 1797173564.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Block Reports US Spot Bitcoin ETFs Add $571M as Fidelity Draws $606M: Guest Post by Coinlive.me",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40VjkxWGJ3MHd1Znd2MnQ1N2JCTC1fblIzMlJaUFpyUS1KSWU4aEZOY05lNTl5VGdIRlpjNVBDT21NdnI5Y0Z1UDd3THJxbDVac0lyNTFzQ0dQeTBGTjd6dEVhSjgtMXc2MGFHbUJObkFKejJCTlhybU13?oc=5",
-  "timestamp": 1797188538.542063,
-  "published_ts": 1797151068.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed\u2019s Kashkari reaffirms commitment to curbing inflation after rate hikes (US10Y)",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtTdGlpNDBzMUVST2ZpdUdRRVRnRFNrUWR3TVAwMzFtTDhaWF9zNndhNUlVOUFwaThMVDUtQWE1dkVnOXRWWVBTQXZuUi10cl9TOGJTQTlnZ3BDRWc4Sm1wZk1ncXRHNWV1T3NfUTBMRFN6eC1yNzRoVFppWGdaYlR2eDFfbVhkX19ocXY1SlZEbXhKZzRwbkpJZm9IWUxHanZHbDBEemo2ckhOdW9QMw?oc=5",
-  "timestamp": 1797188538.9549496,
-  "published_ts": 1797184290.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1538,5 +1488,25 @@
   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
   "timestamp": 1797444142.5693772,
   "published_ts": 1797440402.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0ZjQVNjYV90YjNfb1Jabi12TDZRT09ZdjZydW1nRG1nRUNHMTg5LUFLcDdMd0dzaE04ZFFpVllZUUllbzBEXzJJTzQyS1g3T2xDRm40dkMxUDg5NjZSUHlQR21HNFVNOEMxZkYtME5ObjlUbk1FT05JX0htR3dlZTBpQ21EbU0?oc=5",
+  "timestamp": 1797447737.996455,
+  "published_ts": 1797435393.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($43,956) $51,000 Upside Target on $777.8M ETF Outflows and Fed Hike Bets",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGQ2NGtkblJmSy01VkNfaFhOdlc1S1NKLW93RlpZRkVfRXU1cXJGeTlvTjltQmlHaDJKYmctZ1FYUWpPTnJUbnJ6bkpXejRSNXBJQ241T1ZFSnpZYVg3Y0JBNmdVSXhteXJBSjB4UDFVRXI5dXBzeFVDaUQ0OGdkUzZrdFZBSkh0N2hkaXlaV2J2T1h3LVFuT1ZYZllQWGRUZ0tnTEMzVEJ3X2t5ckJ0LS1SMF8?oc=5",
+  "timestamp": 1797447739.4101198,
+  "published_ts": 1797441132.0
  }
 ]
