@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "Bitcoin ETFs lose $197 million as the price sits under $50,000",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWZqazhDR1IxdXBlQVoxWUE4TThDM2hvWG55WWxaek5JcWNycGQ2OUxuSk5fZ3hxSkZESWFUN2NpSVZncURkTVlRdUxseUstTGRVVjJEc3E0czF5ck81UjkzdUdXb1loN0ZELTJVeW8xQjBvVXkzTm5vbXVSbklQUFFVYmxWVkZEOHBnSnN1dWc?oc=5",
-  "timestamp": 1797152541.1746151,
-  "published_ts": 1797149220.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
   "timestamp": 1797156142.50299,
@@ -1398,5 +1388,35 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM0ZnQ0xnMTl5dFd5c05WWVI3QUIyeXdqREo4T1ZYMVBPYUxuQWZKRF9sS3B3QmV5aU5BTVgzVzhYa0c4c215LXNab2hhdHAzaUZYZloyLVpPWXIwRmRLek85bjFVTFgzWUpSWW1UM3o4RU5fT0dLTllUemxrZ3FGVDMwVF8yTWdmVDN0X0w0czQxRmZYako3aC1WZ0hpTTBPbjJWb3lPamFtQXl2aFNZ?oc=5",
   "timestamp": 1797408144.0828362,
   "published_ts": 1797406159.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) risk",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aakFINkdHYncwV0JORnlnMzVNUTM1bnFKSDdYamp6MHhHRGVhb1BUVlM0Q1NiRnJGa2Fxbmw0Y1gtYV9LR1RqMnpuTW9rY3hVNGNpaUNQTzU?oc=5",
+  "timestamp": 1797411739.7183511,
+  "published_ts": 1797390145.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin struggles below $45k amid ETF outflows, bears target $40,832",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkV6UnA2RGhoWHlCWDMwZlZTRTNMWGZSS0FaQi1yOGNQMnZUM0tsYllZN005T21aeTBmblNKYUY2R3BueEpJX1lVZk5fM2dXdWNtc2VxMzdsNUNtWGFlSXJ4TlhTeWQ4bjEyTVdrcm91ZWhMLUlHTE5BaGladHdDMXlVVlN2WTRHbWE0cFFweHpxNmVVa1kwSTJSV1JjU1ZrUkE?oc=5",
+  "timestamp": 1797411739.7186081,
+  "published_ts": 1797399180.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHF0LThCU1BKT2J1enowcmFwVmdYSE5ySWNmeVdLRklJTVB4RHBTeGpRa0VuNExVYUhmaXlDWDRfRFBQUjVNVGc3UDJEUFMzTjBldUJpNktUbUdILTlocHRGNTQ1Rm5DYU93QnhoRXFxM3h1bFlyeTNsVEl0X3c3X0txTnQ3NHV3d0l6eEEtVGlOTHRvbnB1b0V2TWpFVWJzZWNz?oc=5",
+  "timestamp": 1797411742.5980427,
+  "published_ts": 1797398503.0
  }
 ]
