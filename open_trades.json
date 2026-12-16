@@ -123,11 +123,11 @@
     "created_ts": 1797437033691.4675,
     "position_size_usd": 100.0,
     "quantity": 0.23880026745629956,
-    "last_price": 419.6,
-    "checked_through_ts": 1797440460000,
-    "last_checked_ts": 1797440460000,
+    "last_price": 417.75,
+    "checked_through_ts": 1797444060000,
+    "last_checked_ts": 1797444060000,
     "max_favorable_pct": 0.6328207087591853,
-    "max_adverse_pct": -0.26984430222560807
+    "max_adverse_pct": -0.5229725857292866
   },
   {
     "symbol": "XRPUSDT",
@@ -265,10 +265,10 @@
     "created_ts": 1797437035405.9583,
     "position_size_usd": 100.0,
     "quantity": 138.73473917869035,
-    "last_price": 0.7239,
-    "checked_through_ts": 1797440460000,
-    "last_checked_ts": 1797440460000,
-    "max_favorable_pct": 0.2497225305216455,
-    "max_adverse_pct": -0.5271920088790294
+    "last_price": 0.717,
+    "checked_through_ts": 1797444060000,
+    "last_checked_ts": 1797444060000,
+    "max_favorable_pct": 0.7769145394006749,
+    "max_adverse_pct": -0.6936736958934597
   }
 ]

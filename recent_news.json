@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWNiZUhFc1RzWkV5Z2JkN0E3Zk1UQkMyVWxOU3lWWHN0NFJOSVIweWJtTlJZNThoc1EwSkM0UjlwemFCT3VjRV80UFJkYTh4a3NiY1pUWTAzb3d0d0JsWmd4ajlGd1VIb1d1RnpqWkMzSFhfa2lYZU1oY3RHV3FmdkpRSXZCSTU0Ty1BbTM1RG0xTi1nRGE2bTM2UEdEd01nR0dQeUpRSC1Hdw?oc=5",
-  "timestamp": 1797181344.197297,
-  "published_ts": 1797180817.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Finally Break Painful Streak, but Ethereum Funds Keep Bleeding",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGNQZUJhTUM3Vm84MlcxLU9KbEZCTlZjNWRzNDMxUDNoX2F3OUM2bjFkcFBWR2cwZGo0bG94bGJnWVFQSGJSbUN6WDJ2Qzk5Y09JUVNGaVFLRW1naFduc2tlc3BUNHRBT1FQSTYxQ29qNzMzS1FZYlhlYnZQdkZrV2VIRFh5Ty13cFJSUkVpY3dYbFdaZ1QzbjV2RkRDamU3cGc?oc=5",
-  "timestamp": 1797181345.3280115,
-  "published_ts": 1797179880.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock's IBIT Forms Second Death Cross as Holders Face 40% Losses",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2Q5T2gtWEpocmxINmE3Sl9qMmptd1V4Q0dMTFpzOHFfQldtdVF0T2l6Q05MYmhjcUxGdVpzbHBhblA1dzFKeDZyVXlUMHdGVmpNcWxmc3lYZVlMcGtrYXNOc3lqdlU3c3BqWWFzU2xGT1l1REJMQk9VYndYUE1CZ2xDdFpmVHpySEdzc3ZuaFZodWp4aE9fbkZWZmdFNHc0LUlwcFF4TUh0cVhUR1lGU1pTM2NVV2ZEa0d5dm14WUdMQkhmamlRNUFR?oc=5",
-  "timestamp": 1797181345.9212837,
-  "published_ts": 1797164805.0
- },
- {
-  "coin": "SKY",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Week Ahead: Inflation Data, IPOs And Listings, Global Central Banks\u2019 Decisions In Focus",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVJKSDY0X0xYLWhHZzNXWml0WjJZc2hZeFV1RlkzWUJUMHQybUd2N2xZVTBSMk1ELVUxQjBTWk9HM1M5dW5qeHhkd3dGdko1MEQyU0VSWXc5X083S2xETUdPMTM1TEhtWmptZFZfcVZzTmgweXhkM1EtVkwyRGRwZjRNZGRHdXR4Vng1Q3V4aVpvSXMtb2gyUmFRcWFsWGltS2ZfdXVUNnFvdUtl?oc=5",
-  "timestamp": 1797181346.8539186,
-  "published_ts": 1797165675.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
@@ -1558,5 +1518,25 @@
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
   "timestamp": 1797440541.6796134,
   "published_ts": 1797437508.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin $40K Crash Bets Surge Eightfold as ETF Outflows and Fed Tightening Weigh on 2027 Outlook",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RdHNMSEhQQ25haTdJa1NCeG1XWmNYQ3M2WUVWZWJpTjNYNkpaYnJZNE04TUF4UGNob1pJRnpuckN0TW5oa1hMTmpLY0RieEliMHhsYk9VLVEtTEN4MkVHb0Fjb0tLbDViMThPTk03OWtpQUtmNHc?oc=5",
+  "timestamp": 1797444141.4522333,
+  "published_ts": 1797443700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
+  "timestamp": 1797444142.5693772,
+  "published_ts": 1797440402.0
  }
 ]
