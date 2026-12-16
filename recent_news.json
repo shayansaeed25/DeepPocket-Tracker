@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Trump Blames Federal Reserve for Stock Market Rout as Bitcoin Falls Below $47,000 and AI Funding Concerns Grow",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1JRVWwxQ0ZGbFJzUmNaeEhsTk41RldMOUk3dDJab3FzN0RLZjQzM1FrRi1PbU51MFdmVEVqVy1kOVcySGRTRmVrQ1JHRHRpN1Byb0t4SWJZZmF1bG9YdndKd3l1QXlTb09VYVFTM1NHMjViaktGUG9tQ2h0VW9uc2JYVk50Q1JWM3dpRlM4OUdBLXFzWlJGYmZqMUpxdUNmSW9pTTVGSUxjaXRoR05YemNXWDQxeUgxZzh1cTBqUFdMTk9Xck5sUGZnc3prZw?oc=5",
-  "timestamp": 1797116542.0199037,
-  "published_ts": 1797078135.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1358,5 +1348,35 @@
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
   "timestamp": 1797375740.0580509,
   "published_ts": 1797372120.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Spot Bitcoin ETFs Snap Six-Week Outflow Streak With $571 Million Weekly Inflow, Then Bleed $289 Million on Monday",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQckZ4MDRJYmI1b0tvZmxkZ3N0dVU4cXdKcVdGb1JlNnNiZG5FOFFWXzFCTHB2dE9mM19lZmpLMkx6U1JoSFU1UHFQc1JZUWJOWkdOSFNJY1F6NTlnbnRLeTI4RVN4SFFaaWxDREpwbFJmaWJvWmtKazlWdHA2NzhYdUZUQjNCSjhnVDBxNTdRNDNtM2Nzb0lVc01zRVNKcmVBUjhWUGRLOHlNc3lRWFh6NDI1VFVNcTdBZDJ1cFpQLVFPMWU2dUlPWjQwTWo1YjJlemV5Qi1SdGNYU1N3WExyMXJB?oc=5",
+  "timestamp": 1797379337.6659896,
+  "published_ts": 1797371100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "CryptoQuant CEO Ki Young Ju Says Bitcoin Perpetual Futures Leverage Has Unwound to Pre-Spot ETF Levels",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HNWVlQXlEb3k4N1BTd1JjUDJiU2p1WVVJVlpmRkRyQ0NOY3gzN0dXNUg3ZngtbzNOdjIxTGZCemJqb3Y3Yzgya2VEQkYtR3dZT3I4ZA?oc=5",
+  "timestamp": 1797379338.154726,
+  "published_ts": 1797376840.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+  "timestamp": 1797379338.6777465,
+  "published_ts": 1797335289.0
  }
 ]
