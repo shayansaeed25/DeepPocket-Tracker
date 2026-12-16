@@ -3,36 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF outflows as price stays below $50,000",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTgyUkJaTkR1VlpEczRFR1g1OWFuZjhPb3hvdDl6T0dhZXVBTF9pYld2eXg5czhCdWJUMFBQWmFZVDd5c3lSSUlHMFpyd0x5YWk4aUdIVlJFNVA4c3ZfRHk4UURsUllleGJwdTVvbHczZzZZdHNDSFRGckdCQmxyaWg4Q1RNc3M?oc=5",
-  "timestamp": 1797195743.4947739,
-  "published_ts": 1797195572.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Pull $571M as Fidelity FBTC Takes $606M",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0JfVk9BWTAzbWlsM2ltUzNjT1hFNzR5VGNINkdLcWFVRHZvN3NZbXk1OG9lNEJjTFNnVUpfZWhLeldxMktoWEc1cjJyVlhMdURKS3FNZlJubHRJcENJRW9SbDFqZXJ1VVlsbGlXZkh3RElwclYyLU9fUEhqMERZU3FlVDVZYVlsRjlOSDZkZw?oc=5",
-  "timestamp": 1797195744.330691,
-  "published_ts": 1797172726.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Wall Street Sell-Off : Stock Market Drops Sharply Amid Sticky Inflation and Fed Rate Hike Concerns",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5",
-  "timestamp": 1797195744.7610028,
-  "published_ts": 1797192352.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "US bitcoin ETFs take in $571 million for the week despite Friday withdrawals",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVlGMjBMaGJVWjRuLXA0Y1lJdGJ3bHZlajE3YkhvYWxyamIwdzNlazgyUDRCRU1xTm9PT3JKS3lyY19CSkczaTVBbWQ1LTNES3c5cmVXLU1xajhkOTI2NVJnQ2xaam50WmdfeXRzMzhiNHVSbzhsTkdYUU5YMHdobQ?oc=5",
@@ -1518,5 +1488,15 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
   "timestamp": 1797454941.0817866,
   "published_ts": 1797447412.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IBIT Price Forecast \u2014 IBIT ($24.92) $28.85 Upside Target on $777.8M Four-Day Bitcoin ETF Outflow",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObURFVTVDeHhFSVJCa2xSYVFOdk04aGFFQTlxd2trUjhwNTlhVlVVOXRUNUl2RGVWRnlvWDRjR3hIU0FtWndSMU5wbEN3OFRseHplOFdsdUJzOVBJNEhTMnpDVl9RRE5wTEN0eUcybnM0ZnJyOUppeWlLQnJva2gwYklzRXF0d2RIMHNGR0dCTFlNaVAySEJ0d21zSlJfOGYtT0REcXlrS1JkSmRWemN4YURMZjByaUVzbng2cEdR?oc=5",
+  "timestamp": 1797458210.1097393,
+  "published_ts": 1797456125.0
  }
 ]
