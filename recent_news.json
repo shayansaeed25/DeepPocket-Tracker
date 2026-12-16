@@ -1368,5 +1368,55 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTlc4QXJrU1pXa2JHNGZER2ZBSHExUnFvLUo0dC1VZ1NvZkM2UjFhUFFxejk3Q0NjTnFSTGRQMURBOXd1OTdLZE9xUnhKeHRwTU5WSQ?oc=5",
   "timestamp": 1797400941.3134835,
   "published_ts": 1797399962.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "On the Chain: Bitcoin struggles below US$45,000 as ETF outflows and rate hike fears deepen crypto rout",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ0hpcVJDN1AxWFJwaThWdG40Si1hVFNCd05TMGtYUkU5aHZkMHZRR2pjNHRObjZhU05PX25Ua3lBTGhLRTNlckZGcjVsbS1EUUV3b0JwVndJeTk3dko4eFc2TUpHaUdwWVNudjR3YnYySGFHakNwWXRYZ3NMeEh2Ni1pSVdGQU16d01iTzdDQkU3NHc2aG96MzFkWDgzbm15TEhHQk0tenlKMktRRlBGVThySkdYREhiX0phby00RUVUVEZVQTZVMHZoYlF2MmtlcGc1b3FYMnFTMXFpbVBzWjJaVVpGYTZweUNLZHdGaGlaTmR1eXJ5cDBDb3BsU2gzYnc?oc=5",
+  "timestamp": 1797404540.2557213,
+  "published_ts": 1797391920.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,473) $1,800 Upside Target on Hegot\u00e1 Fast-Track and First ETF Inflow",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGtubVpsOWRUOFEzZUd0YTZ3QTQyNnVKNWhrTUh5MHJ0dGJGSk1LZU1RcVo2MWdqNXp5MWZiT2MtQTc4bkRmcWRucENmbHRHY0Q3Uk9EZEYxd0I1UWRZaFpaUDFwVEpEVzduZkd0eWtxZzkyWlZBX1hPd0FiNEUzNlJtbnRQTlg5ZHZ6VlduWmd1OW1MQUFXXzRNUVcya3RORGhPNHJ6eTg0NlUzTmVlcGd3RnREX3ZScWppZ2lZZzRYV0szU3pKZW56TQ?oc=5",
+  "timestamp": 1797404540.8528256,
+  "published_ts": 1797396885.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5",
+  "timestamp": 1797404541.3868053,
+  "published_ts": 1797404400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "HZBCF Purchase info | investment information for BETAPRO INVERSE BITCOIN ETF ETF stock",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EM2FsYTFLUjBjY2I5ZkRvLUJzNG5tS2EwbVQ3QUZNeTdqMnRSUW1HandxbmRxSXRLUnpuOTlGeHJoLVY0SkRGM25Pc294anRuTEtFVW03NkNFV3lhd2xiNkNGWHlKZw?oc=5",
+  "timestamp": 1797404541.952915,
+  "published_ts": 1797389948.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Hyperliquid price jumps 5% as whale buying and ETF inflows return",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzk3N1Q0WXZnRGx5YUNkS29RQkp6TDBKX0EwZXVROHV2enYwVU9ydDhJSDBLMERkTEIzS2dfRDM3Z3kzR2tJbjhhWmZ0MGo4T1JnMDhLNGVWeWQzV3hSbDBJVzl6by16T3FSYjRqZjZRakNhQVMyRnlLWVBMOV9wTm1qOFJncl91d1dzcmJ3?oc=5",
+  "timestamp": 1797404541.9540107,
+  "published_ts": 1797401220.0
  }
 ]

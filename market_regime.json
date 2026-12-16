@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797400946.4787567,
-  "score": -37.1,
+  "computed_at": 1797404547.3364356,
+  "score": -39.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -81.6,
-      "note": "1h ↓ RSI 43 · 4h ↓ RSI 39 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -82.7,
+      "note": "1h ↓ RSI 39 · 4h ↓ RSI 39 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -40.5,
-      "note": "129 headlines · 4 bullish / 22 bearish",
+      "score": -46.3,
+      "note": "131 headlines · 6 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -20.2,
+      "score": -20.7,
       "note": "S&P -1.2% · DXY +0.1% · VIX 25",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -36.2,
-      "note": "mcap -2.4% 24h · BTC dom 53.3%",
+      "score": -41.2,
+      "note": "mcap -2.7% 24h · BTC dom 53.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.5,
-      "note": "funding -0.0029% · taker buy 51.5%",
+      "score": 9.4,
+      "note": "funding -0.0018% · taker buy 52.1%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash",
+      "impact": "Bearish"
+    },
     {
       "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
       "impact": "Bearish"
     },
     {
       "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Williams: Federal Reserve May Still Need Further Rate Hikes Next Year as AI Boom Continues to Drive Up Prices",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -51.1,
+    "score": -65.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.5,
-    "btc_3h_return_pct": -0.2,
+    "btc_1h_rsi": 39.1,
+    "btc_3h_return_pct": -0.96,
     "btc_4h_rsi": 39.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,
