@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed rate hike tests investor bets on stock market support",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTBoSWRORlVmWVpxMkY1SThacWhqV0cwamh3WWM3ZDlMZk1VdVlvZFY2Mm1MbmVwbklkNkRJQXdRd0ZPd0VLQVNnZDF2R3pLUmFSdFhpTi10X3NFN3FBMU85aVhicXhGbDFTRjBKaDNoVWNjNUx1V2tPQVMzcTRjOHJKQk5iSjIweF9BU0YwRzFlWmFUQ3c?oc=5",
-  "timestamp": 1797190326.5033035,
-  "published_ts": 1797188963.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Watch Trump says Federal Reserve is 'absolutely killing the market' - FNC",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGIzdVhwYllLSTdPOHBBOXlpX1ZSbGVRV2d6ckdUQXJHclkwcG5GY3BMQ3FrcGZkMG5JQmt6NzNKY2xSMlZrRFh0eWlDcGhxY21TQ1dXZHZqRkN5RjFTSS1JQTAxLUw2OWRjb29ybjZkdmpNQjdJeTN2eHlhUGNWM2NZdmpOb2ZmZzg1TkQ0ZW1JNDZManl2WVRSV1AtaTZDZ21QWjFxOA?oc=5",
-  "timestamp": 1797191490.2825203,
-  "published_ts": 1797110104.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1508,5 +1488,15 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGQ2NGtkblJmSy01VkNfaFhOdlc1S1NKLW93RlpZRkVfRXU1cXJGeTlvTjltQmlHaDJKYmctZ1FYUWpPTnJUbnJ6bkpXejRSNXBJQ241T1ZFSnpZYVg3Y0JBNmdVSXhteXJBSjB4UDFVRXI5dXBzeFVDaUQ0OGdkUzZrdFZBSkh0N2hkaXlaV2J2T1h3LVFuT1ZYZllQWGRUZ0tnTEMzVEJ3X2t5ckJ0LS1SMF8?oc=5",
   "timestamp": 1797447739.4101198,
   "published_ts": 1797441132.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin falls below $43K as US spot ETFs lose $780M in four days",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3RzT1p5TTFaeVFCdzNuYmVhc0FwXzVQZ195UDZDaGRmNll1TWJaSHNkcFV2RVppbnBjSFNuMldTRi1nZ0k5Z3YtU2t5eUZad1VkTk5CdElrU2FKdlpHeTJGMU1fNXV4czhyczRNUHVjS0ZkcDNCNVVEajA4S0dNaVFiNVczMFVUc3UyWjEtMmhQRG8?oc=5",
+  "timestamp": 1797451339.5084608,
+  "published_ts": 1797440534.0
  }
 ]
