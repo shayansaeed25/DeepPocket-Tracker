@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUElILWlyMVFodlJLbGpQa0ZqX3g5Z0YtS2tETG9OaFc1SXhMczVuNlc0QnVBYS1IX0dQdm9USUdGaG5fNmtLVkJ4VURiMEJPSE1tcEYtWFR5bjVKVTdENDlwWWtZLVAwYV94cWNQOHhuLWpHZFBETmZELXE5ZW1OQVc5YURyb0l6dnM4N2REQ1IyR1lkcVdmTFlJa0tDVlNUQUFJc0duTi1QZU0?oc=5",
-  "timestamp": 1797120152.409802,
-  "published_ts": 1797117021.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1378,5 +1368,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
   "timestamp": 1797379338.6777465,
   "published_ts": 1797335289.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Stocks fall with energy shares, US Treasury yields dip",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+  "timestamp": 1797382936.4867213,
+  "published_ts": 1797378911.0
  }
 ]
