@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
-  "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-  "timestamp": 1797170551.0517447,
-  "published_ts": 1796852162.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Wall Street\u2019s Bitcoin ETF Holdings Hit Record High Before December\u2019s Brutal Selloff: Report",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXoxNUZGVHhMQW1JTjZ6YUxuLU11dFVLa0FJanZkZ2dXbzZ4SUZtTWpteEJTMkI1UU9CT2dKb1cxaC1aT0NKMEtXMXRobzBRekJ1cUsxdE5xdWVOSV9icXUxYVdMLWxXWHFrZVMyZmpFWkREX0lubGFSU1VaQmhhMHY2TUp6SDRtRkltN1JrTFRMSEpjTTJlZ00yZDdYdw?oc=5",
-  "timestamp": 1797170552.751467,
-  "published_ts": 1797158870.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeEJrY3FIZ0lGOUE5WWtnS1VjazBhZURaZGt3SHJrUTJRZTFRZzdjUHN4NHpnY0xZcUh6NWtiNVhER3ByMWF3V0tyTGhiTkhMTHlScXV5RldDWVN3M1FTWmF4VHc4dmNNRjZqZFgyUmZpd2xsVkpjdjktVm5pZkNscDc4R003QkZ2cVBPU25fU3oxOG5XZXBhYg?oc=5",
-  "timestamp": 1797170553.2593553,
-  "published_ts": 1797167739.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPczd0bU94bi0zNGZVZG8yZjZlVVZ2RVgwWll4a1dRWnpnY0lFZ2V2dFE1ekdleWpfZm90OW0zRXU0enNhdjRaNEpkVURCZk1RZmlDRTF0U2VIRkdoZkFoWTJaaFBuNk41Q1V0Y09FVEYwODNVRm1SUWtvYWlqRGFrRUxqbUNqOXlXMFJNWWQ1MzA1c2o2bE5vbTVrZTFzTnJLSUZYVGF6REUzSWpPbnRsamZvUnVKSVhTTEhQRlB2a0VaanRMQUp2dmgwWHNJSE50WlFV?oc=5",
-  "timestamp": 1797170554.1532018,
-  "published_ts": 1797166802.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM01MWHpPR1VTVTVncmtnbThPUURaNDJmUjQtaDdxN1JaaGV0cW45eFUwMEJ1WDk2VHExM1VtWGpnLXk0ZkJxZEpsc1hPQUpLVVRQdUxWVVJCYUpNRUUwcnpHRXF1R0tLSmtxc1c0M05xTGk0dmdObnhxMkpjTWF3NzNURFhQWmZxeTd6WkRXSTVkdUluZEtsMkVIN05iSFR1WnlN?oc=5",
-  "timestamp": 1797174141.4407415,
-  "published_ts": 1797171747.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1528,5 +1478,35 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V2JzNmFUZlNudVk4OUxaUXkzNHhfdmVNeTViVkhGQndlckZmaU5mczVGNGJBcGprMWRmb183N2FXekJTVlFjZUdlWHhLSkJxNHdnUU5CSmg?oc=5",
   "timestamp": 1797428691.221171,
   "published_ts": 1797426564.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock Says Institutional Demand for Spot Bitcoin ETFs Remains Strong",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12b1FsZXNNcF9HRlhlUmMzbmlVUHQ2YzJqNF9PX2FTd0dSWXNLUllFMVAyald6ZXRlZGdXUHpmTXlnN1JKYWo0c2htdnVPQTZHT2JYWA?oc=5",
+  "timestamp": 1797433341.6068227,
+  "published_ts": 1797432712.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase Brings 11 Blackrock ETFs Onchain as Tokenized Stock Trading Tops $11B",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1REVkZEUHlHWGpJb25xRmRlRG0wY2xaby1KQTJTM3ZRdTBIdXpyak5ZMzcyM0tzMnZnaXR4Y1V5TTBENHpkZ05zdnlvdDg4b3RGUnNHQ002THRuWktydFlzdzBHSHdQcGN6UC1FTGRRalFFcHZNdDM3THRYMDlvdEFxZnNHSG5GMmNnZ181c2VLTl90cWZ0LTNGODZFeXVIeE1NNFljTUF1aFo3?oc=5",
+  "timestamp": 1797433341.6071196,
+  "published_ts": 1797432969.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
+  "timestamp": 1797433342.087995,
+  "published_ts": 1797430369.0
  }
 ]

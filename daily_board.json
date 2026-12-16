@@ -39,6 +39,19 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "12:03"
+  },
+  {
+   "key": "BTCUSDT|SHORT|STRATEGY",
+   "symbol": "BTCUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Smart Money EMA20 Pullback, Future Admiral, Smart Vector, Apex Trend",
+   "score": 100.0,
+   "tier": "A",
+   "price": 43445.97,
+   "stop": 44362.1632365,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "15:03"
   }
  ],
  "posted_slots": [
