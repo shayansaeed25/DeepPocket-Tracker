@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797382941.4903252,
-  "score": -42.4,
+  "computed_at": 1797386545.7781568,
+  "score": -41.8,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -84.8,
-      "note": "1h ↓ RSI 38 · 4h ↓ RSI 34 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -84.1,
+      "note": "1h ↓ RSI 40 · 4h ↓ RSI 34 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -43.1,
-      "note": "130 headlines · 6 bullish / 23 bearish",
+      "score": -45.0,
+      "note": "129 headlines · 4 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -25.5,
+      "score": -25.4,
       "note": "S&P -1.3% · DXY -0.1% · VIX 25",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -67.6,
-      "note": "mcap -4.5% 24h · BTC dom 53.3%",
+      "score": -59.9,
+      "note": "mcap -4.0% 24h · BTC dom 53.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.1,
-      "note": "funding +0.0045% · taker buy 50.4%",
+      "score": 4.4,
+      "note": "funding +0.0024% · taker buy 50.5%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
+      "impact": "Bearish"
+    },
     {
       "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan l",
       "impact": "Bearish"
     },
     {
       "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dol",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 22.8
   },
   "intraday": {
-    "score": -75.9,
+    "score": -68.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 37.7,
-    "btc_3h_return_pct": -1.68,
+    "btc_1h_rsi": 40.2,
+    "btc_3h_return_pct": -1.02,
     "btc_4h_rsi": 34.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
