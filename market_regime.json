@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797397342.204242,
-  "score": -39.7,
+  "computed_at": 1797400946.4787567,
+  "score": -37.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -80.4,
-      "note": "1h ↓ RSI 48 · 4h ↓ RSI 39 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -81.6,
+      "note": "1h ↓ RSI 43 · 4h ↓ RSI 39 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -46.8,
-      "note": "129 headlines · 5 bullish / 24 bearish",
+      "score": -40.5,
+      "note": "129 headlines · 4 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -33.1,
-      "note": "S&P -1.2% · DXY +0.4% · VIX 25",
+      "score": -20.2,
+      "note": "S&P -1.2% · DXY +0.1% · VIX 25",
       "weight": 0.1
     },
     "us10y": {
-      "score": 22.8,
-      "note": "4.84% · -2 bps 1d · -17 bps 5d · falling (tailwind)",
+      "score": 21.3,
+      "note": "4.86% · -2 bps 1d · -14 bps 5d · falling (tailwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -42.2,
-      "note": "mcap -2.8% 24h · BTC dom 53.4%",
+      "score": -36.2,
+      "note": "mcap -2.4% 24h · BTC dom 53.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.9,
-      "note": "funding -0.0015% · taker buy 51.6%",
+      "score": 7.5,
+      "note": "funding -0.0029% · taker buy 51.5%",
       "weight": 0.1
     }
   },
@@ -50,28 +50,28 @@
       "impact": "Bearish"
     },
     {
-      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+      "title": "Williams: Federal Reserve May Still Need Further Rate Hikes Next Year as AI Boom Continues to Drive Up Prices",
       "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797393755.8363388,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.839,
-    "day_bps": -2.0,
-    "week_bps": -16.5,
-    "score": 22.8
+    "level": 4.859,
+    "day_bps": -2.4,
+    "week_bps": -14.5,
+    "score": 21.3
   },
   "intraday": {
-    "score": 7.5,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 47.8,
-    "btc_3h_return_pct": 0.99,
+    "score": -51.1,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 43.5,
+    "btc_3h_return_pct": -0.2,
     "btc_4h_rsi": 39.0,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 6
 }

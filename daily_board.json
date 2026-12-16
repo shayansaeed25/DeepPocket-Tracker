@@ -1,62 +1,7 @@
 {
- "date": "2026-12-15",
- "entries": [
-  {
-   "key": "BNBUSDT|SHORT|STRATEGY",
-   "symbol": "BNBUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Future Admiral, Global Core",
-   "score": 100.0,
-   "tier": "A",
-   "price": 429.33,
-   "stop": 436.03684017,
-   "timeframe": "1h",
-   "session": "SESSION_TRANSITION",
-   "time": "05:03"
-  },
-  {
-   "key": "BCHUSDT|SHORT|STRATEGY",
-   "symbol": "BCHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Elite Trend, Global Core",
-   "score": 82.8,
-   "tier": "A",
-   "price": 178.6,
-   "stop": 181.34809993,
-   "timeframe": "1h",
-   "session": "SESSION_TRANSITION",
-   "time": "06:04"
-  },
-  {
-   "key": "LINKUSDT|SHORT|STRATEGY",
-   "symbol": "LINKUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
-   "score": 100.0,
-   "tier": "A",
-   "price": 6.747,
-   "stop": 6.87874248,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "07:04"
-  },
-  {
-   "key": "ETHUSDT|SHORT|STRATEGY",
-   "symbol": "ETHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
-   "score": 100.0,
-   "tier": "A",
-   "price": 1356.66,
-   "stop": 1383.43013194,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "07:04"
-  }
- ],
+ "date": "2026-12-16",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

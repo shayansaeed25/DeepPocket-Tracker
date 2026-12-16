@@ -1,35 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-  "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-  "timestamp": 1797141740.0034015,
-  "published_ts": 1796836744.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmJzazRJcEZTVkoxWW94YTdjVmhEeW9TVC0xTmNzdU56b1BsQWxYYThoSVNrcE9tWm03VnJqVU94Z2RpWFZuRFZ1TWVrRF9UNlpGc2s5dW1mWkl4YmxfVkJTSmtkdzF5NUVpZ2tJRlVMZ3VLbG9BYVdCYUxjQUpzeXdCcmE5c09XR1V0VTlMWndXNllHT2wtOGhQQmZnQzIyVHNQbVdfRW1tUFpLQm9NN0lFWUx5ZVRJWksyTUR1M0c5YnZ3cHJ0VjlCRXBWeG4y?oc=5",
-  "timestamp": 1797141741.3556752,
-  "published_ts": 1797133341.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Barkin Flags Inflation While Goolsbee Backs Rate Hike | 12 Dec 2026",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0c3lscGtURWZ5VU13R1NZRjhOTEFlQm9NV2tHVXFTYTZvdHlreW5Yc2xQZ0MxUmhWM01ubW5EY3dVNnppU0NYTFVxMmRUWjdXSmVkS0s4LURzWENDM0dXaXBlLU8yX1FIelJFZVIxaE0wMXoyYWNBWkNSaGU?oc=5",
-  "timestamp": 1797141741.731009,
-  "published_ts": 1797084418.0
- },
- {
   "coin": "SOL",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -1378,5 +1348,25 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
   "timestamp": 1797386540.5926538,
   "published_ts": 1797382800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BETAPRO INVERSE BITCOIN ETF ETF (HZBCF) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sOGZ1c1pHaWVUWF9nR2FMQW56enZtQkh3Y2g5QXRtQW4wS0tUaTNRMjZQcnU0REFRQmVsaUlrS3NYaTBFLUtudk42Q0NxM3BoaThqZi0zeUQ5alZEMEh4TXNvMA?oc=5",
+  "timestamp": 1797400941.3128827,
+  "published_ts": 1797367347.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs Extend Net Outflows to Fourth Straight Session, Losing $250.8 Million",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTlc4QXJrU1pXa2JHNGZER2ZBSHExUnFvLUo0dC1VZ1NvZkM2UjFhUFFxejk3Q0NjTnFSTGRQMURBOXd1OTdLZE9xUnhKeHRwTU5WSQ?oc=5",
+  "timestamp": 1797400941.3134835,
+  "published_ts": 1797399962.0
  }
 ]
