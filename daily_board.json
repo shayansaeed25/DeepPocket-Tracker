@@ -26,9 +26,23 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "10:03"
+  },
+  {
+   "key": "NEARUSDT|SHORT|STRATEGY",
+   "symbol": "NEARUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core, Apex Trend",
+   "score": 100.0,
+   "tier": "A",
+   "price": 2.221,
+   "stop": 2.28412269,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "12:03"
   }
  ],
  "posted_slots": [
-  6
+  6,
+  12
  ]
 }

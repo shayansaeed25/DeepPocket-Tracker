@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW5GMVZRMXZZMXlSV181ZkstMTZtNl9xNFNOMlY0VWhWeEdZYjhMMzNocHFFejRTTUROZ2s0VjYxaUtvUFQ5U0hrc2ZmekNOVVVOSzFmaUxpd0x6V3U3bVlXYzY3Q3cyQURXWUlFMlQzNDlBQWJDMDVkNWdXalZvSw?oc=5",
-  "timestamp": 1797159748.7847688,
-  "published_ts": 1797150487.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
@@ -1488,5 +1478,15 @@
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92akpKNnlldTR1ekJlTFNrUFR1VzM5WGp6QmZyRzBYU2FScXpMM1dKYlI0YktqMGl5Q2FYWU0zNmNod3J2UDZoY21tRW5hVHhVQ2wxY2hrYllQekIwSW5rbHN4V0pPNWJYRlE?oc=5",
   "timestamp": 1797418942.523122,
   "published_ts": 1797390118.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "$737 Million Exited from Bitcoin ETFs in Three Sessions",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudzZKdVRtN1NXMmRmN2ZfYV9KMzFPa2RHeVVxWHFGb2pBQTlrbndBMWNESU9RVnphVkFNaDBKeVJZZ3oxV0FCX05HeExLcEFFRnU1OWFKNnU?oc=5",
+  "timestamp": 1797422538.548102,
+  "published_ts": 1797420256.0
  }
 ]
