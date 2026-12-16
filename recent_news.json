@@ -1,15 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Pull In $571 Million as XRP Funds Bleed 3.8% of Assets",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82TTZCdTJmUlZXV2xmNjN1dVZKTTJKRDROQWh2b3NWZzctRER3UTZYeEpicE5vYVdqa0dCM0hHNHlFNDRXTE1qaFFQcjlBTGdnamdKZ1JYNm13b2UwNG1UdzVZbnJ3VksyUzVJd0NVWlVNVDJEQlE?oc=5",
-  "timestamp": 1797127341.2983146,
-  "published_ts": 1797123300.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
