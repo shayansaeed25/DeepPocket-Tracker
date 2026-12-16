@@ -1488,5 +1488,45 @@
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WY1cydmNtVkVSLW11cjJnei1md2NBV0pHMVZ5ajkyaXRjVU5GTFBmSWZyLV8xcVJKTUNyc2p0cE53OGtZU2NEQXA4WXNhMHNtZzlRb0VSVkxPNjV5MDB2LUR5VlJFby1DdkpLV25iTFVyMjZOeUxz?oc=5",
   "timestamp": 1797426145.357245,
   "published_ts": 1797423547.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+  "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+  "timestamp": 1797428690.3793569,
+  "published_ts": 1797426062.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
+  "timestamp": 1797428691.2200394,
+  "published_ts": 1797426000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitwise Bitcoin ETF (BITB) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTkoteGJVUDdrVW8xTGVzb2FWc0lDbHlwM1RTSndrOEk3cHpxR1l2Q1l2V01IR0FlVkNUakVrbjJKUXlDUDdTclRIZ1RFQ1dud3c?oc=5",
+  "timestamp": 1797428691.2207935,
+  "published_ts": 1797414850.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Nasdaq Secures SEC Approval to List 3x GraniteShares BTC and Ether ETFs",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V2JzNmFUZlNudVk4OUxaUXkzNHhfdmVNeTViVkhGQndlckZmaU5mczVGNGJBcGprMWRmb183N2FXekJTVlFjZUdlWHhLSkJxNHdnUU5CSmg?oc=5",
+  "timestamp": 1797428691.221171,
+  "published_ts": 1797426564.0
  }
 ]
