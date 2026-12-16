@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797415347.7490187,
-  "score": -35.0,
+  "computed_at": 1797418947.7978044,
+  "score": -34.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -84.6,
-      "note": "1h ↓ RSI 34 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -84.9,
+      "note": "1h ↓ RSI 33 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.9,
-      "note": "131 headlines · 7 bullish / 19 bearish",
+      "score": -18.1,
+      "note": "134 headlines · 9 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -20.2,
-      "note": "S&P -1.2% · DXY +0.3% · VIX 24",
+      "score": -22.5,
+      "note": "S&P -1.2% · DXY +0.3% · VIX 25",
       "weight": 0.1
     },
     "us10y": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -31.0,
-      "note": "mcap -2.1% 24h · BTC dom 53.0%",
+      "score": -42.1,
+      "note": "mcap -2.8% 24h · BTC dom 52.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.2,
-      "note": "funding +0.0028% · taker buy 51.4%",
+      "score": 6.8,
+      "note": "funding +0.0043% · taker buy 51.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Hyperliquid Price Forecast: HYPE extends recovery as ETF inflows continue",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Hyperliquid Price Forecast: HYPE recovery gains ground as ETF inflows persist",
+      "impact": "Bullish"
+    },
+    {
       "title": "Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin slips below $44k amid little relief from rate hike jitters",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797393755.8363388,
+  "last_report_ts": 1797418951.225696,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.859,
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -77.6,
+    "score": -79.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 33.8,
-    "btc_3h_return_pct": -1.31,
+    "btc_1h_rsi": 33.0,
+    "btc_3h_return_pct": -1.88,
     "btc_4h_rsi": 37.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,

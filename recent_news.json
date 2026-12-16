@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF BITH falls 16.5% on debut",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WWhfbUlvLTRIM09jRVVqY2Rxc3l3cEFhUThVdmxNVllvOEpqLXV1VFBvWmtBZUZnWEhZdkFVOVdFX0wydGw5Z3U0S0lpTXFrcVZJYTUxQXYyVm9DRENpeXVxME1Bc1ZMMHc?oc=5",
-  "timestamp": 1797156143.6542726,
-  "published_ts": 1797153717.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1468,5 +1458,35 @@
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3p6bGlSNWh5Z1hxOXB4VXd2Y3l3bkl4UkVScE5lZTFrSmYtWktpYTlmNXdpZ1lRWXdYYlNqS1lVa2FrT0pWbG80eWg0ZDZWU01WeGF6bVg5c3lzdjJpQTFtbDFmczN4eHRVV0I1Y1ZZWk9iMEhMSjNsTGpmWmxsVmpET0RFNHV3RDBXY20wdTd3MGdSUGk5dzZaUVBLUzFWMWRKeEpjVy1La1VHdlN3Q1hDWXF2OTRSazNPcU1ZVXZRYTR5enc0TXIxRzFOckRfMzRIVTlvaml1U3pTNUoyUmV6bXpUOFFvSERGS193?oc=5",
   "timestamp": 1797415343.3265796,
   "published_ts": 1797412655.0
+ },
+ {
+  "coin": "LINK",
+  "category": "Partnership",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+  "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+  "timestamp": 1797418940.3463414,
+  "published_ts": 1797418800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin continues to fluctuate below $44,000 amid ETF outflows, macro pressure",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalpjLTBicVlqSkROYkk5cnFSU3hSbVN2bjFDVlJvYzNJdk90Wk0wckJiZE5zSS1mVTROZUxuV1VacXA1dE9TZmZlWUhzN0t6b3l1QTVXYW9QeDRYUkR1Vi1JMHdFSDRlNUxjNU9RckRFaVM2SnJMMzNOVUZNbFJwRmRxeGR5Tjg5bUloNDl3NXpZYVJTT3Jqa2xYTExmeWdwNDgtaTgyQnRYVW1JcngyNG9SeVZEZk5p?oc=5",
+  "timestamp": 1797418941.9954565,
+  "published_ts": 1797416545.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ChinaAMC Bitcoin ETF Unlisted A USD Acc (0P0001SSUI) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92akpKNnlldTR1ekJlTFNrUFR1VzM5WGp6QmZyRzBYU2FScXpMM1dKYlI0YktqMGl5Q2FYWU0zNmNod3J2UDZoY21tRW5hVHhVQ2wxY2hrYllQekIwSW5rbHN4V0pPNWJYRlE?oc=5",
+  "timestamp": 1797418942.523122,
+  "published_ts": 1797390118.0
  }
 ]
