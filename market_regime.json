@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797411747.335678,
-  "score": -35.4,
+  "computed_at": 1797415347.7490187,
+  "score": -35.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -83.5,
-      "note": "1h ↓ RSI 38 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -84.6,
+      "note": "1h ↓ RSI 34 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.5,
-      "note": "132 headlines · 7 bullish / 21 bearish",
+      "score": -27.9,
+      "note": "131 headlines · 7 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -20.4,
+      "score": -20.2,
       "note": "S&P -1.2% · DXY +0.3% · VIX 24",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -33.2,
-      "note": "mcap -2.2% 24h · BTC dom 53.2%",
+      "score": -31.0,
+      "note": "mcap -2.1% 24h · BTC dom 53.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.8,
-      "note": "funding +0.0007% · taker buy 51.6%",
+      "score": 7.2,
+      "note": "funding +0.0028% · taker buy 51.4%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+      "title": "Bitcoin slips below $44k amid little relief from rate hike jitters",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
+      "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": 21.3
   },
   "intraday": {
-    "score": -69.9,
+    "score": -77.6,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 38.2,
-    "btc_3h_return_pct": -1.14,
+    "btc_1h_rsi": 33.8,
+    "btc_3h_return_pct": -1.31,
     "btc_4h_rsi": 37.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,

@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
-  "timestamp": 1797156142.50299,
-  "published_ts": 1797155346.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "3x Bitcoin ETF BITH falls 16.5% on debut",
@@ -1418,5 +1408,65 @@
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHF0LThCU1BKT2J1enowcmFwVmdYSE5ySWNmeVdLRklJTVB4RHBTeGpRa0VuNExVYUhmaXlDWDRfRFBQUjVNVGc3UDJEUFMzTjBldUJpNktUbUdILTlocHRGNTQ1Rm5DYU93QnhoRXFxM3h1bFlyeTNsVEl0X3c3X0txTnQ3NHV3d0l6eEEtVGlOTHRvbnB1b0V2TWpFVWJzZWNz?oc=5",
   "timestamp": 1797411742.5980427,
   "published_ts": 1797398503.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Lose Another $251 Million \u2014 Is BTC Facing More Trouble?",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUxzNE1iWTRQRDNKa1FtMUlZUFkxdDVHVkFLSXR2bkl6c29EREd3bk5MLS1pWkxnTnhBMklGbXhUTGpMazBGR2ZpN04yLVFRWDFXcFk5ZTZWZnhmeGRBSEY4LWVFNVZRVXpKeXh0b1FhWlMxd202T1AtWEd1TUZGUVhtZ2c4ZHhQLXh4ZDFLWnk3M1E4YnlKQg?oc=5",
+  "timestamp": 1797415340.347428,
+  "published_ts": 1797411705.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "How four sessions erased 96% of Bitcoin\u2019s $809M in ETF inflows",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFRfUTRzdkR0b2VRenRnQzFiRzBYS1JLYXFOZmZWR1JWSFg1ZDFZbWZFVTFLeTJYU3NXOHJuZVUzRzZrNnJZWldSWG1Wd3FEUGZoc3dWRFFXc2c1NHRJOGdNSTJodTlCRTh5M0dxWGJqeTZSb0xuZ2lFVnl1YmNVaHVveU9Xd1E?oc=5",
+  "timestamp": 1797415340.3478217,
+  "published_ts": 1797411745.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock, Fidelity Bitcoin ETFs Bleed $250.8 Million as Four-Day Outflow Streak Hits $777.8 Million",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzaU1RQTlwVjN4UlVaSnIwc2VOSWRQZ21xaVktSVEwemx2Q3dsVTBBbzBMczdYblNiQl9Ca1l4SXZXZS1MV2E2dXE1UXh4V0VBTTYxYmxvbk9WeTd5eTFJSDliU0R6Y3FpLVJqQ1lQYWFfMFVodGc?oc=5",
+  "timestamp": 1797415341.131811,
+  "published_ts": 1797413700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin is falling again \u2014 but is crypto\u2019s next risk bigger than rates and ETF outflows?",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HRkxLby01aWVLeEZVaVJralpqZjlBVkU4SEVBa0pTcl84b19qamN0WERHMndTYkFLZjRoZnNwNUZ5NzhhTVZpQkZ5WTJPcTlxSzhLd2VYREVmdTc0SkVjRWJWbGV1RkcyZ205dkNadnVnRHRRVHdZNw?oc=5",
+  "timestamp": 1797415341.7185202,
+  "published_ts": 1797406327.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin falls below $45,000 as ETF outflows extend to a fourth session | The Moon Show",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qQ3dfSk1kdHpsY3lYXzE5aFVKSUg0T1QzUjNhbTg1T2JmRk1saHFiYjk1bERwVHh1VGhF?oc=5",
+  "timestamp": 1797415342.2826483,
+  "published_ts": 1797407670.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "\u2018It\u2019s Always the Fed\u2019: Ross Gerber Accuses Federal Reserve of Causing Recessions and Crises",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3p6bGlSNWh5Z1hxOXB4VXd2Y3l3bkl4UkVScE5lZTFrSmYtWktpYTlmNXdpZ1lRWXdYYlNqS1lVa2FrT0pWbG80eWg0ZDZWU01WeGF6bVg5c3lzdjJpQTFtbDFmczN4eHRVV0I1Y1ZZWk9iMEhMSjNsTGpmWmxsVmpET0RFNHV3RDBXY20wdTd3MGdSUGk5dzZaUVBLUzFWMWRKeEpjVy1La1VHdlN3Q1hDWXF2OTRSazNPcU1ZVXZRYTR5enc0TXIxRzFOckRfMzRIVTlvaml1U3pTNUoyUmV6bXpUOFFvSERGS193?oc=5",
+  "timestamp": 1797415343.3265796,
+  "published_ts": 1797412655.0
  }
 ]
