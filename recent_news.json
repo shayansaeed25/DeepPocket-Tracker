@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGE5blQwcHgwdURxOUR0QU43OVgwVjdFaGZUem5ESXFyclNHWmI3NVhoYU1Xbm9nV3pFRnNQckQ5S2dkS25Yb0RjX1BQX2syNVdNQ2dBUGd4VjhhRGY1NEhaOHRQeUJ1SDhMZlBwLWxUcmtGeGRYbThPSkRfQ01VMVIxNnEzaE1YUkdpb0tNWnVQR3RXZFFlSHdHb3FwUnh5ZnNndk5LUG5NbnFkcHd6Y3VDakxSVG01REtGWU5rdjV5ZXRMcTlNa3NyQXRhRGJGUk1fdjVud1YybWtCdkc2akZ30gHnAUFVX3lxTE9vdnBJdkxVMVJvMnBnRkNMQ2VENmdrd25RZTBSSjFWYXZpRVBjbGlCVzNoTmZzTXgzb1dpX3RfVTJaSnd4SS1jX0FwemlOQkNMRFNoTkx4Si1PNnlvUzdRbHV0QWc3a1BvQlFoX0hxQ3FFRzJIZ1kzUXZibmlGbVBLZkQxUE55c0UtM19haHdmT1lRNUVSb2VOWUYzV2ROcDhybDZOZHdrcnpaVlZaeERLM09XeVNWdGp2cjFXdHpEMUhDTENoVFJFbWZRN0Q3Q2VDeTdBVTJ2dE1ibmhQcHRrRDAwSlRiZw?oc=5",
-  "timestamp": 1797134541.0373914,
-  "published_ts": 1797131987.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
