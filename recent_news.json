@@ -1508,5 +1508,35 @@
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
   "timestamp": 1797433342.087995,
   "published_ts": 1797430369.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+  "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+  "timestamp": 1797436938.3539543,
+  "published_ts": 1797434150.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase Brings 11 BlackRock ETF-Backed Tokens to Base for 24/7 Trading",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1UxdDVOUFE2THU5a2lKaWJEZkp4Sl9lR0NBdjlwZ1JjRGtMdGZMbmUyTW5YMGdCc29zT1BNOFUtWFVHRTFFLXN3SmZkalBUUklOMll0MkFfMzRpNDZmZFRidG5zOGlmQzE4aEN1X1lFVjZzSUVtZE9DWkNBR3V1YndoMXk1WG1iRzk2SF9yQmZmRkI2SFREVDhlQldzWXNfRUxOdFZiT2ZtWURFQmNYV2NQb3VNMzZvSEFKWlZNRmhXdFloTFJUVFNvb1ljQQ?oc=5",
+  "timestamp": 1797436939.9975984,
+  "published_ts": 1797433982.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto sell-off deepens: Bitcoin tumbles 4%, ETH sheds 2% amid ETF outflows and macroeconomic jitters",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTjl3NGN0TlExRHRLUGpsY3RVYV9JZW41a3p5WDdvUGlQQmllWTkzM1ZDZjRsbkgtVmVmUGhEX1JvZ3ZxUnEzWU1xT0Vkc3c4Y21HSGx4YkEtdmkxVTd1bXpVQWhNM0MyS3VqbWpIeWNrMGJ3cUtmejdsVkhfZl9BR1pqckpsc0JOZzJvR1VFaEtwTUtPdVAtNldwRmVXVEFaMkVpLUpKSmhfUkcyZVFtejl6a0VDbU9tRk1uR2t3eVczNE5vakRMQlAwU3U0VnZ3YTNRcmF6TndpOGN4ZHNuYWxQUktwQjNsTmJFdUZ3WUpOd1hmM1lFUUtNeWpaQnNheGdWZmYyclB0UVJyTkVzZ1VfWEhMQdIBmwJBVV95cUxQbzNRSXp2MTRVdTJjR0lfT3FmMS15bFhUdzNNejZ6TllMN1hnOEV3WVNnei0yQjg2RkJKdTJyaERSWWNSTkJfaHQyZlB4ZmtPblpxTFByRWRGVXE3eVBielNEa1RUcUpCS2xvS2NHcGYwZDI1Ml9kVzRCdklOT2lzTXg4NXk0T2NROEZwUmZkd3BPZEcxS2t6cTFudjZRb0ROcml4WHVlZkdJeFUzSXZtWTk4R3NwN1pIZXJWOGJPcXZ4OW11WEZGMWYwMWNaRGNLYng0X0dqVlgzREdYYXJYOHJTVU94X1gtM3hWbzNQTzZlZ0Rqek45OWh6RDhaR3hHekdJOUk3T2g1SHZQbXotZGZDQ1hjdldNdXlR?oc=5",
+  "timestamp": 1797436939.9978163,
+  "published_ts": 1797433893.0
  }
 ]

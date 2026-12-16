@@ -52,6 +52,19 @@
    "timeframe": "1h",
    "session": "LONDON_NY_OVERLAP",
    "time": "15:03"
+  },
+  {
+   "key": "XRPUSDT|SHORT|STRATEGY",
+   "symbol": "XRPUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 0.7208,
+   "stop": 0.7438656,
+   "timeframe": "4h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "16:03"
   }
  ],
  "posted_slots": [
