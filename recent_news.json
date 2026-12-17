@@ -1548,5 +1548,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lTy1kT3JhNWdBdUloUFlhLTZ6Uk1fR1ZGcUV3Z1JLQmNmZ2locU13ZXNQV0l5Ry1FTS1nY0c4bkpjWFFsczhEdXFoUHRnNFdaVVV4WDIzZDFlbWl3X3dFZmtkcFQzaVB2OFQ3TmV3U1gwRXJvVHc?oc=5",
   "timestamp": 1797474142.0164697,
   "published_ts": 1797468900.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same?",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
+  "timestamp": 1797476538.115491,
+  "published_ts": 1797475980.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Selling Bitcoin ETFs in December: Losses Nullified by IRA Repurchase",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3FVZjA3SmtkckZpWHZVbGpnQUREMzM4TVY1by0teWtZMy1ucWRBcW5BMjhOUmVZVTh0cWE3ZWF3RGRuY2gwQU9hbXZsek9Pc25nYVROLWtoRkdmY01YQXBicGdSejlqZjVTVU1OdEtUeDh5STEtWmwyV1l1TjhZMHNveGJiUi10eDdtdnZWZHFPV21pbUlJdnJEMC1YSUVYdFNHNWVnZHZEVjhpdVJSZQ?oc=5",
+  "timestamp": 1797476538.1157691,
+  "published_ts": 1797470746.0
  }
 ]
