@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-  "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-  "timestamp": 1797271345.8710542,
-  "published_ts": 1797270363.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($46,749) $51,000 Upside Target on $571.3M ETF Inflows and Fear Index at 6",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0o4dEM5NEZDUzVBRjVnbEI3QmVwQlRlc2VjVXY1WlVfZ0pFaTJ5dXdMc3RVQW1jaFRSN0hBSjBkc2JuN2VLS296d3I0WmFocVRkOUNsYzdhdzYxWWcteWVTbDMyWUZISjJrMVpMd2p1TjZoLVhvZmFlLTBXYVVQeHlNX3hJOXF4OWR6enNFcVhWSlR5cHVpcTFncjZKTUROSnZEOHZEbjY3bzBYN2YtNE9nWUhhbFFqQUFpY21JZw?oc=5",
-  "timestamp": 1797271347.657579,
-  "published_ts": 1797268166.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Federal Reserve: Rate hikes seen in January and March - Deutsche Bank",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRktkdHg1aWsxVEpfU2M3YVN2Ui1NRjM5WHp6aTl5eUNMTlJlQ18yUmJCX1ZZaWZGVWFzdFVNemJFZDd0UWdqV3cwT2RRaUxqN1RNSXAyUFhjRlZWbXZvbUVHbU9BVnVEOWlzbnFxek1zMWxkS3Y1UE5sd0JrSHdBaUUteVFmaDlTRW9XUjF1MDdLSURyeTdMNzJVMmllaG84aVFFYTMybUhIdmhQempZcVBLNEZSVVBUTzE1ZWRQa2VROFhwUzMtM1hiREM?oc=5",
-  "timestamp": 1797274943.9247332,
-  "published_ts": 1797272269.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1578,5 +1548,45 @@
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5",
   "timestamp": 1797530543.2105966,
   "published_ts": 1797511229.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+  "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+  "timestamp": 1797534152.4583855,
+  "published_ts": 1797270363.0
+ },
+ {
+  "coin": "LINK",
+  "category": "Partnership",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+  "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+  "timestamp": 1797534153.2383769,
+  "published_ts": 1797530702.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTThscVNEQVFUdXQ1TGF0WDBNeDd1WGRVcDZZSU1RVHdHZFhwTm9XTDY0T2JzRWd5T21uRjdzSzNISXkyVU9faXEwT21VRTZDMHprVzgxbkdiYUt1Z29GQzdfeWRrVy13WV9tbTl3TjJWQ2NtU1V6SThFeHNoR3VKaEk1TGZ1cDM0ckNTaWNDZGpiYlhIODBCSVY1VQ?oc=5",
+  "timestamp": 1797534154.4366505,
+  "published_ts": 1797532330.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4waUNkRHFUT3UtNXBVbnhoTUoycU9nQnNjOExWcy1RYkFFRUZ1dE5iV2JwSFc0Y1Bzd2dEaTJreXlia2VoWGkteGgtTGZjY29RX1d5ZHRYb0p4QXBSaXRSR1psazhCV0ZHNk44LVhxRQ?oc=5",
+  "timestamp": 1797534155.1773036,
+  "published_ts": 1797476588.0
  }
 ]
