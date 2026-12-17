@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ARK 21Shares Bitcoin ETF (ARKB) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVA2b0szTGxyRXRUdS16eWdHZXBLRGc3WU1kQ1M4c2tvZ0NUdmNhXzE3Yk9WSllSZmJRc1lKSVhhRURhV3NEMDJtWFF4YVpNT0RUUTZmekNiZ2wtU0g1LU8ybFp4U1BGSE5PMFVRRWRmeXZKS1ZqSW41S3M1c0NabjlscWpIZ1ZzeHc?oc=5",
-  "timestamp": 1797260541.2039828,
-  "published_ts": 1797223615.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin\u2019s Link to Stocks Grew Before U.S. Spot ETFs",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pSDNLcEhXVVJkM2x0REtwdXlDYkJJSkN6bGNtQTVTTi1xLXY2RGlHeDZDZXdDM0V6bDJkcTJJdVdXWHljME1LVzI5N1NFbTlKMEtzU2huNmZKM2FOd3Q3VEppMlBSSS11czJ6RDhwbTNlSDFNcmZweg?oc=5",
-  "timestamp": 1797260541.2046988,
-  "published_ts": 1797258756.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Weekly Recap: BlackRock arranges $14 billion deal and AI partnership raises about $15 billion",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOHJNUi01dlN3TG1DOEdvODdsNXBxWXdURFYyc3dBc01Bc2s5cVpwMF9LcVhuTHN3ZFBZbnRtUmUxSHBjWmJoRFM2YmpfaG5BcXFGMFpkRi1nZEU2THhSVTQ2WGhMMVI2YUNOTU90M1hTV2dEd3FaUXNLazNtM2Q5Q3hlMVc3S2o2d2dpYlFqMVFTZVRCZnowTFpNcW1ZYl8td3l4UVJLWGFHZXdzMVpKdVJQSjVvLThXM1BTMHJULTRlSlY1empHclhkOGJmYjdQZ290aFlPYmVfUGx2cmx6bmpXRnNZOFk?oc=5",
-  "timestamp": 1797260541.206171,
-  "published_ts": 1797246000.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
-  "timestamp": 1797260542.3928146,
-  "published_ts": 1797256844.0
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1558,5 +1518,35 @@
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85d0swUWg4Z2VNVDBwOWRyN0dVMXk0LXZXT2Nxd25IbXRjZTUxVGx5ZWNZaWRJc2lJRGd5QWlDc29NWVc5SVVKNmpxY0RvT3hyaWhsRGMyUllwaW8z?oc=5",
   "timestamp": 1797519737.0364213,
   "published_ts": 1797507794.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) latest stock news and headlines",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbklMdndMWnhhdXNCV096TEcyeklWYVpIUFRlMmhjenFwT0NWd1R6Uk1VaGRDZlR1RWs5MjRXdC1WQmxETUVjNmV2cDU4dEo4a3c5YzJGTXo?oc=5",
+  "timestamp": 1797522468.6225276,
+  "published_ts": 1797497943.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Up Today? BTC Rebounds 7.0% to $45,774 as Tech Stocks Rally, but ETF Outflows Continue",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDhCdTVtQU5yUnlfN0UwamxWc2duMnpQUWFMbWt6NzhDU1EtOFJQd2kwVncxVmFGejdJWVlUV3RpV1FQMlVZeEk3aXN2QkJXLWVTQ1JVbUxMR1dyaUNXQmd3anUxNWk5dGJpNnR4dzlwZV8tbGpvQVRVNXhPR1hOXzU3djEwX0djZnlTQXdBM2thNkRMVUdOcHJucjREQllvdzhFT0VPWmwxT3YxVjduX05SVWs?oc=5",
+  "timestamp": 1797522468.6230302,
+  "published_ts": 1797521520.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Cleveland Fed\u2019s Hammack says \u2018a few more\u2019 rate hikes needed in 2027",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakVzMlVORHVKSzhuOHNOOFdwQ2NQUmFUckZxYW1YdzZOZUNZeGVpbW00bU1zQkl2NFpUZEZYYmRscTRVcm9TcFhjWjhoM01EN2UxVEJhQmVySWdmaDFGaWswR1JNU0s1ZWh0SDRYYXd5cGVjejdYc201V20xamRtZ2p1c0NxeE5kM1pObXVXY2M?oc=5",
+  "timestamp": 1797522469.7754855,
+  "published_ts": 1797516000.0
  }
 ]
