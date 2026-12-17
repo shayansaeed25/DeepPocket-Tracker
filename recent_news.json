@@ -1,25 +1,5 @@
 [
  {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "INSIGHTS | Why HYPE is Getting Added to Crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU9ZU3g2RkhaRVdqeGhYRUllZm84R21lcGlwaVJ1MmlEVFlJOUlDSFJEZDBSXzJfRXQyakJQb0dLOXY2QnQ0WUJFMGw3LWxJMldra1hTcTZZRk9GamR4VFZCWkwwUU1OdVU0Vno5amdDdzVfT09JUlNYd2xYMjNRa3U1ZXV2dw?oc=5",
-  "timestamp": 1797228138.743326,
-  "published_ts": 1797220843.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin spot ETFs pull in $571M while Ether, Solana and XRP funds see outflows",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PczZUODhNYVp3cF91OFNJWk41ZTFsT3EySjFUN3RfR2pLVDdOSTFYOGRqckxTQW8wRl9aYlVOZWtxNTF0NVhYeXdGeEhkN0d6STBSS08wQ2Q?oc=5",
-  "timestamp": 1797231741.5302315,
-  "published_ts": 1797229354.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
@@ -1588,5 +1568,25 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta2tVUHl6MTVGZEhIV0VJelN6MmhkWWNoLWs3TndrdWhEQWs0RURWQ1VHWTNzOGdUZlctVFM0MUJMeEVqT19vbkM3dFI2Q3hzekpGVw?oc=5",
   "timestamp": 1797487336.6298587,
   "published_ts": 1797484116.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
+  "timestamp": 1797490941.123716,
+  "published_ts": 1797477547.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next?",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44cjg3RHlQcTNzYThOMlpwX0NPdHBWZi1OR0JpU094cU5TNVc3WVBoalNZekV6bzM2MDU3a2Z4SzkyV3ZZWGFjQk8xeWhsZHJzd1YxYUdZa0dNTnJFUTRsOEJXdTBCcFM2YnNvdU5tTjJIUQ?oc=5",
+  "timestamp": 1797490941.1239734,
+  "published_ts": 1797487260.0
  }
 ]
