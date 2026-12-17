@@ -2,66 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-  "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-  "timestamp": 1797249739.6959314,
-  "published_ts": 1797247717.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "On the Chain: Bitcoin approaches US$48,000 as ETF inflows return and Australian crypto platform collapses",
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWGgza1FDWHNTa2J4dDZjdmxjQjhnSkJCdmU3UDRVRDZhSk9Wckw1TnlFckFjWWFaT1MycTR4SS1jNUliNUNEel9NNmIwSWVGbDdmQnhWSzg1TmpWVGdsUk9Kcmh4X2Q2THIzVFV3cFMxZFZYbXJxRllpU2hXcFRqYjRLdUZwckdPVTlhemdZeGRYU3RNRW4yakJEWEE5Y1ljZWY2eTk3Q1pmQ05yOHpBc2xVTWtxWjdOamNVYXZoWjJLRER1VjQxZkpQdnY2NVp4V3ByYTdDMXMzQlVmam1yeThLbFRXajlMZzJVeUNmUmFSdVd5RFZORm1mVE44UTFac2xPTWFB?oc=5",
-  "timestamp": 1797249741.4347854,
-  "published_ts": 1797210000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Spot Bitcoin ETF Holders Show 'Diamond Hands' as BTC Sinks 60%",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzI4djJ3TXRoQkdxTzIyRHkyUVJ0TDJxVXVJTVdJQjNNSS1GbGNwWjNuT0xXRnc0WHZRc04ySW9DZ1A2d2lkYkpTRzlvZ2ljMGVCWFBmdnh4VFFiZFRJZ3lDNVRtVlNIdTYwc2t1a2xHVVJncWdkRGtaN2JkcUdub00yelZLYTRxU2dQOVFXeUkxZw?oc=5",
-  "timestamp": 1797249742.1834924,
-  "published_ts": 1797228000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
-  "timestamp": 1797249742.1838546,
-  "published_ts": 1797220859.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Saw $571M in Inflows: Why Is BTC Not Going Up?",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3k2eG9oVHBCZ1psQ1pQOUdZLVZmdXBFbHNOamVXMnRMZzdTWGpCMWU2SHRpazlkYTR2cFdwMzAwTlpaaTdUbFh6NHlJNGZJcTlZeGd1SXIyR3RQQVhuRHFSOTR0VWd4aUtBeno4UjlremJ3UkJWcGhpRnhnZzhiMUN4UVU3Z05wTlgtU0NiUE5rbDZWRmtBOVNvTXBVVFI1c0xSeW5scmF1MEUyNlRVUUwyOWh6c2RETGc?oc=5",
-  "timestamp": 1797253342.8126698,
-  "published_ts": 1797251340.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Snap 6-Week, $7.8B Outflow Run With $571M",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INE9tVjJkMHRBOVJRY0p3cDFyOUcwODNub2QyamhlekhJR21fYTNuamRnTlJMMGwtTjdnMnJFVkdkaWhDdHBrTEE3b19IdXBxb2RpQkx2eVRzc2lqMjVuSzVSdC1WaGdySTgzR1VvZFRRUnMwVWp5cHhEdlg0MjQ?oc=5",
-  "timestamp": 1797253344.4569755,
-  "published_ts": 1797247656.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
@@ -1538,5 +1478,45 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
   "timestamp": 1797505341.91864,
   "published_ts": 1797499216.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Key facts: Bitcoin ETF outflows surged; four-session outflows continued; BlackRock's fund set record",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNenlnUnFkd1JMWUY1d0RIcjhHNkkxSnhpWTZvWDNTLTZBRExpN01kR0g5aS1DT0FDT1htckdZS1g1dnpsaW9YY3RFQjBnNFYxLXRxdUFreEhsTjBJUC1HWnBwbEY1ZDFSSzdid25HemJXOW1ELXEyVnVLdWZ4b0Z4dlRTSmVDWGdGbm4tWmhSZVRpUWVjN3FtbjNCcHVOYWFWTDhiWFZEVFRzUnRtQUdWS3JPWl8zS05pODhnRWpGSDBhZzY0aDk1VU51VmlIOXRWSWJpZ3JvamZDQ3BSb09lTHpQRDZDeFU2akppM2xfeHQ?oc=5",
+  "timestamp": 1797512552.2243888,
+  "published_ts": 1797508800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5",
+  "timestamp": 1797512553.914506,
+  "published_ts": 1797429432.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82Sl9zZXZweU1qbXllSG44UktUOUVsbS1kanBoNk1XbjkycjdfT053UEF5WjJRWTkxWlFZUThqX0pXejVnbl9INzFldXVTRERfbHc?oc=5",
+  "timestamp": 1797512553.9147394,
+  "published_ts": 1797508654.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "More Than $7 Billion in Outflows From Bitcoin ETFs and a 50% Crash in 2026: Bloomberg\u2019s Key Takeaways",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2dUdkoyYkhNWFdVWHhQRDNoT0RFWHViWUdYcUVZRGxKUnBMeGRLcTRQUmRHVWM3QXRUTnJCRGQ4RWJ3VWs1OFEzMk5JTjQxanVvdnoyVVlLaDZBb0FyZjdlbmZTM3g5V0FNNFVEUk1ZSUZVbDlJNWZkU0lVdnNXVkdXM2JqUzhabUtRVWFFQ1l6VzNVM1h2SVhVcUxmSHZiZ3VISkJURTMyT290dVI5R0JoNUNCaXVIeWhQZkNrZXg?oc=5",
+  "timestamp": 1797512553.9150162,
+  "published_ts": 1797508968.0
  }
 ]
