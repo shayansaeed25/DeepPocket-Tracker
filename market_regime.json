@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797501748.273835,
-  "score": -28.4,
+  "computed_at": 1797505346.3270857,
+  "score": -26.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.7,
-      "note": "1h → RSI 57 · 4h ↓ RSI 48 · 1d ↓ RSI 27 · 7d -12.7%",
+      "score": -67.1,
+      "note": "1h ↑ RSI 63 · 4h ↓ RSI 48 · 1d ↓ RSI 27 · 7d -12.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -27.9,
-      "note": "127 headlines · 6 bullish / 17 bearish",
+      "score": -29.8,
+      "note": "127 headlines · 7 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 26.0,
+      "score": 26.3,
       "note": "S&P +1.2% · DXY -0.3% · VIX 22",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -22.3,
-      "note": "mcap -1.5% 24h · BTC dom 53.3%",
+      "score": -1.6,
+      "note": "mcap -0.1% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 15.6,
-      "note": "funding +0.0099% · taker buy 54.2%",
+      "score": 16.5,
+      "note": "funding +0.0100% · taker buy 54.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn",
+      "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover?",
+      "title": "Bitcoin rebounds 2% to above $45,000 after sharp sell-off",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -26.1
   },
   "intraday": {
-    "score": 35.2,
+    "score": 52.2,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.0,
-    "btc_3h_return_pct": -0.34,
+    "btc_1h_rsi": 62.9,
+    "btc_3h_return_pct": 0.46,
     "btc_4h_rsi": 47.8,
     "btc_4h_above_ema20": true,
     "veto_short": true,
