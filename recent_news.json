@@ -1568,5 +1568,15 @@
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUN2STV1cW5FMkFMdndKbEZhV0pqMmFkX2VpU3lPeFZfZE9PUUNrbWc1SldRdlFwTkNSQjFWYlVrMmoydVdIakFPNUJtaUtxeHJTU2NEWVc1TmRoTnNpQ195clpERWpBM3ZKYXoxWDkzUmctZ01RRVZGcUJQaWxJWG9RT0RzWmhnOVE?oc=5",
   "timestamp": 1797480138.4114215,
   "published_ts": 1797474360.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Grayscale's GBTC Alone Drains $22.9 Million From US Spot Bitcoin ETFs as Five-Day Retreat Continues",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PY25iSE5OUThJOHB2SWk3QlViSl95VlpFUUlQZlhsdGMwcjV5WF9TOXhxdUZGMzBzOUtDUjlEVUtMSXdZWUg1WkRhRUR3MjZtc2dEYl9YUVhRdDE2Qy1RMDIwWnBaN19zLWZlZHYxdlNyeF9lbVE?oc=5",
+  "timestamp": 1797483738.9214866,
+  "published_ts": 1797476760.0
  }
 ]
