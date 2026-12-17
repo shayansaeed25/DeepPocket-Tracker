@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed.",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3g1azJkeFp3VXlmRE45M056dWZDMjlCcUk2SjU3WDJfbkUxalBJZ1J6OFljUm5Vb0FNZk1EQWxibC13Sk42UFpBc042dnZmWGJsVXdRblYzZ3JJYWZqblF3S1ZMQTBtMHZNNzhpNU01YkpQNFE1U25UMVF3ZEJISW1mVEdKLWdISW1pQmxJZXEwd25IdHpNNDY3d1oyZzNyQlJVaksyTXd1LXZINXFWdg?oc=5",
-  "timestamp": 1797242542.804128,
-  "published_ts": 1797236328.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?",
@@ -1558,5 +1548,15 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0wtZDI1NTV1ZTl2RWdmUkZxSl9ock1CVUwzSE9nQkNwcHFyenZkcFJSUEUyMWlCYVJ4UE84dVdUUFZwclRYcE43Y1pYd0MtVlhrcjU4NGFZdXdpcDVXMmdKcDY0anA5WVFEdjlYaW95WTBHUVlMMklhTUVrNGdlekZHUm9qc3Y1dlJLSTJHMUVrRUd0bXVKZVVwS2RYdGtmYWZaekFfTQ?oc=5",
   "timestamp": 1797499032.848628,
   "published_ts": 1797498202.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase brings BlackRock\u2019s stock, gold and Treasury ETFs to a market that never closes",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWM2NkJpR0JSOUZYbmROa1ZrbV9oRjdQNTFHbzFObU5DR1pGYWNUb2dtV3c4NURGbE9ZUHA2UGo3WDE5eFZBM3VqcHNhTkkwWGZUX0oxQW5Nd0V5b1FlQThoWW8zU1pmWXNfTEhNZFNkUU9ta1ZTNkYxV1BCSHM1b25oWW9YalNfdGd0aXoxb1RUWnN1eHJYYTFKaGxibEJHSnlpa1R1b0tOWXRfRHBv?oc=5",
+  "timestamp": 1797501742.8688285,
+  "published_ts": 1797499826.0
  }
 ]
