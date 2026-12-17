@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why Do Bitcoin ETF Flow Dashboards Disagree?",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cE05ZThOMmdOMjdLZE14REJ2SG9ENUR0VWVqdXBoWkhNbEcwX3hPekd6TWZBSS0xN3JJZEY2VVNHXzVULWJIcEZtak5KTTc3VHR5UVNiLWNhcGYweTlsWVdPbDlzVEtjSFM2YWQxTWFfMWItNlE?oc=5",
-  "timestamp": 1797278538.9731915,
-  "published_ts": 1797228524.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.53) $28.85 Upside Target on $571.3M Weekly Bitcoin ETF Inflows",
@@ -1588,5 +1578,25 @@
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4waUNkRHFUT3UtNXBVbnhoTUoycU9nQnNjOExWcy1RYkFFRUZ1dE5iV2JwSFc0Y1Bzd2dEaTJreXlia2VoWGkteGgtTGZjY29RX1d5ZHRYb0p4QXBSaXRSR1psazhCV0ZHNk44LVhxRQ?oc=5",
   "timestamp": 1797534155.1773036,
   "published_ts": 1797476588.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See Five Straight Trading Days of Net Outflows, Topping $1 Billion",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Rd2wtcTBXVElFbkJiZEY0MUV2MHRqN0RVNDNIa0tuYjYtWEF2ZnNzcnJiVmpodmRmbXhUNUhFWGVmdnF5RGxjbFJORHMxMk1xUklhWA?oc=5",
+  "timestamp": 1797537739.8628318,
+  "published_ts": 1797534861.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin rebounds to highest level since Tuesday despite ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHllQjlLbFByNy1JRWtHOVVWc0FUb1Y3c2hTb01NbzhCaWlqSTRGYUdFd01PeVVHa0xhOUhCNHQ3ZXJ1aUFoQl9weHlQMzFFa0JZa2l4blF5YnlSMm9ydlBsY3VfSEN0RE13LWNRcnBVeUNCZUsyT3Brd3gtUUMtNy1ybVZxWE55ZUlienJ0c3QtNHduY2xkQTRUS1ZPOGp4VVREcFNVZndLaDBhcFEtaFdxVnRaTE83SnhUaElOTVZkU1E?oc=5",
+  "timestamp": 1797537741.0809052,
+  "published_ts": 1797515472.0
  }
 ]
