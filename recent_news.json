@@ -1598,5 +1598,25 @@
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHllQjlLbFByNy1JRWtHOVVWc0FUb1Y3c2hTb01NbzhCaWlqSTRGYUdFd01PeVVHa0xhOUhCNHQ3ZXJ1aUFoQl9weHlQMzFFa0JZa2l4blF5YnlSMm9ydlBsY3VfSEN0RE13LWNRcnBVeUNCZUsyT3Brd3gtUUMtNy1ybVZxWE55ZUlienJ0c3QtNHduY2xkQTRUS1ZPOGp4VVREcFNVZndLaDBhcFEtaFdxVnRaTE83SnhUaElOTVZkU1E?oc=5",
   "timestamp": 1797537741.0809052,
   "published_ts": 1797515472.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+  "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+  "timestamp": 1797539601.426965,
+  "published_ts": 1797537941.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Technical Analysis of 21shares Bitcoin ETF (CBOE:TBIT)",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zeGtYSk5aZVFSZkY1NTlSRzdWSnJsUERwSVBwaGxZNkMyaVlQamNqdDF3c0Rzb2JFVjIzc0x1eHItaW04OWdRYktiaE53dWY4Y051UWd6c2tWdkJoUXZnRVAwb3dhNTVL?oc=5",
+  "timestamp": 1797539602.7431831,
+  "published_ts": 1797532707.0
  }
 ]
