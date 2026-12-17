@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast: BTC recovery stalls as $570 million in ETF inflows meet rising Iran tensions",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSzJpYU51ejlQbDhYTEZLMFRNcFdSV0VjQU9hdV9VdlhNdDRENFpHT2VrajFlRFNrZ1FCZ0stWW9mcUVMc2JDS3dPeUg3ZTJFVUhEOGE0dURKb0piRnlMc0NZTkl3U3ZMel9ubnFrSnNCWTdtVEhuNTVyWW5Mei1mTDJCOVBYYnZFUmZKVFZqQXlONHpyQUpFekRGeTVTaDJZdTFCdEJwMHQxOVlkaVFqdlJQMmt5aGl2SnFuaEhqOUdtMnVNUm5WYjNXUEJSUmpxSDVqdDNpVnFaSGRkVmtVeHJTVWJNVE5WYjhEZGtBOWZHVTIyN0JGb0tDZw?oc=5",
-  "timestamp": 1797238468.260765,
-  "published_ts": 1797232067.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ether Holds Between $1,452 and $1,505 as ETF Outflows Reach an 11th Week",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjJuS1lYRjFXZ2lmbnhueWQwTzY4ZlEwQ2FyRWFPZi1SclNHUnJodEtha1NpR1RBSmsxTk5OcFBBVE81NHZiazBVUl9DRE00ZWNhSlpFMGlwMGlNQkhnVUFTRVpaY1d0eGRCNF9MRDJLY0JROXMyLXlaMEFWcGxabUlfRE5BTkc0elBERUlYMV9JYXNSdlNsT0VzYw?oc=5",
-  "timestamp": 1797238945.9276006,
-  "published_ts": 1797235319.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed.",
@@ -1558,5 +1538,15 @@
   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QQVMzeFRWeUtxOF9mWDBvWkVqR3NGRFpiNTlEM0lHTzFETk50aVgwbXNWRThpaXNTOEYw?oc=5",
   "timestamp": 1797497607.5296504,
   "published_ts": 1797494369.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Board Publishes Final Rule For Systematically Important Designated Financial Market Utilities And Policy On Payment System Risk",
+  "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQUVJX2tNemc2eWdYVGpfbDdMY1VxdFVrNzRIdW1vYVpWZnF4c051OTh5WlBnc2pPSDZ1V0ZZN1dTcUU4aDk5Sk42UkViRklvX2RiMFlzSXFpcmkxenJzZ2VjYVFZaVpmM1ZCVmdvR3d0VHB2MTRHdjdCOEJQdTdGRFY4ejZwLW5HdVNoS19aeW95dUlwenZpX2d4Ty01MUQtVmRhZ3pGR3RJU2twUktMbEw2bUpCTUV6M1h4U1RTV1lXZmhoVlZMQkcxLW1FVHhGSGkxcnpQYUx3OThlZTRvRXRoaXoyeUVYdlgxc0VaQ2xWaGNwRWEySVROT1laa1VNNkdMTE43cHlSVWtnaW1rOHZOYkdObmszVFVpRDhBTk9lYV9jckRrMEk3V2prbUUwektHc0UwcV9TUURtc2xkSGpB?oc=5",
+  "timestamp": 1797498146.6077983,
+  "published_ts": 1797476213.0
  }
 ]
