@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-  "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1797256943.3053868,
-  "published_ts": 1797254574.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-  "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-  "timestamp": 1797256943.945314,
-  "published_ts": 1797254916.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin reels from 30% monthly decline despite ETF inflows; is a recovery towards $50,000 possible?",
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSFFfZ1lIZDhEZG1ieTd2MFllNk5NUHhrZE1yWkd1TXc2SFVyZjFGRkY0dV9PZHh6OFE3blFhaUttZ01xcDNGOGN0STVoOVljWGlIZFBXQWZVdGZ2Zk1RbVBGVXVsRy1XRDhuRW9wY3h3ZE9QWkhzWjlxTjZSdkF0Q3J0dnpqZmMtSHBMYnhzekFrdHBmdDQ5bmpLVUNLVFotZHhmYTVoTUpuU3c0OUVCSGcxRXVhOTVaUjk5NnpEM21zM1d1a2hmNE9RRmxoRHlYVGl0S1hzRDVBS0RWT3NRV0tzUFZmZFF0NEdlTTZXbFA1XzBiN1UwVkJXSmZNaDVrdjgtWXBIVXd4V04zcnh5N21R0gGXAkFVX3lxTE9NcElQNmpoOENnLXNVYmd6NE9GbDFsaHJoQ1lsNzlUU2g2WHZvcmtlSGNidlRNaWFLdTVsLThSRUVVY1NuMUpkQndhMWNTcXhTT1N6QjRDNFdHM0RXY0JDRnhmdkNBMVVyT3ZaUHdnUjN5TFFCcXpqaEtlSHBKdnE3S3JCSnBEaTg3WlVaM2piVEVCOEpfcFd1WDVZY240ajk3SHpNVDQxZ1dLNWxfaHRzLV8yaUNuOW0wV0FWdUYxRUF4YTJFZ2RUcDlWTmlxd0FVTkEwZWdjbjVMS1RzZS1fM2R3dFhTdkUyWVgzN2lrREdvRUY0WVduR1haZG5MckVtUEgzWG5CNG02eDZyb0tMTlNkTHNadw?oc=5",
-  "timestamp": 1797256945.2061598,
-  "published_ts": 1797254413.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "ARK 21Shares Bitcoin ETF (ARKB) ETF Price and Holdings",
@@ -1578,5 +1548,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQ3pOVzcxN3loTmZWS2cyWGRzZDZna3JMWUVIelBUTUtBTFM3YXpnSnFhRVNtUFVYUUNKbkxXTWlYTHpoRi1tTC02b3AwRWdjbHo3XzR4OTB5amhTQ1RILU9sOU95Ujl3VEtSbWFDbkdCVWNEcVRDX0NYcS1CVWlfeTNxQjFTSFppWGVfSEZzYXlBLWZSQ3NFS3p0b2N3VUFndWxVZWtWR0M4SnFxb25xVEp0ZC1wd3paeFNUVDBUNU9OUXFaQUdEcldHNFZVVjF2bWlsNjhlc0FnX1dfaUtvRm54LVlwUlpGZnNmNnNoRVhVR0VIejRfMjQwaG5CZi1uRzV6VEJOQ2pMR3JyZlhvamNXRk5nYUJtRTlOSTJZeDVXWG9QLTBPckZDcw?oc=5",
   "timestamp": 1797516140.9764597,
   "published_ts": 1797469673.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) company profile and facts",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85d0swUWg4Z2VNVDBwOWRyN0dVMXk0LXZXT2Nxd25IbXRjZTUxVGx5ZWNZaWRJc2lJRGd5QWlDc29NWVc5SVVKNmpxY0RvT3hyaWhsRGMyUllwaW8z?oc=5",
+  "timestamp": 1797519737.0364213,
+  "published_ts": 1797507794.0
  }
 ]
