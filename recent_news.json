@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Trump accuses Federal Reserve of stifling US economic growth",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0FJbEt0bE9QYjhYb29PaFJRUGtoZC1XRC1vUC12RXhkZ3pmYTdZYy05ak1jZER3cWhoSFFEY2JKZFVtWkVNM3dScXZFV242dmxUcTdQeDdqZ25HdkRjZENqNl9hdWdXM0RTb01mX2c4Q0lNdHF4cjZrR3ZzRHdWcUlTZE9BM21IZkNGaGZ6VVZpOEQzQlEyZElzSUNfTmpRXzc0c0NPenBkOXdhMV83S0MzZw?oc=5",
-  "timestamp": 1797267743.601741,
-  "published_ts": 1797266245.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1528,5 +1518,65 @@
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWlHdkg5cFpmb3RxckpGenFWeEQxVVRWTDl3aTdUR3I1SWh0XzN1SW5oUnFzMFVRWm55eVo2cE9feTZybDFhSktyNUIwNHZydWtNQU5FS1R6Y3V5b2ZrZmRtcjAxcEM3c2FuMkNjd1lUdDZDRXFVbV9QTjNmdVB1b0hxeWZjcmhsTzNoXzdCSy1zTmpsRndnMkJUaURsUTRpa3hLTlhycFFCUlk0V0tXZ2xMejNHY1A3Wno1YVhfakNmLVVEUVdXd2l4OFR1UDRETFJjX3l4b1FlcDNEWkNZdHloVHlNdUFocEhUVXRB?oc=5",
   "timestamp": 1797524280.7151768,
   "published_ts": 1797507184.0
+ },
+ {
+  "coin": "UNI",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+  "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+  "timestamp": 1797530540.5994,
+  "published_ts": 1797530400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Climbs 4% Despite Money Leaving Bitcoin ETFs: Can BTC's Rebound Last While ETF Investors Keep Pulling Out?",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNam9ib3ZRNXdGbkRSaFFFdEE0YVBQa3JkQWV2Z1ZQNFRZdlVIcWxKQ0Y1TFpDbmF0eHJvamtWQ00zTzNCSjM1X1A4RGxMLVV4Z3ZWRkhpc1BScjdVTWtFVFBLMHV0M1FMT00yMHR6cVlQZDBNMF9zWHpHUzh2WEc4ZnJuSTNCcmxPaEhaZ0JyS3E5V3B6YktFNU9OUEE3SjM1cGJtZ2VScEhMVndHc0tWRlRfTGQzTjMzWElCOGRnTlpJLXpHWkpsN0R1SkxoZGhPN19LTG9MUDRSeVlJMkxDZ3BOS1lfc19WcTVvRTlnX0pWS0c0WjgtVFp0enpEQQ?oc=5",
+  "timestamp": 1797530542.1971834,
+  "published_ts": 1797529260.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US spot Bitcoin ETF buyers sit 36% underwater but still hold 87% of peak holdings, Maartunn says",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVDV3MFFkbmdhU3BBZ1doS0NPejhHSnBUZ2pzU0ZET1pZM1E2anBlcnNiQ2lFSFZxMVF4S0lhbDQ5UUpCWkpDanRqd3RKZEYzdEZ3QjN1VWpKS25lWUsxbDBGRVVLbk1qLS1PdkxDcEVkdW5JUEVUeURtNzVyamQ1SjNjQ29wZ3hJTWpZbTdZM0s2Rzk0X09vRGg1LUtuSGdCMWdKX1pLZDFqb19VVGlkVlNqajRTQ2M4X0VjeVEtRFoyYnFtb1R6ejhvZE5DQnlmTkZPcDhmWEhFUWs1YzFKNXRFcXk4NmUtaFNka1pyZw?oc=5",
+  "timestamp": 1797530542.1974444,
+  "published_ts": 1797528985.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($45,540) $50,500 Upside Target on $1.06B ETF Outflows, Fear at 8",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTi1JMk9hU2dweF8xbFdtdHZRSFpadUhzYlNaaXkwNVBEMlFfcmZJa1Rib0toVk8wRWtLa0c2ZEMwUlFPNm1jQ1dkLXJuRmRvR0hPVmhacW1iUHlPMTgwZnpvZjVZTldNRmwySmVsVFhvTHBFdEo5d2NHZmk5NDhQSjV3QXR0OWp2WDNqUXo5MTl5VU5yTDF2eXozWEdTb1A5NHlHUTR1LVJYZ2d4SlA3VVIyX2h0Q2N1eDBkZ2tsUFN3QThob1E?oc=5",
+  "timestamp": 1797530542.1977873,
+  "published_ts": 1797527317.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW55ZmJUN3lzN3R5cHFBdUdTcTZlRG5lWW5SaklPS2ZmbzRqd2NCdW5OUThkOFRIdUtCeVk4YmJhVnZ4cktXNjlLcGxpUV9CamM3bnZLWHVnempWRVFmSDBJZTJIT1lBUFJEb0p6SVdVRGh1N2tOV0N2UTh1ZVcxYjI2QXdEbTkyaHdvQ3BxN1JXd0RTWUN3SUNreEl3U3RZS1JxNnlyWDVSUFQ4T3JpUEdmQUI5bUFvUWFObFpuTU5hUXUtam1iSExNWFBOVTFubUticTR5bFZIdnZpMDM1b0MwaGotZXVOWnc?oc=5",
+  "timestamp": 1797530543.2092845,
+  "published_ts": 1797529183.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "U.S. Stock Futures Surge as Chip Rally Resumes Amid Rate Hikes",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5",
+  "timestamp": 1797530543.2105966,
+  "published_ts": 1797511229.0
  }
 ]

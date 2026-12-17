@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797526944.6541479,
-  "score": -18.2,
-  "label": "BEARISH",
+  "computed_at": 1797530548.1010275,
+  "score": -14.1,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -53.4,
-      "note": "1h ↑ RSI 61 · 4h ↓ RSI 50 · 1d ↓ RSI 27 · 7d -12.7%",
+      "score": -52.1,
+      "note": "1h ↑ RSI 67 · 4h ↓ RSI 50 · 1d ↓ RSI 27 · 7d -12.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -33.0,
-      "note": "129 headlines · 9 bullish / 24 bearish",
+      "score": -22.2,
+      "note": "131 headlines · 11 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 47.7,
-      "note": "S&P +2.8% · DXY -0.4% · VIX 21",
+      "score": 48.7,
+      "note": "S&P +2.9% · DXY -0.4% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
@@ -30,32 +30,32 @@
       "weight": 0.1
     },
     "global": {
-      "score": 42.5,
-      "note": "mcap +2.8% 24h · BTC dom 53.2%",
+      "score": 56.7,
+      "note": "mcap +3.8% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 20.0,
-      "note": "funding +0.0056% · taker buy 57.6%",
+      "note": "funding +0.0052% · taker buy 57.5%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating",
-      "impact": "Bearish"
-    },
-    {
       "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s Fear Gauge Hits All-Time High",
+      "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Robinhood seeks US regulatory approval for national trust bank",
       "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1797519747.85951,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1797530551.2088616,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 4.979,
     "day_bps": 8.4,
@@ -63,11 +63,11 @@
     "score": -51.1
   },
   "intraday": {
-    "score": 51.9,
+    "score": 60.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 61.4,
-    "btc_3h_return_pct": 0.46,
+    "btc_1h_rsi": 66.6,
+    "btc_3h_return_pct": 0.61,
     "btc_4h_rsi": 49.8,
     "btc_4h_above_ema20": true,
     "veto_short": true,
