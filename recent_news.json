@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-  "timestamp": 1797231742.9563053,
-  "published_ts": 1797230970.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-  "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1797235341.6580682,
-  "published_ts": 1797233762.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin\u2019s forced selling is over, 10x Research says, as ETF inflows return",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEtsZ2RPVjNBNHdsQ2l2QXVsOVROSjh0YzRmTlhzVGpDTGxQa1hKX2VEY251RVZ3STJuNDFfZE1WQXYyTFR4OUVWZDJmaUFnVTBDMzhxUmwxUWRrVldtb0lJZjh0YTYzdDNvSmxtaWVQbzRUck1JTXB6VkpHY05aS1otQkdSOHQ4anJIZ1l5NFNzajItZms1eWhFTWEzdFU?oc=5",
-  "timestamp": 1797235344.7829754,
-  "published_ts": 1797231713.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast: BTC stalls as ETF inflows clash with Iran risk",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY0pFZlp1dEJWU09XdE9kQnlKOVk5NVlrckt4MElCOVdMN28yOU9tOU1Tb3R5RWIwOFl2TU1sWlhqb0J3Z1ZvMU1GS0lfeGNfN1l6d0Nlb05pWkxBQk9vT1lZRzQzX0tQUGJpVUtPbGEwNzlCWUJNVUl3ZjRrZXJPeERwYS1LWXlYQVNycnJwOGFwWS1uZ2ZYMExtRFNmX1RfVWdZdTFycDlzSkxGV3c4ckN3Nkl4cVNfT0tNVzNOVEJLc282N0VtdDNkWG5kY295LUxpbnpDajZPNDFHS01VbWxrMGQ2SXVIYkZadzNUNA?oc=5",
-  "timestamp": 1797235345.3169835,
-  "published_ts": 1797231817.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
-  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTnZOa3VJejVPaUR6N21XVC1PbUs1OUxfMjJfQzRUUlN1N00zSkJTdzhpYzRPekRVRXc4Ymt4al9ISXdVUmtnT3RRU1V6VktYY2V0a19NMkpRTDFZT1MzZzA3LTN3TmJZSDNIZ00wZGl4aGNRSnFyRW5TWGpoaTZrMFl6SGYxUmhLR0dnaE5qTUtzNXRHSWd1M0kwRFMxN1VsbDZkUG14VG9YUkI3Z3lWbmp6U1RSb1c2VEwzLXpSNzdoeHFRYVIyTGRWQVc3MFpzdzhuVWFLYWhTMjZVdURiT0hCY3NOSGtiOUtwVE5CUUYzZ0hMQll0aVlzOU1aV2JmVW01SklNSjE1NmhORGxsQUdn?oc=5",
-  "timestamp": 1797235346.059464,
-  "published_ts": 1797233520.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
