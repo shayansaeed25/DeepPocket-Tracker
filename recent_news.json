@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-  "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-  "timestamp": 1797264142.9031594,
-  "published_ts": 1796927764.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-  "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-  "timestamp": 1797264142.9035244,
-  "published_ts": 1796924790.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUdoVUhXaWdueVBtMExYSjI1WklRSmhPQlR6WFl5dDhGWmUybklhNVlZTERFWlZVbDRNbWEtdUI5T3ZmcEFKekNaY1hYbktkcDFfdjNaOUtud1kyeUJnNkYzYU53UHJkVjktNXpDb0x4dkhsaHZ0bE5jSXN1dHkwQWNrQnQ0Vl9VVUpfQk8xTE83OXFCMUQzaQ?oc=5",
-  "timestamp": 1797264144.503485,
-  "published_ts": 1797263236.0
- },
- {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Hyperliquid (HYPE) ETF Inflows Return as Price Holds Flat",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnk1djlYX2ltd0htazlyWHlJZXlON1UyQ3Y2U0xJOWVCSGVwZFl2VUV1b0FJTTVwRkdzbWcxLVQ5cTJhX3hwdlNPYWhFYXhhbGxtSTlaUmU5OGFsLVRUNHpuREVWdk1qemJ3R1Bzd2MzdFVtdUd1TTF2VGowLVE0Y0tFVnZ4am42QVN2M2t4T09Md3N0eklmemdkLXIwSWNzTk9XZmtLcW4xb0l2aXV1OF92UFZ3Y0FhLVE?oc=5",
-  "timestamp": 1797264145.0401423,
-  "published_ts": 1797261382.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1548,5 +1508,25 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakVzMlVORHVKSzhuOHNOOFdwQ2NQUmFUckZxYW1YdzZOZUNZeGVpbW00bU1zQkl2NFpUZEZYYmRscTRVcm9TcFhjWjhoM01EN2UxVEJhQmVySWdmaDFGaWswR1JNU0s1ZWh0SDRYYXd5cGVjejdYc201V20xamRtZ2p1c0NxeE5kM1pObXVXY2M?oc=5",
   "timestamp": 1797522469.7754855,
   "published_ts": 1797516000.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42NWUxdlJzcU9HMGNtdG12eEdjNURlVFpvMGJWRDN3cm4wa0d3bkJPdlJWOXV1ck9BVkFrZGNyMzVuWWZXeFRxbU1tRlNxWWQ0Q01JaTZGYWd5eWNyODl4NmU3a1RDaXVRdVNPSWpadTFrLXVCVWc?oc=5",
+  "timestamp": 1797524279.0371044,
+  "published_ts": 1797523500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Financial Market Utilities: Federal Reserve Proposes Rule on Accounts at Reserve Banks",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWlHdkg5cFpmb3RxckpGenFWeEQxVVRWTDl3aTdUR3I1SWh0XzN1SW5oUnFzMFVRWm55eVo2cE9feTZybDFhSktyNUIwNHZydWtNQU5FS1R6Y3V5b2ZrZmRtcjAxcEM3c2FuMkNjd1lUdDZDRXFVbV9QTjNmdVB1b0hxeWZjcmhsTzNoXzdCSy1zTmpsRndnMkJUaURsUTRpa3hLTlhycFFCUlk0V0tXZ2xMejNHY1A3Wno1YVhfakNmLVVEUVdXd2l4OFR1UDRETFJjX3l4b1FlcDNEWkNZdHloVHlNdUFocEhUVXRB?oc=5",
+  "timestamp": 1797524280.7151768,
+  "published_ts": 1797507184.0
  }
 ]
