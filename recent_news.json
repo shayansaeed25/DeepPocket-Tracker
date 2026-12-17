@@ -1518,5 +1518,25 @@
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OczhKUmticS10SVlPX1BpOV9NaERNRnlKaU5XcFNWbWp2X2ptWW92ZS1wMlVENnd2TFo4dDdGbEI3OXJLdWMyLXF1UHV3UmRGWHBLRHpicFJrOVZENE5lc0YxV1k?oc=5",
   "timestamp": 1797465736.2496982,
   "published_ts": 1797437609.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ranB4RmYzZzdnbU9SZlZZOVFHcWE0RDloTVQzbnVWUE9zOTZZTExNS2IzZDNxRFRlbUt0R3lfdmpGNDhQOWx3d2p5SjM0bllSaXkxcnUtandJcVpNdlNfeWtvRktyNWRGcE5NVVhWX0VHd3pj?oc=5",
+  "timestamp": 1797469337.5393772,
+  "published_ts": 1797468051.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Hangs Near $44,000 Despite Chip-Stock Rally as Strong Dollar, ETF Outflows Weigh",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pS2s5a1IxenFsRHdKY0xnWXJsOS1Vc2c2d0phN1JaQ1Y2OEFHVWxiXzFVWVVyMUw1QnVEWGJyZ0I1bzlVX2RrYXdIem9zaDVZdFBmeQ?oc=5",
+  "timestamp": 1797469338.313149,
+  "published_ts": 1797467419.0
  }
 ]

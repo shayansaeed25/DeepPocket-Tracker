@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797465742.0343401,
-  "score": -38.9,
-  "label": "BEARISH",
+  "computed_at": 1797469344.354427,
+  "score": -42.2,
+  "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -87.2,
-      "note": "1h ↓ RSI 49 · 4h ↓ RSI 40 · 1d ↓ RSI 27 · 7d -12.7%",
+      "score": -85.9,
+      "note": "1h ↓ RSI 54 · 4h ↓ RSI 40 · 1d ↓ RSI 27 · 7d -12.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.9,
-      "note": "131 headlines · 10 bullish / 15 bearish",
+      "score": -30.1,
+      "note": "133 headlines · 7 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.4,
-      "note": "S&P +1.2% · DXY +0.8% · VIX 24",
+      "score": -29.6,
+      "note": "S&P -1.3% · DXY +0.8% · VIX 24",
       "weight": 0.1
     },
     "us10y": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -70.5,
-      "note": "mcap -4.7% 24h · BTC dom 53.1%",
+      "score": -43.2,
+      "note": "mcap -2.9% 24h · BTC dom 53.3%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 9.3,
-      "note": "funding +0.0072% · taker buy 52.1%",
+      "note": "funding +0.0048% · taker buy 52.1%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "impact": "Bearish"
+    },
     {
       "title": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash",
       "impact": "Bearish"
@@ -48,14 +52,10 @@
     {
       "title": "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate ",
       "impact": "Bearish"
-    },
-    {
-      "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
-      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797454950.0319562,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1797469347.4301682,
+  "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 4.895,
     "day_bps": 5.6,
@@ -63,11 +63,11 @@
     "score": -26.1
   },
   "intraday": {
-    "score": 3.6,
+    "score": 15.0,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 49.2,
-    "btc_3h_return_pct": 0.47,
+    "btc_1h_rsi": 54.1,
+    "btc_3h_return_pct": 0.9,
     "btc_4h_rsi": 39.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
