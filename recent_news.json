@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ZEC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Zcash Price Forecast: Bearish trend persists as ETF outflows weigh on fragile support",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaHBlSlVGUGU0UzItb0ZSRkxsTFA5TGNSeU0wa3JIdmhGc01iZTVxUG5SVHJxSHlLZFRXTTlsc2ZsUVlrSWx0dFpweWhCMG5vU2tyUTlhdHdTODh1N2pETklOaVRwVnF2UGo5aVZuZkFGVWlOWEFMeXlaWkZjZEl4RTNHX01uS2dwM0NRMWlMYUFuUzlDYmxSQkRzQ2pmaGw3SUxhcklXbGRRaDdNVm9KVHZDb0JBNEVMd2MxdGlSMTloc1J0RTVjRjh4UGJYQ2F2dlYwNlpLQ0JrUlc2eTgwR25iMHNwZ1hN?oc=5",
-  "timestamp": 1797220938.4120688,
-  "published_ts": 1797220671.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1568,5 +1558,15 @@
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3FVZjA3SmtkckZpWHZVbGpnQUREMzM4TVY1by0teWtZMy1ucWRBcW5BMjhOUmVZVTh0cWE3ZWF3RGRuY2gwQU9hbXZsek9Pc25nYVROLWtoRkdmY01YQXBicGdSejlqZjVTVU1OdEtUeDh5STEtWmwyV1l1TjhZMHNveGJiUi10eDdtdnZWZHFPV21pbUlJdnJEMC1YSUVYdFNHNWVnZHZEVjhpdVJSZQ?oc=5",
   "timestamp": 1797476538.1157691,
   "published_ts": 1797470746.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "On the Chain: Bitcoin rebounds towards US$45,000 as ETF outflows approach US$1 billion",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUN2STV1cW5FMkFMdndKbEZhV0pqMmFkX2VpU3lPeFZfZE9PUUNrbWc1SldRdlFwTkNSQjFWYlVrMmoydVdIakFPNUJtaUtxeHJTU2NEWVc1TmRoTnNpQ195clpERWpBM3ZKYXoxWDkzUmctZ01RRVZGcUJQaWxJWG9RT0RzWmhnOVE?oc=5",
+  "timestamp": 1797480138.4114215,
+  "published_ts": 1797474360.0
  }
 ]
