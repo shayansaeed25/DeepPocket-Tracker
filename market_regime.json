@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797462144.2261286,
-  "score": -38.5,
+  "computed_at": 1797465742.0343401,
+  "score": -38.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -81.0,
-      "note": "1h ↓ RSI 47 · 4h ↓ RSI 38 · 1d ↓ RSI 28 · 7d -6.4%",
+      "score": -87.2,
+      "note": "1h ↓ RSI 49 · 4h ↓ RSI 40 · 1d ↓ RSI 27 · 7d -12.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -16.1,
-      "note": "133 headlines · 10 bullish / 16 bearish",
+      "score": -13.9,
+      "note": "131 headlines · 10 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 2.8,
+      "score": 2.4,
       "note": "S&P +1.2% · DXY +0.8% · VIX 24",
       "weight": 0.1
     },
@@ -25,18 +25,18 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -17.8,
-      "note": "Fear & Greed 6 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -15.0,
+      "note": "Fear & Greed 8 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -77.0,
-      "note": "mcap -5.1% 24h · BTC dom 53.1%",
+      "score": -70.5,
+      "note": "mcap -4.7% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.7,
-      "note": "funding +0.0084% · taker buy 51.9%",
+      "score": 9.3,
+      "note": "funding +0.0072% · taker buy 52.1%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
+      "title": "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate ",
       "impact": "Bearish"
     },
     {
-      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+      "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -26.1
   },
   "intraday": {
-    "score": -2.4,
+    "score": 3.6,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 47.3,
-    "btc_3h_return_pct": 0.29,
-    "btc_4h_rsi": 37.6,
+    "btc_1h_rsi": 49.2,
+    "btc_3h_return_pct": 0.47,
+    "btc_4h_rsi": 39.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": false
   },
-  "fear_greed_value": 6
+  "fear_greed_value": 8
 }
