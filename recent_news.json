@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5",
-  "timestamp": 1797210142.9764838,
-  "published_ts": 1797206698.0
- },
- {
   "coin": "ZEC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1538,5 +1528,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pS2s5a1IxenFsRHdKY0xnWXJsOS1Vc2c2d0phN1JaQ1Y2OEFHVWxiXzFVWVVyMUw1QnVEWGJyZ0I1bzlVX2RrYXdIem9zaDVZdFBmeQ?oc=5",
   "timestamp": 1797469338.313149,
   "published_ts": 1797467419.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY)",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
+  "timestamp": 1797472941.0913472,
+  "published_ts": 1797468391.0
  }
 ]
