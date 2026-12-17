@@ -1,75 +1,7 @@
 {
- "date": "2026-12-16",
- "entries": [
-  {
-   "key": "ETHUSDT|SHORT|STRATEGY",
-   "symbol": "ETHUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Nova Alpha, Future Admiral, Smart Vector, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 1368.89,
-   "stop": 1388.05446,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "10:03"
-  },
-  {
-   "key": "BNBUSDT|SHORT|STRATEGY",
-   "symbol": "BNBUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Smart Vector, Apex Trend, Quant Prime",
-   "score": 100.0,
-   "tier": "A",
-   "price": 426.62,
-   "stop": 432.59268,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "10:03"
-  },
-  {
-   "key": "NEARUSDT|SHORT|STRATEGY",
-   "symbol": "NEARUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 2.221,
-   "stop": 2.28412269,
-   "timeframe": "1h",
-   "session": "LONDON_SESSION",
-   "time": "12:03"
-  },
-  {
-   "key": "BTCUSDT|SHORT|STRATEGY",
-   "symbol": "BTCUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Money EMA20 Pullback, Future Admiral, Smart Vector, Apex Trend",
-   "score": 100.0,
-   "tier": "A",
-   "price": 43445.97,
-   "stop": 44362.1632365,
-   "timeframe": "1h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "15:03"
-  },
-  {
-   "key": "XRPUSDT|SHORT|STRATEGY",
-   "symbol": "XRPUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Global Core",
-   "score": 100.0,
-   "tier": "A",
-   "price": 0.7208,
-   "stop": 0.7438656,
-   "timeframe": "4h",
-   "session": "LONDON_NY_OVERLAP",
-   "time": "16:03"
-  }
- ],
+ "date": "2026-12-17",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }

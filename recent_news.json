@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
-  "timestamp": 1797224540.959726,
-  "published_ts": 1797221469.0
- },
- {
   "coin": "HYPE",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1578,5 +1568,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PY25iSE5OUThJOHB2SWk3QlViSl95VlpFUUlQZlhsdGMwcjV5WF9TOXhxdUZGMzBzOUtDUjlEVUtMSXdZWUg1WkRhRUR3MjZtc2dEYl9YUVhRdDE2Qy1RMDIwWnBaN19zLWZlZHYxdlNyeF9lbVE?oc=5",
   "timestamp": 1797483738.9214866,
   "published_ts": 1797476760.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "News On ARK 21Shares Bitcoin ETF (ARKB) Now Under TBIT",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2xBREYtWVdLT1BGcFNjS3hMVVNoNTBpc2JrWlpyQmYwWUkweFNMbklIbUxUa2VYbWRhQjdBYmlBVFR4YzFvZHhGT1VWdDVpNktEUWZxam1SWGhRNUV5STZNRFhCanMweklCUk5RU0tsWl94M3FRdlhsVy10OGdRYjI1SXFZYlBYYld5Vi1hc2hBYVdtX3BCRkdoQjU?oc=5",
+  "timestamp": 1797487336.6295521,
+  "published_ts": 1797478846.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs Post $281.6 Million in Outflows, Extending Streak to Five Sessions",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta2tVUHl6MTVGZEhIV0VJelN6MmhkWWNoLWs3TndrdWhEQWs0RURWQ1VHWTNzOGdUZlctVFM0MUJMeEVqT19vbkM3dFI2Q3hzekpGVw?oc=5",
+  "timestamp": 1797487336.6298587,
+  "published_ts": 1797484116.0
  }
 ]
