@@ -1678,5 +1678,25 @@
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXJUdlpjRkNWRS1xRlRrckFXeVNyeGlEZ05JUzJlTmdETl9yT2RIandGWWVfWHNZMHZ2S0NVU0l2bnlQSDVuZnFZTy1FcjhXOGY2QnVpTVNxbW0tQmcyVlVxRE00NFprTVpNRmxwZ1E2TmVlQzJfVXJmRVU2LTdJYmxRSlBZbU0xM2trLWhUSW44QQ?oc=5",
   "timestamp": 1797548540.7029362,
   "published_ts": 1797540540.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares UltraShort Bitcoin ETF (SBIT) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43c2pmYjhwaFU1d3VZVktkeVhYX2tJaEJfbkQwV1Vob0Y5Skg0Y0lTLXFQcmUwTEZSMWJOU3BfYTlMdE9DazVIYkkzd1hIWGlYYUpNVUpvWGFpVWZxN3c?oc=5",
+  "timestamp": 1797551612.8343866,
+  "published_ts": 1797541647.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Extend Their Outflow Streak to Five Sessions, Shedding $1.06 Billion and Erasing the Prior Run of Inflows",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNnhYY3dkU3JJeGZldGFFWC04TF84cW1IcjF0TjU0YjdoLVR1RERpWk5OWk5nZm9MLU9qY1NjVTV1QlNuNERGZG14RTIzcHRPWENYWXc3QmIwbHR5M0d1UzczSkozNG11T01VWFcwNkRQYlhwWTlKVWhtWmppeEJMUVdhS21XcU9JY2poUzJURHFqU1dvOGNTX3VfWWVtRk9KVDYyQVVOaHN5SmR5a1pFLUc4V19XSFRTMXhkX1NsTG54Smp3SHpGcXlkTlpfWFl5Y2o4eXJXdHdUMmVIejRZbXJlOWotbVVJVU42eS1acTJsUlBVaFE?oc=5",
+  "timestamp": 1797551612.8347533,
+  "published_ts": 1797544359.0
  }
 ]
