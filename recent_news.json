@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
-  "timestamp": 1797368541.1665473,
-  "published_ts": 1797366176.0
- },
- {
-  "coin": "BTC",
   "category": "Regulation",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1698,5 +1688,55 @@
   "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
   "timestamp": 1797624160.862554,
   "published_ts": 1797620557.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Face a Reality Check: What QQQ\u2019s 2002 Crash Says About Their Future",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGFTcGF0Vm5vNkpoS1NmSXN0OUd4R3VqS2V2bld6MkFlRGFwTzNmWHF2ZkhFU1VNbUtOeDVoempMSGJNVjVPRW9QMmV3SkVRUHR5MTNwZVlXdTFEYnhJd3dSZ1hieE5BNW1yRmxQdjBLQzd0cXVEc0k2WjI5T1dnQWViSFpGRmdsN05ucGxvUmVqRTZhYmtqZExZN0djS2lxcF9CVE5OVzFLc2hZTFJlUktqWUZwWVJVRDdjWEZOQzk0MUVIUEo2d1lhS0RfMXZN?oc=5",
+  "timestamp": 1797628116.1691835,
+  "published_ts": 1797622798.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEs1Mm50NU5jUmdfVEo0YjBtYUFSVVRJR2Q4bS1ma214QjEwekhhalRwWklxOHBLemxNdDN3MlVVaEx3bUpYM2djck5Dd0hfVXN2NEtUbElneUdscFpsSEJFSjRuejY1Xy1vTjJyN1V5bkJWSkxlRU5XWFdOY29QYTVfNDNKYlZueC1pVHYyeDg3ME93Z3BPaHluSkdfcDVObk9pbXA0NFE?oc=5",
+  "timestamp": 1797628116.78481,
+  "published_ts": 1797622321.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Forecast: ETH holds above $1,400 as ETF inflows return",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRTJKMzRUM0ZrQnZVWXJUaE1nYnpXaGFfWG13YXhuaGNieGdWT2o2MDRCTnNmU01JUzZjYUxzZkIwR3hWZElXOHBtbmREX3BhTHY4VUdaY0JTbGFkVlREUXVvcTFRaFFyMjktcVRiR0t5MkJrUUJRcE1QUS1YUlF0RV8zREJ3bGpZYV8yek1RZTV3QnZtckZzZHVpQXRJZ2F1N2VLeU91cGlFa2ZjT2h1LUh2amFHMlNjTmJiVkpNc002Y09ubkE?oc=5",
+  "timestamp": 1797628117.4236462,
+  "published_ts": 1797608530.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUnQ5dzluZ2UwbmJXTjAyVW1BUF9QT3BMZXdibmRaTnRYYlJTWTRzaVlHQ2oyQ21kLURMQ2FuZXBENEIyQWRleXp2cC1Sc3NXMVRzTUd3UVJGc1F3cEZIZDJWSGZSUFVoVjVuUkZFdmo1NEh4LXVWMVdiRnN0NGpiOGQySXBLX3JFNzdSa3k1NDcxaDI0dUtGOXJOVXpZb3VDWG5nOU5RS0lndE01eXd5RGRTcS05clplNFo1TlF0bmNSR1dO?oc=5",
+  "timestamp": 1797628118.22285,
+  "published_ts": 1797627608.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "$89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZ1BFWFJ5WE9ES2VlVzhYTlBBdDNic0hDNEdMTVNHdWRNU0VCbDhDYVVNRkY2eWNxYXFQQURRNi12X3Y5b0NfMVFqWXZMTmNKNlU3eG1LX1I?oc=5",
+  "timestamp": 1797628118.7857337,
+  "published_ts": 1797620601.0
  }
 ]
