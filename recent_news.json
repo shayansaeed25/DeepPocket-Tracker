@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin fell below $44,000 while Nasdaq\u2019s options on BlackRock\u2019s Bitcoin ETF were closed",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWVnVlZZMElhTU9lY0NfZ0RPdjMyY1JqY2lkYzFYck5ZVDFBcDRsWWpCa1JtSW1vRXBTWlpGdURhMnIxMGVTOGhVT29HMU8wLVo2bGRScTJZS1lfdTRMbW95T3lEeUpadUVKclJpZTE4SXdNVmg5R1NJTDlxMDRzYWttbV8zZVRnMkZpMm81bUlUQQ?oc=5",
-  "timestamp": 1797350538.9431984,
-  "published_ts": 1797346810.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
-  "timestamp": 1797350539.4671519,
-  "published_ts": 1797345290.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs post $293 million in outflows, $532 million over three days",
@@ -1638,5 +1618,35 @@
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnFVeHUyVUNlcnYxLWQ4c0lHOXRROTZtMzlLNEhVMHRXTzMzSnUzU3dkZDVQVFh6M2Q1Uk1fUG1JN05mUmhQTXgtWXVGNVcwMHdmTnhJR0hSQWlTcHl2T3ZmNmh0TWgwWV9fb2hDQWpWb2s3TVd2RzdHVk8zZmxNc2pRcHBiUW9CY0NKSWFtZ3F3QnZhYnZzSnc5aTdwbWJoeERDX2FTQWRFNko0ZVNxa1FmVnJaUFRweEZHZ3JsVzJxNzJIWk9MQ2N4d2QwbUplVWVv?oc=5",
   "timestamp": 1797601166.6851156,
   "published_ts": 1797600133.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Citi\u2019s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVN0bld1OFlRQVZnSmxqZTdwZ01NYlVZVTZYUTNkclZiQmpxaGMyOVlQRTMtVzJydnVCaWI3UGwzWHJTeVl3ajdzbkJTMHV3ZlJxdmtqUEgzTG41Mk9hdHppM0Q1cUJIeXdpR3JsTjRHN2wwSHdZaVhpZFJIaGxKYVp3cm1NVVplVDR2WWpYLXhuTEM3UTB0REdMWkpjSUdYMFVxZzdKNzVuVFEtSE9tbzh4bXFOV2U1U0Y3REtZUENCN0t1Ymc?oc=5",
+  "timestamp": 1797609743.9300132,
+  "published_ts": 1797601550.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTNDZkQ2Vy1VNjZxcml2WnN6WHRMbDRWeDBDWGlTT1pUSE5sRzhMVjlleXltcXc3T28tTlF0dlh0U3Znc2M4bk5OcHc1OGpuQndsYW5wYlYwV0Uxd1NYSW5Nb3BIYjNPOEZFZER1Zk1BaWswaHF1Y01pOHN5TEsyTmVkOGJ0OXg2WTNQZzByd2lLdDZMWGhGdXp2N05HYUlLbzJkUkJn?oc=5",
+  "timestamp": 1797609746.7482264,
+  "published_ts": 1797601826.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Shed $89.4M as Outflow Streak Hits Six Days",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlFWOGVEdlRyX045YkdhZWIyWDhESXdqZDdXV3FreEZ2bXp1aWNHMU1oTzRXR2FPOVFXd1VqekxjSzAwNEl3X19GZm5zUW5VMko2aGk2a2dhdUVmbWxzcGZIa29iUW1qMmh5LTVsV0tVYS1vTkwwZGdKWnVxT0p5S1NHRnh2Ym4wd3B6YnY0MFkwYm12dXZzVnRHT3BybDhpV1lyRVNHSl9aVzRYTFNkVEdTVlREdkZm?oc=5",
+  "timestamp": 1797609747.331737,
+  "published_ts": 1797585774.0
  }
 ]
