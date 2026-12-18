@@ -1738,5 +1738,25 @@
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaUNhU2wxV0ZTZHM3WjlCS01Kc1Z1S05oaWZndkhVdklXOWVJVVBhcE1ZLVRTM2dpSzc0MDlwenJ3bGRuc0poRWlmLS1mTmsyYUpLSjFvdnVHekJJN2ZzQjJac0RCV1ZKVDZLV3ZJZUdIcDFXYXpzTEFhYVpIbDd0U2NBbTlPd1NYQUhGNlAwTmtjRFFrU05yRXk0X1NGeDNLRGdvX2xrVmZPTS1FVkhXYlFULThfOVUxbG9jcDlxU0p2UUh3RzNTcENMVEhEblY5VWd6cFV2QWI?oc=5",
   "timestamp": 1797591740.0027966,
   "published_ts": 1797580800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Rebounds to $44,000 but Fear Index Stuck at 6 as ETF Outflows Hamper Recovery",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfVzZDbGhlU19udnhIcDNvNXlGbHY4YlJMYlhBakRHZUprUnliOTFLdVZ6WDRWYVhaOS1oaHBZT0wwZk5FT2gwbzRNeHc1Z292N0lRaDNJTEJoQmVVRUo0NDVvOUxpV2VqRDdTa1pmenVERGlwbHc?oc=5",
+  "timestamp": 1797593855.1583495,
+  "published_ts": 1797591300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Bank Of New York Releases Operating Policy On Market Operations Counterparties",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSDVPemF5MHl2UTlpVm5sZXNlcmg3YUk0R05IVzlNM2s2SjJQbjVoeFBkbi00ZFRRZWlGdVZ1LXI5c01zcXVSc3g3V0FEUDJMMHEyLXNCTWh1OUZKMWlIdV9nZXhFUWxpRWRXaG1qY29nVnJQcVZ0ZlRGdmJxOGdmdUJnX3h4VVZhQUMtdnVOUHl4eThSZzhnV3IzVjRvR0tTVkRCcmVURlFTLV91aVlwRnhRaFZlZUR1QkxsRGFCOG82eGpfYmViRHEyZE53TU14bi1kMU9LS3gwanEwMFFTbm5ZcXBlWFNmYWlDcUdHYTlkRlRFOUZYU2Nn?oc=5",
+  "timestamp": 1797593856.7416465,
+  "published_ts": 1797562493.0
  }
 ]
