@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5",
-  "timestamp": 1797300143.45758,
-  "published_ts": 1797274805.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1658,5 +1648,15 @@
   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNnhYY3dkU3JJeGZldGFFWC04TF84cW1IcjF0TjU0YjdoLVR1RERpWk5OWk5nZm9MLU9qY1NjVTV1QlNuNERGZG14RTIzcHRPWENYWXc3QmIwbHR5M0d1UzczSkozNG11T01VWFcwNkRQYlhwWTlKVWhtWmppeEJMUVdhS21XcU9JY2poUzJURHFqU1dvOGNTX3VfWWVtRk9KVDYyQVVOaHN5SmR5a1pFLUc4V19XSFRTMXhkX1NsTG54Smp3SHpGcXlkTlpfWFl5Y2o4eXJXdHdUMmVIejRZbXJlOWotbVVJVU42eS1acTJsUlBVaFE?oc=5",
   "timestamp": 1797551612.8347533,
   "published_ts": 1797544359.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock Offloads Over $13 Billion of These Two Cryptocurrencies So Far in December",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1ZUTERiV0xoVTBMZGV2aExBYzkzUHlrd2taUkFtVUZQVUJENWt6bkp4azlpbEpmeXhkVnNZaVVQT1FjQU9WQm1rVHpyWTFfSTdmNE9lNS1kYzZvcGFDTWI2N2l5OHpyb0c5SmZYZTU0RWZpMW5hVWxOQVdhRU5tMzV3SExlRlZCYmxsM2tSQk9PZUwzbEgzZHNZOEhmYTdqM0RwTEp2M2YycjVLNG5BS3ZzbVc0Z9IBtgFBVV95cUxQR1ZUTERiV0xoVTBMZGV2aExBYzkzUHlrd2taUkFtVUZQVUJENWt6bkp4azlpbEpmeXhkVnNZaVVQT1FjQU9WQm1rVHpyWTFfSTdmNE9lNS1kYzZvcGFDTWI2N2l5OHpyb0c5SmZYZTU0RWZpMW5hVWxOQVdhRU5tMzV3SExlRlZCYmxsM2tSQk9PZUwzbEgzZHNZOEhmYTdqM0RwTEp2M2YycjVLNG5BS3ZzbVc0Zw?oc=5",
+  "timestamp": 1797559345.3522875,
+  "published_ts": 1797555977.0
  }
 ]
