@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "U.S. St. Louis Fed President Musalem: To bring inflation down to 2%, we need \"several\" rate hikes",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0g5RnlaS2Rhd2V6cjlBMFVkX2xrbkk2SFlmV1cyc09nanZRSkxDdnkzektmZWN5Q0k1S1NZUTJyeWY0QXB0WEZWT2xJc2Y1UFk5Y0dQYUdIUGQ5RzNBWEMtRUZsd1JhVGQtYlFqc3BBOVQwYW44ODJUeUZZb3JiSXRBMW5DbUFzcEg0NFRVS2dzM1JTQ1hSZnNxY2V3a0gxS3g2SzN2ZHhaTm93WjVVc1pkNjFnZDlH?oc=5",
-  "timestamp": 1797314941.6624982,
-  "published_ts": 1797305099.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1698,5 +1688,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SLXhRZkZiSWdjUUVNd1NaaTBvTWxJYTFaQ1hMektsb09rSUJMV3ZYbnhocWFzX1VPUlY0dUZIOHZTdWhNMnlQaXdZaW83RFNnSWNiQg?oc=5",
   "timestamp": 1797573741.4508572,
   "published_ts": 1797571531.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
+  "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNdFpPRThodUNDS3dZMDZWd1FqZXRyS2ItaUF2WTJwbUZsUlcyNzBKTmIwQm5rZURUcHdncEQwbUluRmx0VGg2NGFXWjV3RXEzQS1HaTBGZ1FEN3I5alBsNnpwLWFhdTdwQnBxdjllX1JvbEFsTlhnTmFXV0FHQVpCVnZGT0pzM3lnbjYxZ1pwVExEdW5sMGozdmhwc2xkcjhSYUNqRTJBNkdQVW9RbXptY3FLaFJ0OTZ2Zm1WY3RBRDBXY19Na01EX0tVZVplMGZtS0xDMWpWa3RBdzZqcXNRMDh5N3RWTmZjWmQwRmg4UFBsdWdjdDZ4eDZrcW8zai1ZT3lfNGgyV2x2ZWFPM2dmcXhhUzFLZHAwY1dPVll3ZEx3MjJqaXc4dkQzTmt4VXlfYUtCcWlGZWw5UlN4QlhhTXhzbjE0NFNIb1g1aURWeWhzbGJGZTRPdVpZZTJkLXF1WU5xTEE5Yi02ZWhEQ2g3OVQ2dWtfQTlHVGc?oc=5",
+  "timestamp": 1797574504.2286346,
+  "published_ts": 1797531423.0
  }
 ]
