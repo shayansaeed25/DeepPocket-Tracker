@@ -1708,5 +1708,35 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0ZQZW9SdXEydDFsUzY1cmkzYU8xTWRRcVVqdklaSEc1SjlSQW5yNjh1NHQwVjB2N2hObHhjb2FNaEVHbTVfdXY0WEswSXFHU2FKTU1HT20ySEFtY2J6eFFoVEh0RzZYb3lsemFOZ0oxQWFXMW1Za01Qa19YZUVGVDFNYlFzbnliQUJUTjRKdlBIVXVuV0dnSEhvOTlGQ2Yy?oc=5",
   "timestamp": 1797577360.9477382,
   "published_ts": 1797573600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ma1RBV3h5YW1JUmtLbnJzdWV4S2NUNkk1eHRWV28xVTBPV01tdjFZZG5udHZMWUR6NTkwZVVsejVtTEJEbXk5cDVQeTRmQ2ppOVdjNnI2NGFhNm94bjc5bWNjbk5NYVdkWENEamsySDAtSkFJakE?oc=5",
+  "timestamp": 1797580960.1971936,
+  "published_ts": 1797578980.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs See $89.35 Million Net Outflow, Fifth Straight Session of Redemptions",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81azUyd1VPTDd5S0dzVkFiU2x1dUhGSVJDQXkxUHU0Rm5oV2gzRDFpMWQwR19odWItUVZBN1VVYzlqZnBjbC1nVzg4Q3N3Yy1WSURqanc0Vlcxd0tmSnAtbE1jQXRLTnV4N2s5bUs0ZHV2LXJqU0E?oc=5",
+  "timestamp": 1797580960.8770316,
+  "published_ts": 1797573814.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Ethereum ETFs See $49.29 Million Net Inflow in a Day; BlackRock's ETHA Takes 98%",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHaG9xa09rYm55YnZ4d0JEQjJ3QTNmTkFXbTR3MkxyZDE4MTVhZkNxS0huX1JTem91NnhIdXpGTFBmb0tXeEZEZGJuYUdJZVVQeXFuMGxLY2hRNkR1X04teWtRZW1LdGxNOWZRS0s1enNlWUFnb1E?oc=5",
+  "timestamp": 1797580961.4228702,
+  "published_ts": 1797573900.0
  }
 ]

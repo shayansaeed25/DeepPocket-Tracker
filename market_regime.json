@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797577365.5604863,
-  "score": -27.7,
+  "computed_at": 1797580967.3407638,
+  "score": -28.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -60.4,
+      "score": -60.2,
       "note": "1h → RSI 46 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d -4.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -22.2,
-      "note": "129 headlines · 14 bullish / 25 bearish",
+      "score": -23.5,
+      "note": "129 headlines · 15 bullish / 27 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 43.8,
-      "note": "S&P +3.2% · DXY -0.2% · VIX 20",
+      "score": 39.6,
+      "note": "S&P +3.2% · DXY +0.0% · VIX 20",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -46.3,
-      "note": "mcap -3.1% 24h · BTC dom 53.1%",
+      "score": -48.1,
+      "note": "mcap -3.2% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.5,
-      "note": "funding +0.0003% · taker buy 53.2%",
+      "score": 11.8,
+      "note": "funding -0.0014% · taker buy 52.9%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bullish"
     },
     {
-      "title": "Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?",
+      "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
       "impact": "Bearish"
     },
     {
-      "title": "BigTime｜Recap: The $30B \"Post-Quantum Migration\": AI Decryption Panic Sparks Sharp Sell-Off – Are On-Chain Funds Actual…",
+      "title": "Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797559353.8464718,
+  "last_report_ts": 1797580970.2894437,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.971,
@@ -63,12 +63,12 @@
     "score": -46.7
   },
   "intraday": {
-    "score": -38.4,
+    "score": -36.1,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.8,
-    "btc_3h_return_pct": 0.24,
-    "btc_4h_rsi": 44.8,
+    "btc_1h_rsi": 45.6,
+    "btc_3h_return_pct": 0.42,
+    "btc_4h_rsi": 45.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true
