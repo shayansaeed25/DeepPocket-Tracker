@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797598949.4906254,
-  "score": -39.3,
+  "computed_at": 1797601172.9775639,
+  "score": -37.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,18 +10,18 @@
       "weight": 0.3
     },
     "news": {
-      "score": -23.1,
-      "note": "131 headlines · 13 bullish / 24 bearish",
+      "score": -19.7,
+      "note": "128 headlines · 13 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 30.6,
+      "score": 30.4,
       "note": "S&P +3.2% · DXY +0.1% · VIX 21",
       "weight": 0.1
     },
     "us10y": {
-      "score": -46.7,
-      "note": "4.97% · +8 bps 1d · +4 bps 5d · rising (headwind)",
+      "score": -26.5,
+      "note": "4.98% · +1 bps 1d · +9 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -93.8,
-      "note": "mcap -6.3% 24h · BTC dom 53.7%",
+      "score": -100.0,
+      "note": "mcap -6.7% 24h · BTC dom 53.6%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 4.7,
-      "note": "funding +0.0056% · taker buy 50.6%",
+      "note": "funding +0.0065% · taker buy 50.6%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Bitcoin's 2027 recovery may hinge on quantum-proof upgrades and ETF inflows, experts say",
+      "impact": "Bullish"
+    },
     {
       "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
       "impact": "Bearish"
@@ -48,19 +52,15 @@
     {
       "title": "Polymarket Puts 82.5% Odds on a January Fed Rate Hike",
       "impact": "Bearish"
-    },
-    {
-      "title": "Fed's Hammack Sees a Few More 2027 Rate Hikes",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797598952.4840226,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 4.971,
-    "day_bps": 7.6,
-    "week_bps": 4.2,
-    "score": -46.7
+    "level": 4.977,
+    "day_bps": 0.6,
+    "week_bps": 9.4,
+    "score": -26.5
   },
   "intraday": {
     "score": -52.5,
