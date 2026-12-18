@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDRxZl9zalhvTGw0VjYzWDhoeTNFdE42b3lPSHJjT1dtdXZiUno5a2UwTkFGQjZ0emdQNXJWWlN5RzAyWklfSG9McUo1N0l1OFFuazR5WEdzMjZKcGtsSHIwRkZvQzNEa19CNmhSWEhRV1BnYk1CWnVsampXOFB6bXkyRkh4QlU2Y3VYWEp6NDZJVEF4dmU2cw?oc=5",
-  "timestamp": 1797328939.711727,
-  "published_ts": 1797327073.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity Wise Origin Bitcoin Fund (FBTC) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBES1ZiSENsR0pyTnh6QU1GSGNnMFFkeEFQbDNjSGJxOFZXUWY4WDJzc19KVm5oMWx4YjFvSFVBc3Q3Mk54aEUyRDZjWU9ZcUJ3SXc?oc=5",
-  "timestamp": 1797328940.5567286,
-  "published_ts": 1797286515.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls below $45,000 as the dollar climbs and ETF outflows extend",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWlfYURuWlBJdDgwWTA3Yms4eW5scjlTdFhHaGxMZndCcG9tZGZHb2RnYWVDSHVhMXJDZHdvMm9YSGJZbjFLQzZ5TUZUS3ZaS05Jb2ItSmkwYjJEWEhqeW1wVUdiQU5WZWtyNnR4ZU5lREdCbjJOQ3dkTEZYZGxUeFJFdi0wbkV5RldJMVlhak9fU1AzV2c?oc=5",
-  "timestamp": 1797328940.5570204,
-  "published_ts": 1797327832.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here\u2019s What History Says Happens Next.",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ012Ni1YRWM5T3NRbXkzQXREVXpLdjNEZDdGTi1UanUtb2NHMUF4TzBxdVhBcjJvbU1scGgwdlVKT3hXWThWcmJETGRQbG14aklJbXBFenpoSTI2Ry1BZVp1b1ZVMzFBRUU3cUZkSzliU1V1WXEya2RIMU4tM1JwUDNFNUY4M3Q3LVNUUTlVenFnUHh2QktNd25zTDJrRk4tOW5hYmV2cXNEX0JGd0JySjRwYnNlTFR0ZGhQMi1IdEFLWFc5ZHJwWWRvZXVKdXhvSlQ0cFlpcUgxSGRjSmhiS3hwblhVaE0zamdXYUNqbFEwa0xJYmZ5c0lzdEJKeEhPSXhBOGR1VXN3SnhPQnc?oc=5",
-  "timestamp": 1797328941.600391,
-  "published_ts": 1797327302.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know.",
@@ -1738,5 +1698,65 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdnVScHhDWTE1MDYzUkFLTUpoRlVqSVE5cVZ5clFQaloxZjVkc2ZHRmxwanVneHg3NDBCZmdheWVFRWJnSUFrMmwtX25FMXVFZEVQaDczVUUyMVVBNG5TMDB6YTFZT0wzVHNjQml1Z2ZQblBfV0NKUjlfUHBwa09pR0hDVWs4d3NXQzk4LTdvOGR3dW5YQldn?oc=5",
   "timestamp": 1797584542.180811,
   "published_ts": 1797584332.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+  "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+  "timestamp": 1797588163.898132,
+  "published_ts": 1797585596.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+  "timestamp": 1797588165.6725268,
+  "published_ts": 1797584956.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Dropping? ETF Outflows and Selling",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUpsLWYwYVQ2aTllRmZyTnJFRVRNM0tuODB5d0Q2QUtWcDQ3eU1oQ1p2QTljbVZ6SndrbE1XTzhGZGQwUHlsOG9WcVo1UG81dkRfRFlHQ3I2WElQV1c4NEJfTU8zUkt0ckNWSm9WUFhkNDBkM2RMT3R1Q0pnTTJtQkkwSThEemdlWFhVczM3UTgxTHB2MHQyV3ppT25ZRDRtNjIwMzBpb1k1ejQ5cXdkVkE3UjNVV191NWY5em9aN0RJMUp1UGQxQThqNA?oc=5",
+  "timestamp": 1797588166.3602312,
+  "published_ts": 1797586010.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Record $34 Million in Outflows as Bitcoin Funds Extend Losing Streak to Six Days",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlFWOGVEdlRyX045YkdhZWIyWDhESXdqZDdXV3FreEZ2bXp1aWNHMU1oTzRXR2FPOVFXd1VqekxjSzAwNEl3X19GZm5zUW5VMko2aGk2a2dhdUVmbWxzcGZIa29iUW1qMmh5LTVsV0tVYS1vTkwwZGdKWnVxT0p5S1NHRnh2Ym4wd3B6YnY0MFkwYm12dXZzVnRHT3BybDhpV1lyRVNHSl9aVzRYTFNkVEdTVlREdkZm?oc=5",
+  "timestamp": 1797588166.8753843,
+  "published_ts": 1797585774.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Citi Sees Weak Digital-Asset ETF Inflows Next Year, Sets Bitcoin Target at $72,600",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDMDl5X3lUY1JvbUo3cDBTOWF0UEFfOVpPVkpfUXl4eThCdHNjZ2FvcWFNa1EyUHlfRWN6NnNDTmRuS0FxakEteUIzT09ORTVXSzdaWg?oc=5",
+  "timestamp": 1797588167.4926777,
+  "published_ts": 1797585825.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "TBIT: 21SHARES BITCOIN ETF - Fund Chart",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NeTkwVktDXy1HcnRLV1BodHRpcElKeDNCRnFjclAweC1LbE9vZWd2b3lhT3dNUWwwNllFZUE5LU1aNS0zSGpmWnZxTk9mN3hldG9oQg?oc=5",
+  "timestamp": 1797588167.492915,
+  "published_ts": 1797578073.0
  }
 ]

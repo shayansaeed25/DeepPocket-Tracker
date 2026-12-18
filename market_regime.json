@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797584548.302802,
-  "score": -31.0,
+  "computed_at": 1797588172.070052,
+  "score": -36.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -60.7,
-      "note": "1h → RSI 44 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d -4.4%",
+      "score": -75.0,
+      "note": "1h ↓ RSI 40 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d -4.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -31.5,
-      "note": "129 headlines · 12 bullish / 26 bearish",
+      "score": -31.1,
+      "note": "113 headlines · 11 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 31.0,
+      "score": 32.3,
       "note": "S&P +3.2% · DXY +0.0% · VIX 21",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -44.7,
-      "note": "mcap -3.0% 24h · BTC dom 53.0%",
+      "score": -53.4,
+      "note": "mcap -3.6% 24h · BTC dom 52.9%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 9.7,
-      "note": "funding +0.0006% · taker buy 52.2%",
+      "note": "funding +0.0026% · taker buy 52.2%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spooking Them",
+      "title": "Why Is Bitcoin Dropping? ETF Outflows and Selling",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion",
-      "impact": "Bearish"
+      "title": "Citi Sees Weak Digital-Asset ETF Inflows Next Year, Sets Bitcoin Target at $72,600",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797580970.2894437,
@@ -63,11 +63,11 @@
     "score": -46.7
   },
   "intraday": {
-    "score": -46.4,
+    "score": -59.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.9,
-    "btc_3h_return_pct": -0.28,
+    "btc_1h_rsi": 40.1,
+    "btc_3h_return_pct": -0.97,
     "btc_4h_rsi": 45.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
