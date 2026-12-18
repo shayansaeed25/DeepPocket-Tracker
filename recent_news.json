@@ -1648,5 +1648,55 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlFWOGVEdlRyX045YkdhZWIyWDhESXdqZDdXV3FreEZ2bXp1aWNHMU1oTzRXR2FPOVFXd1VqekxjSzAwNEl3X19GZm5zUW5VMko2aGk2a2dhdUVmbWxzcGZIa29iUW1qMmh5LTVsV0tVYS1vTkwwZGdKWnVxT0p5S1NHRnh2Ym4wd3B6YnY0MFkwYm12dXZzVnRHT3BybDhpV1lyRVNHSl9aVzRYTFNkVEdTVlREdkZm?oc=5",
   "timestamp": 1797609747.331737,
   "published_ts": 1797585774.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Update: BTC ETF Outflows Hit $1.15B as Realized Losses Reach 15-Year High",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZjYtdm13RXE1cEFsQWdVcVZCZlVvYVZfT1FRdWFwdm5FZ0JTUDd4ZElYRXkxSkxFZ0pHX09mZFVXeDZjYlNqbXh3UmpkTFhlNDBENksyclJVeTMyMm40TlNkYkxvLTJPY1VKcTMta0NvU194cF80N00zdTk4c2c3V2NEU2JGd0ZEQVBwZ0dBVHhveTR3TllvTWdjSjdYclZsQzczS2tROVJ5NDc2YVh0bkJnNEUzbDViS2xrclVB?oc=5",
+  "timestamp": 1797612963.054224,
+  "published_ts": 1797610620.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock Crypto Chief Sets \u2018High Bar\u2019 for XRP ETF as $32.91 Price Back In Focus",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMksxUnZyUTJCM001WmpFQXNjWHJYNU5IeXRHbEZCZlZFNE1jVTQta3Y4eFFEa2wxb3pEc3huR052akE0UGdzSW5EWm1mZVVVblpQVFp0MzBuT2d3RENjcTl2SGNNdnE2UV85QlFhclhxVThOZEkwQ0tqMmZlODNxS21CVUhzdEtwTVNwYTJaSTlseWE1ZTg0dlFXdmVTQQ?oc=5",
+  "timestamp": 1797612964.2273192,
+  "published_ts": 1797611236.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks.",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5",
+  "timestamp": 1797612964.7495406,
+  "published_ts": 1797610501.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5",
+  "timestamp": 1797612965.2525346,
+  "published_ts": 1797588190.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk1eXJPSFJpZHNkNkZpMk4xLWpHZkM1d2tfc3FvVEppWHlzR0Ewal9QWlFRMm5hSnNmMjFrazlSLTZscklFZWZJLXZ5c0pPOGtfdXByeTZLdEtCLXNiTzJBaHdjMndKcGx1WUthZHNLRENURTdpX0t2TG9ERDdSUTBIdzI0d0hhaWUzS0hERW5ZUjVmUXZsZnYwTnNZalo5SlpfQ0l0bmpSX01Ea2w0TEFYdWFUVkZjcEQ4Wl9SS0hVREZnWUZIMGV0Nm1ybXVlT1dQNkdOajdaNnBRWEJ5TUZxOE4?oc=5",
+  "timestamp": 1797612965.2530859,
+  "published_ts": 1797610440.0
  }
 ]
