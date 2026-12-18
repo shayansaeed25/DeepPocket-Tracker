@@ -1,25 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum Slides to $1,388 as Spot ETF Outflows Top $300 Million in December",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RZ0pzREV4WEd0UGg1X0FnTnliVlFjT2p5VldhMEloQlRiWC1tMDBRYm9CQmN2Xzl3QUp4dUo3SzBYanN0YkVacW5OZ1ZwUkNhb0JabEtQa2llVnktLVBHQ0xSMnFQejktbU4xTzVWbWdURWVJUlE?oc=5",
-  "timestamp": 1797364939.9035034,
-  "published_ts": 1797356100.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer.",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
-  "timestamp": 1797364942.220095,
-  "published_ts": 1797363902.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
@@ -1708,5 +1688,15 @@
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREVmWGM5ay11RDdCMkNJMmhBRE0yQ0JwOHhPN1lDMklEb2VGSjZmcm9nMmFQSWduWVdQRXdoUnNQaVdsYVpfMGZoWTFqSHcxU0FQa2tac2Q1SVVUOG9RdmpnNFg5aC1pNElCb2hGS0lmR3kwUGNDVXJqUjcxMFRJR09hQk9OemdJRnRFaFdQRHlFOE8yWHlKWjFyVFBiUDlCUUp3TGxZRWRBTWp5RGxpVjdaQjFFT2N2SVJNMWxpbTU4TGtQS2FPYUdCVWZGZw?oc=5",
   "timestamp": 1797620547.6529794,
   "published_ts": 1797620409.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+  "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+  "timestamp": 1797624160.862554,
+  "published_ts": 1797620557.0
  }
 ]
