@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "IBIT ETF Price Forecast \u2014 IBIT ($26.53) $28.85 Upside Target on $571.3M Weekly Bitcoin ETF Inflows",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3FnQmFDZ0IxdGFlMVM2N1lSdkRhZmpYV0NBUTBXSXlmTzBNMUV0QVkzamM1RTIyMWxJc0RuMXNBXzk4NzRiOVI2aGRORHVDS2VwbXprZ0pwX1dvVE9Ib2x1V1p0TVItUnJKVV9qREhYN3BiVEdyZEhYcG85cTdGX2tpV1lHRm4yb2x2UkJ5Sjc5NkkzRmYtcVR4V2F2ZGZXUDdmOTdKcmw3ZjdiWVJBRUdRcWFmU0VhelpsSlZMWQ?oc=5",
-  "timestamp": 1797292939.0786395,
-  "published_ts": 1797283298.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Inverse Bitcoin ETFs: BITI vs SBIT and the Daily-Reset Trap",
