@@ -1,15 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "XRP price drops 6% as ETF outflows mount, can it recover?",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82c2ZsVjJjT2lfQUlnRUs1ZUtiWGFKY1JwSmx2SC1STG9ZRFBFOG9LaHl0NzNvSVZERVRaRFlwVDJISDhXUGdMWktqZ3pCRlhtMDhpXzh3Q3lRZ3RqWUNIYndNZHJqaDFYMm9DMEZkRmFiVmo5SzdCb0JNMA?oc=5",
-  "timestamp": 1797325339.5662556,
-  "published_ts": 1797324016.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1738,5 +1728,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHaG9xa09rYm55YnZ4d0JEQjJ3QTNmTkFXbTR3MkxyZDE4MTVhZkNxS0huX1JTem91NnhIdXpGTFBmb0tXeEZEZGJuYUdJZVVQeXFuMGxLY2hRNkR1X04teWtRZW1LdGxNOWZRS0s1enNlWUFnb1E?oc=5",
   "timestamp": 1797580961.4228702,
   "published_ts": 1797573900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Bleed $89 Million as BTC Price Faces Fresh Pressure",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdnVScHhDWTE1MDYzUkFLTUpoRlVqSVE5cVZ5clFQaloxZjVkc2ZHRmxwanVneHg3NDBCZmdheWVFRWJnSUFrMmwtX25FMXVFZEVQaDczVUUyMVVBNG5TMDB6YTFZT0wzVHNjQml1Z2ZQblBfV0NKUjlfUHBwa09pR0hDVWs4d3NXQzk4LTdvOGR3dW5YQldn?oc=5",
+  "timestamp": 1797584542.180811,
+  "published_ts": 1797584332.0
  }
 ]
