@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QT0d0VWQ4R05FZXNsVVp0MmtqSUdpdTRiN3UxelQyaXNOY0NETEotbDVMdk5iU2M1RUdwQ3VFaS1aZXJTWWNERlU3T3k3NkpKYXRPUkhvcW5FeFJuQnZQUTAzMG45UDNKczd5MXNmRQ?oc=5",
-  "timestamp": 1797361338.5211215,
-  "published_ts": 1797352515.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Own a Bitcoin ETF instead of actual Bitcoin? Why the crypto tax loophole doesn't cover you, and the costly",
-  "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNc0JhbTdIS1ZSRWFzU2o1aUdFeXpEejF1bnBKZHVGZDh3QVhEYlozU3o5bUxyc25Kc1RBRHJMeENYZnZJbWxpaHZwazVHcUN5d2dQQlRrNmJtankzYlI4SlpIRGM5UzJ2Z1VEb1pVb0E2R2R1NFpJWDhhQVduMVNBWjdYTkgydy11aXJ0cVVSS1hQcV9tb1V1d3hHQTlRS0VlMEVicW1aODRia3BWZTVjeXpuZWtLZEstNmJKaWtqTzFhVm9EZHhWVnhHajhqUGE5LWlWc0tlamx5QkkwY0cyQTBXQjN5MlJkSjFtVlE2UG5mS0EwelJMbEJaWV9xR1Fac3pFNDZYSExUY3VvOE1BVnlGNk9aNVIx0gGeAkFVX3lxTE14VGdQUDhSRUloVmg3U0RXSUVfelJqMElEVVgwV3FQQUJJTFBITGloTUJiaWtLeldJSFZqZnZBVFkxWGU0NnR4cUhsY1FtSk9hVXBzbjFDUTlULVpPR21UV19US3FrWEZEMDQ5aXl0SFhTY2k1TkJjenRoMk9Kdy1wcklvalA5MEJHY0dQVjRqYWJyeVNuVlJjZ0dma2V5SmdIalJIel9xSmtnZHFFTWhFeHhNT2JLdUoxaXpSVXZmLThrdnNxRHR0ZVdhSFowekFFQnRsNGU2UGpYQ21pSl9Pd2htamZHdWpqV2psZi1tUGdDSWdlWlhnZjZ2UWlUSGM4V1Q1TVNvRHFPd0lHUm55Qks1X3JCc2tmWTJnUlE?oc=5",
-  "timestamp": 1797361338.5215027,
-  "published_ts": 1797359550.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1708,5 +1688,25 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFdBVkloTkx2NDlieklpZzZJSGs2c0lWZHo1Unl1cDZGUE1SRTlkMEh3RmJ4T2lFX3Via29nOFFZUUpTNW03YjJlaTN5Q1NnVkg4SUlMUklhVnFyaUo3QWM0dWlVTmpTdjhrSlhwYmZUOEdBNm1pSFQtdENqd21iSlE5andPdGpGR2RYMW1xQXlOM0xHTVlMeC1uR0NVWHloQktfMVZuUWlMbGljR1pycVZyNnJFUHE1V0ZGOVgwQ01RQQ?oc=5",
   "timestamp": 1797619142.6353137,
   "published_ts": 1797612168.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Traders are shorting BlackRock\u2019s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX21qQ2hwQW5zY25nTzdoTzR5Q0gzTHdEYk9PZVROY0s3a1F1WnNfOXdyVk5xOXh0R3ZyMTdoS0c2V2JoUmZSYXpwQlVuYW5JdE9ZdGgzNC1tSjBoN21HYUVoYVMtNHp2REJfSi1uY2t0cWRmWnk4NjVSNXRvelQxWU1ZQTZyRTVlRWNnUll0ZzhPZjJwVGo5WEZJV2RNM2M3bEdqUGRCakZXYzFPS2tzMHYxNUlfNGM2dWZEZg?oc=5",
+  "timestamp": 1797620547.6526701,
+  "published_ts": 1797619246.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREVmWGM5ay11RDdCMkNJMmhBRE0yQ0JwOHhPN1lDMklEb2VGSjZmcm9nMmFQSWduWVdQRXdoUnNQaVdsYVpfMGZoWTFqSHcxU0FQa2tac2Q1SVVUOG9RdmpnNFg5aC1pNElCb2hGS0lmR3kwUGNDVXJqUjcxMFRJR09hQk9OemdJRnRFaFdQRHlFOE8yWHlKWjFyVFBiUDlCUUp3TGxZRWRBTWp5RGxpVjdaQjFFT2N2SVJNMWxpbTU4TGtQS2FPYUdCVWZGZw?oc=5",
+  "timestamp": 1797620547.6529794,
+  "published_ts": 1797620409.0
  }
 ]
