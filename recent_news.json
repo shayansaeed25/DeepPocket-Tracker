@@ -1738,5 +1738,35 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZ1BFWFJ5WE9ES2VlVzhYTlBBdDNic0hDNEdMTVNHdWRNU0VCbDhDYVVNRkY2eWNxYXFQQURRNi12X3Y5b0NfMVFqWXZMTmNKNlU3eG1LX1I?oc=5",
   "timestamp": 1797628118.7857337,
   "published_ts": 1797620601.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Partnership",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+  "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1797631344.1836352,
+  "published_ts": 1797628162.0
+ },
+ {
+  "coin": "USDC",
+  "category": "Partnership",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+  "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+  "timestamp": 1797631345.2165918,
+  "published_ts": 1797628589.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IBIT Price Forecast \u2014 NASDAQ:IBIT ($25.35) $27.40 Upside Target as Bitcoin ETF Outflows Slow 68%",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlJ5N0hEZEtsR05meVVzUGM3VjRnMWlXLWp3cy1ZWUNobE1STkV5MldmMDZKWlNUbHEwQ3Y5SDN0aS1YZWhleHFGR0h4R3FMc1RIVlRJSFZKZmM5aXpYUTYweWdCa1l3STlmclVlUFFNbEVZRnVNTjdTNHpjU0xJQWFSS1g1WEE5bXZqa2czdFhidVlRRFJaZ0RFc2VDb2t2dGE0SUtUMUE4X0RuUm9hSkx1eTVCNlFKbHRtbTJMNU9iM2VDY2Y4?oc=5",
+  "timestamp": 1797631346.5763905,
+  "published_ts": 1797629781.0
  }
 ]

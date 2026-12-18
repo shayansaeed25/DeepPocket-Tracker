@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797624167.1409698,
-  "score": -19.9,
+  "computed_at": 1797631351.8428392,
+  "score": -21.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -40.0,
-      "note": "1h ↑ RSI 61 · 4h ↓ RSI 53 · 1d ↓ RSI 30 · 7d -4.4%",
+      "score": -39.4,
+      "note": "1h ↑ RSI 63 · 4h ↓ RSI 53 · 1d ↓ RSI 30 · 7d -4.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.3,
-      "note": "17 headlines · 2 bullish / 3 bearish",
+      "score": -13.3,
+      "note": "135 headlines · 16 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 22.2,
-      "note": "S&P +1.5% · DXY +0.2% · VIX 18",
+      "score": 19.3,
+      "note": "S&P +1.5% · DXY +0.4% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -52.7,
-      "note": "mcap -3.5% 24h · BTC dom 53.1%",
+      "score": -50.2,
+      "note": "mcap -3.3% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.3,
-      "note": "funding +0.0050% · taker buy 48.9%",
+      "score": 1.7,
+      "note": "funding +0.0067% · taker buy 49.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulat",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
       "impact": "Bearish"
     },
     {
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic",
+      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Fed rate hikes can make debt more expensive. Here's how to save",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 56.1,
+    "score": 56.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 60.9,
-    "btc_3h_return_pct": 0.68,
+    "btc_1h_rsi": 63.2,
+    "btc_3h_return_pct": 0.48,
     "btc_4h_rsi": 52.9,
     "btc_4h_above_ema20": true,
     "veto_short": true,
