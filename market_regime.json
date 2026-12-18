@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797573747.0093002,
-  "score": -28.0,
+  "computed_at": 1797577365.5604863,
+  "score": -27.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -60.5,
+      "score": -60.4,
       "note": "1h → RSI 46 · 4h ↓ RSI 45 · 1d ↓ RSI 30 · 7d -4.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -25.1,
-      "note": "129 headlines · 13 bullish / 26 bearish",
+      "score": -22.2,
+      "note": "129 headlines · 14 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 43.3,
-      "note": "S&P +3.2% · DXY -0.1% · VIX 20",
+      "score": 43.8,
+      "note": "S&P +3.2% · DXY -0.2% · VIX 20",
       "weight": 0.1
     },
     "us10y": {
@@ -25,33 +25,33 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -15.0,
-      "note": "Fear & Greed 8 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -14.2,
+      "note": "Fear & Greed 10 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -44.3,
-      "note": "mcap -3.0% 24h · BTC dom 53.1%",
+      "score": -46.3,
+      "note": "mcap -3.1% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 14.1,
-      "note": "funding +0.0013% · taker buy 53.7%",
+      "score": 12.5,
+      "note": "funding +0.0003% · taker buy 53.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Institutional investors increasingly view Bitcoin as a strategic reserve asset",
+      "impact": "Bullish"
+    },
+    {
       "title": "Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover?",
+      "title": "BigTime｜Recap: The $30B \"Post-Quantum Migration\": AI Decryption Panic Sparks Sharp Sell-Off – Are On-Chain Funds Actual…",
       "impact": "Bearish"
-    },
-    {
-      "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797559353.8464718,
@@ -63,15 +63,15 @@
     "score": -46.7
   },
   "intraday": {
-    "score": -33.9,
-    "status": "NEUTRAL",
+    "score": -38.4,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.6,
-    "btc_3h_return_pct": 0.65,
+    "btc_1h_rsi": 45.8,
+    "btc_3h_return_pct": 0.24,
     "btc_4h_rsi": 44.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
-  "fear_greed_value": 8
+  "fear_greed_value": 10
 }
