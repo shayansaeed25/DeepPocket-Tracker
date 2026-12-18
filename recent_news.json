@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "2x Bitcoin ETF (BITX) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HQy1wSGVhOFFGaV9yNFJFcC1NV25XallKbHQxd3lCT2NGd3JlNVhrREhrVGZnOElGRmQzNk5BRktnOUhTSVhXQ3Z6WDNLLUpueWRPdUlkdU1SaGd4TUE?oc=5",
-  "timestamp": 1797375740.0577767,
-  "published_ts": 1797371279.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
-  "timestamp": 1797375740.0580509,
-  "published_ts": 1797372120.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Spot Bitcoin ETFs Snap Six-Week Outflow Streak With $571 Million Weekly Inflow, Then Bleed $289 Million on Monday",
