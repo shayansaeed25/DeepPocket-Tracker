@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-  "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-  "timestamp": 1797343336.0783992,
-  "published_ts": 1797001417.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock\u2019s BUIDL and other tokenized funds on Ethereum",
-  "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-  "timestamp": 1797343337.045001,
-  "published_ts": 1797341702.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Key facts: Bitcoin ETFs drew $571 million; Strategy bought 500 BTC; Strive bought 768 BTC",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcUxCV19VQ1VFaE1tSUl1and5YU1LbElTSHNXelIyT1hfOG9jY0JuckpWZERIS0NWX0dnSGhsdWdZbWZONGI5Q2tmN0wzSDk2aEhVc0hFakl0c3o2WW5zT3pQX1hvRVg2aDdPRUhrRWxhd1lMZVluTUJXbWZRQWw5Ri03SmxVcUNXQ29XOS1ZRVNBU0MtMGlsX1ZsZzZubEtTQng1a3hfMmhiU1RuVGk2el9iSzl1QkZCRmN2UjBfN3ZrLWVOYXZVLVlHaURuRzExclFKYkVzNUlUa08zdFloaQ?oc=5",
-  "timestamp": 1797343338.1539776,
-  "published_ts": 1797336000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21shares Announces Name and Ticker Change for Its Flagship U.S. Spot Bitcoin ETF to 21shares Bitcoin ETF (TBIT)",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNndnMWVFajRtaU5DUHhnWkcyTHc5WHZYcHV2NjZIR1pDRkc1NW01b3ZuMUlSd2FtV054UXFMLURyc1l2OV9uUzdEVzF0MWNCWTVPQmV6aFVTN2Q1SnFJWWNEa29rYWpKN1NMY0JLeldyS09xMjFIc09DQko0cmdoV2pBZXdfWVAwOE9JVnJGdVVOczZ2XzZlVUZqblNoaTlNLWUxQjQ0SlR0eUNpODR6bDdUYmhPY2tDNWg1WGdyV2lPT2dKNEs1TTVWT012SXZxbXZ4Um9RUDdMaXVhTl91bDBnTEhSMFMtTzVwNmVGSnlReVRKRHJ1SE9XYnB6SHpwOWp4SXlqa0JGUmJWUEHSAZMCQVVfeXFMTl9nU0hhU1N4Rk9fMWFrQlVfMFVLWXNibHVaRFlHUGliMEZvSVJRX0hKdWkyWXBwaERkQkttVG5vODFvLVVfUlRkM29ZWDdjRWdLa2tYSXMzNjBCdC1SSDJXZGxoVFB2MFNYeWtJWGVJaFg3WnBhOW5NZUp2YjgzQzh4QUozUEVjT0xnX3VBQlp1ZV93YWU3Mk5STkE0Y1lLQnlQM1hYN1kxdDdEb1FYSzJsbU55WTVick1JVjRyLWpVUFlNa3lVTlo3ZW53TTVqRUttdHpVb0lSQ2ROYW5zTTVhVlJucHp3clJ6T2tfU1FfVU5UUkhtdW5Ka2RONF94eXJfU0laUkNwV3FZa2UwaXNCOU0?oc=5",
-  "timestamp": 1797343338.1541853,
-  "published_ts": 1797342450.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve independence triumphs over Donald Trump",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
-  "timestamp": 1797343338.626122,
-  "published_ts": 1797337808.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
