@@ -3,26 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0ZjQVNjYV90YjNfb1Jabi12TDZRT09ZdjZydW1nRG1nRUNHMTg5LUFLcDdMd0dzaE04ZFFpVllZUUllbzBEXzJJTzQyS1g3T2xDRm40dkMxUDg5NjZSUHlQR21HNFVNOEMxZkYtME5ObjlUbk1FT05JX0htR3dlZTBpQ21EbU0?oc=5",
-  "timestamp": 1797447737.996455,
-  "published_ts": 1797435393.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($43,956) $51,000 Upside Target on $777.8M ETF Outflows and Fed Hike Bets",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGQ2NGtkblJmSy01VkNfaFhOdlc1S1NKLW93RlpZRkVfRXU1cXJGeTlvTjltQmlHaDJKYmctZ1FYUWpPTnJUbnJ6bkpXejRSNXBJQ241T1ZFSnpZYVg3Y0JBNmdVSXhteXJBSjB4UDFVRXI5dXBzeFVDaUQ0OGdkUzZrdFZBSkh0N2hkaXlaV2J2T1h3LVFuT1ZYZllQWGRUZ0tnTEMzVEJ3X2t5ckJ0LS1SMF8?oc=5",
-  "timestamp": 1797447739.4101198,
-  "published_ts": 1797441132.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin falls below $43K as US spot ETFs lose $780M in four days",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3RzT1p5TTFaeVFCdzNuYmVhc0FwXzVQZ195UDZDaGRmNll1TWJaSHNkcFV2RVppbnBjSFNuMldTRi1nZ0k5Z3YtU2t5eUZad1VkTk5CdElrU2FKdlpHeTJGMU1fNXV4czhyczRNUHVjS0ZkcDNCNVVEajA4S0dNaVFiNVczMFVUc3UyWjEtMmhQRG8?oc=5",
@@ -1498,5 +1478,15 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEdiQ1BaZzVQR0JiWnliS3BUd1I0RzlXZWxqTzF3c3pvNW5SdjBybGRzcVh2bVFGUkRmd3p3Y3VhMG9kY1J2QlRhOWYtaURNa2oxaW9SdGxXVTdxbUh1UkxkaEE3TnM1WkthTUVxbHJ3SW1JN3lObWJoZ0UtY1ExMnNOT1I4Ti1XM01QLW5pT3VjN0Nwd0x2NTMwXzIwc2JDdVN2bg?oc=5",
   "timestamp": 1797703344.110732,
   "published_ts": 1797700439.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See $902.4 Million in Outflows This Week",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTE1CWHdLcVJnRTJvVzdXTng1RXA1Z3pUTlc0YmNHSklSRUI5MHhtVFB0Rkt1N1pWYkVjTjVlT095WUV2Vi1vYlAwR2pVZmtoaUNMMQ?oc=5",
+  "timestamp": 1797706945.8422887,
+  "published_ts": 1797690447.0
  }
 ]

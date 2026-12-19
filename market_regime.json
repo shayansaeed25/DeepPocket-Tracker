@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797703348.8123944,
-  "score": -5.5,
+  "computed_at": 1797706952.8483324,
+  "score": -5.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -14.5,
-      "note": "1h ↑ RSI 55 · 4h ↑ RSI 62 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -14.3,
+      "note": "1h ↑ RSI 56 · 4h ↑ RSI 62 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 2.3,
-      "note": "114 headlines · 20 bullish / 16 bearish",
+      "score": 3.8,
+      "note": "113 headlines · 19 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -10.4,
-      "note": "mcap -0.7% 24h · BTC dom 53.4%",
+      "score": -12.5,
+      "note": "mcap -0.8% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 13.5,
-      "note": "funding +0.0066% · taker buy 53.5%",
+      "score": 13.4,
+      "note": "funding +0.0071% · taker buy 53.5%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom?",
-      "impact": "Bullish"
+      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+      "impact": "Bearish"
     },
     {
       "title": "Will Bitcoin Crash in 2027? What the Data Says.",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797685354.8146803,
+  "last_report_ts": 1797706955.5317385,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 4.979,
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 37.0,
+    "score": 39.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 55.3,
-    "btc_3h_return_pct": -0.94,
+    "btc_1h_rsi": 55.8,
+    "btc_3h_return_pct": -0.81,
     "btc_4h_rsi": 62.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
