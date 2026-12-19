@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-  "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-  "timestamp": 1797440538.5309947,
-  "published_ts": 1797437889.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin slides to December lows as ETF outflows pile up",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNWRhTnhLdXZuN2FNaEU5bDYyZjNObExGZHk4SmxpNFRSMHBiX2EzYkJKQ1UyVjd1X2RaMUNJdFpINVpMcWlfTHh1X1BHRGtydVNJRDYxUmZnTW8?oc=5",
-  "timestamp": 1797440539.7298386,
-  "published_ts": 1797440035.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2hZNkx1cWJXS19ucTV6eXZTS1B3b2FwTHFja1RSYWtuSjNqeVlYYU9qUm5HRmE5UnE0Z0Q1bkszcWxSSVJxMmJKZDBOSmI2ZGNFeGxiMHF6U2pRcEZQempRbG05SFdVRWFqR1FuSTNHNWN5RzBTdkV2ZnZoWU14RVhmMk5YZDdFTmJLcm92VXhZTWxHMmxqbXZlLUI?oc=5",
-  "timestamp": 1797440541.179992,
-  "published_ts": 1797436380.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "New York Fed president signals more rate hikes needed to fight AI inflation",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
-  "timestamp": 1797440541.6796134,
-  "published_ts": 1797437508.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1538,5 +1498,15 @@
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5",
   "timestamp": 1797696208.5357404,
   "published_ts": 1797681129.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFNKTjZPdWRTRko5M0Z6b2Z6RVVBaklHbko4UzJ1U3BLWUpqZ2s5NENiQ0NsRU8zd2lmWGZqNG9SUGwzUkRTc2tMZVA0cDl2SHBPQ19mUndWWkVzaXpyMFB3aHB2dllkbHVDbml3THM1R2Z0U2RCeFBWSVVucllNaWNEbWNrNHo0YUVYalpPSmZWTWFFNnlENVJEVjhTdHRBTnQyd2F5RWtuclZfNTFWMmxhc1lCVDNoY0tRaUtNRUlMYnA0QUE5TE9tOGxBRnM?oc=5",
+  "timestamp": 1797699744.599329,
+  "published_ts": 1797629109.0
  }
 ]
