@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797717225.5748847,
-  "score": -4.8,
+  "computed_at": 1797721346.5181339,
+  "score": -7.1,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -14.9,
-      "note": "1h ↑ RSI 59 · 4h ↑ RSI 59 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -14.1,
+      "note": "1h ↑ RSI 61 · 4h ↑ RSI 59 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 1.6,
-      "note": "110 headlines · 16 bullish / 11 bearish",
+      "score": -2.9,
+      "note": "109 headlines · 17 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -2.8,
-      "note": "mcap -0.2% 24h · BTC dom 53.5%",
+      "score": -16.2,
+      "note": "mcap -1.1% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 14.5,
-      "note": "funding +0.0054% · taker buy 53.8%",
+      "score": 11.9,
+      "note": "funding +0.0047% · taker buy 53.0%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Crypto Stocks Plunge Amid AI and Quantum Fears",
+      "impact": "Bearish"
+    },
     {
       "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
       "impact": "Bearish"
     },
     {
       "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Will Bitcoin Crash in 2027? What the Data Says.",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 53.2,
+    "score": 59.4,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 58.5,
-    "btc_3h_return_pct": 0.31,
+    "btc_1h_rsi": 61.5,
+    "btc_3h_return_pct": 0.51,
     "btc_4h_rsi": 58.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
