@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "IBIT Price Forecast \u2014 IBIT ($24.92) $28.85 Upside Target on $777.8M Four-Day Bitcoin ETF Outflow",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObURFVTVDeHhFSVJCa2xSYVFOdk04aGFFQTlxd2trUjhwNTlhVlVVOXRUNUl2RGVWRnlvWDRjR3hIU0FtWndSMU5wbEN3OFRseHplOFdsdUJzOVBJNEhTMnpDVl9RRE5wTEN0eUcybnM0ZnJyOUppeWlLQnJva2gwYklzRXF0d2RIMHNGR0dCTFlNaVAySEJ0d21zSlJfOGYtT0REcXlrS1JkSmRWemN4YURMZjByaUVzbng2cEdR?oc=5",
-  "timestamp": 1797458210.1097393,
-  "published_ts": 1797456125.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs\u2019 $809 million rebound",
