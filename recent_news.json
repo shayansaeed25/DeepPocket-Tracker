@@ -1498,5 +1498,25 @@
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
   "timestamp": 1797717220.1871202,
   "published_ts": 1797637200.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdndyYm5Ic2pYZGVvSklOSmQzQkFYdFEyVFFWNDJoUThWajdTemI5MGdZVzlGY3pXbUtMaG9OYU1yZmxKX3FiNEtaRVpHNkZMUjlabXJyVzk3cnd1bG1WYlRMTFRuNllCOG8zTGhuWW5WeHBKdnZuWUhRQ1pBRXBxelgxcllvZFhUSFctbEZUTUZKZE84a0M4dTN2aVRZVHpS?oc=5",
+  "timestamp": 1797721194.5931072,
+  "published_ts": 1797714453.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Spot Bitcoin ETFs Log $12.6M Inflow After $914.9M Four-Day Exit",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEhTX1ZWeWV6eTVPUGFzN1RubHMtdk9fWV9LUjA4ZWd1REhKN09GTUxrdFBGYkJ5c3l0d2VaS0pSa2N4Q3FWcGdOeG83ZTVUc3Qza2tpRFJDbGZTU25zaFdmME1xSjQ3MkhUdDd2Wnl4V0ZZc1lkNDMwSW9qcEVVQlNOXzdOSGswcmV6NmdsTS1SUQ?oc=5",
+  "timestamp": 1797721195.1760736,
+  "published_ts": 1797706910.0
  }
 ]
