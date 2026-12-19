@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797710565.3466628,
-  "score": -6.4,
+  "computed_at": 1797714152.1413987,
+  "score": -6.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -15.2,
-      "note": "1h ↑ RSI 57 · 4h ↑ RSI 59 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -14.9,
+      "note": "1h ↑ RSI 59 · 4h ↑ RSI 59 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 0.1,
-      "note": "110 headlines · 17 bullish / 12 bearish",
+      "score": -0.9,
+      "note": "111 headlines · 18 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -13.2,
-      "note": "mcap -0.9% 24h · BTC dom 53.4%",
+      "score": -12.3,
+      "note": "mcap -0.8% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 13.9,
-      "note": "funding +0.0065% · taker buy 53.6%",
+      "score": 14.5,
+      "note": "funding +0.0060% · taker buy 53.8%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+      "title": "Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin",
       "impact": "Bearish"
     },
     {
-      "title": "Will Bitcoin Crash in 2027? What the Data Says.",
+      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 41.4,
+    "score": 53.2,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.1,
-    "btc_3h_return_pct": -0.54,
+    "btc_1h_rsi": 58.5,
+    "btc_3h_return_pct": 0.31,
     "btc_4h_rsi": 58.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,

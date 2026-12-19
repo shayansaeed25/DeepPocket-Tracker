@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVy1yYzIwcExXLWUxWGJQUjZ2TFpmMEo2TWYyRzJ0TFNkTHVBZVp3U2N2RVlEYmoyS1h2Vy1sUGVlQ2dGOWVuWVctd0NOSE5veW9NbEFyWEdXY1MyQ1Y4Zl93WS02M3VBZW93VW5ZN1Zxd3R3cHFOLXRPVWVnT0U0MWVfQUtTd2pwZXJ3S1JwdUE2RVptSFBLQVFISV93ejRtTVkwcFhMNDQwMzFMVUFuZw?oc=5",
-  "timestamp": 1797454939.8620815,
-  "published_ts": 1797434895.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
-  "timestamp": 1797454941.0817866,
-  "published_ts": 1797447412.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "IBIT Price Forecast \u2014 IBIT ($24.92) $28.85 Upside Target on $777.8M Four-Day Bitcoin ETF Outflow",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObURFVTVDeHhFSVJCa2xSYVFOdk04aGFFQTlxd2trUjhwNTlhVlVVOXRUNUl2RGVWRnlvWDRjR3hIU0FtWndSMU5wbEN3OFRseHplOFdsdUJzOVBJNEhTMnpDVl9RRE5wTEN0eUcybnM0ZnJyOUppeWlLQnJva2gwYklzRXF0d2RIMHNGR0dCTFlNaVAySEJ0d21zSlJfOGYtT0REcXlrS1JkSmRWemN4YURMZjByaUVzbng2cEdR?oc=5",
   "timestamp": 1797458210.1097393,
@@ -1498,5 +1478,15 @@
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEtMY1dydXo3b2dZbVB3VFJKb1JyWVY0SHFJSkQxM1phYXhBUVl5aWZTNWFCejF0b3cwMVBpQ3FRWE12YmZJMWh1MWhBeFM2MkNJMkpkdjFCRE91OHZ2RXR3bEdEOUMwa3BrMEtvajFsN1RhbnhTX055VjBZQWM3QWd0RzNXdVNqal9TSWU1dDZHTC05NHc?oc=5",
   "timestamp": 1797709782.8488948,
   "published_ts": 1797707100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MW1VTEd5Z3oxMnBmRlZ1a0tkY21VRFRadUNkS1o1LU1BMkVLbDEybDVjb3hhUEt1OGdEOHBjLWR0d3FIYkhzRzRGczlHTDFacXY3WHpVNWFlME5RZGJfYkxZVk1zZG9ZYWU4Z2lFNHUzcmx3b0E?oc=5",
+  "timestamp": 1797714147.087837,
+  "published_ts": 1797712500.0
  }
 ]
