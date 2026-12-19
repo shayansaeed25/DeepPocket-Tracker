@@ -1688,5 +1688,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUUVhYm13YXRRWUdsdnJkaUUxekhQemhwYTFTemdoY2tqRUFUaW9rN0stcGZkMG5FT25yVFV3MGRNaUpKUUlYeUVpZ1N0R0VuVWpKd215cDR3UnVTU1ctWGQtU2pPc3NCZ0RNSG95U2NBeUtOQ3c?oc=5",
   "timestamp": 1797652945.2738876,
   "published_ts": 1797647700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Proshares Ultra Bitcoin ETF (BITU) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTZUaDhHT2cta3NVTGVsSmNUZVNDMXF3NFNZemtUSmtSQklJSXE3WW5hV21tT1ZXNWRWTGhoTmY4bzNXUFYzeDRZMHR5Y3Y1UFZPNnZIWDhDVGdJTTNwVHdzOFZwUHhNWEVqTWJGNFplSE5UNjF1OW0zODNZUF8zSE12al9PZkZxTGUwWHBqRlhsdw?oc=5",
+  "timestamp": 1797660139.3968344,
+  "published_ts": 1797627675.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs Record $12.55 Million in Net Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUktjNmlqZ2Vsa3ZpOFMzT3Ryejh1elRiU25hZUZIV0JnbV9pYjhVNTJYRVcxRDNWT2FYVGc4NnViS3dzZ2Exa19yVGtUYWdwOUZhUg?oc=5",
+  "timestamp": 1797660139.3970215,
+  "published_ts": 1797659561.0
  }
 ]
