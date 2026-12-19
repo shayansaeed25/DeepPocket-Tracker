@@ -1488,5 +1488,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MW1VTEd5Z3oxMnBmRlZ1a0tkY21VRFRadUNkS1o1LU1BMkVLbDEybDVjb3hhUEt1OGdEOHBjLWR0d3FIYkhzRzRGczlHTDFacXY3WHpVNWFlME5RZGJfYkxZVk1zZG9ZYWU4Z2lFNHUzcmx3b0E?oc=5",
   "timestamp": 1797714147.087837,
   "published_ts": 1797712500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Buy Wall Amid ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmJuT3EzcG5MNzFwOFFRQVpURTVZbVR5V1FUcnU1VHRrd0RYMU9fNlhlTk9RNXpZYTBlWTNBRWNWbGROQ2F5Vnp0dXg3U05rYTFNZEJWYlU1b2hLLW03Zm5JMmhjdHJ5RmRYNC1oRURiazczdFF6aDhVcy1abjhDLVNnekt0WFVwV053?oc=5",
+  "timestamp": 1797717219.0781944,
+  "published_ts": 1797714000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
+  "timestamp": 1797717220.1871202,
+  "published_ts": 1797637200.0
  }
 ]
