@@ -1488,5 +1488,25 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTE1CWHdLcVJnRTJvVzdXTng1RXA1Z3pUTlc0YmNHSklSRUI5MHhtVFB0Rkt1N1pWYkVjTjVlT095WUV2Vi1vYlAwR2pVZmtoaUNMMQ?oc=5",
   "timestamp": 1797706945.8422887,
   "published_ts": 1797690447.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA\u2019s growth allowance",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdFVThybGNBN2hfOEZrMG41QW05eGhLcW9nLXV4VVpWdTBpSk85enZXSmpZXzROeDRaazcxcmd3dmJSMTlOaXkycUFXem53b29yQmM4c2xuTVBVMzFKQk5JX2k0anJoVkJudlRCeTNTUlZxU1d0TVpwdWsyU1p3d2JQOVRodFhiSk5fMDlDSmdRNzZnSVBPMFQxYWE5c0UyRWc1TE1qdG9SZw?oc=5",
+  "timestamp": 1797709782.8486223,
+  "published_ts": 1797708612.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Morgan Stanley\u2019s Bitcoin ETF Adds 57 BTC Amid Market Turmoil",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEtMY1dydXo3b2dZbVB3VFJKb1JyWVY0SHFJSkQxM1phYXhBUVl5aWZTNWFCejF0b3cwMVBpQ3FRWE12YmZJMWh1MWhBeFM2MkNJMkpkdjFCRE91OHZ2RXR3bEdEOUMwa3BrMEtvajFsN1RhbnhTX055VjBZQWM3QWd0RzNXdVNqal9TSWU1dDZHTC05NHc?oc=5",
+  "timestamp": 1797709782.8488948,
+  "published_ts": 1797707100.0
  }
 ]
