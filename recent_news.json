@@ -1608,5 +1608,45 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFE1S2dsMHQwMXRKTnhjLWFHeTctM1UyRjhidjFHX0V5R25DeWd4R1ZnTHpmQ1pFdi1RUW9rWkNXMWtHWTJ6NzNhRTRidkg0RlFfa0FoQVZIUXFPbE1ZWWFDSF93MWx4Vy00TjFWamEwaDNsazdIMVlfTzUtb21zWW4wc1A2VmhhLVg0b0dMV3pySFdaTndVYkRDWF9DZlRYR0dPUm1NWVhBc00?oc=5",
   "timestamp": 1797674543.2683246,
   "published_ts": 1797663720.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3iQ Bitcoin ETF (BTCQ-U.TO) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWSWZYWGk2bjhEU3JLa3RtXzJzMFJ0aTNpZlB1dmEyNTNZcWlqT0hyN3VNdm96YWxGQ2czalBtTW5JRFQ1UzRJVDJvZm5fTURSdXFWVHN2MGtKc0ptMzdpQUZ3UmVhdC1p?oc=5",
+  "timestamp": 1797678134.675298,
+  "published_ts": 1797652888.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF Inflows Return After Six-Day Bleed, but $902 Million Weekly Exit Looms Over $50,000 Target",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54a2E5bG9lY2FnTml1VnR4Yko5UUI5aEJCX2lTNkIxNWZnb1pDOUpTZmVIZFRuTWlNYVBrSlJuaEtoSEdGdmxJb1hPOEV6UEE4UjRqNVgzM1YzcVBUTDdFN2p3MzRhWUIwZC1RWU5ZWnlPV2JuRlE?oc=5",
+  "timestamp": 1797678134.6755161,
+  "published_ts": 1797674700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlickxVMDlBdmRzVm5GREZwQW9nN1kzeVVHVTBDZ3IwZjk5TnVzWDhJU2RrY19tOHhkbzhJZmdqd1FLbzZwWU91dU9RVWJKWWx3aGRXY0hOTWE3VkljTGF4bUw3anh4VVVkR2tTYnRzR0wwLUdlZEtDRnBRVHVEd19VSjFNMVNzSXFUb0lBZ0Y0ZGtLNExnUQ?oc=5",
+  "timestamp": 1797678135.3979123,
+  "published_ts": 1797675997.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto Market Faces Volatility as Fed Official Hints at January Rate Hike",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUpYd21OMEx1c2JUZjlBQTFKTVhSRV9icEM2UV9rWWQ0T29aVzFTUU9ROVR0Vy1sTTZ1YkFKWElHUU9hcjBmeThKN1dKSHdZNUlLbUlWQVdkSjBJMENwdzI2dWtiY2VoWGlhanZncG40Ujd5X20yVDdyVlR5bUo3S1FfYWxrU0RkT2dOUmJ2cGJHT25fWHJidTBvQkJyVTF6MXlXMVFNUk9La0tSbDZVaA?oc=5",
+  "timestamp": 1797678136.607547,
+  "published_ts": 1797648807.0
  }
 ]
