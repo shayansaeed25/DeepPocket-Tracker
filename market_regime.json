@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797674548.6423738,
-  "score": -1.0,
+  "computed_at": 1797681764.6975465,
+  "score": 0.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -11.5,
-      "note": "1h ↑ RSI 66 · 4h ↑ RSI 62 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -11.1,
+      "note": "1h ↑ RSI 68 · 4h ↑ RSI 62 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 4.0,
-      "note": "134 headlines · 17 bullish / 13 bearish",
+      "score": -4.0,
+      "note": "124 headlines · 16 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 23.6,
-      "note": "mcap +1.6% 24h · BTC dom 53.4%",
+      "score": 53.0,
+      "note": "mcap +3.5% 24h · BTC dom 53.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 11.7,
-      "note": "funding +0.0098% · taker buy 52.9%",
+      "score": 14.7,
+      "note": "funding +0.0096% · taker buy 53.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
+      "title": "Bitcoin ETF Inflows Return After Six-Day Bleed, but $902 Million Weekly Exit Looms Over $50,000 Target",
       "impact": "Bullish"
     },
     {
-      "title": "US Spot-Bitcoin ETFs Record $12.55 Million in Net Inflows",
-      "impact": "Bullish"
+      "title": "Crypto Market Faces Volatility as Fed Official Hints at January Rate Hike",
+      "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+      "title": "Crypto Markets Today: Ether leads rebound as bitcoin ETF outflow run ends",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 62.4,
+    "score": 69.6,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 66.3,
-    "btc_3h_return_pct": 0.02,
-    "btc_4h_rsi": 62.0,
+    "btc_1h_rsi": 68.2,
+    "btc_3h_return_pct": 0.44,
+    "btc_4h_rsi": 61.9,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false

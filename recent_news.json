@@ -1,45 +1,5 @@
 [
  {
-  "coin": "LINK",
-  "category": "Partnership",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-  "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-  "timestamp": 1797418940.3463414,
-  "published_ts": 1797418800.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin continues to fluctuate below $44,000 amid ETF outflows, macro pressure",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalpjLTBicVlqSkROYkk5cnFSU3hSbVN2bjFDVlJvYzNJdk90Wk0wckJiZE5zSS1mVTROZUxuV1VacXA1dE9TZmZlWUhzN0t6b3l1QTVXYW9QeDRYUkR1Vi1JMHdFSDRlNUxjNU9RckRFaVM2SnJMMzNOVUZNbFJwRmRxeGR5Tjg5bUloNDl3NXpZYVJTT3Jqa2xYTExmeWdwNDgtaTgyQnRYVW1JcngyNG9SeVZEZk5p?oc=5",
-  "timestamp": 1797418941.9954565,
-  "published_ts": 1797416545.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ChinaAMC Bitcoin ETF Unlisted A USD Acc (0P0001SSUI) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92akpKNnlldTR1ekJlTFNrUFR1VzM5WGp6QmZyRzBYU2FScXpMM1dKYlI0YktqMGl5Q2FYWU0zNmNod3J2UDZoY21tRW5hVHhVQ2wxY2hrYllQekIwSW5rbHN4V0pPNWJYRlE?oc=5",
-  "timestamp": 1797418942.523122,
-  "published_ts": 1797390118.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "$737 Million Exited from Bitcoin ETFs in Three Sessions",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudzZKdVRtN1NXMmRmN2ZfYV9KMzFPa2RHeVVxWHFGb2pBQTlrbndBMWNESU9RVnphVkFNaDBKeVJZZ3oxV0FCX05HeExLcEFFRnU1OWFKNnU?oc=5",
-  "timestamp": 1797422538.548102,
-  "published_ts": 1797420256.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
