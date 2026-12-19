@@ -4,46 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-  "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-  "timestamp": 1797428690.3793569,
-  "published_ts": 1797426062.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
-  "timestamp": 1797428691.2200394,
-  "published_ts": 1797426000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitwise Bitcoin ETF (BITB) Stock Price, News, Quote & History",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LTkoteGJVUDdrVW8xTGVzb2FWc0lDbHlwM1RTSndrOEk3cHpxR1l2Q1l2V01IR0FlVkNUakVrbjJKUXlDUDdTclRIZ1RFQ1dud3c?oc=5",
-  "timestamp": 1797428691.2207935,
-  "published_ts": 1797414850.0
- },
- {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Nasdaq Secures SEC Approval to List 3x GraniteShares BTC and Ether ETFs",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V2JzNmFUZlNudVk4OUxaUXkzNHhfdmVNeTViVkhGQndlckZmaU5mczVGNGJBcGprMWRmb183N2FXekJTVlFjZUdlWHhLSkJxNHdnUU5CSmg?oc=5",
-  "timestamp": 1797428691.221171,
-  "published_ts": 1797426564.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "BlackRock Says Institutional Demand for Spot Bitcoin ETFs Remains Strong",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12b1FsZXNNcF9HRlhlUmMzbmlVUHQ2YzJqNF9PX2FTd0dSWXNLUllFMVAyald6ZXRlZGdXUHpmTXlnN1JKYWo0c2htdnVPQTZHT2JYWA?oc=5",
   "timestamp": 1797433341.6068227,
@@ -1568,5 +1528,15 @@
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1ljZmhpTmhlMThwOUpVQXoyN2JtY0hzS1liemdoYjluWFQ5TjZBWld2NlJMdG1aTzBHM19HeFkycnE4QXZHY3p3UHN4Sy15aHBhZEhJenRaU0IwQ0RROUZpd3Q0N01TanZ1RlVjZXQ0TmNldmJaN19nOVRValpMMnF5Z0FSUUllb3B6djE0aDRFN1dMU2VtSkN4VUdBc1Nvd2hQOVhVWGpRQnd2MHk5Nncwa0lIZU5Kc3FUYlRaZVh5R1ZZa051SWVWZEV3UEp2SHVWNzNEdnpUUjVF?oc=5",
   "timestamp": 1797685345.7498837,
   "published_ts": 1797681600.0
+ },
+ {
+  "coin": "HYPE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "HYPE Joins Franklin Templeton's Crypto ETF: How Hyperliquid Has Outperformed Bitcoin and Ethereum (H1)",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYkdMQ0FTM01yYnc2eHBTREZFNmJqVHRsMWRGa0JpTmF4YTc4T3RtR2VRTTdLVHN4bVNJb3g1TjJQaXNNT1V1ZENTM1JUemliM2JxV1RLZmZsVnlOcDJ4ZWVySXZ3MnpXeHZuOXFjNkl4czRTX1ptaTRNeFU1TTZfT2Rubm5xMDV6SXBsN21yT0xxZTlDNnY5Mms0OU5Md0dxTkFpdzlVNjRWWFBfd2ZIOWl6clp4OWpPcVpKdGduZEZXcGcxeEg0RGhaLWVVbU1TcXYzNThFTFd1VElJSXhzRmtndm9ZWFVoN3EtZ2ttVjAxTzYt?oc=5",
+  "timestamp": 1797688297.6450047,
+  "published_ts": 1797662220.0
  }
 ]
