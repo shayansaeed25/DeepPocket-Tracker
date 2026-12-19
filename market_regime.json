@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797652950.9295518,
-  "score": -3.8,
+  "computed_at": 1797656547.0660517,
+  "score": -0.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -11.7,
-      "note": "1h ↑ RSI 68 · 4h ↑ RSI 60 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -11.9,
+      "note": "1h ↑ RSI 67 · 4h ↑ RSI 60 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -6.0,
-      "note": "135 headlines · 16 bullish / 16 bearish",
+      "score": 12.0,
+      "note": "109 headlines · 17 bullish / 9 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 19.4,
-      "note": "S&P +1.5% · DXY +0.4% · VIX 17",
+      "score": 22.2,
+      "note": "S&P +1.5% · DXY +0.2% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 22.6,
-      "note": "mcap +1.5% 24h · BTC dom 53.4%",
+      "score": 17.8,
+      "note": "mcap +1.2% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.6,
-      "note": "funding +0.0071% · taker buy 51.9%",
+      "score": 9.6,
+      "note": "funding +0.0050% · taker buy 52.2%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
+      "title": "IBIT Price Forecast — NASDAQ:IBIT ($25.35) $27.40 Upside Target as Bitcoin ETF Outflows Slow 68%",
       "impact": "Bearish"
     },
     {
-      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
-      "impact": "Bearish"
+      "title": "SEC Scraps 20-Year-Old Stock Trading Rule, Clears Bullish-Equiniti Tokenization Plan",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797642150.3118792,
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 79.2,
+    "score": 59.5,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 67.9,
-    "btc_3h_return_pct": 1.47,
+    "btc_1h_rsi": 67.4,
+    "btc_3h_return_pct": -0.24,
     "btc_4h_rsi": 60.3,
     "btc_4h_above_ema20": true,
     "veto_short": true,
