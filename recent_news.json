@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "3x Bitcoin ETF (BITH) risk",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aakFINkdHYncwV0JORnlnMzVNUTM1bnFKSDdYamp6MHhHRGVhb1BUVlM0Q1NiRnJGa2Fxbmw0Y1gtYV9LR1RqMnpuTW9rY3hVNGNpaUNQTzU?oc=5",
-  "timestamp": 1797411739.7183511,
-  "published_ts": 1797390145.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin struggles below $45k amid ETF outflows, bears target $40,832",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkV6UnA2RGhoWHlCWDMwZlZTRTNMWGZSS0FaQi1yOGNQMnZUM0tsYllZN005T21aeTBmblNKYUY2R3BueEpJX1lVZk5fM2dXdWNtc2VxMzdsNUNtWGFlSXJ4TlhTeWQ4bjEyTVdrcm91ZWhMLUlHTE5BaGladHdDMXlVVlN2WTRHbWE0cFFweHpxNmVVa1kwSTJSV1JjU1ZrUkE?oc=5",
-  "timestamp": 1797411739.7186081,
-  "published_ts": 1797399180.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHF0LThCU1BKT2J1enowcmFwVmdYSE5ySWNmeVdLRklJTVB4RHBTeGpRa0VuNExVYUhmaXlDWDRfRFBQUjVNVGc3UDJEUFMzTjBldUJpNktUbUdILTlocHRGNTQ1Rm5DYU93QnhoRXFxM3h1bFlyeTNsVEl0X3c3X0txTnQ3NHV3d0l6eEEtVGlOTHRvbnB1b0V2TWpFVWJzZWNz?oc=5",
-  "timestamp": 1797411742.5980427,
-  "published_ts": 1797398503.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs Lose Another $251 Million \u2014 Is BTC Facing More Trouble?",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUxzNE1iWTRQRDNKa1FtMUlZUFkxdDVHVkFLSXR2bkl6c29EREd3bk5MLS1pWkxnTnhBMklGbXhUTGpMazBGR2ZpN04yLVFRWDFXcFk5ZTZWZnhmeGRBSEY4LWVFNVZRVXpKeXh0b1FhWlMxd202T1AtWEd1TUZGUVhtZ2c4ZHhQLXh4ZDFLWnk3M1E4YnlKQg?oc=5",
   "timestamp": 1797415340.347428,
@@ -1658,5 +1628,25 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JSkdtMzVXSFBKM0Z0M1JsUVl0b2tRZDJocXAtWHZCcWM0Q25OYkNoSVpHclgyZEtlWVVmMWJjRmJ2eTU2bENmVmJ0aVJiMm10UVBaUV9oSFI?oc=5",
   "timestamp": 1797667345.1300583,
   "published_ts": 1797666198.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
+  "timestamp": 1797670965.3145301,
+  "published_ts": 1797621564.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
+  "timestamp": 1797670966.8462052,
+  "published_ts": 1797661096.0
  }
 ]
