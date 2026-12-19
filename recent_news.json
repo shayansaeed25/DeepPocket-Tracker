@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "Bitcoin $40K Crash Bets Surge Eightfold as ETF Outflows and Fed Tightening Weigh on 2027 Outlook",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RdHNMSEhQQ25haTdJa1NCeG1XWmNYQ3M2WUVWZWJpTjNYNkpaYnJZNE04TUF4UGNob1pJRnpuckN0TW5oa1hMTmpLY0RieEliMHhsYk9VLVEtTEN4MkVHb0Fjb0tLbDViMThPTk03OWtpQUtmNHc?oc=5",
-  "timestamp": 1797444141.4522333,
-  "published_ts": 1797443700.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5",
-  "timestamp": 1797444142.5693772,
-  "published_ts": 1797440402.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0ZjQVNjYV90YjNfb1Jabi12TDZRT09ZdjZydW1nRG1nRUNHMTg5LUFLcDdMd0dzaE04ZFFpVllZUUllbzBEXzJJTzQyS1g3T2xDRm40dkMxUDg5NjZSUHlQR21HNFVNOEMxZkYtME5ObjlUbk1FT05JX0htR3dlZTBpQ21EbU0?oc=5",
   "timestamp": 1797447737.996455,
@@ -1508,5 +1488,15 @@
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFNKTjZPdWRTRko5M0Z6b2Z6RVVBaklHbko4UzJ1U3BLWUpqZ2s5NENiQ0NsRU8zd2lmWGZqNG9SUGwzUkRTc2tMZVA0cDl2SHBPQ19mUndWWkVzaXpyMFB3aHB2dllkbHVDbml3THM1R2Z0U2RCeFBWSVVucllNaWNEbWNrNHo0YUVYalpPSmZWTWFFNnlENVJEVjhTdHRBTnQyd2F5RWtuclZfNTFWMmxhc1lCVDNoY0tRaUtNRUlMYnA0QUE5TE9tOGxBRnM?oc=5",
   "timestamp": 1797699744.599329,
   "published_ts": 1797629109.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEdiQ1BaZzVQR0JiWnliS3BUd1I0RzlXZWxqTzF3c3pvNW5SdjBybGRzcVh2bVFGUkRmd3p3Y3VhMG9kY1J2QlRhOWYtaURNa2oxaW9SdGxXVTdxbUh1UkxkaEE3TnM1WkthTUVxbHJ3SW1JN3lObWJoZ0UtY1ExMnNOT1I4Ti1XM01QLW5pT3VjN0Nwd0x2NTMwXzIwc2JDdVN2bg?oc=5",
+  "timestamp": 1797703344.110732,
+  "published_ts": 1797700439.0
  }
 ]
