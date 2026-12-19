@@ -1,65 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Lose Another $251 Million \u2014 Is BTC Facing More Trouble?",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUxzNE1iWTRQRDNKa1FtMUlZUFkxdDVHVkFLSXR2bkl6c29EREd3bk5MLS1pWkxnTnhBMklGbXhUTGpMazBGR2ZpN04yLVFRWDFXcFk5ZTZWZnhmeGRBSEY4LWVFNVZRVXpKeXh0b1FhWlMxd202T1AtWEd1TUZGUVhtZ2c4ZHhQLXh4ZDFLWnk3M1E4YnlKQg?oc=5",
-  "timestamp": 1797415340.347428,
-  "published_ts": 1797411705.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "How four sessions erased 96% of Bitcoin\u2019s $809M in ETF inflows",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFRfUTRzdkR0b2VRenRnQzFiRzBYS1JLYXFOZmZWR1JWSFg1ZDFZbWZFVTFLeTJYU3NXOHJuZVUzRzZrNnJZWldSWG1Wd3FEUGZoc3dWRFFXc2c1NHRJOGdNSTJodTlCRTh5M0dxWGJqeTZSb0xuZ2lFVnl1YmNVaHVveU9Xd1E?oc=5",
-  "timestamp": 1797415340.3478217,
-  "published_ts": 1797411745.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock, Fidelity Bitcoin ETFs Bleed $250.8 Million as Four-Day Outflow Streak Hits $777.8 Million",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzaU1RQTlwVjN4UlVaSnIwc2VOSWRQZ21xaVktSVEwemx2Q3dsVTBBbzBMczdYblNiQl9Ca1l4SXZXZS1MV2E2dXE1UXh4V0VBTTYxYmxvbk9WeTd5eTFJSDliU0R6Y3FpLVJqQ1lQYWFfMFVodGc?oc=5",
-  "timestamp": 1797415341.131811,
-  "published_ts": 1797413700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin is falling again \u2014 but is crypto\u2019s next risk bigger than rates and ETF outflows?",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HRkxLby01aWVLeEZVaVJralpqZjlBVkU4SEVBa0pTcl84b19qamN0WERHMndTYkFLZjRoZnNwNUZ5NzhhTVZpQkZ5WTJPcTlxSzhLd2VYREVmdTc0SkVjRWJWbGV1RkcyZ205dkNadnVnRHRRVHdZNw?oc=5",
-  "timestamp": 1797415341.7185202,
-  "published_ts": 1797406327.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls below $45,000 as ETF outflows extend to a fourth session | The Moon Show",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qQ3dfSk1kdHpsY3lYXzE5aFVKSUg0T1QzUjNhbTg1T2JmRk1saHFiYjk1bERwVHh1VGhF?oc=5",
-  "timestamp": 1797415342.2826483,
-  "published_ts": 1797407670.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "\u2018It\u2019s Always the Fed\u2019: Ross Gerber Accuses Federal Reserve of Causing Recessions and Crises",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3p6bGlSNWh5Z1hxOXB4VXd2Y3l3bkl4UkVScE5lZTFrSmYtWktpYTlmNXdpZ1lRWXdYYlNqS1lVa2FrT0pWbG80eWg0ZDZWU01WeGF6bVg5c3lzdjJpQTFtbDFmczN4eHRVV0I1Y1ZZWk9iMEhMSjNsTGpmWmxsVmpET0RFNHV3RDBXY20wdTd3MGdSUGk5dzZaUVBLUzFWMWRKeEpjVy1La1VHdlN3Q1hDWXF2OTRSazNPcU1ZVXZRYTR5enc0TXIxRzFOckRfMzRIVTlvaml1U3pTNUoyUmV6bXpUOFFvSERGS193?oc=5",
-  "timestamp": 1797415343.3265796,
-  "published_ts": 1797412655.0
- },
- {
   "coin": "LINK",
   "category": "Partnership",
   "impact": "Bullish",
@@ -1648,5 +1588,25 @@
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
   "timestamp": 1797670966.8462052,
   "published_ts": 1797661096.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR3BFNUItaEw0M1R2bWpDWmczY2dpcGUxTHgtMEJPSXpvLXhEell0OTREWmQ1cXZMWEtVSy0yRklxVlk2WXNRUEFpSzlhdXBRUE9WeXh4TGc0TnRIM3UwY0tydDZ0eE44VDItTmdjd1dpczNnaVMzeGM2WDVld2pMVnRqRzk1U3g4Y0I2S2R1R1JObUg4SzZEdjhSMmt0a29iWTNnN090c2gzZVhiSktCbHVSM0dmQm43TVNqRUxzak1zQTBKTWUzWkxmWG5yeC1jcWV2YmR0bG1RU1NrVVdxc1UtRFJmb3VUY0ZB?oc=5",
+  "timestamp": 1797674542.5990393,
+  "published_ts": 1797674340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs lose $902.4 million as weekly crypto fund outflows reach $842.6 million",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFE1S2dsMHQwMXRKTnhjLWFHeTctM1UyRjhidjFHX0V5R25DeWd4R1ZnTHpmQ1pFdi1RUW9rWkNXMWtHWTJ6NzNhRTRidkg0RlFfa0FoQVZIUXFPbE1ZWWFDSF93MWx4Vy00TjFWamEwaDNsazdIMVlfTzUtb21zWW4wc1A2VmhhLVg0b0dMV3pySFdaTndVYkRDWF9DZlRYR0dPUm1NWVhBc00?oc=5",
+  "timestamp": 1797674543.2683246,
+  "published_ts": 1797663720.0
  }
 ]
