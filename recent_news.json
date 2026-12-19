@@ -4,76 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-  "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-  "timestamp": 1797426142.5125985,
-  "published_ts": 1797426000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase launches tokens tracking BlackRock\u2019s IBIT and 10 other iShares ETFs on Base",
-  "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-  "timestamp": 1797426142.803225,
-  "published_ts": 1797426000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
-  "timestamp": 1797426143.7310658,
-  "published_ts": 1797424968.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "US spot Bitcoin ETFs shed $777.8M in four sessions, erasing most of prior inflows",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDU4UTFsRUpnYmZ6amZPNHNQSnExWWJYb2xhV1ZfejZWUXlLeFBDSkZGNUwwOFpIT1A0aDZmLUxJMWFnNElxbkpJQlFNV2lQSHNZVXF6SzFYdzBzMFowd2hqNkszaVUxNmtoOXdCZUVXUHhRcFdMOVhUbk5mTXZWNldQR1VRTGROT0lXSVdhR0RRa1AzaUFuc3VDdFdnMDRESHBERDh5RVlHUQ?oc=5",
-  "timestamp": 1797426144.22053,
-  "published_ts": 1797415335.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT) options chain",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3d3ZThpdm4tOU9tbmVaVXpQdFpRMUFYZ0huOWlacmJXNUdDWjdIai1SRmVkLTAxWnRFNC1mYVRuTDhITTJQUnN3b1pfcnUtUWwyZUpBcFRtcTdkdF8wVjNfZ2FKMEMtUElXRmUzZkNxRkFyUXoxTmZNUnUzN3VmZ2otc19FZ1RuZU5TX3RpcFZBZw?oc=5",
-  "timestamp": 1797426144.7400255,
-  "published_ts": 1797409098.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin price drop coincides with $777.8M in ETF outflows over four sessions",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6S1N5aWhIeGFVbFRtdUgwN2p3VDVPVENaXzkxNndYVGZJTWdyRUNRZzlYbXBRTlNKVHBwNU5XTEN5TVowRFphdHpuNTkyMWRqYkZHTnJsQ21qdnkxS3FodnJQN0ltNWJIN1Zn?oc=5",
-  "timestamp": 1797426144.7403443,
-  "published_ts": 1797419990.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WY1cydmNtVkVSLW11cjJnei1md2NBV0pHMVZ5ajkyaXRjVU5GTFBmSWZyLV8xcVJKTUNyc2p0cE53OGtZU2NEQXA4WXNhMHNtZzlRb0VSVkxPNjV5MDB2LUR5VlJFby1DdkpLV25iTFVyMjZOeUxz?oc=5",
-  "timestamp": 1797426145.357245,
-  "published_ts": 1797423547.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
   "timestamp": 1797428690.3793569,
@@ -1608,5 +1538,35 @@
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUpYd21OMEx1c2JUZjlBQTFKTVhSRV9icEM2UV9rWWQ0T29aVzFTUU9ROVR0Vy1sTTZ1YkFKWElHUU9hcjBmeThKN1dKSHdZNUlLbUlWQVdkSjBJMENwdzI2dWtiY2VoWGlhanZncG40Ujd5X20yVDdyVlR5bUo3S1FfYWxrU0RkT2dOUmJ2cGJHT25fWHJidTBvQkJyVTF6MXlXMVFNUk9La0tSbDZVaA?oc=5",
   "timestamp": 1797678136.607547,
   "published_ts": 1797648807.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Key facts: Ethereum ETF inflows repeat; shorts fuel rally; Foundation eyes quantum defense",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUV9sQVc0MTF0OEpza2N6Vl9fOENYNGlpcVBWQlNDMWZEU1FyZW9PYk5YMDJMdXJ0TndPOVA5bExJQWkyNFVsSmdjLXEtX0laREdyNGxRcm1BTjdzR3lGVldzOVpSZlZSdXV6cmI3SjJpd0sxX2FyMlZhdTZCSXlsZ0NQYlY2OV9uNkRGV25taWRoYS1XaS1MOG9TV0xCSHpqeGRtcXFaazBNY1JpSEZUSFpKYXVnMTk2U042TDlseG10ZGsyUS0xSjRjNm1XYkQxU1JSdHE4ekpsbWotWkNlQ05Ldw?oc=5",
+  "timestamp": 1797685343.950801,
+  "published_ts": 1797681600.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtclRVWEZ0ejJuMDcxMGdKNWpQZFRGT0FvaUN1REN4cEpzbnR4X0k4cVpQMTdmdWZ1QzFKeEJGOTFPQS1Bd0YtbHlkcl9EVTIxT1UtU1VObHFEUVU?oc=5",
+  "timestamp": 1797685345.1996896,
+  "published_ts": 1797683577.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Key facts: Bitcoin ETFs gain; weekly outflows return; MARA sells BTC and repays loans",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1ljZmhpTmhlMThwOUpVQXoyN2JtY0hzS1liemdoYjluWFQ5TjZBWld2NlJMdG1aTzBHM19HeFkycnE4QXZHY3p3UHN4Sy15aHBhZEhJenRaU0IwQ0RROUZpd3Q0N01TanZ1RlVjZXQ0TmNldmJaN19nOVRValpMMnF5Z0FSUUllb3B6djE0aDRFN1dMU2VtSkN4VUdBc1Nvd2hQOVhVWGpRQnd2MHk5Nncwa0lIZU5Kc3FUYlRaZVh5R1ZZa051SWVWZEV3UEp2SHVWNzNEdnpUUjVF?oc=5",
+  "timestamp": 1797685345.7498837,
+  "published_ts": 1797681600.0
  }
 ]
