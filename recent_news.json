@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock Says Institutional Demand for Spot Bitcoin ETFs Remains Strong",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12b1FsZXNNcF9HRlhlUmMzbmlVUHQ2YzJqNF9PX2FTd0dSWXNLUllFMVAyald6ZXRlZGdXUHpmTXlnN1JKYWo0c2htdnVPQTZHT2JYWA?oc=5",
-  "timestamp": 1797433341.6068227,
-  "published_ts": 1797432712.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase Brings 11 Blackrock ETFs Onchain as Tokenized Stock Trading Tops $11B",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1REVkZEUHlHWGpJb25xRmRlRG0wY2xaby1KQTJTM3ZRdTBIdXpyak5ZMzcyM0tzMnZnaXR4Y1V5TTBENHpkZ05zdnlvdDg4b3RGUnNHQ002THRuWktydFlzdzBHSHdQcGN6UC1FTGRRalFFcHZNdDM3THRYMDlvdEFxZnNHSG5GMmNnZ181c2VLTl90cWZ0LTNGODZFeXVIeE1NNFljTUF1aFo3?oc=5",
-  "timestamp": 1797433341.6071196,
-  "published_ts": 1797432969.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
-  "timestamp": 1797433342.087995,
-  "published_ts": 1797430369.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
@@ -1538,5 +1508,35 @@
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYkdMQ0FTM01yYnc2eHBTREZFNmJqVHRsMWRGa0JpTmF4YTc4T3RtR2VRTTdLVHN4bVNJb3g1TjJQaXNNT1V1ZENTM1JUemliM2JxV1RLZmZsVnlOcDJ4ZWVySXZ3MnpXeHZuOXFjNkl4czRTX1ptaTRNeFU1TTZfT2Rubm5xMDV6SXBsN21yT0xxZTlDNnY5Mms0OU5Md0dxTkFpdzlVNjRWWFBfd2ZIOWl6clp4OWpPcVpKdGduZEZXcGcxeEg0RGhaLWVVbU1TcXYzNThFTFd1VElJSXhzRmtndm9ZWFVoN3EtZ2ttVjAxTzYt?oc=5",
   "timestamp": 1797688297.6450047,
   "published_ts": 1797662220.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Regulation",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+  "link": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+  "timestamp": 1797692600.7175753,
+  "published_ts": 1797691093.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling?",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5",
+  "timestamp": 1797692601.1554058,
+  "published_ts": 1797690780.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5",
+  "timestamp": 1797692601.1556714,
+  "published_ts": 1797688860.0
  }
 ]
