@@ -1668,5 +1668,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IdGZ1SFNYZHRUZEo3dGl4Ym9JRlVFYnpqMUZnajRxZFlVTmVxaGNaQUUtSVc2bFdRSjctMG9GT0FYT1BMcnEwRkM4c21rMFVaNEQzZHlVR0d3WjVLVERIZFRRYUdsNmVGN1FYQnpDYXhkbHBmWkE?oc=5",
   "timestamp": 1797642142.3365262,
   "published_ts": 1797639900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
+  "timestamp": 1797652944.6024332,
+  "published_ts": 1797635952.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin clings to $44,000 as altcoin rebound fizzles; ETF outflows hit $8.2 billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUUVhYm13YXRRWUdsdnJkaUUxekhQemhwYTFTemdoY2tqRUFUaW9rN0stcGZkMG5FT25yVFV3MGRNaUpKUUlYeUVpZ1N0R0VuVWpKd215cDR3UnVTU1ctWGQtU2pPc3NCZ0RNSG95U2NBeUtOQ3c?oc=5",
+  "timestamp": 1797652945.2738876,
+  "published_ts": 1797647700.0
  }
 ]

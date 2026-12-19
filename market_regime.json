@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797649391.7401297,
-  "score": -3.9,
+  "computed_at": 1797652950.9295518,
+  "score": -3.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -33.7,
-      "note": "1h ↑ RSI 66 · 4h ↓ RSI 53 · 1d ↓ RSI 33 · 7d -2.6%",
+      "score": -11.7,
+      "note": "1h ↑ RSI 68 · 4h ↑ RSI 60 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": 36.4,
-      "note": "17 headlines · 4 bullish / 1 bearish",
+      "score": -6.0,
+      "note": "135 headlines · 16 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": 1.7,
-      "note": "mcap +0.1% 24h · BTC dom 53.3%",
+      "score": 22.6,
+      "note": "mcap +1.5% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.8,
-      "note": "funding +0.0070% · taker buy 51.9%",
+      "score": 8.6,
+      "note": "funding +0.0071% · taker buy 51.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "impact": "Bullish"
+      "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+      "impact": "Bearish"
     },
     {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "impact": "Bullish"
+      "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
+      "impact": "Bearish"
     },
     {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "impact": "Bullish"
+      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797642150.3118792,
@@ -63,12 +63,12 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 71.4,
+    "score": 79.2,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 66.5,
-    "btc_3h_return_pct": 2.25,
-    "btc_4h_rsi": 52.6,
+    "btc_1h_rsi": 67.9,
+    "btc_3h_return_pct": 1.47,
+    "btc_4h_rsi": 60.3,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
