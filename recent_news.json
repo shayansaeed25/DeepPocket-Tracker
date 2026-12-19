@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Spot Bitcoin ETFs Snap Six-Week Outflow Streak With $571 Million Weekly Inflow, Then Bleed $289 Million on Monday",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQckZ4MDRJYmI1b0tvZmxkZ3N0dVU4cXdKcVdGb1JlNnNiZG5FOFFWXzFCTHB2dE9mM19lZmpLMkx6U1JoSFU1UHFQc1JZUWJOWkdOSFNJY1F6NTlnbnRLeTI4RVN4SFFaaWxDREpwbFJmaWJvWmtKazlWdHA2NzhYdUZUQjNCSjhnVDBxNTdRNDNtM2Nzb0lVc01zRVNKcmVBUjhWUGRLOHlNc3lRWFh6NDI1VFVNcTdBZDJ1cFpQLVFPMWU2dUlPWjQwTWo1YjJlemV5Qi1SdGNYU1N3WExyMXJB?oc=5",
-  "timestamp": 1797379337.6659896,
-  "published_ts": 1797371100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "CryptoQuant CEO Ki Young Ju Says Bitcoin Perpetual Futures Leverage Has Unwound to Pre-Spot ETF Levels",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HNWVlQXlEb3k4N1BTd1JjUDJiU2p1WVVJVlpmRkRyQ0NOY3gzN0dXNUg3ZngtbzNOdjIxTGZCemJqb3Y3Yzgya2VEQkYtR3dZT3I4ZA?oc=5",
-  "timestamp": 1797379338.154726,
-  "published_ts": 1797376840.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
-  "timestamp": 1797379338.6777465,
-  "published_ts": 1797335289.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1718,5 +1688,15 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlJ5N0hEZEtsR05meVVzUGM3VjRnMWlXLWp3cy1ZWUNobE1STkV5MldmMDZKWlNUbHEwQ3Y5SDN0aS1YZWhleHFGR0h4R3FMc1RIVlRJSFZKZmM5aXpYUTYweWdCa1l3STlmclVlUFFNbEVZRnVNTjdTNHpjU0xJQWFSS1g1WEE5bXZqa2czdFhidVlRRFJaZ0RFc2VDb2t2dGE0SUtUMUE4X0RuUm9hSkx1eTVCNlFKbHRtbTJMNU9iM2VDY2Y4?oc=5",
   "timestamp": 1797631346.5763905,
   "published_ts": 1797629781.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbkR6clFfSXR4UVVBalZWa0hWMFJRbW0zclcwOEhQZmtNbHZZbUdoV2h2WnItUWFIbWhqUlNLdDJVOThuclVTX1R5UW9USGlfLWZBdVJlN1lmUQ?oc=5",
+  "timestamp": 1797638542.3382895,
+  "published_ts": 1797636198.0
  }
 ]

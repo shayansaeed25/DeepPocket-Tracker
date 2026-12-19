@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797633513.0195541,
-  "score": -20.7,
+  "computed_at": 1797638548.1090698,
+  "score": -18.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -39.4,
-      "note": "1h ↑ RSI 63 · 4h ↓ RSI 53 · 1d ↓ RSI 30 · 7d -4.4%",
+      "score": -36.0,
+      "note": "1h ↑ RSI 58 · 4h ↓ RSI 53 · 1d ↓ RSI 33 · 7d -2.6%",
       "weight": 0.3
     },
     "news": {
-      "score": -11.1,
-      "note": "134 headlines · 15 bullish / 19 bearish",
+      "score": -12.2,
+      "note": "133 headlines · 18 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -25,32 +25,32 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -14.2,
-      "note": "Fear & Greed 10 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -13.4,
+      "note": "Fear & Greed 12 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -46.2,
-      "note": "mcap -3.1% 24h · BTC dom 53.0%",
+      "score": -36.1,
+      "note": "mcap -2.4% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.7,
-      "note": "funding +0.0068% · taker buy 49.6%",
+      "score": 4.2,
+      "note": "funding +0.0055% · taker buy 50.4%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+      "impact": "Bearish"
+    },
     {
       "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future",
       "impact": "Bearish"
     },
     {
       "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Fed rate hikes can make debt more expensive. Here's how to save",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -27.6
   },
   "intraday": {
-    "score": 56.9,
+    "score": 45.5,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 63.2,
-    "btc_3h_return_pct": 0.48,
-    "btc_4h_rsi": 52.9,
+    "btc_1h_rsi": 57.8,
+    "btc_3h_return_pct": 0.14,
+    "btc_4h_rsi": 52.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
   },
-  "fear_greed_value": 10
+  "fear_greed_value": 12
 }
