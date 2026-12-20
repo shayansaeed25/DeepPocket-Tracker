@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797804166.923721,
+  "computed_at": 1797807747.3006194,
   "score": -22.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -27.5,
-      "note": "1h → RSI 45 · 4h → RSI 57 · 1d ↓ RSI 38 · 7d -1.2%",
+      "score": -29.3,
+      "note": "1h ↓ RSI 38 · 4h → RSI 57 · 1d ↓ RSI 38 · 7d -1.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -19.9,
-      "note": "108 headlines · 6 bullish / 13 bearish",
+      "score": -11.9,
+      "note": "110 headlines · 7 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 22.2,
-      "note": "S&P +1.5% · DXY +0.2% · VIX 17",
+      "score": 23.9,
+      "note": "S&P +1.5% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -88.1,
-      "note": "mcap -5.9% 24h · BTC dom 54.2%",
+      "score": -97.5,
+      "note": "mcap -6.5% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.8,
-      "note": "funding +0.0040% · taker buy 51.6%",
+      "score": 4.6,
+      "note": "funding +0.0040% · taker buy 50.5%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+      "impact": "Bullish"
+    },
     {
       "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
       "impact": "Bearish"
@@ -48,10 +52,6 @@
     {
       "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist",
       "impact": "Bearish"
-    },
-    {
-      "title": "XRP ETFs Lose Half Their Assets as Net Inflows Stall for 11 Trading Days",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1797789750.0642076,
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -20.0,
+    "score": -33.1,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.0,
-    "btc_3h_return_pct": -1.01,
+    "btc_1h_rsi": 38.4,
+    "btc_3h_return_pct": -1.9,
     "btc_4h_rsi": 57.1,
     "btc_4h_above_ema20": true,
     "veto_short": false,

@@ -1,66 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-  "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-  "timestamp": 1797548536.831382,
-  "published_ts": 1797548381.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Rebounds Near $44,000 Amid $1.06 Billion in ETF Outflows: 9 outlets compared",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHYwdE90dkpybUVLTXJfMk9va0RneThTbzhTelcyRVpia0tGaFRnc2VNWDktai1fN0k0WGtZcWpyVExxZDZ2YmdJM08yMF93bUtZUE5BTnN4bF9HX0I0d2VodWtrWm5ranpJWkJ0VzRYQ1NnNzJOY3hBbjFYU3g4b2QwbjJ4dFRRU29ITWVybm5XUmRQTGJSVnRzRjdGRXlXWkJXQlBDNkV0dlNOY24zQ0hJbzcwcEswWndfbXp3c0ZsQndXa2tLbW95ZUJGOEE?oc=5",
-  "timestamp": 1797548537.9437022,
-  "published_ts": 1797518213.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "IBIT Price Forecast \u2014 IBIT ($24.76) $28.57 Upside Target on Bitcoin ETF Outflows Hitting $1.06B in Five Days",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ05qRHlvc0ppcDFFM1JjNFJMUUlvRGN0ZUw0dGxZX0JEelhrSVBpdTJFaEQ1V0ZVYmVncV9GdVZUZkFjbTdUMlNGaFRPSmNZR3czU2wxemRrQVAtaUhSUHdpZmFGR29iN21KbUdfU1NxRDZpSHdZOUJybWNtNUhlejRQSmc1QUFFbHBVeXFyd0V0OW9MOUtrcWprdFpGeFNaaHZwZkRZVXBuWE5fMGFrbGJYNVoxRzJMal9tV19ZZURIU2M1Y1A2ckRlX18?oc=5",
-  "timestamp": 1797548538.6173615,
-  "published_ts": 1797542969.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Invesco Galaxy Bitcoin ETF (BTCO) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2o4VmVOVDJQNnIzS1NCdzZPLUlxb3ZFeHc0QWROUWRncTVfM2gxYUFNdTNiak9haFlJQ0pvSVJBSDZGZkhUZHVwXzBjbHM4QXVzdWRpbUY3TXdGMHJUOTFDWVprc0dYclJDbHVLV0R1WENhbDhLMWVkVnN1emNCWVdzWE1oeWZQMW9xQg?oc=5",
-  "timestamp": 1797548539.0903478,
-  "published_ts": 1797499241.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Quantum Threat Pushes Bitcoin Sentiment to Extreme Bearishness, JPMorgan Analysis Shows ETF Outflows and Short Interest at Record Highs",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03RUFqM2tkemVVSEg1STAxTzBlenpEbHBfSzlQTWNxajZheXhuV3V2c0FpZWMtWWFnYnd3aDNCQ2FuSEJJM0x6QkkwbmRLbkRBc190MFZaVlhkdXo0bEktMkt0NklLMldJY3J0TjlTX0h0bjdtSmc?oc=5",
-  "timestamp": 1797548539.090601,
-  "published_ts": 1797544500.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase Adds 11 BlackRock iShares ETFs to Base as Tokenized Tokens",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXJUdlpjRkNWRS1xRlRrckFXeVNyeGlEZ05JUzJlTmdETl9yT2RIandGWWVfWHNZMHZ2S0NVU0l2bnlQSDVuZnFZTy1FcjhXOGY2QnVpTVNxbW0tQmcyVlVxRE00NFprTVpNRmxwZ1E2TmVlQzJfVXJmRVU2LTdJYmxRSlBZbU0xM2trLWhUSW44QQ?oc=5",
-  "timestamp": 1797548540.7029362,
-  "published_ts": 1797540540.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
