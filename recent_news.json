@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW55ZmJUN3lzN3R5cHFBdUdTcTZlRG5lWW5SaklPS2ZmbzRqd2NCdW5OUThkOFRIdUtCeVk4YmJhVnZ4cktXNjlLcGxpUV9CamM3bnZLWHVnempWRVFmSDBJZTJIT1lBUFJEb0p6SVdVRGh1N2tOV0N2UTh1ZVcxYjI2QXdEbTkyaHdvQ3BxN1JXd0RTWUN3SUNreEl3U3RZS1JxNnlyWDVSUFQ4T3JpUEdmQUI5bUFvUWFObFpuTU5hUXUtam1iSExNWFBOVTFubUticTR5bFZIdnZpMDM1b0MwaGotZXVOWnc?oc=5",
-  "timestamp": 1797530543.2092845,
-  "published_ts": 1797529183.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "U.S. Stock Futures Surge as Chip Rally Resumes Amid Rate Hikes",
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeGliVVY5NFNoZVpBNXZGS3dIckpGUkhTcXRlVkxCVkM0X2ZsMmtPd2lVVXdiaGp0djd5QlBOX3pLQXgtRlJMRTFtY2JKM28xLW5IRDVrY1V0dVN3ZmdxX1ZwV1lJbXNxN0NUcDZWUEpYT2dBNnpsS1Q3MnJibmNkRVhoVllTUV9oWXpvOWJqRVNGZFNnNXZKUG5QSGtEanFYVl9IbHVQR1RVbmdIMlkyajdWMWw3bkJoTHhsa0hFU1lGMkhjQ3lkRkwxVWdzblV0OUxGZTNOMk9Hbm1QMjNtNFZ5RU0?oc=5",
-  "timestamp": 1797530543.2105966,
-  "published_ts": 1797511229.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
