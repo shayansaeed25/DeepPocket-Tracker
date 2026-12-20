@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY)",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
-  "timestamp": 1797472941.0913472,
-  "published_ts": 1797468391.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Clings to $44,000 as Spot ETF Outflows Hit $777.8 Million and Dollar Surges to 2026 High",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lTy1kT3JhNWdBdUloUFlhLTZ6Uk1fR1ZGcUV3Z1JLQmNmZ2locU13ZXNQV0l5Ry1FTS1nY0c4bkpjWFFsczhEdXFoUHRnNFdaVVV4WDIzZDFlbWl3X3dFZmtkcFQzaVB2OFQ3TmV3U1gwRXJvVHc?oc=5",
-  "timestamp": 1797474142.0164697,
-  "published_ts": 1797468900.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same?",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
-  "timestamp": 1797476538.115491,
-  "published_ts": 1797475980.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Selling Bitcoin ETFs in December: Losses Nullified by IRA Repurchase",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3FVZjA3SmtkckZpWHZVbGpnQUREMzM4TVY1by0teWtZMy1ucWRBcW5BMjhOUmVZVTh0cWE3ZWF3RGRuY2gwQU9hbXZsek9Pc25nYVROLWtoRkdmY01YQXBicGdSejlqZjVTVU1OdEtUeDh5STEtWmwyV1l1TjhZMHNveGJiUi10eDdtdnZWZHFPV21pbUlJdnJEMC1YSUVYdFNHNWVnZHZEVjhpdVJSZQ?oc=5",
-  "timestamp": 1797476538.1157691,
-  "published_ts": 1797470746.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1488,5 +1448,25 @@
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LT3hPdzIyQ3ZUWExrQ3QtNk9DWVh5a3ZXb2ZoVml2VVE4bmdRWFRFUXFVWThCeFctVkFMeDJVYnh0cGF5R00xcFF0Wk5ZblNlbGFscEFOanhSN3B5YUlV?oc=5",
   "timestamp": 1797732139.9005682,
   "published_ts": 1797723609.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "why bitcoin rally may fade without ETF inflows",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWtzV0RRanpTVUNkYVAyLXZuQmhCRGVBbzRPNlR5bHAtWjU4bk5CemRJSE01Xy03TDhrZDRTTktuelNIRVZIYzRfOG1MUDFqZVl6dzNYQ0h4Zk5JcUtTUzc1VlZNbTlfZ2dMTTlZVHVVWEtIOE1KdzRfWUpOT1lEOHdILWc?oc=5",
+  "timestamp": 1797735742.9073462,
+  "published_ts": 1797716182.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Rate Hikes Push Big Bank Stocks Into Bear Market as Capital Rule Easing Fails to Reverse Decline",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTQ3TkJDZDdmN3dnaTZiTTNQM2VpVEdxNm4tU2h0MHA5dzFrRVJCYVFjRkFxQ3pFbWdyMVFfRndnbGV1bC1mUGpJT3VKYld1VDZ5MjYxdXJyOXFCaWlMTU5yZmJpUG1VbmthVU94bEJqWUJfTGpBQ05OWEZ0cDRJbHZoZFZuMzhiUjA5eVA4RmpPS1lIYUpQS2x2UnJnTy1WUUlCTmtYcFFZQU1fdnBoVFpJR1FfQ0JmUUxpRGVDUk90TmlLLUlxVUhNSGQ?oc=5",
+  "timestamp": 1797735745.7273004,
+  "published_ts": 1797703964.0
  }
 ]
