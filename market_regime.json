@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797746082.5918546,
-  "score": -19.9,
+  "computed_at": 1797750146.5987763,
+  "score": -15.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -29.9,
-      "note": "1h ↓ RSI 40 · 4h → RSI 54 · 1d ↓ RSI 38 · 7d -1.2%",
+      "score": -15.5,
+      "note": "1h ↑ RSI 45 · 4h → RSI 54 · 1d ↓ RSI 38 · 7d -1.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -16.7,
-      "note": "113 headlines · 14 bullish / 19 bearish",
+      "score": -18.5,
+      "note": "113 headlines · 13 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -55.3,
-      "note": "mcap -3.7% 24h · BTC dom 53.2%",
+      "score": -56.6,
+      "note": "mcap -3.8% 24h · BTC dom 53.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.4,
-      "note": "funding +0.0054% · taker buy 48.9%",
+      "score": 3.4,
+      "note": "funding +0.0035% · taker buy 50.1%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "impact": "Bearish"
+    },
     {
       "title": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth",
       "impact": "Bearish"
     },
     {
       "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto Stocks Plunge Amid AI and Quantum Fears",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -31.6,
-    "status": "BEARISH_DUMP",
+    "score": -10.3,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 40.5,
-    "btc_3h_return_pct": -1.28,
+    "btc_1h_rsi": 44.7,
+    "btc_3h_return_pct": 0.06,
     "btc_4h_rsi": 54.0,
     "btc_4h_above_ema20": true,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 13
 }

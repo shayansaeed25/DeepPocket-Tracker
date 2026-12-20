@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
-  "timestamp": 1797490941.123716,
-  "published_ts": 1797477547.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next?",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44cjg3RHlQcTNzYThOMlpwX0NPdHBWZi1OR0JpU094cU5TNVc3WVBoalNZekV6bzM2MDU3a2Z4SzkyV3ZZWGFjQk8xeWhsZHJzd1YxYUdZa0dNTnJFUTRsOEJXdTBCcFM2YnNvdU5tTjJIUQ?oc=5",
-  "timestamp": 1797490941.1239734,
-  "published_ts": 1797487260.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Crypto ETFs Record $291 Million in Outflows as Bitcoin Funds Lose Over $1 Billion in Five Sessions",
