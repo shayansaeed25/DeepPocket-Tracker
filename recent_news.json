@@ -1448,5 +1448,35 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51WFFSWm1TMTBqRFM4S2JSUXhibmd6NGY1YmxHQjVidnRlbUppS0ZEMUFNZHRDMy1qVDBnQXJuWE9PNkhncXVFdmllQ0xoeGp2enI1MVNEYVB5enhDOFAtdTNTUXRxaTlGZHRRMU95UW1JalNOOWc?oc=5",
   "timestamp": 1797768143.1340775,
   "published_ts": 1797767700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Key facts: Bitcoin ETFs drew $12.6M; weekly outflows hit $902M; Morgan Stanley added 57 BTC",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWFd0WUtGZ1JIWWFYY29OUlB3Y1JTUE84TGFua1ZyUGFiWDhOZWN3WnV2NVVGLTdiYThUUGd0NkdyOUNSUGk0dG9WZmE2Y1BJZ0ljUjZSVWx4YVVUREs1cFMtVERGN3Voc3BCQ0xldHFwSVdHS2xtMzhFYzJ3Zi1wMHFTa0NPNWluQVlqSktsMWhCdjZ6S0NiZ2hpRnp1c0xacHhoeVRLQjU5YlEyQ2hncWRZRlVxc0YzZ2hmWTI5TWpKcGVjeTZjdG13T0JhVW9EQkE3MHRrZVBwRTdablBLVlpn?oc=5",
+  "timestamp": 1797771742.8007,
+  "published_ts": 1797768000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock\u2019s IBIT draws $19 million as other 11 spot Bitcoin ETFs post $6 million outflows",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGNxSzRDc2swWlpaMV9GUmw3c0g4LXB1MzE4ZElNNzg2M2M3T2YyS1NRTUlnSkhCN2U4cEk4VWV0bkU3MHlOaEtJbHQ4MnMzNWd6OTdSQVhvdWhqZWI1aVRVNzNaSDZ2bVlId3RlVnNVQTVaX3JWZzdndzkxVmo3OGdMQUpESU9oUF83eElrVDM3WHgxSmtMM09senFpTUNEWWwxUUtsMzdKUlk?oc=5",
+  "timestamp": 1797771745.5460346,
+  "published_ts": 1797768113.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Social posts tout a packed week of Fed liquidity, BOJ, US inflation, and jobless claims data",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5",
+  "timestamp": 1797771746.4910653,
+  "published_ts": 1797758788.0
  }
 ]
