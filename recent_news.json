@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-  "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-  "timestamp": 1797534152.4583855,
-  "published_ts": 1797270363.0
- },
- {
-  "coin": "LINK",
-  "category": "Partnership",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-  "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-  "timestamp": 1797534153.2383769,
-  "published_ts": 1797530702.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTThscVNEQVFUdXQ1TGF0WDBNeDd1WGRVcDZZSU1RVHdHZFhwTm9XTDY0T2JzRWd5T21uRjdzSzNISXkyVU9faXEwT21VRTZDMHprVzgxbkdiYUt1Z29GQzdfeWRrVy13WV9tbTl3TjJWQ2NtU1V6SThFeHNoR3VKaEk1TGZ1cDM0ckNTaWNDZGpiYlhIODBCSVY1VQ?oc=5",
-  "timestamp": 1797534154.4366505,
-  "published_ts": 1797532330.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4waUNkRHFUT3UtNXBVbnhoTUoycU9nQnNjOExWcy1RYkFFRUZ1dE5iV2JwSFc0Y1Bzd2dEaTJreXlia2VoWGkteGgtTGZjY29RX1d5ZHRYb0p4QXBSaXRSR1psazhCV0ZHNk44LVhxRQ?oc=5",
-  "timestamp": 1797534155.1773036,
-  "published_ts": 1797476588.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1268,5 +1228,15 @@
   "link": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
   "timestamp": 1797785468.3790407,
   "published_ts": 1797782306.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+  "timestamp": 1797793366.2998054,
+  "published_ts": 1797791160.0
  }
 ]
