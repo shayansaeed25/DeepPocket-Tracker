@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "News On ARK 21Shares Bitcoin ETF (ARKB) Now Under TBIT",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2xBREYtWVdLT1BGcFNjS3hMVVNoNTBpc2JrWlpyQmYwWUkweFNMbklIbUxUa2VYbWRhQjdBYmlBVFR4YzFvZHhGT1VWdDVpNktEUWZxam1SWGhRNUV5STZNRFhCanMweklCUk5RU0tsWl94M3FRdlhsVy10OGdRYjI1SXFZYlBYYld5Vi1hc2hBYVdtX3BCRkdoQjU?oc=5",
-  "timestamp": 1797487336.6295521,
-  "published_ts": 1797478846.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs Post $281.6 Million in Outflows, Extending Streak to Five Sessions",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta2tVUHl6MTVGZEhIV0VJelN6MmhkWWNoLWs3TndrdWhEQWs0RURWQ1VHWTNzOGdUZlctVFM0MUJMeEVqT19vbkM3dFI2Q3hzekpGVw?oc=5",
-  "timestamp": 1797487336.6298587,
-  "published_ts": 1797484116.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
   "timestamp": 1797490941.123716,
@@ -1488,5 +1468,15 @@
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVJlcm9vY1lNSXFVc1F5eGlESlN5VFo1c0pITkV5ekF6VFp5SFB2VVdjd2dlYnJzOUtDZFh6MFBjX1o5RDRXNWtaeVVvbWJRUVRsa01GV2pNSVRzZDRkTS1lQVRsa3Y0elZBTGtLOVppdEJHYWN3bVc2X2d6RE1CTF9zdXZMeWQweEFOdFc2RzFiTnJKakhxNWFtd0M1dGFyQjloQmVxa0pUS0EyM280TXRNSW9RclFFM240bW9hcm9OcHg4WkpSZE84MA?oc=5",
   "timestamp": 1797746076.932157,
   "published_ts": 1797745912.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares Bitcoin ETF (TBIT) Latest Stock News & Headlines - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwQ3EzWl8zdVFIMlpKQUlzVzJCMjFLLS1hVUszRC1sZHYzaEZDdE5PWWhDdF9HdENUYnktNGpBRUhnWE52S0xDallxNGhscnVldk9xNUhpdVE?oc=5",
+  "timestamp": 1797746542.530002,
+  "published_ts": 1797724823.0
  }
 ]
