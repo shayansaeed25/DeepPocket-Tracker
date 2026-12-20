@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Record $291 Million in Outflows as Bitcoin Funds Lose Over $1 Billion in Five Sessions",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOallvb1k1V2k0Ml9RZTVHdklkTk1LSWoxTU8wM2M3NEdnSDFoSENrblFneVE3eTdyNEd3NzJTWTFmdWd1NXVyTnVOekJzb0NfNXBPS2E3elN6SmtrZEEwZHdmMGVzYjVscHpOSnJHWFYzUldkcU1PZFBIRU9hcDBfNGFPV2M3Ml85RVk2OURDSnlVazMydjFldVVOWTdWU2d6QWg3NURZeS1VU19PVDJSeW5ncnJvZjZRRmVfQnpZcw?oc=5",
-  "timestamp": 1797497607.0021243,
-  "published_ts": 1797495590.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin rebounds above $45,000 as ETF outflows continue | The Moon Show",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QQVMzeFRWeUtxOF9mWDBvWkVqR3NGRFpiNTlEM0lHTzFETk50aVgwbXNWRThpaXNTOEYw?oc=5",
-  "timestamp": 1797497607.5296504,
-  "published_ts": 1797494369.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
