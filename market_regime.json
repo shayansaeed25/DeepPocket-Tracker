@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797796950.8886561,
-  "score": -17.5,
+  "computed_at": 1797798506.4027271,
+  "score": -17.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -29.3,
-      "note": "110 headlines · 5 bullish / 15 bearish",
+      "score": -28.2,
+      "note": "109 headlines · 5 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,8 +30,8 @@
       "weight": 0.1
     },
     "global": {
-      "score": -68.5,
-      "note": "mcap -4.6% 24h · BTC dom 54.3%",
+      "score": -67.4,
+      "note": "mcap -4.5% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
@@ -42,11 +42,11 @@
   },
   "headlines": [
     {
-      "title": "Bitcoin's $126K to $40K Collapse: The Forces Behind the Crash ? for KUCOIN:BTCUSDT by Amit-Rajan",
+      "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
       "impact": "Bearish"
     },
     {
-      "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic",
+      "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist",
       "impact": "Bearish"
     },
     {
