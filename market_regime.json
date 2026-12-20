@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797778948.2428374,
-  "score": -24.1,
+  "computed_at": 1797782583.8800285,
+  "score": -30.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -29.8,
-      "note": "1h ↓ RSI 41 · 4h → RSI 54 · 1d ↓ RSI 38 · 7d -1.2%",
+      "score": -47.8,
+      "note": "1h → RSI 45 · 4h ↓ RSI 53 · 1d ↓ RSI 38 · 7d -1.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.9,
-      "note": "112 headlines · 7 bullish / 14 bearish",
+      "score": -27.9,
+      "note": "114 headlines · 7 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -68.5,
-      "note": "mcap -4.6% 24h · BTC dom 53.2%",
+      "score": -89.1,
+      "note": "mcap -5.9% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.5,
-      "note": "funding +0.0041% · taker buy 50.2%",
+      "score": 4.1,
+      "note": "funding +0.0044% · taker buy 50.4%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "title": "Jake Paul Says He Sold Bitcoin at $82,000, Citing Hacking Fears",
       "impact": "Bearish"
     },
     {
-      "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
+      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -24.3,
+    "score": -14.4,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 41.0,
-    "btc_3h_return_pct": -0.71,
-    "btc_4h_rsi": 53.9,
+    "btc_1h_rsi": 45.4,
+    "btc_3h_return_pct": -0.28,
+    "btc_4h_rsi": 52.6,
     "btc_4h_above_ema20": true,
     "veto_short": false,
     "veto_long": false

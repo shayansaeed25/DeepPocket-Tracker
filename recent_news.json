@@ -1,35 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF (BITH) latest stock news and headlines",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbklMdndMWnhhdXNCV096TEcyeklWYVpIUFRlMmhjenFwT0NWd1R6Uk1VaGRDZlR1RWs5MjRXdC1WQmxETUVjNmV2cDU4dEo4a3c5YzJGTXo?oc=5",
-  "timestamp": 1797522468.6225276,
-  "published_ts": 1797497943.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Why Is Bitcoin Up Today? BTC Rebounds 7.0% to $45,774 as Tech Stocks Rally, but ETF Outflows Continue",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDhCdTVtQU5yUnlfN0UwamxWc2duMnpQUWFMbWt6NzhDU1EtOFJQd2kwVncxVmFGejdJWVlUV3RpV1FQMlVZeEk3aXN2QkJXLWVTQ1JVbUxMR1dyaUNXQmd3anUxNWk5dGJpNnR4dzlwZV8tbGpvQVRVNXhPR1hOXzU3djEwX0djZnlTQXdBM2thNkRMVUdOcHJucjREQllvdzhFT0VPWmwxT3YxVjduX05SVWs?oc=5",
-  "timestamp": 1797522468.6230302,
-  "published_ts": 1797521520.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Cleveland Fed\u2019s Hammack says \u2018a few more\u2019 rate hikes needed in 2027",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakVzMlVORHVKSzhuOHNOOFdwQ2NQUmFUckZxYW1YdzZOZUNZeGVpbW00bU1zQkl2NFpUZEZYYmRscTRVcm9TcFhjWjhoM01EN2UxVEJhQmVySWdmaDFGaWswR1JNU0s1ZWh0SDRYYXd5cGVjejdYc201V20xamRtZ2p1c0NxeE5kM1pObXVXY2M?oc=5",
-  "timestamp": 1797522469.7754855,
-  "published_ts": 1797516000.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
