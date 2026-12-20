@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797782583.8800285,
-  "score": -30.5,
+  "computed_at": 1797785473.8700738,
+  "score": -30.6,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -27.9,
-      "note": "114 headlines · 7 bullish / 13 bearish",
+      "score": -30.5,
+      "note": "112 headlines · 5 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -89.1,
-      "note": "mcap -5.9% 24h · BTC dom 54.2%",
+      "score": -85.4,
+      "note": "mcap -5.7% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 4.1,
-      "note": "funding +0.0044% · taker buy 50.4%",
+      "note": "funding +0.0047% · taker buy 50.4%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
       "impact": "Bearish"
     }
   ],

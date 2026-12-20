@@ -1,25 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42NWUxdlJzcU9HMGNtdG12eEdjNURlVFpvMGJWRDN3cm4wa0d3bkJPdlJWOXV1ck9BVkFrZGNyMzVuWWZXeFRxbU1tRlNxWWQ0Q01JaTZGYWd5eWNyODl4NmU3a1RDaXVRdVNPSWpadTFrLXVCVWc?oc=5",
-  "timestamp": 1797524279.0371044,
-  "published_ts": 1797523500.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Financial Market Utilities: Federal Reserve Proposes Rule on Accounts at Reserve Banks",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNWlHdkg5cFpmb3RxckpGenFWeEQxVVRWTDl3aTdUR3I1SWh0XzN1SW5oUnFzMFVRWm55eVo2cE9feTZybDFhSktyNUIwNHZydWtNQU5FS1R6Y3V5b2ZrZmRtcjAxcEM3c2FuMkNjd1lUdDZDRXFVbV9QTjNmdVB1b0hxeWZjcmhsTzNoXzdCSy1zTmpsRndnMkJUaURsUTRpa3hLTlhycFFCUlk0V0tXZ2xMejNHY1A3Wno1YVhfakNmLVVEUVdXd2l4OFR1UDRETFJjX3l4b1FlcDNEWkNZdHloVHlNdUFocEhUVXRB?oc=5",
-  "timestamp": 1797524280.7151768,
-  "published_ts": 1797507184.0
- },
- {
   "coin": "UNI",
   "category": "Listing",
   "impact": "Bullish",
@@ -1338,5 +1318,15 @@
   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5",
   "timestamp": 1797771746.4910653,
   "published_ts": 1797758788.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+  "link": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
+  "timestamp": 1797785468.3790407,
+  "published_ts": 1797782306.0
  }
 ]
