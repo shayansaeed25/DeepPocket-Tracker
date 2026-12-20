@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797785473.8700738,
-  "score": -30.6,
+  "computed_at": 1797789747.1871073,
+  "score": -24.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -47.8,
-      "note": "1h → RSI 45 · 4h ↓ RSI 53 · 1d ↓ RSI 38 · 7d -1.2%",
+      "score": -32.8,
+      "note": "1h ↑ RSI 52 · 4h ↓ RSI 53 · 1d ↓ RSI 38 · 7d -1.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.5,
-      "note": "112 headlines · 5 bullish / 13 bearish",
+      "score": -29.2,
+      "note": "109 headlines · 5 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -85.4,
-      "note": "mcap -5.7% 24h · BTC dom 54.3%",
+      "score": -70.8,
+      "note": "mcap -4.7% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.1,
-      "note": "funding +0.0047% · taker buy 50.4%",
+      "score": 7.6,
+      "note": "funding +0.0048% · taker buy 51.5%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Jake Paul Says He Sold Bitcoin at $82,000, Citing Hacking Fears",
-      "impact": "Bearish"
+      "title": "How Much Dogecoin or Shiba Inu Do You Need for $100,000 at Their All-Time Highs?",
+      "impact": "Bullish"
     },
     {
-      "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
+      "title": "Jake Paul Says He Sold Bitcoin at $82,000, Citing Hacking Fears",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797764550.648012,
+  "last_report_ts": 1797789750.0642076,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.979,
@@ -63,14 +63,14 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -14.4,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.4,
-    "btc_3h_return_pct": -0.28,
+    "score": 49.7,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 51.7,
+    "btc_3h_return_pct": 1.17,
     "btc_4h_rsi": 52.6,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 13
