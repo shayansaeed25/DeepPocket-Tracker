@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Grayscale's GBTC Alone Drains $22.9 Million From US Spot Bitcoin ETFs as Five-Day Retreat Continues",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PY25iSE5OUThJOHB2SWk3QlViSl95VlpFUUlQZlhsdGMwcjV5WF9TOXhxdUZGMzBzOUtDUjlEVUtMSXdZWUg1WkRhRUR3MjZtc2dEYl9YUVhRdDE2Qy1RMDIwWnBaN19zLWZlZHYxdlNyeF9lbVE?oc=5",
-  "timestamp": 1797483738.9214866,
-  "published_ts": 1797476760.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "News On ARK 21Shares Bitcoin ETF (ARKB) Now Under TBIT",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2xBREYtWVdLT1BGcFNjS3hMVVNoNTBpc2JrWlpyQmYwWUkweFNMbklIbUxUa2VYbWRhQjdBYmlBVFR4YzFvZHhGT1VWdDVpNktEUWZxam1SWGhRNUV5STZNRFhCanMweklCUk5RU0tsWl94M3FRdlhsVy10OGdRYjI1SXFZYlBYYld5Vi1hc2hBYVdtX3BCRkdoQjU?oc=5",
   "timestamp": 1797487336.6295521,
@@ -1468,5 +1458,25 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QYXc0UUlNU3lXUFlubmMwYUUyQWVnTW0tQzE4MU5SYWxQUWlpZEc2MTI3cUxyZUlfVUwteXBFdHVoTThHMHZEYW9HVldHTl91dXFPTmdzSTc?oc=5",
   "timestamp": 1797739347.6596432,
   "published_ts": 1797726045.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+  "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+  "timestamp": 1797742956.1361024,
+  "published_ts": 1797426062.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares Bitcoin ETF (TBIT) Seasonal Returns Chart - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoTTRLZnkxSnJCSFkwVlpQaGszbEVQTHotZlk5Y0laeGZEX0ZiNGRUcU9kcm1hai1NV2RxWWVTNVFZX2dJd2x2a3Bzd1lpbWFlNUhRSlJjX1RlWElSUmNhVk1n?oc=5",
+  "timestamp": 1797742956.656785,
+  "published_ts": 1797723803.0
  }
 ]

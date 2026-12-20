@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797739352.299001,
-  "score": -16.0,
+  "computed_at": 1797742961.9069946,
+  "score": -19.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -16.0,
-      "note": "1h ↑ RSI 43 · 4h → RSI 54 · 1d ↓ RSI 38 · 7d -1.2%",
+      "score": -29.9,
+      "note": "1h ↓ RSI 40 · 4h → RSI 54 · 1d ↓ RSI 38 · 7d -1.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -20.7,
-      "note": "112 headlines · 14 bullish / 18 bearish",
+      "score": -14.9,
+      "note": "114 headlines · 15 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -50.8,
-      "note": "mcap -3.4% 24h · BTC dom 53.2%",
+      "score": -56.2,
+      "note": "mcap -3.7% 24h · BTC dom 53.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.5,
-      "note": "funding +0.0063% · taker buy 49.2%",
+      "score": -0.4,
+      "note": "funding +0.0058% · taker buy 48.9%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+      "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes?",
       "impact": "Bearish"
     },
     {
-      "title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes?",
+      "title": "Crypto Stocks Plunge Amid AI and Quantum Fears",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -25.5,
+    "score": -31.6,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 42.7,
-    "btc_3h_return_pct": -1.01,
+    "btc_1h_rsi": 40.5,
+    "btc_3h_return_pct": -1.28,
     "btc_4h_rsi": 54.0,
     "btc_4h_above_ema20": true,
     "veto_short": false,
