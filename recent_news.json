@@ -3,46 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-  "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-  "timestamp": 1797505338.3934722,
-  "published_ts": 1797247717.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWG5JZFk2dHRRMVQyU2Q0ODlzVHpXb0U5LVYwZHBfbmZwQU11VWhGUGJvVHVHYkFFSUJuM3gtZElUbklzR0tnc1dnLWRzZ0U4dGpHY1l6SlpSTjd0UjJ6LWMzeUdJeWZUUTU5X010dHdVM2dmY0NQUUNCeF90bW9CM1JiLTBnUjMtT3FnRGdGc2VmUW5oNkRjNmU3ZGtIZXhENld6VXhwNEJ6M2hiX0pNS1F1aG4wOTJ3X1pjbTFEbGc?oc=5",
-  "timestamp": 1797505340.8603952,
-  "published_ts": 1797502260.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
-  "timestamp": 1797505341.3461735,
-  "published_ts": 1797484891.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Gold gains as dollar softens; Fed rate concerns linger",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-  "timestamp": 1797505341.91864,
-  "published_ts": 1797499216.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "HIGH",
   "title": "Key facts: Bitcoin ETF outflows surged; four-session outflows continued; BlackRock's fund set record",
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNenlnUnFkd1JMWUY1d0RIcjhHNkkxSnhpWTZvWDNTLTZBRExpN01kR0g5aS1DT0FDT1htckdZS1g1dnpsaW9YY3RFQjBnNFYxLXRxdUFreEhsTjBJUC1HWnBwbEY1ZDFSSzdid25HemJXOW1ELXEyVnVLdWZ4b0Z4dlRTSmVDWGdGbm4tWmhSZVRpUWVjN3FtbjNCcHVOYWFWTDhiWFZEVFRzUnRtQUdWS3JPWl8zS05pODhnRWpGSDBhZzY0aDk1VU51VmlIOXRWSWJpZ3JvamZDQ3BSb09lTHpQRDZDeFU2akppM2xfeHQ?oc=5",
@@ -1418,5 +1378,35 @@
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm1TcGFHUDBpbVRKVWJUbUFHRTJGUllQX2h5S2VFSzByVkV4Wk40NTRoemtCT1ZUaFB6OHlobEVhMU9PazJqZUhBbTF4bjI1ZnJiV2RhY2FyQ3dzSmRCcnczcWpZbFltSjAyd1RKcHFId0JLYUFtbGdyT3oyV1dNOGI1VDYzbVdldWJUSjRmNDRYUQ?oc=5",
   "timestamp": 1797760948.023455,
   "published_ts": 1797716390.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+  "timestamp": 1797764542.5278106,
+  "published_ts": 1797755042.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+  "timestamp": 1797764542.5280776,
+  "published_ts": 1797761672.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+  "timestamp": 1797764542.5285115,
+  "published_ts": 1797758476.0
  }
 ]
