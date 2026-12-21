@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEV1blNHRnhlSnc3NklndFFkZkpGVlRGQTIyVG44aHNEU3M3YlZKNjlCT25MUm1GbDJvREdKV2FkOVFTR3h0c3V1UkExVzVuYy1fdGxOOERSaTIwcVA3WnJrTFY4RW5lLUJaeDdCS2RfTk5kT3ZYLXFpT1JlenZiYjZycXFJeWFvNl9TTUg2dmV1bFVoWkFNTTdkUGk2dGhqYXhleWFfUEw3cEFibHBxMkJkM25DRy1DSFpMUQ?oc=5",
-  "timestamp": 1797562945.3286552,
-  "published_ts": 1797559183.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase Just Put BlackRock's Bitcoin ETF on a Blockchain",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUktTkVPSkJmZ1JGeFRVVDlFUm4xZlBjN3VrclhhLXRwUl9PaTBmaGxCb3p5RVoyc0ppaHdWdUdLWUYzNmhkMk9OZU1QQjJtWkZvdXhxUWNmUzJXNmh4T191c1dnUldRam5TQVFFYm1xNDlwNjRrd1k3d09WSnZRdmhMSi1oU0dMdEMxNk1jQ1A4MlJQazU1TW52NVFITzBHT3c?oc=5",
-  "timestamp": 1797562947.0327587,
-  "published_ts": 1797508934.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs recorded net outflows for five consecutive sessions, totaling over $1 billion, with holdings hitting a 19-month low.",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDdMSXBIMm50OEx6U05UY3lMVThSWXpFbU55R0VHb18tcWY3cnlaand2ZjRtWDBVZTRxci1lN3Q0VWRESXNHT0RkNWgxVDdOSERjdTZHOVloREplNlduNlVUb1A3cjc0VktJeU1RZkttOVdGV0JZci04Ry1STWp6cHFlQ3Z6cE1wa2djemFuamhOYWZobTlhZThDLUxUdWdtX3BMcmdGWG5wNmxYSkx6RjhwaHZtbVlp?oc=5",
-  "timestamp": 1797562947.0330174,
-  "published_ts": 1797554844.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bullish",
   "severity": "HIGH",
@@ -1198,5 +1168,15 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0hhWkFaQlhvZTZtTEtucXNhc29lYW5YMkxrYzQxOUpRa3BHYWVEYUF4dUwtd1VUM2JTUWNvdW9zMHV0c0FXblkxMkRKaEtDM1hFekdwTWJaMlJoelh4TGx1Tko1ZnhfVFN2LUd0NGxraHF2eEhfZHotZ1pDQ2kzeC1UdFl2UlRONktMRlpnejdDdTRacllXQ3NFZVdENERiRW9hOHZ0alJPT0JEWURvSnpxS3Fvc3cy?oc=5",
   "timestamp": 1797818545.0658484,
   "published_ts": 1797813578.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate passes chip export control bi\u2026",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aak9Sb1FFUnktUXNPZjRJTkItNlhFdFNJU3B5bDVDV2JuckRhRWpNSXQ2MVlxRE9jMEl0U3FIVkUwWGJuNmRiMHJFRjZBU2dmZml6eVZTNE1BYnZJakptVDlDanRkcWJRd3V5WVROV0Exc3pEQndvQy1IQWJ3cUE?oc=5",
+  "timestamp": 1797825739.9751098,
+  "published_ts": 1797820508.0
  }
 ]
