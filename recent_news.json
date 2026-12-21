@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
-  "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNdFpPRThodUNDS3dZMDZWd1FqZXRyS2ItaUF2WTJwbUZsUlcyNzBKTmIwQm5rZURUcHdncEQwbUluRmx0VGg2NGFXWjV3RXEzQS1HaTBGZ1FEN3I5alBsNnpwLWFhdTdwQnBxdjllX1JvbEFsTlhnTmFXV0FHQVpCVnZGT0pzM3lnbjYxZ1pwVExEdW5sMGozdmhwc2xkcjhSYUNqRTJBNkdQVW9RbXptY3FLaFJ0OTZ2Zm1WY3RBRDBXY19Na01EX0tVZVplMGZtS0xDMWpWa3RBdzZqcXNRMDh5N3RWTmZjWmQwRmg4UFBsdWdjdDZ4eDZrcW8zai1ZT3lfNGgyV2x2ZWFPM2dmcXhhUzFLZHAwY1dPVll3ZEx3MjJqaXc4dkQzTmt4VXlfYUtCcWlGZWw5UlN4QlhhTXhzbjE0NFNIb1g1aURWeWhzbGJGZTRPdVpZZTJkLXF1WU5xTEE5Yi02ZWhEQ2g3OVQ2dWtfQTlHVGc?oc=5",
-  "timestamp": 1797574504.2286346,
-  "published_ts": 1797531423.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0ZQZW9SdXEydDFsUzY1cmkzYU8xTWRRcVVqdklaSEc1SjlSQW5yNjh1NHQwVjB2N2hObHhjb2FNaEVHbTVfdXY0WEswSXFHU2FKTU1HT20ySEFtY2J6eFFoVEh0RzZYb3lsemFOZ0oxQWFXMW1Za01Qa19YZUVGVDFNYlFzbnliQUJUTjRKdlBIVXVuV0dnSEhvOTlGQ2Yy?oc=5",
   "timestamp": 1797577360.9477382,
@@ -1208,5 +1198,25 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
   "timestamp": 1797832944.2747946,
   "published_ts": 1797829519.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Goldman Sachs Launches BlackRock IBIT-Linked Note Offering Up to 23% Annual Interest",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOEVxM29PQ1ZPQlNjN0pwa3UwZVBLVWF3Vnpxby0wU0NQOFlXd1hTTUNxamZwMW5MNGNMQ3FKai1RVGxYNC1xMlVqenptSzQ1cnMyZQ?oc=5",
+  "timestamp": 1797836048.3811514,
+  "published_ts": 1797835251.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The US bond market is at odds with the Federal Reserve",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJ1VlhDVTBXcnNKenhBU2hIcUpVUUtReHN1MVRnSTlGejhQc3FTSU1qYXpmLUxVWU9mdktEZDlUalg1X2kya1NCSWZCMHNSMmRKUktnWGthS2Y4Rm5TTUUzU0pqdjhlVE02OU5TUzdMTi15YTNXcnNjRW1rbzREU2RiZTdUUDUxak1ReG9GSG5Ld2VxWUxreQ?oc=5",
+  "timestamp": 1797836048.7280452,
+  "published_ts": 1797832800.0
  }
 ]

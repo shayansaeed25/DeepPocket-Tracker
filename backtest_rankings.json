@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797833025.1493604,
+  "updated_at": 1797836122.6029046,
   "rankings": {
     "Smart Money Liquidity Sweep": {
       "strategy": "Smart Money Liquidity Sweep",
@@ -212,7 +212,7 @@
       "gross_loss_usd": 17.04,
       "net_pnl_usd": 3.67,
       "profit_factor": 1.22,
-      "max_drawdown_pct": 4.14,
+      "max_drawdown_pct": 3.27,
       "expectancy_r": -0.159,
       "approved": true,
       "verdict": "\u2705 ACTIVE (LIVE)"
@@ -266,7 +266,7 @@
       "gross_loss_usd": 53.68,
       "net_pnl_usd": 1.12,
       "profit_factor": 1.02,
-      "max_drawdown_pct": 5.97,
+      "max_drawdown_pct": 5.47,
       "expectancy_r": -0.122,
       "approved": false,
       "verdict": "\ud83d\uded1 DISABLED (KICKED OUT)"
