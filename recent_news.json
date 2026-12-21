@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such action would not occur before spring 2027 at the earliest, and short-term reliance on rate cut buffers in the event of an AI reversal is unwarranted.",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1JYTHBGT2RvSDBlVHhSaGhYdlJUa0JxT296ZlpXZ1NwU3VGMUlaS2NmWjVtdzZYR1UxTWtKNEJBQ0g2Q3pMcktLS0twOEw3NXJKaFZuWi1IUnphYmVMSmUwWHN6UVBVMTBFOUl5aU00cU9XVGR4d0VIUWRCZXZsd1dXeXdNanBxUUlkdnBneE5CWnphN01fYTlVUHBfT0MtdnMxQ1dza0o?oc=5",
-  "timestamp": 1797566542.1336892,
-  "published_ts": 1797565061.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Forecast: BTC moves back toward 75k ahead of the Federal Reserve decision",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDhsUUFpUW8yVjRvOWM2UFJreXRLNW9BY3BOS1dWLTNhMmdsUmRSbUVrTFVCcXlBYmpkZmdJazkxNmxWTDdYbTNxT0ZHSGJiRFpld0t4clRLbTZmbWdhaDZLLXMxaUJDbjY2Z3cyQ05ZenFQTnRFd19nWDNsM3RDN3pkdWFqbkVqNmxseDVQOXZOWnZqeGtGRDdnU1dQY213ZTdaalNpVm0tVm51TEtnUjZmQWpZWms5SnRLTC1YeGF3UVYzTFE?oc=5",
-  "timestamp": 1797566543.4028158,
-  "published_ts": 1797554471.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1178,5 +1158,45 @@
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aak9Sb1FFUnktUXNPZjRJTkItNlhFdFNJU3B5bDVDV2JuckRhRWpNSXQ2MVlxRE9jMEl0U3FIVkUwWGJuNmRiMHJFRjZBU2dmZml6eVZTNE1BYnZJakptVDlDanRkcWJRd3V5WVROV0Exc3pEQndvQy1IQWJ3cUE?oc=5",
   "timestamp": 1797825739.9751098,
   "published_ts": 1797820508.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVrNUZXYnJLYndOQV9yWEFkNjZDUHhlZlRGNk5oeDEtR0F5S0RJZ1hjalpiVWFUODB3S3YteXY1UndyeVFjOXFYYm1ieC0wZEZKZ3BrVFhYWVk4cUVvbHluTWJ0YW9nT2FrOUNla0M1WWVTQmUxTWRhQV84SEo5MndCV3BCLWowb0JBNVUtQzBKdU1ZYlE?oc=5",
+  "timestamp": 1797829344.7467532,
+  "published_ts": 1797828000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Sinks Into $46,500s as \u00a5150 Billion Weekly ETF Outflow Weighs; Fed and BOJ Tightening Add Pressure",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOFhuOEdEdUVHTzUtV3AwVzZWQ2lOVml5VGwwbHNzb0V5aG9CQ3BQSy1FZGhDV1d1ajFlSTNqMkZRZ1g3SlJnVG5meDltQ1BJNFF3ZjdnQm9WQVhpZ3FVVjVEUnBEUWs1WmF4cEZVdzZhWGxvdEE?oc=5",
+  "timestamp": 1797829345.4128768,
+  "published_ts": 1797804300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Short interest in BlackRock\u2019s IBIT hits record high as options traders lean bearish",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sU1VydVdzazQ3a2wyWkRSeml4MHMwQ004b3VmMXFvcjFrcDZDUEVaaVJhNjFxTTUtSEJmTDkxTFBVVm5ZNTVxRG5GcFBNZEpLaG1RYW1uYzZOcTFIclNVWHpMcjJxMnhxZlBB?oc=5",
+  "timestamp": 1797829345.923236,
+  "published_ts": 1797827868.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Dollar Index softens below 106.50 as traders await US PCE inflation release",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjUxWkZQNVE2STBTTEwwNXlyajdKeVR0dklPWHZXZV9XWkx3cENCNXcxanNRamp2cUo1R09LbWNXTzdjS29VRXJLUDhpd1pQZFFnS1pBS0x3di1UMF8zVTBCcFZFSlkwQjlLM2xMbndNcXhhOElqMXRpZ0otQ1lFLXk2ck96MG8wdndnMU1OeEFGaVJFbVJxZTBGWDM3ZXVad3dtQnlSeVg2ZDF1OEFrd2NKbFZGTEU0eTJHU2hBZl93RzFSZG53b0VGVm5WR09wd3A2a01KNmY3ajNQYWlJ?oc=5",
+  "timestamp": 1797829346.999629,
+  "published_ts": 1797822675.0
  }
 ]
