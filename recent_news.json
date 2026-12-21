@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-  "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-  "timestamp": 1797624160.862554,
-  "published_ts": 1797620557.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs Face a Reality Check: What QQQ\u2019s 2002 Crash Says About Their Future",
@@ -1258,5 +1248,25 @@
   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "timestamp": 1797883344.0887005,
   "published_ts": 1797881126.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+  "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+  "timestamp": 1797886945.9820998,
+  "published_ts": 1797548381.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset?",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZSbTQ2dmYzLU9FOUoyakp1elJscHlzVnlpdVEzLS01U1JoOFFYenlXWk4yaGhzYjJmYU5MRlRMRXh6d0hWWHZza0pFSXlIbmV4NHpRMkpTTExSZjdDaXdJaVQ4b0EySmk0UC1oUlNlRlVpaEdqQmNUaXFUWWxHbEtwR3FpX096b1RNUk9WY1h5NlBpcnNQN19MblJjRFhydE13UFpCZ0tramlYNnJaeHNSS3pJS3pZeDZjOTFWYjFqQm1jbmVWVjNnVmZxSWlIRUE4U2pveGpwSUl2b1lv?oc=5",
+  "timestamp": 1797886947.4313736,
+  "published_ts": 1797885360.0
  }
 ]
