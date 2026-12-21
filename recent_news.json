@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "On the Chain: Bitcoin rally fades as ETF outflows top US$1 billion and Ethereum outperforms",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcndhdUxRRjNOVmdyaXI3NTRIa3ZFeThpQ0JBZUNOYWNhY0dSX3g0N0tLa1ZoQ19WR05zaTdzRDFzMWh6ZW05WEFyVUdQWFN1eUJVWkF3TVpCcndqQXJ0UGJFaWtJZkFQZmltWkhwTms0MGNUVlZKWW1MMWtZMm9NNlZhbU0?oc=5",
-  "timestamp": 1797573740.4299793,
-  "published_ts": 1797564600.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs See $89.35 Million in Net Outflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SLXhRZkZiSWdjUUVNd1NaaTBvTWxJYTFaQ1hMektsb09rSUJMV3ZYbnhocWFzX1VPUlY0dUZIOHZTdWhNMnlQaXdZaW83RFNnSWNiQg?oc=5",
-  "timestamp": 1797573741.4508572,
-  "published_ts": 1797571531.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Bitcoin ETF with Options(BK23447) Stock Price Today | Quotes & News",
@@ -1198,5 +1178,35 @@
   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjUxWkZQNVE2STBTTEwwNXlyajdKeVR0dklPWHZXZV9XWkx3cENCNXcxanNRamp2cUo1R09LbWNXTzdjS29VRXJLUDhpd1pQZFFnS1pBS0x3di1UMF8zVTBCcFZFSlkwQjlLM2xMbndNcXhhOElqMXRpZ0otQ1lFLXk2ck96MG8wdndnMU1OeEFGaVJFbVJxZTBGWDM3ZXVad3dtQnlSeVg2ZDF1OEFrd2NKbFZGTEU0eTJHU2hBZl93RzFSZG53b0VGVm5WR09wd3A2a01KNmY3ajNQYWlJ?oc=5",
   "timestamp": 1797829346.999629,
   "published_ts": 1797822675.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PLXVYUW14MmwxRXJsUkliR09SS3JVejhRVThvdUx1Y01aNWFhY3ZYTllMcllFSXNoWkxORV9sWXcwYUVPeWc5cmN1NlA0djdIdUV5Zg?oc=5",
+  "timestamp": 1797832942.8312325,
+  "published_ts": 1797829654.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WOWpBUFQzaUVIdXVDRWJNclJsMVFIaTJkdWRWZVBkUnNxc1NvQWtBNWd5a09idVFjR3Zyc09xYWlRV25wb05oN3ZkRVlvMWp2TWJUaFREM3FXQTNQYkhYXzlNd0otNlJjU3phQTNSVFphZWpxNFE?oc=5",
+  "timestamp": 1797832943.383098,
+  "published_ts": 1797829500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "CAPITAL IDEAS: How might the Federal Reserve\u2019s latest rate hike affect you?",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
+  "timestamp": 1797832944.2747946,
+  "published_ts": 1797829519.0
  }
 ]

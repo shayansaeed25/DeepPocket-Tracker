@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797829351.2119393,
-  "score": -33.8,
+  "computed_at": 1797832949.9266338,
+  "score": -34.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -69.1,
-      "note": "1h ↓ RSI 39 · 4h ↓ RSI 44 · 1d ↓ RSI 36 · 7d -2.4%",
+      "score": -68.6,
+      "note": "1h ↓ RSI 41 · 4h ↓ RSI 44 · 1d ↓ RSI 36 · 7d -2.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.6,
-      "note": "114 headlines · 10 bullish / 16 bearish",
+      "score": -19.0,
+      "note": "112 headlines · 8 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 22.2,
-      "note": "S&P +1.5% · DXY +0.2% · VIX 17",
+      "score": 26.4,
+      "note": "S&P +1.5% · DXY +0.0% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -88.8,
-      "note": "mcap -5.9% 24h · BTC dom 54.0%",
+      "score": -85.0,
+      "note": "mcap -5.7% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.0,
-      "note": "funding +0.0043% · taker buy 50.7%",
+      "score": 1.7,
+      "note": "funding +0.0041% · taker buy 49.6%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
+      "impact": "Bearish"
+    },
     {
       "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside",
       "impact": "Bearish"
@@ -48,13 +52,9 @@
     {
       "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
       "impact": "Bullish"
-    },
-    {
-      "title": "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It?",
-      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797811350.7923138,
+  "last_report_ts": 1797832952.808271,
   "last_report_label": "BEARISH",
   "us10y": {
     "level": 4.979,
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -61.2,
+    "score": -45.0,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 38.7,
-    "btc_3h_return_pct": -0.89,
+    "btc_1h_rsi": 40.5,
+    "btc_3h_return_pct": 0.28,
     "btc_4h_rsi": 44.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,
