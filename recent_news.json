@@ -1178,5 +1178,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zeTVudDhWWUtHY0NCUEF4dU9vSW5wREplMmdfalNTV0JwY2tQVlJnZmIwMkdCQ1F4NHVTYTJ0eE9JRHpQTzJqVnU3MG9kdy1ENEJLWA?oc=5",
   "timestamp": 1797811931.3522997,
   "published_ts": 1797811594.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares Bitcoin ETF (TBIT) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01azVmS0RSbUk0eVhMLTI3WS1tTWlndzc5VEpHOG9FVkJHQTFycHRfcmZwaVlUUHVhVUpLYzN3TnVWOHJCb3l5NTBtUzBaLU5LTjE4QlNQMW9rUlVO?oc=5",
+  "timestamp": 1797814944.1643193,
+  "published_ts": 1797756347.0
  }
 ]
