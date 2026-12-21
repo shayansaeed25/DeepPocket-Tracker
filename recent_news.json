@@ -1218,5 +1218,55 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aDJNVUFlcVhSczcwNnJkbzRaSTZHYmZUQm83MFZKRGZ5OWNvOFU1SEw0eDBMOFkxNVg4RmRUekhhUjNqTFhWNzNlZ2pkNS0xbEl0YkVVQXVOT0xHRFhqNkgtNVJWTkdJRDRnLTBYSXZHRTRZMmc?oc=5",
   "timestamp": 1797840143.3538864,
   "published_ts": 1797839700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5",
+  "timestamp": 1797847344.0010257,
+  "published_ts": 1797846354.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price nears $45K after $5B in ETF outflows: has BTC bottomed?",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0QjhUVzR3MTUyblFoQlBERE1IalVJVjdEZ3dFTWJsMk1fZjhnWGZiaG1BRnZJeHZSQUUzc0VZaE9Gc29jMHVxYVpkeU5uWExFZUF4d1M1ZUdzOFhhWmE0dmJBdG9GT19qOVBxcGRGTFZPckY2ZVE?oc=5",
+  "timestamp": 1797847344.7499511,
+  "published_ts": 1797845334.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5",
+  "timestamp": 1797847345.190086,
+  "published_ts": 1797844801.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
+  "timestamp": 1797847347.1842012,
+  "published_ts": 1797846541.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFIwMThGSm9JamxwT2VNcWRjYXd3bXVpS1hGaFBSNXZMMnlpM2xfTEQwNlpXb3J0VHJrQnhFVEVjUXZJeHdtSFl6OWhIR01OanI4M3Q3SmhtdS03THJPSElLa3kxUlV5YUUwUE5nWENKYzEwUlpNcmFwLUYzQjlCOUVOb0tIUDllZUFqaVpZYUpSOGhaQ093Q1pCTUdLd2YtTmN2aUU4XzJHbTFkTEZUUG9VXzBBOUlzRG9qWXUwUG4xMEIxN3N0T3dUUUI?oc=5",
+  "timestamp": 1797847347.6695979,
+  "published_ts": 1797844275.0
  }
 ]

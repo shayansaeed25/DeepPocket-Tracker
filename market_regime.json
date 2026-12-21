@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797843748.6661906,
-  "score": -32.7,
+  "computed_at": 1797847352.7710629,
+  "score": -36.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.5,
-      "note": "1h ↓ RSI 35 · 4h ↓ RSI 48 · 1d ↓ RSI 36 · 7d -2.4%",
+      "score": -68.2,
+      "note": "1h ↓ RSI 36 · 4h ↓ RSI 48 · 1d ↓ RSI 36 · 7d -2.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -12.8,
-      "note": "116 headlines · 8 bullish / 14 bearish",
+      "score": -31.9,
+      "note": "120 headlines · 9 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 17.7,
-      "note": "S&P +1.5% · DXY +0.0% · VIX 18",
+      "score": 19.1,
+      "note": "S&P +1.5% · DXY -0.0% · VIX 18",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -72.1,
-      "note": "mcap -4.8% 24h · BTC dom 54.1%",
+      "score": -77.7,
+      "note": "mcap -5.2% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.2,
-      "note": "funding +0.0072% · taker buy 49.1%",
+      "score": 0.8,
+      "note": "funding +0.0073% · taker buy 49.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD)",
+      "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy",
       "impact": "Bearish"
     },
     {
-      "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
+      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
       "impact": "Bearish"
     },
     {
-      "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
-      "impact": "Bullish"
+      "title": "Zcash price prediction: will a looming Death Cross trigger another crash?",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797832952.808271,
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -64.2,
+    "score": -64.0,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 35.4,
-    "btc_3h_return_pct": -1.04,
+    "btc_1h_rsi": 36.3,
+    "btc_3h_return_pct": -1.13,
     "btc_4h_rsi": 48.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
