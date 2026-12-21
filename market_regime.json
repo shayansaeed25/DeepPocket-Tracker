@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797836055.0314367,
-  "score": -34.8,
+  "computed_at": 1797840148.3453963,
+  "score": -30.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.6,
-      "note": "1h ↓ RSI 41 · 4h ↓ RSI 44 · 1d ↓ RSI 36 · 7d -2.4%",
+      "score": -66.0,
+      "note": "1h ↓ RSI 45 · 4h ↓ RSI 48 · 1d ↓ RSI 36 · 7d -2.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -21.7,
-      "note": "116 headlines · 7 bullish / 16 bearish",
+      "score": -15.5,
+      "note": "115 headlines · 9 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 26.3,
+      "score": 25.8,
       "note": "S&P +1.5% · DXY +0.0% · VIX 17",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -85.0,
-      "note": "mcap -5.7% 24h · BTC dom 54.0%",
+      "score": -59.4,
+      "note": "mcap -4.0% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.7,
-      "note": "funding +0.0045% · taker buy 49.6%",
+      "score": 1.8,
+      "note": "funding +0.0063% · taker buy 49.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears",
+      "title": "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD)",
       "impact": "Bearish"
     },
     {
       "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -45.0,
-    "status": "BEARISH_DUMP",
+    "score": -32.2,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 40.5,
-    "btc_3h_return_pct": 0.28,
-    "btc_4h_rsi": 44.4,
+    "btc_1h_rsi": 44.8,
+    "btc_3h_return_pct": 0.64,
+    "btc_4h_rsi": 48.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 14
 }
