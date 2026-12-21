@@ -1,22 +1,22 @@
 {
-  "computed_at": 1797847352.7710629,
-  "score": -36.9,
+  "computed_at": 1797850952.744162,
+  "score": -38.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.2,
-      "note": "1h ↓ RSI 36 · 4h ↓ RSI 48 · 1d ↓ RSI 36 · 7d -2.4%",
+      "score": -68.9,
+      "note": "1h ↓ RSI 34 · 4h ↓ RSI 48 · 1d ↓ RSI 36 · 7d -2.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -31.9,
-      "note": "120 headlines · 9 bullish / 18 bearish",
+      "score": -35.0,
+      "note": "117 headlines · 9 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 19.1,
-      "note": "S&P +1.5% · DXY -0.0% · VIX 18",
+      "score": 21.4,
+      "note": "S&P +1.5% · DXY -0.1% · VIX 18",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -77.7,
-      "note": "mcap -5.2% 24h · BTC dom 54.0%",
+      "score": -79.6,
+      "note": "mcap -5.3% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.8,
-      "note": "funding +0.0073% · taker buy 49.3%",
+      "score": -3.0,
+      "note": "funding +0.0082% · taker buy 48.0%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
+      "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Zcash price prediction: will a looming Death Cross trigger another crash?",
+      "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -27.6
   },
   "intraday": {
-    "score": -64.0,
+    "score": -70.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 36.3,
-    "btc_3h_return_pct": -1.13,
+    "btc_1h_rsi": 33.7,
+    "btc_3h_return_pct": -1.87,
     "btc_4h_rsi": 48.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,

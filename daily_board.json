@@ -13,6 +13,19 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "09:04"
+  },
+  {
+   "key": "BCHUSDT|SHORT|STRATEGY",
+   "symbol": "BCHUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Elite Trend, Future Admiral, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 176.7,
+   "stop": 179.7315274,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "11:04"
   }
  ],
  "posted_slots": [

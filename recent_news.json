@@ -1,75 +1,5 @@
 [
  {
-  "coin": "NEAR",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-  "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-  "timestamp": 1797588163.898132,
-  "published_ts": 1797585596.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
-  "timestamp": 1797588165.6725268,
-  "published_ts": 1797584956.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Why Is Bitcoin Dropping? ETF Outflows and Selling",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUpsLWYwYVQ2aTllRmZyTnJFRVRNM0tuODB5d0Q2QUtWcDQ3eU1oQ1p2QTljbVZ6SndrbE1XTzhGZGQwUHlsOG9WcVo1UG81dkRfRFlHQ3I2WElQV1c4NEJfTU8zUkt0ckNWSm9WUFhkNDBkM2RMT3R1Q0pnTTJtQkkwSThEemdlWFhVczM3UTgxTHB2MHQyV3ppT25ZRDRtNjIwMzBpb1k1ejQ5cXdkVkE3UjNVV191NWY5em9aN0RJMUp1UGQxQThqNA?oc=5",
-  "timestamp": 1797588166.3602312,
-  "published_ts": 1797586010.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Record $34 Million in Outflows as Bitcoin Funds Extend Losing Streak to Six Days",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlFWOGVEdlRyX045YkdhZWIyWDhESXdqZDdXV3FreEZ2bXp1aWNHMU1oTzRXR2FPOVFXd1VqekxjSzAwNEl3X19GZm5zUW5VMko2aGk2a2dhdUVmbWxzcGZIa29iUW1qMmh5LTVsV0tVYS1vTkwwZGdKWnVxT0p5S1NHRnh2Ym4wd3B6YnY0MFkwYm12dXZzVnRHT3BybDhpV1lyRVNHSl9aVzRYTFNkVEdTVlREdkZm?oc=5",
-  "timestamp": 1797588166.8753843,
-  "published_ts": 1797585774.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Citi Sees Weak Digital-Asset ETF Inflows Next Year, Sets Bitcoin Target at $72,600",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDMDl5X3lUY1JvbUo3cDBTOWF0UEFfOVpPVkpfUXl4eThCdHNjZ2FvcWFNa1EyUHlfRWN6NnNDTmRuS0FxakEteUIzT09ORTVXSzdaWg?oc=5",
-  "timestamp": 1797588167.4926777,
-  "published_ts": 1797585825.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "TBIT: 21SHARES BITCOIN ETF - Fund Chart",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NeTkwVktDXy1HcnRLV1BodHRpcElKeDNCRnFjclAweC1LbE9vZWd2b3lhT3dNUWwwNllFZUE5LU1aNS0zSGpmWnZxTk9mN3hldG9oQg?oc=5",
-  "timestamp": 1797588167.492915,
-  "published_ts": 1797578073.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Key facts: BlackRock crypto value falls; XRP, Solana ETFs possible; KBW cuts target",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaUNhU2wxV0ZTZHM3WjlCS01Kc1Z1S05oaWZndkhVdklXOWVJVVBhcE1ZLVRTM2dpSzc0MDlwenJ3bGRuc0poRWlmLS1mTmsyYUpLSjFvdnVHekJJN2ZzQjJac0RCV1ZKVDZLV3ZJZUdIcDFXYXpzTEFhYVpIbDd0U2NBbTlPd1NYQUhGNlAwTmtjRFFrU05yRXk0X1NGeDNLRGdvX2xrVmZPTS1FVkhXYlFULThfOVUxbG9jcDlxU0p2UUh3RzNTcENMVEhEblY5VWd6cFV2QWI?oc=5",
-  "timestamp": 1797591740.0027966,
-  "published_ts": 1797580800.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1268,5 +1198,95 @@
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFIwMThGSm9JamxwT2VNcWRjYXd3bXVpS1hGaFBSNXZMMnlpM2xfTEQwNlpXb3J0VHJrQnhFVEVjUXZJeHdtSFl6OWhIR01OanI4M3Q3SmhtdS03THJPSElLa3kxUlV5YUUwUE5nWENKYzEwUlpNcmFwLUYzQjlCOUVOb0tIUDllZUFqaVpZYUpSOGhaQ093Q1pCTUdLd2YtTmN2aUU4XzJHbTFkTEZUUG9VXzBBOUlzRG9qWXUwUG4xMEIxN3N0T3dUUUI?oc=5",
   "timestamp": 1797847347.6695979,
   "published_ts": 1797844275.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+  "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1797850944.3597934,
+  "published_ts": 1797847700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Braces for Another Crash? Short Interest in BlackRock\u2019s ETF Hits Record High",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzBRNXFpdVFaVjl2R2F1dVd1RElHZXN4d3VTRXA5SDV3WkpZMU8yNEFhMVczYUpYOGRKNnlOUlRGTVAzb0ZuamdrV0dGRlpFTlpKU1NjSE94b1QxeTNZWXVKQTF2RTlpUldZVi0yMW5Da3M1Y1NqZVFKU2hLTWRYQWdpdlQ1QmRlS000ai1McXlUOUFsc0M0MFM3cXpnV2VH?oc=5",
+  "timestamp": 1797850946.1975565,
+  "published_ts": 1797847234.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Stalls Near $46,000 as Stocks Rally and ETF Outflows Deepen",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SckJPc1ZXR2xBWl9MdFlFMVBKbk1BVDNmUTZUdTJEQVJFUktkbUt3YzNfaHJWNFRKUG9DS2dmdndSVXRPb0FOWG13ZVlSMlZZNEVQUjlIWmhKaW5zS2otcXpEVFZNc2tVRDE2d0FVRl83RTB5UWc?oc=5",
+  "timestamp": 1797850946.7144446,
+  "published_ts": 1797848700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Slumps Toward $45,000 as Nearly $5 Billion Exits U.S. Spot ETFs",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yOHJacTNVamJ4RFBtMWVEaXdPSTkwamNRSkZvRTE5N3dSR2VkSlJhUXIyNG9wUGRwZ19rZzExZ2JyNUQ3TjE3bl95MnRudWotZkRvbjVxdmdNcEdGVTRaOVBQbjhFeFBnZWR2QkxaX05qQ0pXZkE?oc=5",
+  "timestamp": 1797850947.2225418,
+  "published_ts": 1797848700.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Can XRP find support if global risk appetite shifts and crypto ETF demand improves?",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWw2N1V3eHdIR1A2UlppTWxoZl9pZldvb3pOcF9wVkVUR1pUOTd4dDN2V1FqX0pwOHhRcnJLYkZpNWhzTWtqeVdxbExvcDNjc1hxRUpLeFMxSWF3SDhMX3BTVW9TXzBqc1dUNkQ5cURkN3REVE5lSm0yMWtianJhTmhydDZlUGFuOHBpcmNIZUxrM216SUhpZmEweFdhQQ?oc=5",
+  "timestamp": 1797850947.7834978,
+  "published_ts": 1797847658.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Crypto Today: Bitcoin, Ethereum, XRP trade under pressure amid mixed ETF inflows",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEM0LUduRmdBd2p3YXBnSDBPX0N5SVo5VEJLRVdaVGVKZW1QMW53eW92ZkU0OWFwR0YxUXRvc1Zkc1FySkRjR0lKOUY4QVRyNU5oZ2NQUjBCN1dkZUNhYjlIOW1ZeXlYZzd6UTl2eUtmXzdzVHNrRTI5WG1VQWRFcmtlOVpJa0QxTVYtRlhqeHNiNi11dklOalR4LW9yQVRwOVFFakdHdmNod3ZzVXc1SmNaQWRkdm1ONi01SE81aERnSExMNzVmREtWMnFESEFfZDRFR2dqbFVUcDcwNXdJ?oc=5",
+  "timestamp": 1797850947.7837033,
+  "published_ts": 1797850523.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjdoQ0tTcFlpZUw1SkJ3NnNlZnEzaHFtMVhBemJQdmFHazQ4Z3Z6MzRRYUUzeS1uNnpZVDNOMndJMGVsWlJsa0ZSTHVtTy1QV3duTVlsSkFJUDh4eVVtM0J0aThuTW1WaFp2UnB6Nmg5TDlXMnVrdWJGbnJ1bGtKS0p6RlRFcjg3N25Qcm1NcE80M2NkMDlZZ0x3UXc3empsZGdj?oc=5",
+  "timestamp": 1797850948.1955168,
+  "published_ts": 1797848100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
+  "timestamp": 1797850948.1958196,
+  "published_ts": 1797847374.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FVeWwzUEt4TUNFYmZtbjd3S2dTZHljOFpOY01KSDZUQXRNZzJWN0JQNUpvZDN2Ui0yeU5nNXhaY1podWN3ejlkNUNtOFhRcHNCY3F6QkxCR0FiSVNrZmNFbFZXbjJWQVFuVlFaN1BPQVVBbllTVVBCUlFqRkZTZzBKTkRpLWFGQ0tYcWVTVlNnRUNVbjNPWA?oc=5",
+  "timestamp": 1797850948.1960933,
+  "published_ts": 1797850173.0
  }
 ]
