@@ -1258,5 +1258,35 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTC1qRm15c055XzY2b3JQcm54dzlxdmxTVGlGM2RCejhGdDB1bjViZzVoNUpCNlpSNFR4RGdENzNiOFc2STQyM2tpQ2lLNkg0UDBwdEMyVDBDejdQNi1oaHpVLUhYM0xMeXRPV3hBUGdTemo4aThaeG52Y2lOVE50MzRJLTFNYi11bW5CSl9ldWVtQTZTVUVlN1g4M0dJM2p4WERZVno2Umx5Y3Fh?oc=5",
   "timestamp": 1797861743.5924551,
   "published_ts": 1797839180.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW9FNWo0c043QjVTU3A2RnhoenlXX01Uc2MzbnNzYlVZdzFGUl9oRFpxTWZ6bVNtdmdSNHI3cHB3elZXN083VEk1Mnp4ZkVMQlFTWF9fWmZJd1RmZWM0Znotb01qSHZ0VVFISFRabDk2UWh5TFpjaVUtTTZHMkttYVJUMmZVMlFZaHNsUnpXVlE2VW5qVEZkejBhazNlaXNa?oc=5",
+  "timestamp": 1797865341.6173074,
+  "published_ts": 1797863912.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScnFzOUpoejFaUGtxQTBzX1VhZ3dmQ0tmMzJzWUI1S2hwTVNFMEZMajRJZFFNanB5QUg4aXFxYzNodGRaV3BaRU5QcExBSzBEVUF1MmlGTFJYNk14b0RmZmZJVkxxZ2R5dnozcktQdDBpUnI0MnQ2dENR?oc=5",
+  "timestamp": 1797865342.1584039,
+  "published_ts": 1797862404.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn\u2019t In the Mood",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
+  "timestamp": 1797865343.0955296,
+  "published_ts": 1797862500.0
  }
 ]
