@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bets Against Bitcoin ETF IBIT Hit Record Highs, JPMorgan Says",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlgtMmNtek9wWWVObUhrUk50UDM2ZFFQdmpvRHB3WWhXUjh0d1puZ09tdHdad2VXcVZZTk5HQXl0LVVvU294Q2N6MUJDaC1weUFxVU85SXFMc0pmVFRvVXE3WHdjVnBSMGo4anR2NFpNcldBRkpyYl85ZGExanp3ZTRpNFVXaG1ZQVBj?oc=5",
-  "timestamp": 1797616945.4288156,
-  "published_ts": 1797613200.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Ether spot ETFs gain $49.29 million as Bitcoin ETFs shed $89.35 million",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzdvc3NlWXNObHBsTjhjUXZUTDJWeHIybFV1eTM4V1pGM2FpT2xOQWxwd2cyaXdsZkFUN2swM25IeWVabVNrdTMtRGRJbnUyWHFjU2JVdDkwTDEwM1lqVkZJWUpqXzM3S1JTTFd0VnQ4S0I5YURvaDBYUzVyR2hINVMydjBNLTY0UlZIc2kydlJaN0ZFU2s4SzNZN1I4SExXV0JoZEJFRS1ab2I1aVlrcVhsUTEtZ0d1dTdmNzdxbFpxOGZwOVdYLVJmWUo4TVE?oc=5",
-  "timestamp": 1797616946.5222845,
-  "published_ts": 1797614577.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1288,5 +1268,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
   "timestamp": 1797875606.8905783,
   "published_ts": 1797865140.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+  "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+  "timestamp": 1797876160.8248284,
+  "published_ts": 1797537941.0
  }
 ]
