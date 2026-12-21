@@ -1,6 +1,20 @@
 {
  "date": "2026-12-21",
- "entries": [],
+ "entries": [
+  {
+   "key": "BTCUSDT|SHORT|STRATEGY",
+   "symbol": "BTCUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Smart Money EMA20 Pullback, Elite Trend, Future Admiral, Smart Vector, Global Core, Apex Trend",
+   "score": 100.0,
+   "tier": "A",
+   "price": 45297.6,
+   "stop": 46018.76601465,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "09:04"
+  }
+ ],
  "posted_slots": [
   6
  ]
