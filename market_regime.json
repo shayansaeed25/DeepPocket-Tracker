@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797894148.3087745,
-  "score": -39.1,
+  "computed_at": 1797895666.8714774,
+  "score": -38.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,12 +10,12 @@
       "weight": 0.3
     },
     "news": {
-      "score": -31.5,
-      "note": "132 headlines · 10 bullish / 22 bearish",
+      "score": -30.7,
+      "note": "132 headlines · 10 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.8,
+      "score": 12.6,
       "note": "S&P +0.7% · DXY -0.1% · VIX 17",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -55.2,
-      "note": "mcap -3.7% 24h · BTC dom 53.1%",
+      "score": -46.3,
+      "note": "mcap -3.1% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -6.0,
-      "note": "funding -0.0008% · taker buy 47.0%",
+      "note": "funding -0.0014% · taker buy 47.0%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset?",
+      "title": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
       "impact": "Bearish"
     }
   ],
