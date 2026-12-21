@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFdBVkloTkx2NDlieklpZzZJSGs2c0lWZHo1Unl1cDZGUE1SRTlkMEh3RmJ4T2lFX3Via29nOFFZUUpTNW03YjJlaTN5Q1NnVkg4SUlMUklhVnFyaUo3QWM0dWlVTmpTdjhrSlhwYmZUOEdBNm1pSFQtdENqd21iSlE5andPdGpGR2RYMW1xQXlOM0xHTVlMeC1uR0NVWHloQktfMVZuUWlMbGljR1pycVZyNnJFUHE1V0ZGOVgwQ01RQQ?oc=5",
-  "timestamp": 1797619142.6353137,
-  "published_ts": 1797612168.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Traders are shorting BlackRock\u2019s Bitcoin ETF at record levels as its assets shrink by $30 billion",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX21qQ2hwQW5zY25nTzdoTzR5Q0gzTHdEYk9PZVROY0s3a1F1WnNfOXdyVk5xOXh0R3ZyMTdoS0c2V2JoUmZSYXpwQlVuYW5JdE9ZdGgzNC1tSjBoN21HYUVoYVMtNHp2REJfSi1uY2t0cWRmWnk4NjVSNXRvelQxWU1ZQTZyRTVlRWNnUll0ZzhPZjJwVGo5WEZJV2RNM2M3bEdqUGRCakZXYzFPS2tzMHYxNUlfNGM2dWZEZg?oc=5",
-  "timestamp": 1797620547.6526701,
-  "published_ts": 1797619246.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREVmWGM5ay11RDdCMkNJMmhBRE0yQ0JwOHhPN1lDMklEb2VGSjZmcm9nMmFQSWduWVdQRXdoUnNQaVdsYVpfMGZoWTFqSHcxU0FQa2tac2Q1SVVUOG9RdmpnNFg5aC1pNElCb2hGS0lmR3kwUGNDVXJqUjcxMFRJR09hQk9OemdJRnRFaFdQRHlFOE8yWHlKWjFyVFBiUDlCUUp3TGxZRWRBTWp5RGxpVjdaQjFFT2N2SVJNMWxpbTU4TGtQS2FPYUdCVWZGZw?oc=5",
-  "timestamp": 1797620547.6529794,
-  "published_ts": 1797620409.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",

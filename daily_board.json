@@ -26,6 +26,19 @@
    "timeframe": "1h",
    "session": "LONDON_SESSION",
    "time": "11:04"
+  },
+  {
+   "key": "NEARUSDT|SHORT|STRATEGY",
+   "symbol": "NEARUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Elite Trend, Future Admiral, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 2.182,
+   "stop": 2.22964565,
+   "timeframe": "1h",
+   "session": "US_SESSION",
+   "time": "19:04"
   }
  ],
  "posted_slots": [
