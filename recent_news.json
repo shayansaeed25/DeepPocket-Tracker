@@ -1248,5 +1248,15 @@
   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
   "timestamp": 1797876160.8248284,
   "published_ts": 1797537941.0
+ },
+ {
+  "coin": "SOL",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+  "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1797883344.0887005,
+  "published_ts": 1797881126.0
  }
 ]
