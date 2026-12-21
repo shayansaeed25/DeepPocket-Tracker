@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock Offloads Over $13 Billion of These Two Cryptocurrencies So Far in December",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1ZUTERiV0xoVTBMZGV2aExBYzkzUHlrd2taUkFtVUZQVUJENWt6bkp4azlpbEpmeXhkVnNZaVVQT1FjQU9WQm1rVHpyWTFfSTdmNE9lNS1kYzZvcGFDTWI2N2l5OHpyb0c5SmZYZTU0RWZpMW5hVWxOQVdhRU5tMzV3SExlRlZCYmxsM2tSQk9PZUwzbEgzZHNZOEhmYTdqM0RwTEp2M2YycjVLNG5BS3ZzbVc0Z9IBtgFBVV95cUxQR1ZUTERiV0xoVTBMZGV2aExBYzkzUHlrd2taUkFtVUZQVUJENWt6bkp4azlpbEpmeXhkVnNZaVVQT1FjQU9WQm1rVHpyWTFfSTdmNE9lNS1kYzZvcGFDTWI2N2l5OHpyb0c5SmZYZTU0RWZpMW5hVWxOQVdhRU5tMzV3SExlRlZCYmxsM2tSQk9PZUwzbEgzZHNZOEhmYTdqM0RwTEp2M2YycjVLNG5BS3ZzbVc0Zw?oc=5",
-  "timestamp": 1797559345.3522875,
-  "published_ts": 1797555977.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
