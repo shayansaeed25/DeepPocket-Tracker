@@ -2,66 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Rebounds to $44,000 but Fear Index Stuck at 6 as ETF Outflows Hamper Recovery",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfVzZDbGhlU19udnhIcDNvNXlGbHY4YlJMYlhBakRHZUprUnliOTFLdVZ6WDRWYVhaOS1oaHBZT0wwZk5FT2gwbzRNeHc1Z292N0lRaDNJTEJoQmVVRUo0NDVvOUxpV2VqRDdTa1pmenVERGlwbHc?oc=5",
-  "timestamp": 1797593855.1583495,
-  "published_ts": 1797591300.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve Bank Of New York Releases Operating Policy On Market Operations Counterparties",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSDVPemF5MHl2UTlpVm5sZXNlcmg3YUk0R05IVzlNM2s2SjJQbjVoeFBkbi00ZFRRZWlGdVZ1LXI5c01zcXVSc3g3V0FEUDJMMHEyLXNCTWh1OUZKMWlIdV9nZXhFUWxpRWRXaG1qY29nVnJQcVZ0ZlRGdmJxOGdmdUJnX3h4VVZhQUMtdnVOUHl4eThSZzhnV3IzVjRvR0tTVkRCcmVURlFTLV91aVlwRnhRaFZlZUR1QkxsRGFCOG82eGpfYmViRHEyZE53TU14bi1kMU9LS3gwanEwMFFTbm5ZcXBlWFNmYWlDcUdHYTlkRlRFOUZYU2Nn?oc=5",
-  "timestamp": 1797593856.7416465,
-  "published_ts": 1797562493.0
- },
- {
-  "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Four Dormant Bitcoin Wallets Move 2,038 BTC Worth $91M, All Tagged in NY Lawsuit",
-  "link": "https://cryptopotato.com/four-dormant-bitcoin-wallets-move-2038-btc-worth-91m-all-tagged-in-ny-lawsuit/",
-  "timestamp": 1797595340.5443509,
-  "published_ts": 1797594607.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Will BlackRock Launch an XRP ETF in 2027? Its Digital Assets Chief Weighs In",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0hVX0dsZ2hyV01NUzRBTjBSRDlDY1JWUDJsZUdKVWhKdUo1TGxlc3pva2NldUlsSWpyRERfb2w5aTV4NmJ0UVp0ankzNE1BM2tVakltZmNuWkpzNmpDMWNGUWZyaVBESVM3aGpkbVZHSU1NS2tDQ0tNSk1oa1RZclowR25TQWVIRFUzYlYybnJ3MlBSLS1OQU1wZFFIemo1YUE5Z2Vicw?oc=5",
-  "timestamp": 1797595341.3366232,
-  "published_ts": 1797594807.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Swiss Bitcoin ETF investors are buying the dip, says BIT\u2019s Cynthia Wu",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ET2trYjJncXV6aUcwNlh2T2ZGZE82TmZrTTZkZzVrN1I1SVNiRDhrV1BhWDg0UURwaVJWMkh2SUZ6Szc4YlAzdjQtbkFKai1lTzFQbXhYaVkwNkFvTUVJMFBabkxYX0tleDQ2LVJRZTM?oc=5",
-  "timestamp": 1797595341.3370135,
-  "published_ts": 1797593910.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Ambiguity in Federal Reserve Retirement Rules Could Push New York Fed President Out a Year Early, Opening a Window for Warsh's Reforms",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcFkzbG5EWmQ3X1dua1EtMExGQW9oVXI2SDRyMFVhdktXOUtadElHSVU4YjJrV29kWVgxZlFVTFlObHVIWGpocngwZTdpalR0Zy1RY3YzRnBDcnU0MG1fcnJYdWgtVFZZRURmU3FIVUVZM2k1Z1E?oc=5",
-  "timestamp": 1797595341.9108226,
-  "published_ts": 1797593700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Citi sees zero crypto ETF inflows in 2027, sets $72,597 Bitcoin target",
@@ -1288,5 +1228,35 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FVeWwzUEt4TUNFYmZtbjd3S2dTZHljOFpOY01KSDZUQXRNZzJWN0JQNUpvZDN2Ui0yeU5nNXhaY1podWN3ejlkNUNtOFhRcHNCY3F6QkxCR0FiSVNrZmNFbFZXbjJWQVFuVlFaN1BPQVVBbllTVVBCUlFqRkZTZzBKTkRpLWFGQ0tYcWVTVlNnRUNVbjNPWA?oc=5",
   "timestamp": 1797850948.1960933,
   "published_ts": 1797850173.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Goldman Sachs Issues Structured Note Linked to BlackRock Bitcoin ETF",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRVFJQ2ZtbkVQSjc4U0lnX3BEd0lDTHVlRDVwVmlXNG5mbHZBZkVXa0szMHNGSGdQaDkzRUNheEZ2UlBwTTNEVndfUkVmRWw1SVpDZElTeVJvckh2cmVXU21yU0E3NnlWV004UXBlNWFFOURQRkozX2xidnBUcGNGbXJZd3A4WERhSnZ1anVIeGlmeVR2aHZ2UGJaZGNpOWQzZXFkcjQ0dXRoVjF6SlZMbDM0aHhyWERvdzRoaElMNGE2d1VXR0dmMU1jWQ?oc=5",
+  "timestamp": 1797854546.0245175,
+  "published_ts": 1797832680.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "IBIT Short Interest Rises to About 4.2%, Highest Since Its January 2024 Launch",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVU5dURsSkVpZENNWGlLdU1BQ1UyMjZVNGNHRWdsX0ljdzM0R3gxcWNvU2JMcENLYU9wRjkyaWhkZkUyTW5Fa0RiWXFUT0hNdTdWOUk5U25rZWZabUM4bFFYT2pROGlmN0VseEJ3aVp5NUlCU1NCQXpNcG9OeUF6N3dmUzNGbkNCcUl5U3JtMnYwTTVmMXMtd2hlaEpHZW9JNTlMcC1XbjJkUzN3OFdmRlhFd1N5c2s0c3RSYUFGbnZuQjlRdWJIRHJ2M2NTSUR4SVlvZmZR?oc=5",
+  "timestamp": 1797854546.025649,
+  "published_ts": 1797831960.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Stock Market Update: Nikkei Gains 1.5%, S&P 500 Futures Rise 0.2% as Investors Await US PCE Inflation Data",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjkzM2ExM1E4UVVYVG5qY2tSZ2lNbEFQZjgzTmJEYXI5aS1ZLW9YNFpxRmt5Z2lqbThhczZ2dC1NbDYyY3liQzdzem8zNmtWVmdCaUVzV2d2VGZLT1pwLW11ajRZVllENUxzNEpOQ1RnS0JNNUtnUy1qR2R6WW5XUVRqRTJsSFRFaVZOcF83Wm5RQ3VzZFVGMGtmVzBDUXZ0ck9MMWc0T1FyTzRtZ1V0VTh0UktNME1KRTdjVm5PblZ4WEs5b1hDZkgyem43bHpkbWc?oc=5",
+  "timestamp": 1797854546.579266,
+  "published_ts": 1797850800.0
  }
 ]
