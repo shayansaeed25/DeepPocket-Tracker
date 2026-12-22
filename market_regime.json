@@ -1,6 +1,6 @@
 {
-  "computed_at": 1797915771.8673296,
-  "score": -33.1,
+  "computed_at": 1797917857.213061,
+  "score": -34.9,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,13 +10,13 @@
       "weight": 0.3
     },
     "news": {
-      "score": -23.4,
-      "note": "134 headlines · 8 bullish / 20 bearish",
+      "score": -19.8,
+      "note": "133 headlines · 9 bullish / 19 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.3,
-      "note": "S&P +0.7% · DXY -0.1% · VIX 17",
+      "score": 8.0,
+      "note": "S&P +0.7% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -25.4,
-      "note": "mcap -1.7% 24h · BTC dom 53.3%",
+      "score": -46.2,
+      "note": "mcap -3.1% 24h · BTC dom 53.2%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -7.9,
-      "note": "funding +0.0021% · taker buy 46.4%",
+      "note": "funding +0.0029% · taker buy 46.4%",
       "weight": 0.1
     }
   },
