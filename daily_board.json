@@ -26,10 +26,24 @@
    "timeframe": "1h",
    "session": "LONDON_NY_OVERLAP",
    "time": "14:03"
+  },
+  {
+   "key": "SUIUSDT|SHORT|STRATEGY",
+   "symbol": "SUIUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Smart Money EMA20 Pullback, Elite Trend, Smart Vector, Global Core, Apex Trend",
+   "score": 98.3,
+   "tier": "A",
+   "price": 0.546,
+   "stop": 0.55562976,
+   "timeframe": "1h",
+   "session": "US_SESSION",
+   "time": "18:04"
   }
  ],
  "posted_slots": [
   6,
-  12
+  12,
+  18
  ]
 }

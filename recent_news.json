@@ -1,15 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEdiQ1BaZzVQR0JiWnliS3BUd1I0RzlXZWxqTzF3c3pvNW5SdjBybGRzcVh2bVFGUkRmd3p3Y3VhMG9kY1J2QlRhOWYtaURNa2oxaW9SdGxXVTdxbUh1UkxkaEE3TnM1WkthTUVxbHJ3SW1JN3lObWJoZ0UtY1ExMnNOT1I4Ti1XM01QLW5pT3VjN0Nwd0x2NTMwXzIwc2JDdVN2bg?oc=5",
-  "timestamp": 1797703344.110732,
-  "published_ts": 1797700439.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1418,5 +1408,45 @@
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94TzJOdkVOcFQxeVVaTGNOYzI0M3E3ZUFYR2RWTGp1YXcyZFhJNHV5V3VZRXVqc3BkLURpMV9PNVE2ck4tNGJjYUpWMjhNaVRuX2Y2TFUxNXE4QWxKeXJlOGxFd2NROWZ1Nk4wdzhB?oc=5",
   "timestamp": 1797958968.2238338,
   "published_ts": 1797957512.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,477) $1,698 Upside Target on Third ETF Inflow and Bitmine Buying Halt",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnVOWUZPXzROVV9zaFJCSlJEZVk0cnJ3anM0ZmpkU2oxSnV4SkgyWm0xZS12amhHQmV6Q0RCdlIweVRRSkpVenFWR2ppTTBmaFRrTm9LTVltR2VvQlJGSUp6VXk5b1NQODJiM1owTC13V00xeGFBREx6UmlvelA2S1BPN2RlXzJybFFiR0wwVnJkRGgxWnVkLW4zWml1WGJmeHRzSV9HWmdJT3k2NWt2SXd3Qm4?oc=5",
+  "timestamp": 1797962549.6633062,
+  "published_ts": 1797961492.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Briefly Slips Below $45,000 as Spot ETF Outflows Resume",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85U2Yxek1jTWFKV0FhUU1CLTVPeEYtbUpwNnBPZGNGR3RyeE5kZ0dYUXc4ZGc0ekNTa2RKbi11eHNhX0JjZGMybzRSMWljNElVM0h6TQ?oc=5",
+  "timestamp": 1797962552.8337455,
+  "published_ts": 1797961164.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Clings to $45K as Chip Stocks Slide, ETF Outflows and PCE Data Loom",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51STV5VFhNWEUwN3BVNVJKOEt0Q2hqb3FQeVVybEtUc0hnTFFSWUoyM0ZYUVFvM2xXSURaRlU0RzFhMTdYLU9vd2E1ME5hamNyR01meHRtVUxMNEZJWVBvdmd5TEZuSG91bEd0UUhfdmp3dzhVekE?oc=5",
+  "timestamp": 1797962553.3592045,
+  "published_ts": 1797962100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
+  "timestamp": 1797962554.944407,
+  "published_ts": 1797959582.0
  }
 ]
