@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797897770.705029,
-  "score": -39.5,
-  "label": "BEARISH",
+  "computed_at": 1797901346.9639344,
+  "score": -41.3,
+  "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -68.6,
+      "score": -68.7,
       "note": "1h ↓ RSI 41 · 4h ↓ RSI 42 · 1d ↓ RSI 34 · 7d -1.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -36.3,
-      "note": "133 headlines · 9 bullish / 24 bearish",
+      "score": -37.8,
+      "note": "133 headlines · 8 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 12.6,
+      "score": 12.1,
       "note": "S&P +0.7% · DXY -0.1% · VIX 17",
       "weight": 0.1
     },
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -45.7,
-      "note": "mcap -3.0% 24h · BTC dom 53.0%",
+      "score": -57.4,
+      "note": "mcap -3.8% 24h · BTC dom 53.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.9,
-      "note": "funding -0.0018% · taker buy 46.7%",
+      "score": -9.3,
+      "note": "funding -0.0004% · taker buy 45.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing",
+      "impact": "Bearish"
+    },
     {
       "title": "House passes bill banning prediction market bets on war and death, sending it to Trump's desk",
       "impact": "Bearish"
@@ -48,14 +52,10 @@
     {
       "title": "Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value and What Is Driving the Sell-Off",
       "impact": "Bearish"
-    },
-    {
-      "title": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
-      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797890643.4758441,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1797901349.5129962,
+  "last_report_label": "STRONG BEARISH",
   "us10y": {
     "level": 5.01,
     "day_bps": 3.1,
@@ -63,11 +63,11 @@
     "score": -55.0
   },
   "intraday": {
-    "score": -40.4,
+    "score": -47.0,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 41.5,
-    "btc_3h_return_pct": 0.74,
+    "btc_1h_rsi": 41.1,
+    "btc_3h_return_pct": 0.23,
     "btc_4h_rsi": 41.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
