@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
-  "timestamp": 1797670965.3145301,
-  "published_ts": 1797621564.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
-  "timestamp": 1797670966.8462052,
-  "published_ts": 1797661096.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR3BFNUItaEw0M1R2bWpDWmczY2dpcGUxTHgtMEJPSXpvLXhEell0OTREWmQ1cXZMWEtVSy0yRklxVlk2WXNRUEFpSzlhdXBRUE9WeXh4TGc0TnRIM3UwY0tydDZ0eE44VDItTmdjd1dpczNnaVMzeGM2WDVld2pMVnRqRzk1U3g4Y0I2S2R1R1JObUg4SzZEdjhSMmt0a29iWTNnN090c2gzZVhiSktCbHVSM0dmQm43TVNqRUxzak1zQTBKTWUzWkxmWG5yeC1jcWV2YmR0bG1RU1NrVVdxc1UtRFJmb3VUY0ZB?oc=5",
-  "timestamp": 1797674542.5990393,
-  "published_ts": 1797674340.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs lose $902.4 million as weekly crypto fund outflows reach $842.6 million",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFE1S2dsMHQwMXRKTnhjLWFHeTctM1UyRjhidjFHX0V5R25DeWd4R1ZnTHpmQ1pFdi1RUW9rWkNXMWtHWTJ6NzNhRTRidkg0RlFfa0FoQVZIUXFPbE1ZWWFDSF93MWx4Vy00TjFWamEwaDNsazdIMVlfTzUtb21zWW4wc1A2VmhhLVg0b0dMV3pySFdaTndVYkRDWF9DZlRYR0dPUm1NWVhBc00?oc=5",
-  "timestamp": 1797674543.2683246,
-  "published_ts": 1797663720.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1338,5 +1298,45 @@
   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtYjhIb3VHQnRneUhDR3M4amlva1lXdndyS1JLY2Z0ei1PSDJtRjFZTFNveVJQbzRacUc0?oc=5",
   "timestamp": 1797926611.8661869,
   "published_ts": 1797923962.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF outflows hit $7.4bn as institutional enthusiasm wanes",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONl95QUhRczlYY2lzamg3ZmtndXJEVC1rMUhoRG9MUDh6LXoyWHZpT1pFR3ZKemt2cmFheUhTUWdJUHpLUC1sR3cwTWNKT1VqRWJCRkhlclduWHI2ZWtrR0tmeHdLMnpFR2tDVjlQWDliYzYxblVVUlJQR013RDlDREJSZ0Jyald6WFdOcWM1YmVXcHZKR2c?oc=5",
+  "timestamp": 1797933743.8954155,
+  "published_ts": 1797930655.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVlSOXVmeGJfbHNYSkZyVElPTW5CT1JXc2YxdFFwQTlkOFo1Qm1weWVOVEx1OUdzclRGSXp2b3lOb2FtR2NOUEQ2TmltY1JxelRRbW82cUdFeG1kZFBJd1RVSkVtcWdsb3puREFvWURvTFpQb1d4cFJCckRzUUxRMlluNmd2RFFnSEp2MTBEOXhXcHVWXy1YczYxQVJMenZOZGw4dmwtUXIzR0FmMVVpdzB3?oc=5",
+  "timestamp": 1797933745.3497915,
+  "published_ts": 1797933059.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Daiwa Securities Targets 2027 Crypto Exchange License to Build Spot ETF Trading Desk",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iM2xDZk5jM1JvRmRTOVlPa25LYTdPNmJMVWxFQzN0SWE1SWVEa1c0QVdYMmNLTVBGb0FuWmI2RWxPYVR3eXhkczNZM2pZQnh3TVNzM0ZqUFY2VFZCZkx5UlZ5UmFrbDcya0QzMlFvOXhmMEJ4Y1E?oc=5",
+  "timestamp": 1797933745.876547,
+  "published_ts": 1797929700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5",
+  "timestamp": 1797933746.3631413,
+  "published_ts": 1797931261.0
  }
 ]
