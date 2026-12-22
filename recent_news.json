@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Regulation",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
-  "link": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
-  "timestamp": 1797692600.7175753,
-  "published_ts": 1797691093.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling?",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5",
-  "timestamp": 1797692601.1554058,
-  "published_ts": 1797690780.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5",
-  "timestamp": 1797692601.1556714,
-  "published_ts": 1797688860.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHNYb3pUS196QWo3Q3dXRlhJTFBIZWRBaGN6QS1zMGhuUDA5UmNNMGVQZnUyRTNxMVo3dFhtUmlKZllucFNTRU5HZzBXOTdWWnp0cXZnLTZLOFlZSnRHd0tReW9RLXVodEFNVFFyQmh2WWF6TVd1REphcjYwRVZCRjEyOWpScjg3alFjdWI2amIxMUcyN1REeU1raUJmRkU5VE1CcXZUalo4T01QYm44U0ROXzBkMHhOWW5nYXg5ZnZQbUhFTW5z?oc=5",
-  "timestamp": 1797695730.5033147,
-  "published_ts": 1797694205.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0bDIxYW5mMzN0Zmo4WVJiUGdiNU5LSWNFLUFSZ210LW1KcVlBZjkxMXJKY2pvV0tQV0VXZDRsZFVpZWdZaUJ6TERybnp0UnRIWW1pTHY1dEVjRG8zNWVnd3VTVkwxQ3lXZmlTVVFjci0?oc=5",
-  "timestamp": 1797695730.5037434,
-  "published_ts": 1797694498.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1438,5 +1388,25 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmZCZ25vY2xuUFY1NDVHUTI0ZkZyaW1WZV9jSVBwZkhfbHhsNm9yMzQwTWdRLWgxZkZtbm1mcDdWS1NKYmlOeFR5ZDNLM3lTSlNrS3VPMDJSVV84by1LMjRleHVyX01oUkpDNzlPMUpQTkJJSnY2bnJDdy1hQUVRVEwyMTk1Q0V3ZEFPY2dNVVU3bVprNXJERmN0MVBpUnlR0gGmAUFVX3lxTFBudjRoOW40VXFnRDZGUjA2dTlDNkVZcTI4bTVZMHRWdkhtLXQ5WGtZWHNCNEE2RWxuTnhXMmxhNGN4d0VONU5pcWlrcG95RGVmMmZ5TXNWeEI2c0JFdG5WOUt6NUpDRjMtbVFCdTM1dG01bmZVVjMzMUtTcHRTbUJJUUdEZTBlNE90TXRNblEtMDJOMkVYbEdDUFVaWTB2ZDlGa0JaR0E?oc=5",
   "timestamp": 1797951502.4110596,
   "published_ts": 1797944427.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "January 2027 Options Now Available For Ishares Bitcoin Trust Etf (IBIT)",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR01MY1JobEEwZ0VWZUF0N0RmVThYTXZRZzZULVc0ejJsRGxrY0xMQmZXWWVabnNVdWxOLVRfV1RLakpkenlvWXkyOXVIcW4xQ204VzIwX0pwNU4wNlM5VGYyRTV1aUhQUHRzTEJDaTFJc3JHdG9SNnZ4MjBZVUJrRU9DamlJWGlHRTJkVWRjNlhfS2t1UmdrRDVkZVVodw?oc=5",
+  "timestamp": 1797955345.7794027,
+  "published_ts": 1797954180.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Near $2 Billion in Monthly Outflows; Spot Ether ETFs Extend Inflow Streak to Three Days",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10NVZFUlJDR2oycy1lMXdxLTV6UFNobWZMck5zWDlSVzVPSG5lU3hnN0NCSlZpbTFudFlPSF84VldzYm40ckM5NXBGcElSR3pFT1YtTg?oc=5",
+  "timestamp": 1797955345.7797577,
+  "published_ts": 1797952143.0
  }
 ]
