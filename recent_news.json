@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA\u2019s growth allowance",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdFVThybGNBN2hfOEZrMG41QW05eGhLcW9nLXV4VVpWdTBpSk85enZXSmpZXzROeDRaazcxcmd3dmJSMTlOaXkycUFXem53b29yQmM4c2xuTVBVMzFKQk5JX2k0anJoVkJudlRCeTNTUlZxU1d0TVpwdWsyU1p3d2JQOVRodFhiSk5fMDlDSmdRNzZnSVBPMFQxYWE5c0UyRWc1TE1qdG9SZw?oc=5",
-  "timestamp": 1797709782.8486223,
-  "published_ts": 1797708612.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Morgan Stanley\u2019s Bitcoin ETF Adds 57 BTC Amid Market Turmoil",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEtMY1dydXo3b2dZbVB3VFJKb1JyWVY0SHFJSkQxM1phYXhBUVl5aWZTNWFCejF0b3cwMVBpQ3FRWE12YmZJMWh1MWhBeFM2MkNJMkpkdjFCRE91OHZ2RXR3bEdEOUMwa3BrMEtvajFsN1RhbnhTX055VjBZQWM3QWd0RzNXdVNqal9TSWU1dDZHTC05NHc?oc=5",
-  "timestamp": 1797709782.8488948,
-  "published_ts": 1797707100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MW1VTEd5Z3oxMnBmRlZ1a0tkY21VRFRadUNkS1o1LU1BMkVLbDEybDVjb3hhUEt1OGdEOHBjLWR0d3FIYkhzRzRGczlHTDFacXY3WHpVNWFlME5RZGJfYkxZVk1zZG9ZYWU4Z2lFNHUzcmx3b0E?oc=5",
   "timestamp": 1797714147.087837,
@@ -1448,5 +1428,45 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZkcEdJZ2RtNjdYRk1yZ3QzSmNmS1RpX3YxT2ViUTBZU0RYSFVJbDFYd2t0Y0RxNWdJNlNGQzJFeXlXTi00cEZfOU9MbTBJclBsTllyUmhjRFVVNU5VTEN5WlE5N3NXT29wX1cxR3pKbE1uRVREV0tLbm53YVZlT3YxMzNDRUM2QXJ5dlIxSVF0aUsyOWxZYzkzOXl2Ny1NTzFsdVlLOWZ3dENLUGdB?oc=5",
   "timestamp": 1797966144.7553577,
   "published_ts": 1797920204.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin ETF (IBIT.NE) Stock Price, News, Quote & History",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LLVI3LXJ5bTh1SzRGMkxHLUdVWXVPd1hHdFBXTUJlc1RObl9Jdnkxck81M3FqUDk1TGZ3RG83alpBREYwM09EQU9feWZzLU9HWkhjNU1B?oc=5",
+  "timestamp": 1797969746.4921079,
+  "published_ts": 1797923746.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Outlook as ETF Outflows Hit $14B, Holders Face 40% Losses: Will $45K Hold?",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2hLeGtfbnNkbnQyTWpaS3VWS1l6UzJwcUttU1NiRzFiOTFCQXA5cTIydm9hWTl4WXZxaTJyY2JXM1dGWWF4VmxQVFplbWpRODhQODJjZnlEMkRBYW00cUJIU1JGYmIxeHdjRzF4dUlBX0hkRGg2Zk45Q3JnaHo1WVpvSjc3ZWxBNzZPazJmbFhMTkFuYU5XaHpHN1N1OTYtOGQ5MnJRd3FMcTFsbGxZakdn?oc=5",
+  "timestamp": 1797969746.4926276,
+  "published_ts": 1797969002.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps \u2013 SMBC\u2019s Joe Lavorgna (SP500)",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVhvRUtmQjVENmxkbmxfWW5MaHBfWE9tcVJWTmNVN0Y1aHR4YjJkTVVodUQ2aWFOYk5RWHlEUkpZRmdmVVdNZzRoaUNLdGZGWVVpYndPdkc5ZkNtUnBILTdlZ0hpLW93cTkwUXVBVU92YjZUOUNpVnFXQTZKYnp0NHlkUmxQVnYzN3doS1JHalRkV19LRGdLcXpWcHcta1JneVNiUGp5b1RHaDRFMFlRaU9ERVdqWEhqU3I2dklKWXR4ZjQ?oc=5",
+  "timestamp": 1797969747.7386606,
+  "published_ts": 1797966008.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Tanker Attacks Lift WTI, Heighten Fed Rate Odds",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEFBZUN2clVnZUl3Smphb25pMzRCS0xMeXpPY3dSMWlQWlBCX2NCWmF2M01MZnFRRURuc2JZLXlCR2lJVHQxRGVTYS1tdzB2Rmk0a2g2eGNkR0xDZjFlOUVKNHppaXlIU1RuWEpULTBOZ3RlOU1QNWtzYkxZOE1YVVoxS25WLU01eFJYMUtPR1NVUQ?oc=5",
+  "timestamp": 1797969749.1245723,
+  "published_ts": 1797960120.0
  }
 ]
