@@ -1,27 +1,27 @@
 {
-  "computed_at": 1797948149.8674276,
-  "score": -36.3,
+  "computed_at": 1797951773.3767095,
+  "score": -36.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -65.7,
-      "note": "1h ↓ RSI 47 · 4h ↓ RSI 46 · 1d ↓ RSI 34 · 7d -1.5%",
+      "score": -64.1,
+      "note": "1h ↓ RSI 53 · 4h ↓ RSI 46 · 1d ↓ RSI 34 · 7d -1.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -32.5,
-      "note": "125 headlines · 7 bullish / 20 bearish",
+      "score": -35.8,
+      "note": "121 headlines · 7 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 7.2,
-      "note": "S&P +0.7% · DXY -0.0% · VIX 18",
+      "score": -8.9,
+      "note": "S&P -0.7% · DXY -0.1% · VIX 18",
       "weight": 0.1
     },
     "us10y": {
-      "score": -53.3,
-      "note": "5.02% · +1 bps 1d · +18 bps 5d · rising (headwind)",
+      "score": -44.0,
+      "note": "5.01% · -0 bps 1d · +17 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -24.9,
-      "note": "mcap -1.7% 24h · BTC dom 53.3%",
+      "score": -19.8,
+      "note": "mcap -1.3% 24h · BTC dom 53.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -9.0,
-      "note": "funding +0.0074% · taker buy 46.0%",
+      "score": -7.3,
+      "note": "funding +0.0068% · taker buy 46.6%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Wall Street is Betting On a January Fed Rate Hike. Moody's Warns Americans' Financial Resilience 'Is Not Infinite.'",
+      "impact": "Bearish"
+    },
     {
       "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
       "impact": "Bearish"
@@ -48,30 +52,26 @@
     {
       "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
       "impact": "Bearish"
-    },
-    {
-      "title": "Gold Hits Near 3-Week Low On Further US Interest Rate Hike Expectations",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1797933754.1616843,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.024,
-    "day_bps": 1.4,
-    "week_bps": 18.5,
-    "score": -53.3
+    "level": 5.007,
+    "day_bps": -0.3,
+    "week_bps": 16.8,
+    "score": -44.0
   },
   "intraday": {
-    "score": -50.6,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 47.0,
-    "btc_3h_return_pct": -1.0,
+    "score": 12.9,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 52.7,
+    "btc_3h_return_pct": 0.46,
     "btc_4h_rsi": 45.8,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 12
 }
