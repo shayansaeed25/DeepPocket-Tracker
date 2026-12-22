@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
-  "timestamp": 1797652944.6024332,
-  "published_ts": 1797635952.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin clings to $44,000 as altcoin rebound fizzles; ETF outflows hit $8.2 billion",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUUVhYm13YXRRWUdsdnJkaUUxekhQemhwYTFTemdoY2tqRUFUaW9rN0stcGZkMG5FT25yVFV3MGRNaUpKUUlYeUVpZ1N0R0VuVWpKd215cDR3UnVTU1ctWGQtU2pPc3NCZ0RNSG95U2NBeUtOQ3c?oc=5",
-  "timestamp": 1797652945.2738876,
-  "published_ts": 1797647700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Proshares Ultra Bitcoin ETF (BITU) Options Chain - Yahoo Finance",
@@ -1278,5 +1258,25 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzBRNXFpdVFaVjl2R2F1dVd1RElHZXN4d3VTRXA5SDV3WkpZMU8yNEFhMVczYUpYOGRKNnlOUlRGTVAzb0ZuamdrV0dGRlpFTlpKU1NjSE94b1QxeTNZWXVKQTF2RTlpUldZVi0yMW5Da3M1Y1NqZVFKU2hLTWRYQWdpdlQ1QmRlS000ai1McXlUOUFsc0M0MFM3cXpnV2VH?oc=5",
   "timestamp": 1797912143.2252462,
   "published_ts": 1797847234.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin Erases All Spot ETF-Era Gains, Faces First Back-to-Back Annual Decline",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyYVlMc0xVQTVMcGUteW9wZFZHOVBNMmU1QUdVNlRKUWlPSlZPNDREbWNjVzlsQU1jQ1lZc0Nza0EyOUZ4bHZ5TE1GUTdncVBfTWVGNQ?oc=5",
+  "timestamp": 1797915767.2508373,
+  "published_ts": 1797912755.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5",
+  "timestamp": 1797915767.691273,
+  "published_ts": 1797874991.0
  }
 ]
