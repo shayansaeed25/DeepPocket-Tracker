@@ -1468,5 +1468,15 @@
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEFBZUN2clVnZUl3Smphb25pMzRCS0xMeXpPY3dSMWlQWlBCX2NCWmF2M01MZnFRRURuc2JZLXlCR2lJVHQxRGVTYS1tdzB2Rmk0a2g2eGNkR0xDZjFlOUVKNHppaXlIU1RuWEpULTBOZ3RlOU1QNWtzYkxZOE1YVVoxS25WLU01eFJYMUtPR1NVUQ?oc=5",
   "timestamp": 1797969749.1245723,
   "published_ts": 1797960120.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Dollar slips ahead of PCE inflation data",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+  "timestamp": 1797970400.117645,
+  "published_ts": 1797969010.0
  }
 ]
