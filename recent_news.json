@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
-  "title": "Crypto ETFs lose $842.6M as Bitcoin outflows resume",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzN1dTQU1tVFpvTXdiRndlbDd3cWM1MmRWNkY3RkZXUlR0RTJwTnI0Q19JblBxUUNPSVQ1WW9nOWJ5N29RdUlBT25TNEZxczdWWmRndTF2amF3Z2RrZmVadVBGTjdIclBUeHNjbVdIT2NGeXJMMjVMVEJpTVNhd28?oc=5",
-  "timestamp": 1797663744.327167,
-  "published_ts": 1797663000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
   "title": "Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzN1dTQU1tVFpvTXdiRndlbDd3cWM1MmRWNkY3RkZXUlR0RTJwTnI0Q19JblBxUUNPSVQ1WW9nOWJ5N29RdUlBT25TNEZxczdWWmRndTF2amF3Z2RrZmVadVBGTjdIclBUeHNjbVdIT2NGeXJMMjVMVEJpTVNhd28?oc=5",
   "timestamp": 1797665307.9725227,
@@ -1278,5 +1268,55 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
   "timestamp": 1797919339.951744,
   "published_ts": 1797907619.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin slides below $45,000 as ETF outflows continue",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZkcEdJZ2RtNjdYRk1yZ3QzSmNmS1RpX3YxT2ViUTBZU0RYSFVJbDFYd2t0Y0RxNWdJNlNGQzJFeXlXTi00cEZfOU9MbTBJclBsTllyUmhjRFVVNU5VTEN5WlE5N3NXT29wX1cxR3pKbE1uRVREV0tLbm53YVZlT3YxMzNDRUM2QXJ5dlIxSVF0aUsyOWxZYzkzOXl2Ny1NTzFsdVlLOWZ3dENLUGdB?oc=5",
+  "timestamp": 1797922991.9242857,
+  "published_ts": 1797920204.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price risks first back-to-back annual losses as ETF outflows hit $7.67 billion",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80SjVTbS1fTzc4XzhpaW9iSlpfcExxRGlXd21IdTFaZFBtT1Q0cUhJT0sxcks0dHFwbUM2clpRZHpEYWYyc0dBMXVKTW0zdmdGQVBtcUdLVElqU2V5bUNha19vcUJyUll6NUd0UnFaanhDVzA1TFhj?oc=5",
+  "timestamp": 1797922992.6036649,
+  "published_ts": 1797919920.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity Investments Canada ULC Announces Estimated December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZlVBbXRmUDZCaUNGUUdNdWxyS2o2enVxSDl1Zy1XNDJnb0kySzVQLXNGelEtWTV2MXRieElLdzg0cGdtaUxRYVNzMENPbVpYdXNleFlMYXZqaHZmY2k5YXRBcjJiWS1KMENKV3hrTXY3YlZ5cHN0eTlmaGVOYTBVTS1SeEpWTVVMdTBjRDJzMWxZcHZPcGswV05CVVlEb2VBdWR3bUV2c3BsQXFLcUp5ZzdGTE1RTFA4MkVKWFlIbjM0b0FJLXZnMU9MNU9zSEhNSGpFQmc4VDkzZkFTci1WejZUdFVGQjVoaFVGdy1aZjYxbkUxWGpidlRRengwQQ?oc=5",
+  "timestamp": 1797922993.0896146,
+  "published_ts": 1797921803.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Yesterday, Spot Bitcoin ETFs Post $217 Million Net Outflow; Grayscale BTC Mini Trust Leads Inflows",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMFpORkMwRnJTUWZkdm54XzRldFA5LXNUaUVlRVhreGVFVzhwOGdEaW9RYlRnN0FlWXB4LWhGZFFiV2xfTWhvWEt2c3REWDE0bndjTS02SVRucjVWZDhPNDBnUS1IYi01NzhPSnlfUDN2MFRNY2ZSNGxBZ2ptdWFWYnZHNUw2NzVhVXNMTG5TUEZNeDNSeUw0bVBuY1d2cWFRUzh2aUNsQnNRbE4zNjh0elo0R1owRkFDVGFOWFdkMGU0dDVVb2lBT2dlM2FuNG1IbURRbU5DUEF6WU5FWldza21CWlNlaWFKNm14N0U0OA?oc=5",
+  "timestamp": 1797922993.0898998,
+  "published_ts": 1797915960.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price $44,771: ETF Outflows Return, Fear Index at 12",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2g5d3hlenRQU1I4TW1kY1Nab0U0MFV2YVZDVjZ0dWJxV1lqVFc5Y253ZGdwSnBfOW8zbzktU21fMjN1Vkt1R0JrZG10NTVxZ0NZYndLRjhOZHI5VVAtWXRYTW1UdnVTSHY4anNIZGlybzZreE9RalFjYlgyanpUd0lBSDlwT29NM20yQ2hsUktXT2NMN0k3QjVfRE1XRjFtbGplVVRqaW54VGdqdnc?oc=5",
+  "timestamp": 1797922993.6824927,
+  "published_ts": 1797922345.0
  }
 ]
