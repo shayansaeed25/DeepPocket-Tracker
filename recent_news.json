@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Proshares Ultra Bitcoin ETF (BITU) Options Chain - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTZUaDhHT2cta3NVTGVsSmNUZVNDMXF3NFNZemtUSmtSQklJSXE3WW5hV21tT1ZXNWRWTGhoTmY4bzNXUFYzeDRZMHR5Y3Y1UFZPNnZIWDhDVGdJTTNwVHdzOFZwUHhNWEVqTWJGNFplSE5UNjF1OW0zODNZUF8zSE12al9PZkZxTGUwWHBqRlhsdw?oc=5",
-  "timestamp": 1797660139.3968344,
-  "published_ts": 1797627675.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs Record $12.55 Million in Net Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUktjNmlqZ2Vsa3ZpOFMzT3Ryejh1elRiU25hZUZIV0JnbV9pYjhVNTJYRVcxRDNWT2FYVGc4NnViS3dzZ2Exa19yVGtUYWdwOUZhUg?oc=5",
-  "timestamp": 1797660139.3970215,
-  "published_ts": 1797659561.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Crypto ETFs lose $842.6M as Bitcoin outflows resume",
@@ -1288,5 +1268,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IamUtYVhuQ3hFT0JMNjZ6em1wR1hfQVpzQktTOHdLRzhmbUZBY3I1UkZpaDROWTBFbWl5RmtPOXpTZkszWjZ2cG9HQnlZZjN3ZEZqNg?oc=5",
   "timestamp": 1797917851.2419183,
   "published_ts": 1797916284.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
+  "timestamp": 1797919339.951744,
+  "published_ts": 1797907619.0
  }
 ]
