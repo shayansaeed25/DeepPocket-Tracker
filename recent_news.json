@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbkR6clFfSXR4UVVBalZWa0hWMFJRbW0zclcwOEhQZmtNbHZZbUdoV2h2WnItUWFIbWhqUlNLdDJVOThuclVTX1R5UW9USGlfLWZBdVJlN1lmUQ?oc=5",
-  "timestamp": 1797638542.3382895,
-  "published_ts": 1797636198.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
