@@ -1,15 +1,5 @@
 [
  {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "HYPE Joins Franklin Templeton's Crypto ETF: How Hyperliquid Has Outperformed Bitcoin and Ethereum (H1)",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYkdMQ0FTM01yYnc2eHBTREZFNmJqVHRsMWRGa0JpTmF4YTc4T3RtR2VRTTdLVHN4bVNJb3g1TjJQaXNNT1V1ZENTM1JUemliM2JxV1RLZmZsVnlOcDJ4ZWVySXZ3MnpXeHZuOXFjNkl4czRTX1ptaTRNeFU1TTZfT2Rubm5xMDV6SXBsN21yT0xxZTlDNnY5Mms0OU5Md0dxTkFpdzlVNjRWWFBfd2ZIOWl6clp4OWpPcVpKdGduZEZXcGcxeEg0RGhaLWVVbU1TcXYzNThFTFd1VElJSXhzRmtndm9ZWFVoN3EtZ2ttVjAxTzYt?oc=5",
-  "timestamp": 1797688297.6450047,
-  "published_ts": 1797662220.0
- },
- {
   "coin": "BTC",
   "category": "Regulation",
   "impact": "Mixed",
@@ -1368,5 +1358,25 @@
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYThseTVrSWpBVll5aThyM1cweUtCUnl3SXNQMzUwMVBoWjZzT0c1aHdWYnQydWNXb3hHcHN2aEx6ZkJQOVlYV0FKdmRDbzYzT0s1UVgwSE5NdUFhbVJpeklNNnZBUWpOV3BZY2lzbDJSRkhYdU9za00xTGg5MDBOay1TMnMyNFduWUdyVk1kWl9oNFV3bnRMU3JPVDVBVm8xd1JzdVBEVlpXV0x6SkpFMTU5R2NETjVrUk1GTmp4QWxVXzg?oc=5",
   "timestamp": 1797944570.925736,
   "published_ts": 1797943941.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Daiwa Securities to launch institutional crypto trading in 2027, eyes spot ETF wave",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQalNpZU1DYkdVTUxoY190ZUVoWDZMMFVqV1VCTHEyVmFvRGtOeXhmRFpmaXlHd24zcnU0cVpidXRJZnpZNU1MSER4Q2JBN21ZbGYyU3ZERQ?oc=5",
+  "timestamp": 1797948143.8130062,
+  "published_ts": 1797947845.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Update: BTC Holds Near $45K as $7.6B Yearly ETF Outflows Deepen Market Pressure",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGVWdllUc3F5ZnkzRXFmYWJ6Z3QzZlZJS09Kbm5GZGpJNnAzWGl5VmQxOElKWk0tSlFOXzlXbVpna3B1Sml2Vm5BQmdfWUc3a0dxaXhzS0xaX1JyLU5iT1FpZWg0ZGdmR3R2NzY3SnI3bkN1WE1zM1pnVDFLbkYwVHpNV2s3bF9HMFZsVWl4YTlGWHJkcnZuQlNpdV9TUkF5RGFfeGJBU0NSN2phWW9oRmdVd012MDNDU1VaRGFIM0M0Tzlu?oc=5",
+  "timestamp": 1797948143.8134794,
+  "published_ts": 1797946320.0
  }
 ]
