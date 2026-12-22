@@ -1378,5 +1378,65 @@
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGVWdllUc3F5ZnkzRXFmYWJ6Z3QzZlZJS09Kbm5GZGpJNnAzWGl5VmQxOElKWk0tSlFOXzlXbVpna3B1Sml2Vm5BQmdfWUc3a0dxaXhzS0xaX1JyLU5iT1FpZWg0ZGdmR3R2NzY3SnI3bkN1WE1zM1pnVDFLbkYwVHpNV2s3bF9HMFZsVWl4YTlGWHJkcnZuQlNpdV9TUkF5RGFfeGJBU0NSN2phWW9oRmdVd012MDNDU1VaRGFIM0M0Tzlu?oc=5",
   "timestamp": 1797948143.8134794,
   "published_ts": 1797946320.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Who Is James Seyffart? Crypto ETF Analyst at Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNDQwVm9pVDM0bGJfSzY5ZnZsX0tIN1pRaEJzYnR6Y2RQOHZKVDBJS3NZcG5QdlF6RUI5Y2hvVjhvYWpPUzhZSVg1cm13Uk1YcDJxRy1pYXQzdkcy?oc=5",
+  "timestamp": 1797951500.5136006,
+  "published_ts": 1797949340.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXlXWkxfQS1ZVnlGOThoTUNJSlFuYUN3ZGgxWWMzdVhuUXI5WTNKUUFFNkFYM0xQeXA1YjhrRWI3ZlQ5eHEtSWZLNVRQNWh4MnBrRW10aldKdTFoaGtBLVhlRWFXbmZkLUxySUttQzc4eERNMEl0REdGcGlHbTRSMkV4UzhyeFRoMWpURFNHUXVaV1djVnlPbQ?oc=5",
+  "timestamp": 1797951500.5137959,
+  "published_ts": 1797950849.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHlERGhScmhJVXlaY3pXRW5MZHpHUms0UWtBMVdscXBvUlNRQko1dWpkdjdIS000aDdrcDF2NjlmRzd6WmRsLVpHb1dscHRIb0RGb3dSQU1uaUVuelUzMkRkSmRwNFRtSUJZWnBOVTI2OGVVVGptaTJDZjEySDJpa2FaTzctV25oVnpTZlFOa2ZVNjhDUHNEeXBTSGtHNUVDN21sQw?oc=5",
+  "timestamp": 1797951501.458057,
+  "published_ts": 1797948938.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock ETF Address Transfers Over 2,378 BTC to Coinbase Prime.",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzZHZHl4NG9PX3ljdjBLTVZxN1pIVnpxZ0tsaUd0ZjlKREM4SVdTanNRQWlJR3pDNUNPOXdxVkZ5ajlXLUFOdDgyYlNJWmtONVdyS2YyWmJSc3N1bGFtVXJ5di1mUWFjY1pDTnl0SGZpeDRmSkZRMGZTTkVJVFFhOU9xN3NnQ01qTGZodmtWbFZGYlJ1M21ES1ZLSVJHcVhtMEJ4V2dJVnNycnlm?oc=5",
+  "timestamp": 1797951501.4585419,
+  "published_ts": 1797950652.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Seen Rangebound at $42,500\u2013$48,000 Into Year-End, Weighed Down by ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtemVaUmwtcHBYZ2plZC1IT2piYl9CTVZOeF9sd3BnS2g3Uy1xRDFyQkZhYkkya2dLVW9JNHVLNW5NUzdXMmp5bnIxVl9sd2ZxcGlSYUV1QkxIb05VMHhYckNXLTNJX0g1OHpqLV9nOXE3TDVUQnc?oc=5",
+  "timestamp": 1797951501.4588122,
+  "published_ts": 1797941100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Rate Hikes & AI Funding Doubts Put Volatility in Focus",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmZCZ25vY2xuUFY1NDVHUTI0ZkZyaW1WZV9jSVBwZkhfbHhsNm9yMzQwTWdRLWgxZkZtbm1mcDdWS1NKYmlOeFR5ZDNLM3lTSlNrS3VPMDJSVV84by1LMjRleHVyX01oUkpDNzlPMUpQTkJJSnY2bnJDdy1hQUVRVEwyMTk1Q0V3ZEFPY2dNVVU3bVprNXJERmN0MVBpUnlR0gGmAUFVX3lxTFBudjRoOW40VXFnRDZGUjA2dTlDNkVZcTI4bTVZMHRWdkhtLXQ5WGtZWHNCNEE2RWxuTnhXMmxhNGN4d0VONU5pcWlrcG95RGVmMmZ5TXNWeEI2c0JFdG5WOUt6NUpDRjMtbVFCdTM1dG01bmZVVjMzMUtTcHRTbUJJUUdEZTBlNE90TXRNblEtMDJOMkVYbEdDUFVaWTB2ZDlGa0JaR0E?oc=5",
+  "timestamp": 1797951502.4110596,
+  "published_ts": 1797944427.0
  }
 ]
