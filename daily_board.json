@@ -1,6 +1,20 @@
 {
  "date": "2026-12-22",
- "entries": [],
+ "entries": [
+  {
+   "key": "BTCUSDT|SHORT|STRATEGY",
+   "symbol": "BTCUSDT",
+   "direction": "SHORT",
+   "source": "Smart Money EMA20 Pullback",
+   "score": 92.4,
+   "tier": "A",
+   "price": 44956.43,
+   "stop": 46149.16208987,
+   "timeframe": "4h",
+   "session": "LONDON_SESSION",
+   "time": "08:05"
+  }
+ ],
  "posted_slots": [
   6
  ]

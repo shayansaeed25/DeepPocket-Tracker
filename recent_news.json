@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzN1dTQU1tVFpvTXdiRndlbDd3cWM1MmRWNkY3RkZXUlR0RTJwTnI0Q19JblBxUUNPSVQ1WW9nOWJ5N29RdUlBT25TNEZxczdWWmRndTF2amF3Z2RrZmVadVBGTjdIclBUeHNjbVdIT2NGeXJMMjVMVEJpTVNhd28?oc=5",
-  "timestamp": 1797665307.9725227,
-  "published_ts": 1797663000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Six-Day Outflow from Bitcoin ETFs Ends with $12.6 Million in Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JSkdtMzVXSFBKM0Z0M1JsUVl0b2tRZDJocXAtWHZCcWM0Q25OYkNoSVpHclgyZEtlWVVmMWJjRmJ2eTU2bENmVmJ0aVJiMm10UVBaUV9oSFI?oc=5",
-  "timestamp": 1797667345.1300583,
-  "published_ts": 1797666198.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1318,5 +1298,45 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2g5d3hlenRQU1I4TW1kY1Nab0U0MFV2YVZDVjZ0dWJxV1lqVFc5Y253ZGdwSnBfOW8zbzktU21fMjN1Vkt1R0JrZG10NTVxZ0NZYndLRjhOZHI5VVAtWXRYTW1UdnVTSHY4anNIZGlybzZreE9RalFjYlgyanpUd0lBSDlwT29NM20yQ2hsUktXT2NMN0k3QjVfRE1XRjFtbGplVVRqaW54VGdqdnc?oc=5",
   "timestamp": 1797922993.6824927,
   "published_ts": 1797922345.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Japan\u2019s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xN2VENFZhdHZqdUtZQW83M1JOeDhIWFd0OWFjUm5OX2EtcjZYT2VmVXVqOHlMeTN3T3pkR192eklfNEw4aGJGVzdBd21yYUIwUUp1MUNVOUJwbllfNEhYNXotZjFJRjF2QU5RQV9pNVFkN041?oc=5",
+  "timestamp": 1797926610.4909832,
+  "published_ts": 1797922980.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Dynamic Active Multi Crypto ETF (DXMC.NE) Performance History",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idmVON2hvTWczZmpGNlA4ZEY0V2ZIWGNjU3pTNmxDREZJVmJFOGtNYS1GMS1PRi1VNHpYbUFwcGxtSE9nOWVnb1NfZEFKc3pHQjUwYmxHbjY1NnJMaTNJVmdUYWtOUQ?oc=5",
+  "timestamp": 1797926611.2771156,
+  "published_ts": 1797904921.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93RjdHMl9MbjFCUlQ0OHRjWmtPZXpuSU1wR2t5WnJ2bWVmWmNXMEZOaFkwc0JwNVlORUlxbV8yRTg5eGVkUlhDSUJYUnpIODhaV2VQVzVpTm1EUnIycW9WUkdtQmNKdmltTktibk55LVMtMkQ2OTNjQTNR?oc=5",
+  "timestamp": 1797926611.2772875,
+  "published_ts": 1797924660.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin trades near $45,000 as ETF outflows continue | The Moon Show",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtYjhIb3VHQnRneUhDR3M4amlva1lXdndyS1JLY2Z0ei1PSDJtRjFZTFNveVJQbzRacUc0?oc=5",
+  "timestamp": 1797926611.8661869,
+  "published_ts": 1797923962.0
  }
 ]
