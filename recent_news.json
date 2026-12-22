@@ -1,45 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3iQ Bitcoin ETF (BTCQ-U.TO) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWSWZYWGk2bjhEU3JLa3RtXzJzMFJ0aTNpZlB1dmEyNTNZcWlqT0hyN3VNdm96YWxGQ2czalBtTW5JRFQ1UzRJVDJvZm5fTURSdXFWVHN2MGtKc0ptMzdpQUZ3UmVhdC1p?oc=5",
-  "timestamp": 1797678134.675298,
-  "published_ts": 1797652888.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Return After Six-Day Bleed, but $902 Million Weekly Exit Looms Over $50,000 Target",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54a2E5bG9lY2FnTml1VnR4Yko5UUI5aEJCX2lTNkIxNWZnb1pDOUpTZmVIZFRuTWlNYVBrSlJuaEtoSEdGdmxJb1hPOEV6UEE4UjRqNVgzM1YzcVBUTDdFN2p3MzRhWUIwZC1RWU5ZWnlPV2JuRlE?oc=5",
-  "timestamp": 1797678134.6755161,
-  "published_ts": 1797674700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzlickxVMDlBdmRzVm5GREZwQW9nN1kzeVVHVTBDZ3IwZjk5TnVzWDhJU2RrY19tOHhkbzhJZmdqd1FLbzZwWU91dU9RVWJKWWx3aGRXY0hOTWE3VkljTGF4bUw3anh4VVVkR2tTYnRzR0wwLUdlZEtDRnBRVHVEd19VSjFNMVNzSXFUb0lBZ0Y0ZGtLNExnUQ?oc=5",
-  "timestamp": 1797678135.3979123,
-  "published_ts": 1797675997.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto Market Faces Volatility as Fed Official Hints at January Rate Hike",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUpYd21OMEx1c2JUZjlBQTFKTVhSRV9icEM2UV9rWWQ0T29aVzFTUU9ROVR0Vy1sTTZ1YkFKWElHUU9hcjBmeThKN1dKSHdZNUlLbUlWQVdkSjBJMENwdzI2dWtiY2VoWGlhanZncG40Ujd5X20yVDdyVlR5bUo3S1FfYWxrU0RkT2dOUmJ2cGJHT25fWHJidTBvQkJyVTF6MXlXMVFNUk9La0tSbDZVaA?oc=5",
-  "timestamp": 1797678136.607547,
-  "published_ts": 1797648807.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1338,5 +1298,35 @@
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5",
   "timestamp": 1797933746.3631413,
   "published_ts": 1797931261.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkhrdV9sRFdKWDhMbjhBUDdVYzBER0hYMURpTlA2SWNWRk1DczhqdXZfQkszdjd1dlVJWGVxVldKcWhMekUxaEtuRnh1cy1tMFNqTkxNMHRiTU9ZWHNQSkVFcHFPTDBLSk5zV2R0Y0VUV3JZR3dwYTRuMDFJaUw2bndSclZFNHo2SWFmYnZYN0xkR0c4R2JtME1icFNvOXo4ZklOYm9WUQ?oc=5",
+  "timestamp": 1797937345.035695,
+  "published_ts": 1797935668.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETFs Suffer $216M Exodus, BlackRock and Fidelity Investors Pull Majority",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0RNMUVKbkJ6S1N5S3p1bmV6QUhXaDlXakV1bUlKRjU3MDVGVzNMdnhrLUdRZW54VVBKVDVHLUFlU1E2REJhODdxUVNWSTNnYWxlRmR1Vk13NG1KUlFJSGpmREhUcVhVbWZ2WC1mWEtkVV9PbUI1Y09nenpOc1pzZ0ZzSGVBaERvdTdpQVdYcjY3MFFpamxYeER1SzM0T3NDMGxCLThOa2ZENkpKR3c?oc=5",
+  "timestamp": 1797937345.5973406,
+  "published_ts": 1797933952.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Trump Announces 100% Tariff on Anthracit",
+  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5",
+  "timestamp": 1797937346.6452837,
+  "published_ts": 1797933963.0
  }
 ]
