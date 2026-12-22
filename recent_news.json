@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MW1VTEd5Z3oxMnBmRlZ1a0tkY21VRFRadUNkS1o1LU1BMkVLbDEybDVjb3hhUEt1OGdEOHBjLWR0d3FIYkhzRzRGczlHTDFacXY3WHpVNWFlME5RZGJfYkxZVk1zZG9ZYWU4Z2lFNHUzcmx3b0E?oc=5",
-  "timestamp": 1797714147.087837,
-  "published_ts": 1797712500.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Buy Wall Amid ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmJuT3EzcG5MNzFwOFFRQVpURTVZbVR5V1FUcnU1VHRrd0RYMU9fNlhlTk9RNXpZYTBlWTNBRWNWbGROQ2F5Vnp0dXg3U05rYTFNZEJWYlU1b2hLLW03Zm5JMmhjdHJ5RmRYNC1oRURiazczdFF6aDhVcy1abjhDLVNnekt0WFVwV053?oc=5",
-  "timestamp": 1797717219.0781944,
-  "published_ts": 1797714000.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
-  "timestamp": 1797717220.1871202,
-  "published_ts": 1797637200.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin price forecast: AI security risks, ETF outflows and Fed threaten recovery",
@@ -1488,5 +1458,25 @@
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
   "timestamp": 1797972634.663005,
   "published_ts": 1797968451.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IBIT Price Forecast \u2014 NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUpHN2Rhb1o3Z04yblNJWDRBUXBHVWMxUGhOcThOTmJrdS1PMUtucUttTnBaMTlTREgwWE9ZWXNXUF8tRkZmWkFmRFA1NlBmSk5nVW13NWdVcjZKa3RZV0tKYXl3RzhGY3dQYUpwcWdMMXlJTFdVaXhGNWlNRDRqenhBcEN0LXdIdUZUY3pXaGJEWVZ4LVVUOWlmNEw5M2FYS1JaNnpaSU1WU1h6VW95NFBiV2tmRTZs?oc=5",
+  "timestamp": 1797976941.6237178,
+  "published_ts": 1797974975.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Recovers to $46,600, but Spot ETF Outflows Raise Questions About Durability of Rebound",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tUndzUU16bFZ5SWhGU1pQOWhHRjEwaVMya3F5cWFPNklmM3hfek1UOXNuVDBSQ09ILWJ4Rkt1am5ZSDJnU0ROU3g2YWdYbVY3OTdET01faldlQVN6TVl5WmNIelBTVDl2MWZRaF9sdTBBU1NZWlE?oc=5",
+  "timestamp": 1797976942.2454593,
+  "published_ts": 1797972900.0
  }
 ]

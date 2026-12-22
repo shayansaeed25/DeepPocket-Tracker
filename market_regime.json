@@ -1,21 +1,21 @@
 {
-  "computed_at": 1797973346.9888132,
-  "score": -28.0,
+  "computed_at": 1797976947.596659,
+  "score": -21.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -45.7,
-      "note": "1h ↑ RSI 70 · 4h ↓ RSI 47 · 1d ↓ RSI 34 · 7d -1.5%",
+      "score": -30.9,
+      "note": "1h ↑ RSI 76 · 4h ↓ RSI 47 · 1d ↓ RSI 34 · 7d -1.5%",
       "weight": 0.3
     },
     "news": {
-      "score": -36.1,
-      "note": "105 headlines · 7 bullish / 18 bearish",
+      "score": -42.6,
+      "note": "126 headlines · 6 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -6.1,
+      "score": -6.0,
       "note": "S&P -0.4% · DXY -0.0% · VIX 17",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": 3.3,
-      "note": "mcap +0.2% 24h · BTC dom 53.7%",
+      "score": 34.7,
+      "note": "mcap +2.3% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.1,
-      "note": "funding +0.0080% · taker buy 49.0%",
+      "score": 4.2,
+      "note": "funding +0.0096% · taker buy 50.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
+      "impact": "Bearish"
+    },
+    {
       "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Wall Street is Betting On a January Fed Rate Hike. Moody's Warns Americans' Financial Resilience 'Is Not Infinite.'",
+      "title": "IBIT Price Forecast — NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -46.2
   },
   "intraday": {
-    "score": 47.1,
+    "score": 50.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 69.8,
-    "btc_3h_return_pct": 4.41,
+    "btc_1h_rsi": 75.7,
+    "btc_3h_return_pct": 6.02,
     "btc_4h_rsi": 47.3,
     "btc_4h_above_ema20": false,
     "veto_short": true,
