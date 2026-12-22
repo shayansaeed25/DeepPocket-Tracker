@@ -1,35 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Key facts: Ethereum ETF inflows repeat; shorts fuel rally; Foundation eyes quantum defense",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUV9sQVc0MTF0OEpza2N6Vl9fOENYNGlpcVBWQlNDMWZEU1FyZW9PYk5YMDJMdXJ0TndPOVA5bExJQWkyNFVsSmdjLXEtX0laREdyNGxRcm1BTjdzR3lGVldzOVpSZlZSdXV6cmI3SjJpd0sxX2FyMlZhdTZCSXlsZ0NQYlY2OV9uNkRGV25taWRoYS1XaS1MOG9TV0xCSHpqeGRtcXFaazBNY1JpSEZUSFpKYXVnMTk2U042TDlseG10ZGsyUS0xSjRjNm1XYkQxU1JSdHE4ekpsbWotWkNlQ05Ldw?oc=5",
-  "timestamp": 1797685343.950801,
-  "published_ts": 1797681600.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "XRP price at risk as ETF outflows surge and XRP Ledger activity deteriorates",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtclRVWEZ0ejJuMDcxMGdKNWpQZFRGT0FvaUN1REN4cEpzbnR4X0k4cVpQMTdmdWZ1QzFKeEJGOTFPQS1Bd0YtbHlkcl9EVTIxT1UtU1VObHFEUVU?oc=5",
-  "timestamp": 1797685345.1996896,
-  "published_ts": 1797683577.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Key facts: Bitcoin ETFs gain; weekly outflows return; MARA sells BTC and repays loans",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1ljZmhpTmhlMThwOUpVQXoyN2JtY0hzS1liemdoYjluWFQ5TjZBWld2NlJMdG1aTzBHM19HeFkycnE4QXZHY3p3UHN4Sy15aHBhZEhJenRaU0IwQ0RROUZpd3Q0N01TanZ1RlVjZXQ0TmNldmJaN19nOVRValpMMnF5Z0FSUUllb3B6djE0aDRFN1dMU2VtSkN4VUdBc1Nvd2hQOVhVWGpRQnd2MHk5Nncwa0lIZU5Kc3FUYlRaZVh5R1ZZa051SWVWZEV3UEp2SHVWNzNEdnpUUjVF?oc=5",
-  "timestamp": 1797685345.7498837,
-  "published_ts": 1797681600.0
- },
- {
   "coin": "HYPE",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1358,5 +1328,45 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95S1RXd1RWVTJ5Q1E5eHdCNEkyVmZCS3laTU02OEthc1k0dkZMaHRUeFFCSUxNb1pzUzBYWTdNOFhmUlZZY0hnNHpEakdBekx5SVBNTg?oc=5",
   "timestamp": 1797940945.075785,
   "published_ts": 1797940185.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Why is ETH falling despite spot ETF inflows?",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2wyeHRrUmM3RUFHQkxqRWtfOEZsRmVHT0ZZV0VjTzh0UlFPb21Ba2VvRHZHQ0tWSlRlTE1PbW85X09xa0JIRHNqRGhtdkg2ZEdCbUlHenZSeEtkWnF3TmpOUlJ0cmlyN3ZTSmpaQUt1RlNzcWhOUVF6NUg1aFpSRlRNNmhib3FMbHNfdTF0VDhNYjNlRXBrSXdLeGJhbENNUUd3YXUwNjZHWU1ORlh4UGtLd3Btd3Z1LURXVkpTWmNOSzIzQjN6WVdzSkh6WkxfbEppTjJxdHhpVjA?oc=5",
+  "timestamp": 1797944567.8678036,
+  "published_ts": 1797942424.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Record $193.5 Million in Outflows as Bitcoin Funds Resume Withdrawals",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlhUdjcxRG5Xb3k0MUF4Wkx4RGs5X1lERDh0em52dndPWGI0R1Y0RkFqT0g2NVV1cWRrSy0wblVEM3J0ekFjR1ZSOWE5RktKYjl6WXd3TmkwQjlkMmN1cXBneWo1MktELTFQbW5JNmVYc3dYNU1Rd05VNlV5X0t1Y216S01KWU8tNU0wM2FueEZGc1R3MS1YclZMSm5ZV3pVbXI1ZEFVb2NDUQ?oc=5",
+  "timestamp": 1797944569.3173707,
+  "published_ts": 1797941300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZFBQVHI4ZmpYR3pVeDdTRUVLMUVhVzJGSFI2a1NZZGFjYjdDNGhsWnN5ZE0xLXIxSVNranFaUzQ3ZXM3ZWRkRG1DQXh1aDlWSDVWWFN6N2x6TjFPNmpOMHFKX1RhZ0ZGdGE4YWxJU282Wi04bTdyOV9MLXV6QU9aOTRSYzN6clNMTm9aQ2Zsb1ZVd1V2Uk9GVFg1WmpZbUpCRDlxY0x5QnRzZ2xyZXc4UHdPUXdvTVZjQkNGV1ZUWWZBUE9DaWg3Y3pyRHdfMjZKUzFDZTF1ZTZreXJV?oc=5",
+  "timestamp": 1797944569.8889816,
+  "published_ts": 1797940800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYThseTVrSWpBVll5aThyM1cweUtCUnl3SXNQMzUwMVBoWjZzT0c1aHdWYnQydWNXb3hHcHN2aEx6ZkJQOVlYV0FKdmRDbzYzT0s1UVgwSE5NdUFhbVJpeklNNnZBUWpOV3BZY2lzbDJSRkhYdU9za00xTGg5MDBOay1TMnMyNFduWUdyVk1kWl9oNFV3bnRMU3JPVDVBVm8xd1JzdVBEVlpXV0x6SkpFMTU5R2NETjVrUk1GTmp4QWxVXzg?oc=5",
+  "timestamp": 1797944570.925736,
+  "published_ts": 1797943941.0
  }
 ]
