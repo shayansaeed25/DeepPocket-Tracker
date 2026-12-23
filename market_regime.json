@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798059751.3653228,
-  "score": -9.5,
+  "computed_at": 1798063347.6128206,
+  "score": -12.5,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 28.6,
-      "note": "1h ↑ RSI 57 · 4h ↑ RSI 56 · 1d ↓ RSI 43 · 7d +8.4%",
+      "score": 27.4,
+      "note": "1h ↑ RSI 52 · 4h ↑ RSI 56 · 1d ↓ RSI 43 · 7d +8.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -51.7,
-      "note": "124 headlines · 11 bullish / 29 bearish",
+      "score": -42.5,
+      "note": "122 headlines · 11 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.5,
+      "score": 5.9,
       "note": "S&P +0.4% · DXY +0.2% · VIX 16",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -4.1,
-      "note": "mcap -0.3% 24h · BTC dom 53.7%",
+      "score": -45.0,
+      "note": "mcap -3.0% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.0,
-      "note": "funding +0.0097% · taker buy 48.7%",
+      "score": -5.2,
+      "note": "funding +0.0095% · taker buy 47.3%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January",
+      "title": "US Inflation Hits 3-Year High... Weight Given to Rate Hikes Next Year",
       "impact": "Bearish"
     },
     {
-      "title": "U.S. inflation up 3.8% in November… Fed signals additional interest rate hikes",
+      "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -55.5
   },
   "intraday": {
-    "score": 51.1,
+    "score": 40.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.6,
-    "btc_3h_return_pct": 0.53,
+    "btc_1h_rsi": 52.2,
+    "btc_3h_return_pct": 0.11,
     "btc_4h_rsi": 55.8,
     "btc_4h_above_ema20": true,
     "veto_short": true,

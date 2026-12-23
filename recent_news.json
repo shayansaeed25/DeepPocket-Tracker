@@ -1708,5 +1708,25 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUDg1Q1hlMlBHTV9Ic1p5WTZqTS1XeXZ5QUp0Tm5FSFRuY0t3QkVJa1NCeU9INGQyUHNwN3N6VnI5SzZIUXQwNk1YSkFjUFB1aDNZTW9waFVqdEVMVkVsSzBaSS1KVWdoVm5IY2t0dmV0dVBGQjBXdnJnZTF0Wk9rUjhod0hRTkVuMTNYTFlGaG9yOFMxZWUyRUlVZDFBVUxjbTZBdm1Hdw?oc=5",
   "timestamp": 1798059874.8531432,
   "published_ts": 1798059600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The $75 Billion Crypto ETF Boom Risks a Trail of \u2018Zombie\u2019 Funds",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHcwZFhLckRkN2ZKTUlXY1A4OW45ekItTzJ4WEp0VDV1R2xLbmNlZFplVC1aNW43ak1sa1FpclBiZWdRRlhzOWVONTczbWIzTHc4T0dWNjVqWjNxZTh2eGxyTXlkeHl1c1JCUlB2cm5EaXItOGhhWHFKQjcyZHd6UV82cmc0Skk1UTRXZG5fZjQ5LUw2QjAyYVE0N2NrN1UwVWxZZ2hjaWhxc094Yzc0UXBuVmJleTNmbFgzeA?oc=5",
+  "timestamp": 1798063341.2476985,
+  "published_ts": 1798054073.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IBIT Price Forecast: $26.71, $28.92 Target as ETF Outflows Slow",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9XeGZqZC1STV80d0NrSkZiRFRmM1BFQWNmMkN3aHpYa0xjY0lGM2txLW1uNWNfVVpvOEh0RGFVRWVWVHBpV0E3Rmc5Z29nX3dzWVFjcU9vVF9aeUwzQ0N5ZkJYZmR0S3NFY2VuNUlja19XM3VrTF85c3FEOWlac1JrMVZwOTJ0S0JHWHkxYkNzREdid1lDNHNrbDBleFpLM2RNR1pqTkJwUUV5TlQyaTdBMk9Xc21DS2JuNVlSd20xdw?oc=5",
+  "timestamp": 1798063341.2480147,
+  "published_ts": 1798061493.0
  }
 ]
