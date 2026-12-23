@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Rate Hikes Push Big Bank Stocks Into Bear Market as Capital Rule Easing Fails to Reverse Decline",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTQ3TkJDZDdmN3dnaTZiTTNQM2VpVEdxNm4tU2h0MHA5dzFrRVJCYVFjRkFxQ3pFbWdyMVFfRndnbGV1bC1mUGpJT3VKYld1VDZ5MjYxdXJyOXFCaWlMTU5yZmJpUG1VbmthVU94bEJqWUJfTGpBQ05OWEZ0cDRJbHZoZFZuMzhiUjA5eVA4RmpPS1lIYUpQS2x2UnJnTy1WUUlCTmtYcFFZQU1fdnBoVFpJR1FfQ0JmUUxpRGVDUk90TmlLLUlxVUhNSGQ?oc=5",
-  "timestamp": 1797735745.7273004,
-  "published_ts": 1797703964.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares Bitcoin ETF (TBIT) risk",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QYXc0UUlNU3lXUFlubmMwYUUyQWVnTW0tQzE4MU5SYWxQUWlpZEc2MTI3cUxyZUlfVUwteXBFdHVoTThHMHZEYW9HVldHTl91dXFPTmdzSTc?oc=5",
-  "timestamp": 1797739347.6596432,
-  "published_ts": 1797726045.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
