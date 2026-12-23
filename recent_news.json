@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
-  "link": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
-  "timestamp": 1797785468.3790407,
-  "published_ts": 1797782306.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
   "timestamp": 1797793366.2998054,
@@ -1588,5 +1578,55 @@
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3J2Wko5ZnZQdXEyYWF2X3VlM296cXgycDNHNEZ1ZTdmUTh6X2htY2I2WGJ4MF8tTkk2a2JNTGpYc1VsRFlsdjNpcUxSSFc1RE5PcWVWcTdkQm5ibF81b2M0LUhtbGVDWnhkT1ZaSU5oVXhXYnk5VU9VYzhLeHNaZVdRVGdwdEl1aXBwdXE1SmlyV2h1Zi0tTXM0NloyZ0lRRGs3SnJIdVpsMEU4U1BvNEIyQTlSNWs?oc=5",
   "timestamp": 1798041746.443108,
   "published_ts": 1798041686.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Amplify Fairlead Tactical Bitcoin ETF (BNAV) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXhnamFIX0hwd0MyZDJISTlRY0ZCSWthdW1tZFZqdXlaQmtldTlaalRfTEFjLUpaQzFRUUtNa0pHVlNWVTFoZWZQd29mUkU1TmlkXzFKZjZhWkJiNzRYQ0dERzdZRWVTQWFySkRmdjNGdnlWVEUtY19xOE5GMUZreER0SDByVWNMa1pzSTl1WjgtSDBWVkFVeXl4MA?oc=5",
+  "timestamp": 1798045363.400842,
+  "published_ts": 1798037892.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Wall Street Launched Nearly 200 Crypto ETFs Since 2021, Most Hold Little Money",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakdJYU9DcWxabjZQaEhVUmFyRl9wQ0t4MHJrdUxncEtFNnc0MlNnS0NGNkZkWmlQbVFOb3NsYkk5QmJBN2JTMXFEblNXZWZvelVvMlBCOXNzNG1fNmlQcWExNmtoYnVwazFEQjgtUkZwQjRzcHdHVFhpeFRpeU1FSi1DeUhLR2tSdzlfWlhFdlA?oc=5",
+  "timestamp": 1798045363.401779,
+  "published_ts": 1798044360.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "About two-thirds of US crypto ETFs may earn under $300,000 in fees, Bloomberg reports",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOER1cURwVkJGSDNwazBRSjJoX1VjYy1HanQ0Z2JZVmNydExEMkJFSlBIOGp3em9kM2hwQXZuSkFORmZKUnNYbkdRWnc1X3JQUFBtaE1jYV93TWkzV2pTYjZlMUlrVE1XeF9TOUNjZ3E2elRm?oc=5",
+  "timestamp": 1798045363.4022496,
+  "published_ts": 1798041646.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+  "timestamp": 1798045363.8304274,
+  "published_ts": 1798043446.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Stocks Waver As Market Digest Hotter-Than-Expected PCE Inflation Data",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3BBeTM5M05oZUpPUWRfTzM0VUd5ZUVGT0FOQkp4dmJSREprU1FuM1BMeUlmWVhRVlJ1a3NUbGU5R092UGtrTVo0VjdZNDRvUnljcml3UWpudUJhcUhWSjFpMWxndnFqUXZDNXpJTmVSdjB6Rk5EYUlhU0xBNWljZC0zOW96dE14TG9ZUkoxU2Nsb1U3U3hSRWV6blNvbnRTODhodUlqdmFET3oyUG5Sa2RoZTRrVy1G?oc=5",
+  "timestamp": 1798045364.490053,
+  "published_ts": 1798036852.0
  }
 ]
