@@ -1458,5 +1458,35 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tUndzUU16bFZ5SWhGU1pQOWhHRjEwaVMya3F5cWFPNklmM3hfek1UOXNuVDBSQ09ILWJ4Rkt1am5ZSDJnU0ROU3g2YWdYbVY3OTdET01faldlQVN6TVl5WmNIelBTVDl2MWZRaF9sdTBBU1NZWlE?oc=5",
   "timestamp": 1797976942.2454593,
   "published_ts": 1797972900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Listing",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
+  "timestamp": 1797984139.379332,
+  "published_ts": 1797980372.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Lose $14B; 1.15M BTC Held",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFBZN1VTZy1Qb20xTEdldXZTOHpIcXI0a2NudUpOZ0VYSEZNS3VhSFdSOXVpSGxmQi0zWkNNSDNWUTY0cERfdEhiM2RKQ0l3aTlueGh5NG92TXl3Q2FJN0NtMlhMMTRXM3lTbVhUWEgtWjlSX1JVdzRCX2hlaW0zaHE1MExXMU5HNHJVLTVUbDVJdw?oc=5",
+  "timestamp": 1797984139.9966836,
+  "published_ts": 1797983520.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project",
+  "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5",
+  "timestamp": 1797984141.3072546,
+  "published_ts": 1797977506.0
  }
 ]

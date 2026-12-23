@@ -1,17 +1,17 @@
 {
-  "computed_at": 1797980549.2016206,
-  "score": -17.2,
-  "label": "BEARISH",
+  "computed_at": 1797984145.9709523,
+  "score": -4.6,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -30.9,
-      "note": "1h ↑ RSI 79 · 4h ↓ RSI 47 · 1d ↓ RSI 34 · 7d -1.5%",
+      "score": 16.5,
+      "note": "1h ↑ RSI 69 · 4h ↑ RSI 65 · 1d ↓ RSI 43 · 7d +8.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.1,
-      "note": "123 headlines · 9 bullish / 22 bearish",
+      "score": -26.6,
+      "note": "122 headlines · 12 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -25,24 +25,24 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -21.4,
-      "note": "Fear & Greed 12 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -22.2,
+      "note": "Fear & Greed 10 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": 48.2,
-      "note": "mcap +3.2% 24h · BTC dom 54.2%",
+      "score": 25.5,
+      "note": "mcap +1.7% 24h · BTC dom 54.0%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 6.5,
-      "note": "funding +0.0100% · taker buy 51.2%",
+      "score": 7.0,
+      "note": "funding +0.0100% · taker buy 51.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely",
+      "title": "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
       "impact": "Bearish"
     },
     {
@@ -54,8 +54,8 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1797966153.9987984,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1797984148.4197526,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.011,
     "day_bps": 0.1,
@@ -63,15 +63,15 @@
     "score": -46.2
   },
   "intraday": {
-    "score": 50.7,
+    "score": 83.8,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 78.9,
-    "btc_3h_return_pct": 7.29,
-    "btc_4h_rsi": 47.3,
-    "btc_4h_above_ema20": false,
+    "btc_1h_rsi": 69.0,
+    "btc_3h_return_pct": 2.08,
+    "btc_4h_rsi": 64.5,
+    "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
   },
-  "fear_greed_value": 12
+  "fear_greed_value": 10
 }
