@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-  "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-  "timestamp": 1797766781.819766,
-  "published_ts": 1797437889.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock\u2019s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYTUxeE9Od3lpeXloREZCV3gwdVo5QU1Ld19OVjJxR1hTLVUyaVMwbzdlaVhldW0xamY4Yy1KekVTd3NaTnBZMDJYODZmdHI5MnNVTy1GTzQ3RDFFQldzbktWWktWNmljNmlLUk0xSU94RlBiTC1TNWExN0RwV25LRkdfSURjVUFGeTNRdGJYVnBsSVN0cmlldUg3SG5zd0VSbkluRm1OaER4dw?oc=5",
-  "timestamp": 1797766783.5218208,
-  "published_ts": 1797765129.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0FMM2Jzcm8zU0RyTjNCLVBKRzhqN0hYM05Ca2p5S3h3Qm9JbGp1d1UwWVBXVzdaeUdqamx0VEYxOE0zX01BWmE1T2RCSnNnaGIxZ19tVVgydkJWU1dZbXB2Z2FiVmU0UFhHcTA1VW5UVUktSEEzQ29KZGVNSndkY2p1ZUlTZWRPOUpYejMzTEN3QVRnSjUxOWlsMGR2M21UaXVGOGprMA?oc=5",
-  "timestamp": 1797766783.9948485,
-  "published_ts": 1797763151.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Ends Week at $46,400 as $902M ETF Outflows Meet a $313M Short Squeeze",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51WFFSWm1TMTBqRFM4S2JSUXhibmd6NGY1YmxHQjVidnRlbUppS0ZEMUFNZHRDMy1qVDBnQXJuWE9PNkhncXVFdmllQ0xoeGp2enI1MVNEYVB5enhDOFAtdTNTUXRxaTlGZHRRMU95UW1JalNOOWc?oc=5",
-  "timestamp": 1797768143.1340775,
-  "published_ts": 1797767700.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1518,5 +1478,15 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVY1X3RDeGxGZ01pSDktTXQ5aXI3SEtNSHB2dVJwS2RJYWVaelpqdDh2RjN6MldaQlBKMlJ6X0VUcWFBSmR3SzJEUGtxU3pIZkVpN1FibXFCbHN5c3ZEOTJjZlhLU0EzQ0VHUmFIUDZZRWc0ek5WTWF0QU40RlpQNUg0U2QtaVZodnBpakRHYXYzelloY3k0anZoa1Y1cEVNTmxjM0UxNA?oc=5",
   "timestamp": 1798023744.5575092,
   "published_ts": 1798022697.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Stock Market Today: Dow, S&P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+  "timestamp": 1798027343.211615,
+  "published_ts": 1798024351.0
  }
 ]
