@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
-  "timestamp": 1797804162.2141538,
-  "published_ts": 1797773400.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5",
-  "timestamp": 1797804162.2145276,
-  "published_ts": 1797738297.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Sinks to $46,500 Range as Weekend Rebound Fails to Hold; \u00a5150 Billion Weekly ETF Outflow Weighs",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOFhuOEdEdUVHTzUtV3AwVzZWQ2lOVml5VGwwbHNzb0V5aG9CQ3BQSy1FZGhDV1d1ajFlSTNqMkZRZ1g3SlJnVG5meDltQ1BJNFF3ZjdnQm9WQVhpZ3FVVjVEUnBEUWs1WmF4cEZVdzZhWGxvdEE?oc=5",
-  "timestamp": 1797805257.2156355,
-  "published_ts": 1797804300.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1728,5 +1698,25 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9XeGZqZC1STV80d0NrSkZiRFRmM1BFQWNmMkN3aHpYa0xjY0lGM2txLW1uNWNfVVpvOEh0RGFVRWVWVHBpV0E3Rmc5Z29nX3dzWVFjcU9vVF9aeUwzQ0N5ZkJYZmR0S3NFY2VuNUlja19XM3VrTF85c3FEOWlac1JrMVZwOTJ0S0JHWHkxYkNzREdid1lDNHNrbDBleFpLM2RNR1pqTkJwUUV5TlQyaTdBMk9Xc21DS2JuNVlSd20xdw?oc=5",
   "timestamp": 1798063341.2480147,
   "published_ts": 1798061493.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Holds $26.71 as Bitcoin ETF Outflows Slow; Close Above $27.17 Opens $28.92",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9XeGZqZC1STV80d0NrSkZiRFRmM1BFQWNmMkN3aHpYa0xjY0lGM2txLW1uNWNfVVpvOEh0RGFVRWVWVHBpV0E3Rmc5Z29nX3dzWVFjcU9vVF9aeUwzQ0N5ZkJYZmR0S3NFY2VuNUlja19XM3VrTF85c3FEOWlac1JrMVZwOTJ0S0JHWHkxYkNzREdid1lDNHNrbDBleFpLM2RNR1pqTkJwUUV5TlQyaTdBMk9Xc21DS2JuNVlSd20xdw?oc=5",
+  "timestamp": 1798066963.6022224,
+  "published_ts": 1798061493.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Falls Below $47,000 as Sticky U.S. Inflation and ETF Outflows Weigh",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTVRvSnZDd0l2N2h5Nml5OFBETG1fUG9kNjZSZW0yTEh0b2phLWxRS2U2cm5ESlByUkF2TWRFNGNCSmpLc2pVUXdkT0hBYXlaUFZqOFJKel9IaVp2OHA3OXFUcHRycVBVTkJlYV8xbGRLVmQ0QXc?oc=5",
+  "timestamp": 1798066964.4483752,
+  "published_ts": 1798063500.0
  }
 ]

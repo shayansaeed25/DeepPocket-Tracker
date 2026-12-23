@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798063347.6128206,
-  "score": -12.5,
+  "computed_at": 1798066969.650918,
+  "score": -14.2,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 27.4,
-      "note": "1h ↑ RSI 52 · 4h ↑ RSI 56 · 1d ↓ RSI 43 · 7d +8.4%",
+      "score": 27.9,
+      "note": "1h ↑ RSI 54 · 4h ↑ RSI 56 · 1d ↓ RSI 43 · 7d +8.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -42.5,
-      "note": "122 headlines · 11 bullish / 23 bearish",
+      "score": -37.8,
+      "note": "118 headlines · 11 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.9,
+      "score": 5.8,
       "note": "S&P +0.4% · DXY +0.2% · VIX 16",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -45.0,
-      "note": "mcap -3.0% 24h · BTC dom 53.7%",
+      "score": -69.3,
+      "note": "mcap -4.6% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -5.2,
-      "note": "funding +0.0095% · taker buy 47.3%",
+      "score": -8.9,
+      "note": "funding +0.0077% · taker buy 46.0%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "US Inflation Hits 3-Year High... Weight Given to Rate Hikes Next Year",
+      "title": "Nasdaq rises 1.1% as Nvidia leads Wall Street rebound amid rate hike bets",
       "impact": "Bearish"
     },
     {
@@ -54,7 +54,7 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798041755.1517227,
+  "last_report_ts": 1798066972.4226568,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
@@ -63,11 +63,11 @@
     "score": -55.5
   },
   "intraday": {
-    "score": 40.3,
+    "score": 40.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 52.2,
-    "btc_3h_return_pct": 0.11,
+    "btc_1h_rsi": 53.8,
+    "btc_3h_return_pct": -0.04,
     "btc_4h_rsi": 55.8,
     "btc_4h_above_ema20": true,
     "veto_short": true,
