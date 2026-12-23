@@ -1478,5 +1478,35 @@
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2o4VmVOVDJQNnIzS1NCdzZPLUlxb3ZFeHc0QWROUWRncTVfM2gxYUFNdTNiak9haFlJQ0pvSVJBSDZGZkhUZHVwXzBjbHM4QXVzdWRpbUY3TXdGMHJUOTFDWVprc0dYclJDbHVLV0R1WENhbDhLMWVkVnN1emNCWVdzWE1oeWZQMW9xQg?oc=5",
   "timestamp": 1798012945.4963562,
   "published_ts": 1797983772.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1RSQkg4T2pqMTlUMWpsUnF4NVV6WkJ1OEE5YkpFbjUtb3NxYkhtM2FGSzRfVG1qaDBtRXgwTkpTbGJ5LVZvcXlwTWJUNDJNdmxMNU5IYTVubzNRUkRRYU84WEtwMFlMRURxdG9VM216M0RmTVJsY2NtRXdKc3lRT0pOaXVOZjlwc3VFN3lKVkc4UFN5NmZtYmpqLUhoamM?oc=5",
+  "timestamp": 1798016558.9878576,
+  "published_ts": 1798011436.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Economists assess gold\u2019s 2027 outlook: limited upside and downside, with U.S. equities and the Federal Reserve serving as key variables!",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0FUcEZzbFRzazlnUmdyYXFIbnFmc0JoNmhzUkNyX252dk9hV2kxWFhxTmR5STJCdWg5SGRaZ2k4Vkgtb09vRWJ0dFlSRVJRSnRqUnpMdEozcHF3bjFUSE1wbnowcVdDQW16VGEyM0xFWUUyTzg5b2ZZeWwzUmx1WjZESlAyTTFDTmtvOUhmaUtCS0JoTVBzd1p1MTl4UDZvejh0czM2V3dVcmVFOFE?oc=5",
+  "timestamp": 1798016559.437498,
+  "published_ts": 1798009473.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
+  "timestamp": 1798016559.4378164,
+  "published_ts": 1798007021.0
  }
 ]
