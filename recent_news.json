@@ -4,46 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-  "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-  "timestamp": 1797742956.1361024,
-  "published_ts": 1797426062.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares Bitcoin ETF (TBIT) Seasonal Returns Chart - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoTTRLZnkxSnJCSFkwVlpQaGszbEVQTHotZlk5Y0laeGZEX0ZiNGRUcU9kcm1hai1NV2RxWWVTNVFZX2dJd2x2a3Bzd1lpbWFlNUhRSlJjX1RlWElSUmNhVk1n?oc=5",
-  "timestamp": 1797742956.656785,
-  "published_ts": 1797723803.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVJlcm9vY1lNSXFVc1F5eGlESlN5VFo1c0pITkV5ekF6VFp5SFB2VVdjd2dlYnJzOUtDZFh6MFBjX1o5RDRXNWtaeVVvbWJRUVRsa01GV2pNSVRzZDRkTS1lQVRsa3Y0elZBTGtLOVppdEJHYWN3bVc2X2d6RE1CTF9zdXZMeWQweEFOdFc2RzFiTnJKakhxNWFtd0M1dGFyQjloQmVxa0pUS0EyM280TXRNSW9RclFFM240bW9hcm9OcHg4WkpSZE84MA?oc=5",
-  "timestamp": 1797746076.932157,
-  "published_ts": 1797745912.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares Bitcoin ETF (TBIT) Latest Stock News & Headlines - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwQ3EzWl8zdVFIMlpKQUlzVzJCMjFLLS1hVUszRC1sZHYzaEZDdE5PWWhDdF9HdENUYnktNGpBRUhnWE52S0xDallxNGhscnVldk9xNUhpdVE?oc=5",
-  "timestamp": 1797746542.530002,
-  "published_ts": 1797724823.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "iShares Bitcoin Trust ETF (IBIT)",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm1TcGFHUDBpbVRKVWJUbUFHRTJGUllQX2h5S2VFSzByVkV4Wk40NTRoemtCT1ZUaFB6OHlobEVhMU9PazJqZUhBbTF4bjI1ZnJiV2RhY2FyQ3dzSmRCcnczcWpZbFltSjAyd1RKcHFId0JLYUFtbGdyT3oyV1dNOGI1VDYzbVdldWJUSjRmNDRYUQ?oc=5",
   "timestamp": 1797760948.023455,
@@ -1488,5 +1448,15 @@
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5",
   "timestamp": 1798002145.1509314,
   "published_ts": 1797995465.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See $77.42 Million in Net Outflows, Extending Two-Day Streak",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HMlNDbzJCYUk3eW1MbzRYcVNINVgzSGFDNnpzVGNSWlpCeVlhaUxXNjBJTWNJbkpjYXFRaldHUEhMLTNZb0FHZmdRYzNmeWVxQjFmRA?oc=5",
+  "timestamp": 1798005745.3212078,
+  "published_ts": 1798002742.0
  }
 ]
