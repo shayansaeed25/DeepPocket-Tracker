@@ -1468,5 +1468,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsU1hxc0ZtaUZaa2N1TzIzTHBQVWNjZ1VyZU5YeGtsSzhKNnIxc3NCODRqUk9FZ0cxZUtyMEtfdmVxNUFveS1vUUtGQV9KYzVxOG5FcDlhNnBBR0Rnb3c3MXdnM1BTZzNSMkFuSTA2NUpFUWNxSGc?oc=5",
   "timestamp": 1797994943.8172028,
   "published_ts": 1797990900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Downside Risk to the Stock Market and Consumption",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUS10ZU1nQ1NValYzbl9DUW5RZ0Vuc0pFNlNwYVJfaXdGRTNSZnREbFpCTFd0WUJvRUhuUTZCWGE5S3liSDZBZEZuVTNoYThRWmNZUkdZNHQ4S2ttSVNHTEZwOEdXcHZpbjQ5c1hISTVINHZGT293aVF2NjhPNnd5WVowVXFkNVJ4c0ZDem9XeWRhLXBlSzNQTTFHWXJVMzBiU20tQUZGRzgwMVVNYVpmdnBfczVXWkVoYUctZEhDWlY2WF9FTUNlbUU3QVA?oc=5",
+  "timestamp": 1798002145.150434,
+  "published_ts": 1797984000.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5",
+  "timestamp": 1798002145.1509314,
+  "published_ts": 1797995465.0
  }
 ]
