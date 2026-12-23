@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
-  "timestamp": 1797793366.2998054,
-  "published_ts": 1797791160.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist",
@@ -1678,5 +1668,25 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHk4ZW1VQlgybDF0cFVjb2FtSDctNms2Rl9TYnp1MW56RUhJVnROblN0clRGU0xIODlEQXkxVzgzUzVmZ29RTjRXbzgzLVJaVXMxVkhpQmRIRXMyUWd5Ny1SVHVVeXdQcmhQOXZGN3U0Z3lCeEFEMEdkTjVPckdsYjhHUVRSc1BGLVloVzBtY2pIcnZETlhqcDl1czRCUVVNNURUM3paUV9sN29fM1owUklScW1EQ3RE?oc=5",
   "timestamp": 1798052544.6725554,
   "published_ts": 1798029188.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto ETFs Turning into \"Zombies\" - Fund Exodus",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUdxRVppR25ZajNobTkyd2pyaUZ1V3VaLW9JX0d3TE5Ybk02SEt3ckV5b0Z4UUNRZWJpeXB2c05iTnA4Tk4tTjl0OWpXOFFsck9YVldxanlrazhBSGM3bUFRZk1LQ2ZBOHdBLVRCOGtidlE0TUZsckc5bjlvV2RkV2NlekU1YlJoekFnMlZPSm9aUQ?oc=5",
+  "timestamp": 1798056168.0105152,
+  "published_ts": 1798052460.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXBibGxJYTFIY1ZVeE1NQTNMM0tlX0hzcFdUYmZpVVFGLUlYNGJScVlOcWx3bFZpbWlJcS11bUtjbE1MNkxZUWszR1BoNEVFUkhERFZNbGNmYXFMREtTYUNmZzJ2TXpoOThZbFVwc3JkckpFVXlwWnoyUUg3c2tJUjN6Wnl2eXdvbnkxMzZRRkJSX0gxeWxSLVRBaFc3Qmd2M1Q2VG1qdmQ0bG9Xci0yUHZyZGNlR0syZG9Zc1NPODVzT1huQnR2MDhOanpOVGdHeVRoREpyM1c5OUMwN1U0bzBUNTI2aVZ0M0Z6MllB?oc=5",
+  "timestamp": 1798056169.208068,
+  "published_ts": 1798052415.0
  }
 ]
