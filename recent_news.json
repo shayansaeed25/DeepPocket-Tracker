@@ -1628,5 +1628,45 @@
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3BBeTM5M05oZUpPUWRfTzM0VUd5ZUVGT0FOQkp4dmJSREprU1FuM1BMeUlmWVhRVlJ1a3NUbGU5R092UGtrTVo0VjdZNDRvUnljcml3UWpudUJhcUhWSjFpMWxndnFqUXZDNXpJTmVSdjB6Rk5EYUlhU0xBNWljZC0zOW96dE14TG9ZUkoxU2Nsb1U3U3hSRWV6blNvbnRTODhodUlqdmFET3oyUG5Sa2RoZTRrVy1G?oc=5",
   "timestamp": 1798045364.490053,
   "published_ts": 1798036852.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+  "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798048943.8098245,
+  "published_ts": 1798047618.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF declares monthly distribution of $0.0313",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDFqSllKOGJrazA3VVNTMkt3UHFnZGtrb0poVkxFMHRuZUg2dEZlakVtT29vMkF6T1NpTUhGZGNlWG9OdGZ1bXM4MTFab2RKS1U5TjA4ZFNWY2FUT0J5TGx6RWRSeVVqdGNRWmh4U3ZnektlRThXQkk1Zi1NdlFDei1ZRkdoS2lOMVNEVXJJaWV0T2ZMRll6OE0xdjRMZkdOSTh2U25Bc2tUY0JaTmtlMjRwS2RTaHhYLTRGeGVOQkZCdw?oc=5",
+  "timestamp": 1798048945.5269172,
+  "published_ts": 1798045610.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($46,684) $51,100 Upside Target on Quantum Relief and $77M ETF Outflow",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0Y3NHRpSmhNZEhNRm9fZEItUzNvbHhtR1JQYWx3Qk1vLWdfU29XZVlNTWtfRURINTRJdVZTajRFSzREQThlSklCTEN6eEF6X0ZKeGg3aS1HajJFMGp0d3lKSGpUanZmSE1IUl9DdDh1eTVnUEZOd0syT0xmbWZQZkp2REVHVFBHZV9JQUdnWTZVbGFfTnA0Q1RQdFRoMzJqbDZDcmNObHN1N0Zo?oc=5",
+  "timestamp": 1798048945.5273736,
+  "published_ts": 1798046771.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto Market Stays Cautious as US PCE Inflation Soars to 3.8% in November",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3QzVXhDTk13dkxkbERMTXRzZ1BUSjI0aTJmNGRsRS1QOFI5SnBhb19kdTg2T2p5bUhuZDZGZzhnZ2xhd1dwN2JqYmx3Zkt1RFh2ZWlkUXV3VUNEZW1BSEJQTzRiUmduTWdTWG45MndNeGxOOC1PNFRRM1VoWDV2dUJKLXdVZlpIRloxTVdwcnRQcFV6SjlFeTAyS2dTend6R1k5Z0tVVVRsN01UNVZr?oc=5",
+  "timestamp": 1798048946.905781,
+  "published_ts": 1798041440.0
  }
 ]
