@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Key facts: Bitcoin ETFs drew $12.6M; weekly outflows hit $902M; Morgan Stanley added 57 BTC",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWFd0WUtGZ1JIWWFYY29OUlB3Y1JTUE84TGFua1ZyUGFiWDhOZWN3WnV2NVVGLTdiYThUUGd0NkdyOUNSUGk0dG9WZmE2Y1BJZ0ljUjZSVWx4YVVUREs1cFMtVERGN3Voc3BCQ0xldHFwSVdHS2xtMzhFYzJ3Zi1wMHFTa0NPNWluQVlqSktsMWhCdjZ6S0NiZ2hpRnp1c0xacHhoeVRLQjU5YlEyQ2hncWRZRlVxc0YzZ2hmWTI5TWpKcGVjeTZjdG13T0JhVW9EQkE3MHRrZVBwRTdablBLVlpn?oc=5",
-  "timestamp": 1797771742.8007,
-  "published_ts": 1797768000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock\u2019s IBIT draws $19 million as other 11 spot Bitcoin ETFs post $6 million outflows",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGNxSzRDc2swWlpaMV9GUmw3c0g4LXB1MzE4ZElNNzg2M2M3T2YyS1NRTUlnSkhCN2U4cEk4VWV0bkU3MHlOaEtJbHQ4MnMzNWd6OTdSQVhvdWhqZWI1aVRVNzNaSDZ2bVlId3RlVnNVQTVaX3JWZzdndzkxVmo3OGdMQUpESU9oUF83eElrVDM3WHgxSmtMM09senFpTUNEWWwxUUtsMzdKUlk?oc=5",
-  "timestamp": 1797771745.5460346,
-  "published_ts": 1797768113.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Social posts tout a packed week of Fed liquidity, BOJ, US inflation, and jobless claims data",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5",
-  "timestamp": 1797771746.4910653,
-  "published_ts": 1797758788.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
@@ -1488,5 +1458,25 @@
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
   "timestamp": 1798027343.211615,
   "published_ts": 1798024351.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHk4ZW1VQlgybDF0cFVjb2FtSDctNms2Rl9TYnp1MW56RUhJVnROblN0clRGU0xIODlEQXkxVzgzUzVmZ29RTjRXbzgzLVJaVXMxVkhpQmRIRXMyUWd5Ny1SVHVVeXdQcmhQOXZGN3U0Z3lCeEFEMEdkTjVPckdsYjhHUVRSc1BGLVloVzBtY2pIcnZETlhqcDl1czRCUVVNNURUM3paUV9sN29fM1owUklScW1EQ3RE?oc=5",
+  "timestamp": 1798030948.48006,
+  "published_ts": 1798029188.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Weekly Recap: BlackRock fund drew about 9.4% redemptions and ETF outflows hit $140.7 million",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaXRYSmpJeEdfaVEwVmg1TXJkcXNBUG1FUXY5bVlDejVCa0tzbm5JSXBWTUEyUEpFcU5Vd2wyYV9hVl9RQllpODR0S1U5YVYyUG12WmlBVDBhWGtrWUZ0NFlta0lEYUhYbDdDNWg5RmlmT2tvVTUxWlFLZ19VQ1NMVzZ0cmdaYlhIcDZwUnU2QVNNRDA5TVkwRXY4YUJxcXRRb0pnSnptczU5dnZTRDR6Tkh2aXJXdDQ4S3NzUS1sSG1hVXNtTTF2d1J3NEdzWEVWM2dnSE80VFc2d01rQnRrUEtnR2Z5QQ?oc=5",
+  "timestamp": 1798030949.462578,
+  "published_ts": 1798020000.0
  }
 ]
