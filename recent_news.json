@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "why bitcoin rally may fade without ETF inflows",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWtzV0RRanpTVUNkYVAyLXZuQmhCRGVBbzRPNlR5bHAtWjU4bk5CemRJSE01Xy03TDhrZDRTTktuelNIRVZIYzRfOG1MUDFqZVl6dzNYQ0h4Zk5JcUtTUzc1VlZNbTlfZ2dMTTlZVHVVWEtIOE1KdzRfWUpOT1lEOHdILWc?oc=5",
-  "timestamp": 1797735742.9073462,
-  "published_ts": 1797716182.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1488,5 +1478,15 @@
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0ppbXhNRl9vbGtkbTE2b1ByVmExNUpIQlhfMHRPSlVqaFNZNXhvNnRkbGlmSDVyNTdOaXVSdzFkNkc2NFJOYzJLUmNPczNUaVdMMjE5RkplR2REUHpMRWtRMUo2MFU0VVFtSndVYjY5Z0FSVHo2QjFvSURja25Na3RpMVFzVXEtX3R0dUZDRVVWOGFuSnZiaC13UFFTZHlfc3VKVW85TjdpVkdXaEZLUjdn?oc=5",
   "timestamp": 1797988957.275933,
   "published_ts": 1797988200.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Coils in $41K-$51K Triangle as Leverage Builds and ETF Outflows Persist",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsU1hxc0ZtaUZaa2N1TzIzTHBQVWNjZ1VyZU5YeGtsSzhKNnIxc3NCODRqUk9FZ0cxZUtyMEtfdmVxNUFveS1vUUtGQV9KYzVxOG5FcDlhNnBBR0Rnb3c3MXdnM1BTZzNSMkFuSTA2NUpFUWNxSGc?oc=5",
+  "timestamp": 1797994943.8172028,
+  "published_ts": 1797990900.0
  }
 ]
