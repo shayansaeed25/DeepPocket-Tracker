@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798016564.770932,
-  "score": -4.4,
+  "computed_at": 1798020200.8776963,
+  "score": 7.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 11.4,
-      "note": "1h ↑ RSI 58 · 4h ↑ RSI 59 · 1d ↓ RSI 43 · 7d +8.4%",
+      "score": 11.0,
+      "note": "1h ↑ RSI 56 · 4h ↑ RSI 59 · 1d ↓ RSI 43 · 7d +8.4%",
       "weight": 0.3
     },
     "news": {
-      "score": -18.4,
-      "note": "123 headlines · 12 bullish / 22 bearish",
+      "score": 39.4,
+      "note": "10 headlines · 2 bullish / 0 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.8,
+      "score": 5.9,
       "note": "S&P +0.7% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
@@ -30,28 +30,24 @@
       "weight": 0.1
     },
     "global": {
-      "score": 21.8,
-      "note": "mcap +1.5% 24h · BTC dom 53.9%",
+      "score": 21.1,
+      "note": "mcap +1.4% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 8.0,
-      "note": "funding +0.0097% · taker buy 51.7%",
+      "score": 8.8,
+      "note": "funding +0.0100% · taker buy 51.9%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally?",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "impact": "Bullish"
     },
     {
-      "title": "Bitcoin ETF Outflows in the U.S. Reach $14 Billion Since October 2025",
-      "impact": "Bearish"
+      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798005754.3145812,
@@ -63,11 +59,11 @@
     "score": -55.1
   },
   "intraday": {
-    "score": 53.2,
+    "score": 44.0,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.8,
-    "btc_3h_return_pct": 0.38,
+    "btc_1h_rsi": 56.2,
+    "btc_3h_return_pct": -0.23,
     "btc_4h_rsi": 59.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,

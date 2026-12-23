@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm1TcGFHUDBpbVRKVWJUbUFHRTJGUllQX2h5S2VFSzByVkV4Wk40NTRoemtCT1ZUaFB6OHlobEVhMU9PazJqZUhBbTF4bjI1ZnJiV2RhY2FyQ3dzSmRCcnczcWpZbFltSjAyd1RKcHFId0JLYUFtbGdyT3oyV1dNOGI1VDYzbVdldWJUSjRmNDRYUQ?oc=5",
-  "timestamp": 1797760948.023455,
-  "published_ts": 1797716390.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
