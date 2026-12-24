@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
-  "timestamp": 1797847347.1842012,
-  "published_ts": 1797846541.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFIwMThGSm9JamxwT2VNcWRjYXd3bXVpS1hGaFBSNXZMMnlpM2xfTEQwNlpXb3J0VHJrQnhFVEVjUXZJeHdtSFl6OWhIR01OanI4M3Q3SmhtdS03THJPSElLa3kxUlV5YUUwUE5nWENKYzEwUlpNcmFwLUYzQjlCOUVOb0tIUDllZUFqaVpZYUpSOGhaQ093Q1pCTUdLd2YtTmN2aUU4XzJHbTFkTEZUUG9VXzBBOUlzRG9qWXUwUG4xMEIxN3N0T3dUUUI?oc=5",
-  "timestamp": 1797847347.6695979,
-  "published_ts": 1797844275.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-  "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1797850944.3597934,
-  "published_ts": 1797847700.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1738,5 +1708,15 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzhQWnAxNHR3WURpSnYzWlM5elFqQXRZbWRaeVBnZzJuYUdycW9xaXR2SG9icmQ4YTJ0WmZnOGtsVE9peEdXeDFsMFRPLS1mS3FNWFVwUzlmaVYzZFYyS0xUYjJPMkc1QWxhTGMxWVowU3FWOGg3d2FqdFBLbUVEa3NVX0xrcjRpNHFwcU83NFU5ekxrYWE0eTlEekR3V2lhbUN0Mk9FTQ?oc=5",
   "timestamp": 1798106545.4013844,
   "published_ts": 1798106210.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of $9.3 Billion Options Expiry",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9POWVvSEFfbm5penJrUGlaZzk4ejVQdFFUWjMySTQwYm5WQkZvWWxEWTM1NHlNUldtUmtpOGdSUTA2ejFLZEc4Y3Z4RVFNaHBhYk0zY1VaaUlHb2pxRUh2OUNIOXluN2tkUGJvTjNBZDQ5eDR5c0E?oc=5",
+  "timestamp": 1798110143.6602888,
+  "published_ts": 1798106100.0
  }
 ]
