@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US Dollar Index softens below 106.50 as traders await US PCE inflation release",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjUxWkZQNVE2STBTTEwwNXlyajdKeVR0dklPWHZXZV9XWkx3cENCNXcxanNRamp2cUo1R09LbWNXTzdjS29VRXJLUDhpd1pQZFFnS1pBS0x3di1UMF8zVTBCcFZFSlkwQjlLM2xMbndNcXhhOElqMXRpZ0otQ1lFLXk2ck96MG8wdndnMU1OeEFGaVJFbVJxZTBGWDM3ZXVad3dtQnlSeVg2ZDF1OEFrd2NKbFZGTEU0eTJHU2hBZl93RzFSZG53b0VGVm5WR09wd3A2a01KNmY3ajNQYWlJ?oc=5",
-  "timestamp": 1797829346.999629,
-  "published_ts": 1797822675.0
- },
- {
-  "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
   "severity": "HIGH",
@@ -1728,5 +1718,35 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXJ2OThxNnR3amtkMEtIcFRDT2hiZng1MWRWamtCZHlCQUt6VW1hQW9qdEF2RWZiMjRKdURxQnNNQVNxWDRNUEJsWHJkQUxsVFNCUjhEWnFvTHgtNVJKeFM1d0Uwc3BGVDJGc1FLYkd4WXh2aDNBY2J5UGZ4Z3pHU1VLWjVzLW5SYXJPWHQ5NE56bFdfNmRZTXdnTjJyb1k4M3dIdVRZRkpsdVo0Ni02VG5CMURGLVNZZHZ1Q0R0ZUwzajdXVUhF?oc=5",
   "timestamp": 1798088545.792231,
   "published_ts": 1798083697.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Citigroup to Issue BlackRock Bitcoin ETF-Linked Note on Dec. 29 With 39.7% Annual Yield",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRS2dNb0loQmgzMktxVGZBTHRldTBoTVBTSVdNeGlZRm5LalRNRWFSbFlTY0JpMjhqbkVPREtHMHZ0QWNaTENuT19BQ2VFSHdWQ3MxOUlURjdtYTdOcDBNV1c2bF81YVVZV2ZHcVdPOV9QemJaVmc?oc=5",
+  "timestamp": 1798092140.4135516,
+  "published_ts": 1798086900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot-Bitcoin ETFs Turn to $19.8 Million of Net Inflows, Led by BlackRock",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RRHlxeWtXczR6SWZ5RkNUZ094VFlkSFVhYTIyNlNUWjJ0eEFwSWVGaXNhWVBiM1dEci1KOTYxRXRpbTltRVRrYTdjWXhaZHcxREhHZg?oc=5",
+  "timestamp": 1798092140.4138856,
+  "published_ts": 1798090046.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETFs face slump in demand as bitcoin nearly halves in value amid prolonged downturn",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGItZkM3WTNLal9DdmY5S0ttSmM1Q2NETDFtNy1tTUFCNGtCLWRHaVJqQzhNOWdJVm5tY0MxSWN6UWU3MmFxV0hyNmVfUmhidVJhd2VINEw5NVZjaTVhdF9pUzBRalJUT2p0NVF3dzJoamdYUm9nM0VyUlBXQVMzVEMwaEJjNG5YYVdLbHV2NVVTZ3NfNl9fdTV2WUhrV0Q3NU40ZU5wZ0lrMDhoaFc2NFVVbV9lYmpaaGppLUZjT3JWZw?oc=5",
+  "timestamp": 1798092141.298564,
+  "published_ts": 1798090551.0
  }
 ]
