@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-  "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-  "timestamp": 1797886945.9820998,
-  "published_ts": 1797548381.0
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset?",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZSbTQ2dmYzLU9FOUoyakp1elJscHlzVnlpdVEzLS01U1JoOFFYenlXWk4yaGhzYjJmYU5MRlRMRXh6d0hWWHZza0pFSXlIbmV4NHpRMkpTTExSZjdDaXdJaVQ4b0EySmk0UC1oUlNlRlVpaEdqQmNUaXFUWWxHbEtwR3FpX096b1RNUk9WY1h5NlBpcnNQN19MblJjRFhydE13UFpCZ0tramlYNnJaeHNSS3pJS3pZeDZjOTFWYjFqQm1jbmVWVjNnVmZxSWlIRUE4U2pveGpwSUl2b1lv?oc=5",
-  "timestamp": 1797886947.4313736,
-  "published_ts": 1797885360.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1638,5 +1618,15 @@
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlVVWFJiOUJGOFlwRHozTlBBcDh1SW9kbGpyem84RWVZaHpkcVBnNUl2dmNlczdHcTJ2a19sTHJfeF9CSVdCaDVsc21HOEFpMlkxOHVhWFBJRkwxZVJjWGVRMVdnNG8xRnJWVzNkVW15bXNnSjV3MWZOZm9wMzRmMU9zTEZwa2FCQ0RXN3ZHRm5CNkg0TEVRTUVpdmRLQQ?oc=5",
   "timestamp": 1798146141.5984323,
   "published_ts": 1798145581.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "About Two-Thirds of US Crypto ETFs Earn Less Than $300,000 a Year in Fees",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkIweWcxNzY0LVdXc0RsaW5GMkI5aFZaWXZmLVdRUUVhaTYxejVITGFvSzFKZGUxc2tGS2ppeWtBRnc2VDNsVjRIaFJDMmRtUGU5eDg1cjA2SWpLXzJsV3d4RmpMVmlIcFNqaF8ySzVLRTYwbkp0SjRqREpUX2lRMVgzLVE5WktFcE8tMi1qbGZEaVpjXzRNa21TTWlOa3M?oc=5",
+  "timestamp": 1798147996.5530648,
+  "published_ts": 1798146142.0
  }
 ]
