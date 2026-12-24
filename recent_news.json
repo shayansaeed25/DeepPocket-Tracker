@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Resume, but a 120,000 BTC Decline in Holdings Highlights Recovery Challenges",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaURnUkt0bG5mS0MwWDNFaTFqT3BDZ2xRSk5kQ1dfUXN4dlBzZjM5NTZEYjhmdzV3aWlyYWd0bERxeXdFNFJQdWc2cnpYMENsWU9VVWg1cU5wRnBBWGFuWHZ0TEJEbV91c1hUX2diZGVkUE9Wb0tFYTNhbGlRdTZrbGZZaUVXTmNiOGk4YW4tdlp1am1pN2NaZWctY2RwVDRrWVdtcERRa1pjT181TFNpQ2VNaGFWTU9SZ2N0a3hUa1NRRU1oa1VyMXFnYTFiZ2VJd3FpU250X19mRl96RVB6aUtn?oc=5",
-  "timestamp": 1797818543.5620904,
-  "published_ts": 1797798143.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Gold rises as markets await US inflation data for Fed rate clues",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0hhWkFaQlhvZTZtTEtucXNhc29lYW5YMkxrYzQxOUpRa3BHYWVEYUF4dUwtd1VUM2JTUWNvdW9zMHV0c0FXblkxMkRKaEtDM1hFekdwTWJaMlJoelh4TGx1Tko1ZnhfVFN2LUd0NGxraHF2eEhfZHotZ1pDQ2kzeC1UdFl2UlRONktMRlpnejdDdTRacllXQ3NFZVdENERiRW9hOHZ0alJPT0JEWURvSnpxS3Fvc3cy?oc=5",
-  "timestamp": 1797818545.0658484,
-  "published_ts": 1797813578.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1728,5 +1708,15 @@
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVQ4MjFaNFprVXpUcVJ3emZOYWliaE44d3dhQ0ttaE52bHl4QTlGajJaeFc3QTJmTWxqbnZxV2s3Znk2Qmw3TEh3d0dpbFRXemlfLXZZN3paSTk5R0JVOU55bjF4MGZkU2N2V2JJRC1CVkRvbXpIR29BQmZHWEtnX3UtUzFaMVgzTnV4WEtXcEhGWWpGZTJwQTZmeEk1S3U4Y19kX0J3?oc=5",
   "timestamp": 1798077306.8055565,
   "published_ts": 1798074803.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "$75 Billion Crypto ETF Fizzle: Wall Street Faces Wave of \"Zombie Fund\" Cleanups",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXNDYVBwaUVUYS1wd21kSkpXOE0zYy01M1R6ZlVFZnJueXdwdXByWTUzM2JRUzMxektaZG1uelZ0U0NSMzFxbmpZZE1rZC1Wel94NUxxU1h1a0VxbnJCX3RhU05IMk15NGxVRzQwWThSMlJTalBYTk9ITW5wbkxobkhPU2NHVUtGTXg4My13OTR1X3NhVVdQcTBEY0V5SFlOTVc0MkpvQ3AtcmVTb3c?oc=5",
+  "timestamp": 1798077744.9550505,
+  "published_ts": 1798077488.0
  }
 ]
