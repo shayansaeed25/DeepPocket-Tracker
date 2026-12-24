@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5",
-  "timestamp": 1797847344.0010257,
-  "published_ts": 1797846354.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin price nears $45K after $5B in ETF outflows: has BTC bottomed?",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0QjhUVzR3MTUyblFoQlBERE1IalVJVjdEZ3dFTWJsMk1fZjhnWGZiaG1BRnZJeHZSQUUzc0VZaE9Gc29jMHVxYVpkeU5uWExFZUF4d1M1ZUdzOFhhWmE0dmJBdG9GT19qOVBxcGRGTFZPckY2ZVE?oc=5",
-  "timestamp": 1797847344.7499511,
-  "published_ts": 1797845334.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5",
-  "timestamp": 1797847345.190086,
-  "published_ts": 1797844801.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1758,5 +1728,15 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
   "timestamp": 1798105904.723194,
   "published_ts": 1798102742.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzhQWnAxNHR3WURpSnYzWlM5elFqQXRZbWRaeVBnZzJuYUdycW9xaXR2SG9icmQ4YTJ0WmZnOGtsVE9peEdXeDFsMFRPLS1mS3FNWFVwUzlmaVYzZFYyS0xUYjJPMkc1QWxhTGMxWVowU3FWOGg3d2FqdFBLbUVEa3NVX0xrcjRpNHFwcU83NFU5ekxrYWE0eTlEekR3V2lhbUN0Mk9FTQ?oc=5",
+  "timestamp": 1798106545.4013844,
+  "published_ts": 1798106210.0
  }
 ]
