@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798077750.2929285,
-  "score": -10.7,
+  "computed_at": 1798081348.5617225,
+  "score": -9.4,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 24.1,
-      "note": "1h ↑ RSI 55 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
+      "score": 24.4,
+      "note": "1h ↑ RSI 56 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": -38.3,
-      "note": "120 headlines · 13 bullish / 22 bearish",
+      "score": -39.2,
+      "note": "116 headlines · 10 bullish / 21 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 13.4,
-      "note": "S&P +0.8% · DXY +0.1% · VIX 16",
+      "score": 18.4,
+      "note": "S&P +0.8% · DXY -0.1% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,23 +30,23 @@
       "weight": 0.1
     },
     "global": {
-      "score": -49.6,
-      "note": "mcap -3.3% 24h · BTC dom 53.7%",
+      "score": -42.1,
+      "note": "mcap -2.8% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -9.0,
-      "note": "funding +0.0060% · taker buy 46.0%",
+      "score": -7.6,
+      "note": "funding +0.0068% · taker buy 46.5%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes",
+      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
       "impact": "Bearish"
     },
     {
-      "title": "Gold Slips As Traders Expect Further US Rate Hikes",
+      "title": "'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes",
       "impact": "Bearish"
     },
     {
@@ -63,11 +63,11 @@
     "score": -46.7
   },
   "intraday": {
-    "score": 43.3,
+    "score": 46.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 54.7,
-    "btc_3h_return_pct": 0.1,
+    "btc_1h_rsi": 55.8,
+    "btc_3h_return_pct": 0.22,
     "btc_4h_rsi": 55.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
