@@ -1,75 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop",
-  "link": "https://cryptopotato.com/ripple-price-analysis-weak-xrp-demand-raises-risk-of-another-drop/",
-  "timestamp": 1797872542.828728,
-  "published_ts": 1797871259.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($45,080) $51,500 Upside Target on $902M ETF Outflows and Quantum Fear",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTdpOTJHM3pvd3BNT1FGUGRLTEMyVjAzWG1QYjNVcVlKQkppRTVQZmx5V19CcXdNSkxmZlRQWDJXQ05PNXJMNjZLTlVhYWRFSjVKRnc4OEZfTjByS3B2U2Vlelh2dER3MHFkSHFOOE1vSTZwYmlHNEFaQVBfNDVqMi04WEpVXzMyNmlGVHNLZHhEcW5pVjJUQ0IyWjlqcWtSN05ZQVFnWHFvWjYyRG4waEZPaW9sNkREcENLZWR0X2o5YjVJdE9Z?oc=5",
-  "timestamp": 1797875604.4982038,
-  "published_ts": 1797873359.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVRRR1BuMkZETXh5Zk83Qk14VzFHdmFzT001QWNhTHRsUVJ1cV9Ia2ZER1Q4WG9QQTNvX2g5RnZNZGFfcnkzTk95MWtQNGE1dTBmaVFaLTNYVVpMTFV4dnpxejZuS3dBeXd6a21sclkyMW9UR2ZnaGRDeU1SYm1zdV82Qk1wYUMxYlJ1clh0RzBfbmxrQlVqSGdHVWVWcHM0NXpqRQ?oc=5",
-  "timestamp": 1797875605.5272043,
-  "published_ts": 1797846041.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Gold Holds Steady as Markets Await Inflation Data for Fed Rate Clues - ASHARQ AL-AWSAT English",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2RYQUduTlhmbG4tQU41SW5fa2drNGdDYkpjdFBPakZqd2o1azM5U1NBOERxeWU2TGpGcGxvX0FWVE45NFNVOHd0VTRqeDVLd1dzb1pYYnBQT0FTLVBZSFRFWVNBckVUc2tqUWwzZDV4VW5YV3VBLWo4UXg1VlJWeFdTNHFtaF9zQkdHTWlvM2owSGNRbFVWT1lQR0RBWEJpR0xLVmUzamc?oc=5",
-  "timestamp": 1797875606.3056488,
-  "published_ts": 1797863638.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve completes review of bank exposure to private credit",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3NtVmJDZnAtUWVfcU01ekdGX1F2U0hDR182cVVTaUJnQ1I1RGhHMWs2Yk9nVHhLZlFGNnczQm9lT2JMMUpVOWprU3A3Rzc0Qk1aX1B0N0NQRE1MUE4zM3MtYU1kaXBEbGpVQlFsZm9OMmJDQWhXQVdLOUplT2xDeFA5cjQyYUZXcFltb3RWYWRSTWhjZjdZVGRZTGhDNzFaS0NvOVFB?oc=5",
-  "timestamp": 1797875606.306086,
-  "published_ts": 1797857720.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1hyRzBoc3RhbzFrTklRT2xRdTRmOXJibVk4RUxoeUJkenl6ZDdJbXhGVldvd3Q5emNsdUNTZ05URzBza3Z3eHg2eDlMaEJNVHRhR3Y0TkNVZ2k3YzRGX1hFaTYtX3o3eU4wYm9OeEJuOUhxdjRZTlc2MG53Z1ZWbXhRTHdEOWFibnc3UDdoaU9FbHJHSVFNY1o1cWtoeEpI?oc=5",
-  "timestamp": 1797875606.3064573,
-  "published_ts": 1797856200.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US Treasury Market Watches Inflation, Issuance and the Federal Reserve",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
-  "timestamp": 1797875606.8905783,
-  "published_ts": 1797865140.0
- },
- {
   "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -1668,5 +1598,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wRWJWZkhtUHQ2VzBJZ1hLUHFWbXVvemZSQ0ctV0pDZzVYbmdZOUpMUlQ4blJTM3FKVXV2V09IWlhua0tiX09vWWNyZ1lUSndURFItRG9oZm5Md3NNRkd4Z2ZIR0taUzhKb1RNdUR5SWJ0LUdsLUE?oc=5",
   "timestamp": 1798131719.4213078,
   "published_ts": 1798130100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin faces $40,000 retest after $902M in ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UYVV2b0c0UzVOSUEyd0JzZUk3SjlNaFZWNHFYdnAyRi0tWnBjUk1JVFh5Vy11TGdGb1pLLThFNDBhcllYNWVtVHVMa1lPeTRPTlRCOExCR3VlU0xqMUtzUER0MnlZYVVwNHEzMm1VdzNmZWFLa0FycHU4cFc?oc=5",
+  "timestamp": 1798135345.2812436,
+  "published_ts": 1798131600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT)",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
+  "timestamp": 1798135346.9208627,
+  "published_ts": 1798124124.0
  }
 ]
