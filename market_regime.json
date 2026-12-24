@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798092146.683982,
-  "score": -3.4,
+  "computed_at": 1798095767.8921032,
+  "score": -5.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 27.4,
-      "note": "1h ↑ RSI 66 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
+      "score": 26.5,
+      "note": "1h ↑ RSI 63 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": -22.5,
-      "note": "123 headlines · 12 bullish / 20 bearish",
+      "score": -31.8,
+      "note": "121 headlines · 11 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 18.3,
+      "score": 18.2,
       "note": "S&P +0.8% · DXY -0.1% · VIX 16",
       "weight": 0.1
     },
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -26.2,
-      "note": "mcap -1.7% 24h · BTC dom 54.0%",
+      "score": -27.8,
+      "note": "mcap -1.9% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -5.8,
-      "note": "funding +0.0055% · taker buy 47.1%",
+      "score": -6.3,
+      "note": "funding +0.0037% · taker buy 46.9%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Gold rises but heads for weekly loss as Fed rate hike odds grow",
+      "impact": "Bearish"
+    },
     {
       "title": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026",
       "impact": "Bearish"
@@ -48,10 +52,6 @@
     {
       "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High?",
       "impact": "Bullish"
-    },
-    {
-      "title": "US President Trump posts \"The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hike",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798092149.4669185,
@@ -63,11 +63,11 @@
     "score": -46.7
   },
   "intraday": {
-    "score": 72.0,
+    "score": 64.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 66.3,
-    "btc_3h_return_pct": 1.21,
+    "btc_1h_rsi": 62.9,
+    "btc_3h_return_pct": 0.97,
     "btc_4h_rsi": 56.3,
     "btc_4h_above_ema20": true,
     "veto_short": true,

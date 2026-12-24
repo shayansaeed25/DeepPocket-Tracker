@@ -1,55 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Listing",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PLXVYUW14MmwxRXJsUkliR09SS3JVejhRVThvdUx1Y01aNWFhY3ZYTllMcllFSXNoWkxORV9sWXcwYUVPeWc5cmN1NlA0djdIdUV5Zg?oc=5",
-  "timestamp": 1797832942.8312325,
-  "published_ts": 1797829654.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WOWpBUFQzaUVIdXVDRWJNclJsMVFIaTJkdWRWZVBkUnNxc1NvQWtBNWd5a09idVFjR3Zyc09xYWlRV25wb05oN3ZkRVlvMWp2TWJUaFREM3FXQTNQYkhYXzlNd0otNlJjU3phQTNSVFphZWpxNFE?oc=5",
-  "timestamp": 1797832943.383098,
-  "published_ts": 1797829500.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "CAPITAL IDEAS: How might the Federal Reserve\u2019s latest rate hike affect you?",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
-  "timestamp": 1797832944.2747946,
-  "published_ts": 1797829519.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Launches BlackRock IBIT-Linked Note Offering Up to 23% Annual Interest",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOEVxM29PQ1ZPQlNjN0pwa3UwZVBLVWF3Vnpxby0wU0NQOFlXd1hTTUNxamZwMW5MNGNMQ3FKai1RVGxYNC1xMlVqenptSzQ1cnMyZQ?oc=5",
-  "timestamp": 1797836048.3811514,
-  "published_ts": 1797835251.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The US bond market is at odds with the Federal Reserve",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJ1VlhDVTBXcnNKenhBU2hIcUpVUUtReHN1MVRnSTlGejhQc3FTSU1qYXpmLUxVWU9mdktEZDlUalg1X2kya1NCSWZCMHNSMmRKUktnWGthS2Y4Rm5TTUUzU0pqdjhlVE02OU5TUzdMTi15YTNXcnNjRW1rbzREU2RiZTdUUDUxak1ReG9GSG5Ld2VxWUxreQ?oc=5",
-  "timestamp": 1797836048.7280452,
-  "published_ts": 1797832800.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1748,5 +1698,45 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGItZkM3WTNLal9DdmY5S0ttSmM1Q2NETDFtNy1tTUFCNGtCLWRHaVJqQzhNOWdJVm5tY0MxSWN6UWU3MmFxV0hyNmVfUmhidVJhd2VINEw5NVZjaTVhdF9pUzBRalJUT2p0NVF3dzJoamdYUm9nM0VyUlBXQVMzVEMwaEJjNG5YYVdLbHV2NVVTZ3NfNl9fdTV2WUhrV0Q3NU40ZU5wZ0lrMDhoaFc2NFVVbV9lYmpaaGppLUZjT3JWZw?oc=5",
   "timestamp": 1798092141.298564,
   "published_ts": 1798090551.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs snap two-day outflow streak as BlackRock draws $58.7m",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWxiazhlRm95c016cEhxV1haNWtPYXlfOVRib2RBajRRTnNWNm55Q3VrMlhwUWxFYnlwZUFtWGtxdDFWVU1zU09SNTdXaFB2TGdBTmJIeHdRbmFkSnVCRkM5R1ZsaFV0RDhlNGloMHd0UlRLbERLd3c1aUJmUFFwRjI4SlRCRzYxMUdMZnowZw?oc=5",
+  "timestamp": 1798095760.7853968,
+  "published_ts": 1798094280.0
+ },
+ {
+  "coin": "LTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Litecoin (LTC) ETF Among Two-Thirds of Crypto ETFs Under $300K",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05czRWeFNsOE5YVDZUaWEtVW8zQTYwYXNUQlpCQmZFem1LVFUweVdkLXdSeVlEY0ZzWjM5aXJNOFVRRkgyX0RQaTNGOXhCQXNLQkQ1U1psYXVhQQ?oc=5",
+  "timestamp": 1798095761.6778073,
+  "published_ts": 1798094651.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Reclaims $47,000 as ETF Outflows Slow; Zhao Calls Weakness a Cycle Low",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjckxqS2Zzcl9PUy1oU2VzMG5OclZHUWpLSktIc2MzbXo2VWRlalh5YXhyZVYwaFZaekdWNkNRaUx0VmtVcWhzZGFYTEtXRDNHWEVIaXRrUzhWWnlNajAzcUdPelp0UU5zQl9lczFSejYxNVRsTlE?oc=5",
+  "timestamp": 1798095761.678014,
+  "published_ts": 1798090500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Citigroup Files for BlackRock Bitcoin ETF-Linked Notes With 39.7% Conditional Annual Coupon",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWpXS29hZzVPbng0NmtpSVEzRkdnZVBuVG5lWU9IMTVUbEdOSGVvMFZWdEFjdkpDZk1WSW96Nlh6b0s0QUNsV3E3TFN5VUNYVEJmVUVQOUhlS0VQVFVtNzdTZEkwQlZnVDJSSVM5UldhSmJWdUVEVDB5b2E5NnFJeW1DcEtiWk5PQkJoa3BJYmZvanh4VVczdFVmYTJCRWxfb09ZTkZlYjdIWEh5Sjk5aVdR?oc=5",
+  "timestamp": 1798095762.203894,
+  "published_ts": 1798094395.0
  }
 ]
