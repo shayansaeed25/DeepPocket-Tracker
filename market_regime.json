@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798135352.5704353,
-  "score": 13.4,
+  "computed_at": 1798138944.9860768,
+  "score": 8.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 34.3,
-      "note": "1h ↑ RSI 79 · 4h ↑ RSI 69 · 1d ↓ RSI 41 · 7d +6.9%",
+      "score": 30.0,
+      "note": "1h ↑ RSI 59 · 4h ↑ RSI 69 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": 11.1,
-      "note": "115 headlines · 16 bullish / 12 bearish",
+      "score": 2.9,
+      "note": "95 headlines · 9 bullish / 7 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 17.2,
+      "score": 21.3,
       "note": "S&P +0.7% · DXY -0.3% · VIX 15",
       "weight": 0.1
     },
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": 21.4,
-      "note": "mcap +1.4% 24h · BTC dom 54.5%",
+      "score": -5.4,
+      "note": "mcap -0.4% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.8,
-      "note": "funding +0.0066% · taker buy 52.3%",
+      "score": 8.3,
+      "note": "funding +0.0036% · taker buy 51.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
+      "impact": "Bearish"
+    },
+    {
       "title": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Riv",
       "impact": "Bullish"
     },
     {
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "title": "US inflation data raises prospect of January interest rate hike",
       "impact": "Bearish"
-    },
-    {
-      "title": "Crypto ETFs Record $27.5 Million in Inflows as Zcash and Bitcoin Lead Recovery",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798117349.2663028,
@@ -63,15 +63,15 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 88.5,
+    "score": 41.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 79.3,
-    "btc_3h_return_pct": 1.13,
+    "btc_1h_rsi": 59.0,
+    "btc_3h_return_pct": -1.37,
     "btc_4h_rsi": 68.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 13
 }

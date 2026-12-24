@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-  "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-  "timestamp": 1797876160.8248284,
-  "published_ts": 1797537941.0
- },
- {
   "coin": "SOL",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1618,5 +1608,25 @@
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
   "timestamp": 1798135346.9208627,
   "published_ts": 1798124124.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5",
+  "timestamp": 1798138938.047561,
+  "published_ts": 1798135324.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+  "timestamp": 1798138939.627265,
+  "published_ts": 1798086540.0
  }
 ]
