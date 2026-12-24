@@ -1,55 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTC1qRm15c055XzY2b3JQcm54dzlxdmxTVGlGM2RCejhGdDB1bjViZzVoNUpCNlpSNFR4RGdENzNiOFc2STQyM2tpQ2lLNkg0UDBwdEMyVDBDejdQNi1oaHpVLUhYM0xMeXRPV3hBUGdTemo4aThaeG52Y2lOVE50MzRJLTFNYi11bW5CSl9ldWVtQTZTVUVlN1g4M0dJM2p4WERZVno2Umx5Y3Fh?oc=5",
-  "timestamp": 1797839669.1479053,
-  "published_ts": 1797839180.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Issues IBIT-Linked Structured Note: 23% Annual Interest With a 50% Downside Buffer",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84MHdhS1FoWExoRG5vcVYzRzJ1ckp2YVNTMWI3UEFuSklvaFdLNW1GU3o2TkxlWUI4OFh4M0dUcUUycmt4NUN3bElOYm1Jc2ZxME1ZSjRtSXhuNHdHUjRwdmwtWjNKVl9lVmg4YlJHMkcwaExfQVE?oc=5",
-  "timestamp": 1797839669.7733495,
-  "published_ts": 1797836700.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "UK Stock Market Today: FTSE 100 Futures Climb On Renewed US Rate Hike Bets",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDZIQUFBaFlpZW5wbFlVaGh4cW1vSU00U20wal9QZjVtSEhzYV82cG0wS0pHVHZlWGROODB4bVExNnVlSnFMOXZnN1hpdFdFaHk0MUhCUTdmeUY4aXdKTElmTElyN2p6WkxiRGVzVU1MZ080SnlUM3h6d0dqRmVSRzhsZ2p4ZEI3RDZwQjk1NE1PdGNFeFE?oc=5",
-  "timestamp": 1797839670.19817,
-  "published_ts": 1797836880.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Bleed $900 Million in a Single Week as Ether ETFs End 11-Week Withdrawal Streak",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BSUp5c3V2Sk0yX3hSMElUdEtYeWVaMWJFQmkzZWZBazBIWEVsZnc0eFRyY1liUGtXNUcyZXJ5dHJLZHJTWHBHNHlfSTlGOWFwWEVBZ1J0WUQ0REdMcXVUelJQbjd5TXRFTXdha0RMenZvTGw0WVE?oc=5",
-  "timestamp": 1797840142.6911113,
-  "published_ts": 1797837900.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Slips Below $47,000 as PCE Inflation Data and $12.37B Options Expiry Converge on Holiday Week",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aDJNVUFlcVhSczcwNnJkbzRaSTZHYmZUQm83MFZKRGZ5OWNvOFU1SEw0eDBMOFkxNVg4RmRUekhhUjNqTFhWNzNlZ2pkNS0xbEl0YkVVQXVOT0xHRFhqNkgtNVJWTkdJRDRnLTBYSXZHRTRZMmc?oc=5",
-  "timestamp": 1797840143.3538864,
-  "published_ts": 1797839700.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1738,5 +1688,15 @@
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWpXS29hZzVPbng0NmtpSVEzRkdnZVBuVG5lWU9IMTVUbEdOSGVvMFZWdEFjdkpDZk1WSW96Nlh6b0s0QUNsV3E3TFN5VUNYVEJmVUVQOUhlS0VQVFVtNzdTZEkwQlZnVDJSSVM5UldhSmJWdUVEVDB5b2E5NnFJeW1DcEtiWk5PQkJoa3BJYmZvanh4VVczdFVmYTJCRWxfb09ZTkZlYjdIWEh5Sjk5aVdR?oc=5",
   "timestamp": 1798095762.203894,
   "published_ts": 1798094395.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "$75 Billion Crypto ETF Retreat: Two-Thirds of Funds Earn Less Than $300,000 in Annual Fees",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xd3h1SmhPQnYwYUF4RmZscUFrWWlPWGxLbEpqdng1a3FmU3NwcUpxeXMydGhiSE1GbnVhWVZaSmNpNVVPaVRwSFpjVDRqZlh1YkNoT3A0S0VQNVdUbklZenBERXVjb1RZeTZ0bjAzNjRwbjlJcmc?oc=5",
+  "timestamp": 1798099344.1897044,
+  "published_ts": 1798086300.0
  }
 ]
