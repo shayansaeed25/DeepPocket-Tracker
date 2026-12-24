@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798099349.2963066,
-  "score": -4.3,
+  "computed_at": 1798102949.6120276,
+  "score": -3.7,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 28.9,
-      "note": "1h ↑ RSI 66 · 4h ↑ RSI 60 · 1d ↓ RSI 41 · 7d +6.9%",
+      "score": 29.9,
+      "note": "1h ↑ RSI 70 · 4h ↑ RSI 60 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": -29.6,
-      "note": "117 headlines · 12 bullish / 23 bearish",
+      "score": -27.4,
+      "note": "120 headlines · 13 bullish / 24 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 18.0,
-      "note": "S&P +0.8% · DXY -0.1% · VIX 16",
+      "score": 11.8,
+      "note": "S&P +0.8% · DXY -0.0% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -25.1,
-      "note": "mcap -1.7% 24h · BTC dom 53.9%",
+      "score": -23.4,
+      "note": "mcap -1.6% 24h · BTC dom 53.9%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -5.7,
-      "note": "funding +0.0031% · taker buy 47.1%",
+      "score": -2.7,
+      "note": "funding +0.0032% · taker buy 48.1%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High?",
+      "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support?",
       "impact": "Bullish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -46.7
   },
   "intraday": {
-    "score": 76.0,
+    "score": 73.8,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 66.0,
-    "btc_3h_return_pct": 1.32,
+    "btc_1h_rsi": 69.7,
+    "btc_3h_return_pct": 0.72,
     "btc_4h_rsi": 60.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
