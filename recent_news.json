@@ -1,25 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-  "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-  "timestamp": 1797868942.29039,
-  "published_ts": 1797868655.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin slips below $45,100 as ETF outflows, weak sentiment weigh on crypto market; ETH holds above $1,500",
-  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR3RJWFZmdU5pQ0JITGIxYzNuRkxEYlVoV3U4eDdNN01Zd1ZJRzRvWFJwYllwRTBoNldVLXkzMmx0SjFlaUR0cU1YRmJUMXpoT2Z3d0Z3LVFOZGszVVNFX3h5QUJrdU1OR2h5dkdMbGNhNS01WS1rMUYtMURJazc2NF81TUlhRjFjU0JFUXp3d3JZdW9YQVp2N2tWTHdhOTVDMUREUUtoWC1uYTg0UzRCSldPYUd0SHZzdE5VU0dQa3AwRVZlSGVGaG9sV2RqOERfakE1TlpoUkg3XzRDd3hINlhuanpMSUdXRU9rM24yX1BsZVdXYmpmVnkwdW5zaUJIOF9MTl9WMXp0MmJxR1B2bDJXQ25oNHkzQ2fSAZ8CQVVfeXFMTkVDeFdpbFlJUWJrcmY2SDFOaGtrN3BzclczSDRWMmgtYWxkUXdoUl9qRWxzOEhGU0lJM1BsOE9HaFN5VXhOdnhKQ2pmb1oxMlctUFpnUGwtUzVZWkhFTkk1Q1hkWlptZlAzYWtUTG1yXy1XLVNwclBEY2pRcEgzaV84Nlg5eENhaTk0dnBoSTk5Z2JsWjUzUHhralVnNHhlVG1ieWtPWnhoZXVPdzBBZHN4TkJSOVo3MGhSV3VQM2huUTd6ZjVHcFhVbUZJZ2YwRTBVb2MyZDA4dXI1N3JUc19Jb19pN0tPckFaLWZGcThaQl9vNndLQTRZUmhUVDQzM202Z2JGejI5TVVZMU5od1Z4TkVma0JEZTNwVHk0ZG8?oc=5",
-  "timestamp": 1797868943.0357616,
-  "published_ts": 1797865879.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1638,5 +1618,25 @@
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlFHTmZXcHJ0b1RTd2xhdk9SWnVaUlZNZzdDNTBpME1pdkxpMjhiMVZLT3g4RHpOTmFWODZhTDVBazBna1hicWYwWUM3N1BOYVpvc2FQTHNubGp1V0pLel9zdEpfeWpfSWhFOGVHRWpRSlBQeFh1WXFxdDNrR09JRXRJWmJmVXQ4Tld5VmNQbzFabWVGZ2NEVEh6aw?oc=5",
   "timestamp": 1798124545.186566,
   "published_ts": 1798119826.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "iShares Bitcoin Trust ETF (IBIT) options chain",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2NHdVcyQzRaTThWZ2JOMFhfRFV6ckhHbFR6d3FuMTVXWkdXQ2hieVJrRFgzcEs2dFZnaTVMNmhrU3JzYTh6RklZV3pTTjkzM0JyWGdzbExmXzVQQ1FqTjc5WVZwX2kxSVE2V0NRc1JWRnJlUEM4Qlh1S2pHd2ctX1VBNDE2NnZ1NUxMazNoZlNsZw?oc=5",
+  "timestamp": 1798128144.548771,
+  "published_ts": 1798116629.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW5yYU5wUktzZTM3WWRkRGtneU5xSDdkZ2xZV19KN3l2bWMwck1qcmpTbGN5TWhHX0laajREUm9kUzZoNDdZYnRvQ0pYUmVXWXBjLUpGSmt0NU5lYmtWa3k0OTdoZHJwUHBMUWs0dTVQYm5VbV82ZkFHUFo2T3lnOThkWFBLTC1MeWJQNTA4eHdlWHJRaE9qeEllZ1A5MGhhX3JTV282S21fOFU?oc=5",
+  "timestamp": 1798128144.5491555,
+  "published_ts": 1798124547.0
  }
 ]
