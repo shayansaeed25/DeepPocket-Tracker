@@ -1698,5 +1698,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xd3h1SmhPQnYwYUF4RmZscUFrWWlPWGxLbEpqdng1a3FmU3NwcUpxeXMydGhiSE1GbnVhWVZaSmNpNVVPaVRwSFpjVDRqZlh1YkNoT3A0S0VQNVdUbklZenBERXVjb1RZeTZ0bjAzNjRwbjlJcmc?oc=5",
   "timestamp": 1798099344.1897044,
   "published_ts": 1798086300.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ETHA",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdzB5RGFxYnJ0cHlPLTE4ZEVpSE1iUV9QQ1Z2ZHcyaS1jTkFXazluTUlCUkVVMzkyeEw5T1kyUHhBNHpvenY5dGxaME1ySmktUmJoMDhVeTNGYUdMUm5qcm5SVGJwcWdsMmNnVlZyRWNnTUNlT0E?oc=5",
+  "timestamp": 1798102135.4318829,
+  "published_ts": 1798091760.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "UK Stock Market Today: FTSE 100 Futures Advance On Steady US PCE Inflation Data",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1JLVFlnLUJVY3FNa1BOVDVmQkRlLUNkQTgxeVlKei1ycVRvQngwbVlidnJBaVl5c2VreUFuMVd5Q3ZLaVZvRDBzMlFQVnpoNUkyQmlpbEtWcnFUOV8wSW5fTVM1dnQtU2FxcFpHazlqa0hpSGFzRE9BRG9EeTViNnlnbVg0d3NLaGM5Y3ZvQlozY2ZiTXc?oc=5",
+  "timestamp": 1798102136.5578759,
+  "published_ts": 1798096440.0
  }
 ]
