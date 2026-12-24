@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW9FNWo0c043QjVTU3A2RnhoenlXX01Uc2MzbnNzYlVZdzFGUl9oRFpxTWZ6bVNtdmdSNHI3cHB3elZXN083VEk1Mnp4ZkVMQlFTWF9fWmZJd1RmZWM0Znotb01qSHZ0VVFISFRabDk2UWh5TFpjaVUtTTZHMkttYVJUMmZVMlFZaHNsUnpXVlE2VW5qVEZkejBhazNlaXNa?oc=5",
-  "timestamp": 1797865341.6173074,
-  "published_ts": 1797863912.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Buy or Sell Now? Prices Slide Toward 2026 Lows as ETF Outflows Deepen and Investor Fear Grips Market",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScnFzOUpoejFaUGtxQTBzX1VhZ3dmQ0tmMzJzWUI1S2hwTVNFMEZMajRJZFFNanB5QUg4aXFxYzNodGRaV3BaRU5QcExBSzBEVUF1MmlGTFJYNk14b0RmZmZJVkxxZ2R5dnozcktQdDBpUnI0MnQ2dENR?oc=5",
-  "timestamp": 1797865342.1584039,
-  "published_ts": 1797862404.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn\u2019t In the Mood",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
-  "timestamp": 1797865343.0955296,
-  "published_ts": 1797862500.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
@@ -1638,5 +1608,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPTDFCeVlaX0xRYldKcXJtdUxvTzF5ZTcwOGxJLXBJOWR5dmZEcy16MEQ5d1B1OGpMUENyMVdIUHNWRTQtQk1UNDdPZVVNaWxTMzhNQ3FPUWlMRnhkSDY3OFJ5X3ZnY1kzYUpHUWx5TDhOMUxDZElJcGVWWm53VjhXUHpxQWdfLTZNRHlWVDZFcDlsY25DemkzejQ2VHJ3NTROZEZrdUQ1cnl1Q25ONE1RbTNXcVBlbGxyRm54amZCXzdsTjNqT0g2WFVMQ1NnWFVUNVg5d01zdUtQbG9nX1JNUktXNEtwTC1VVXlGR2FnMnpyeThxMm9BQ09IMjJ5dWtCMjA4TmRZV1BUQWFKb0tzNW1rMDdUd3h1UnpxOVEtTjVLS1VCaHNEU0pDTdIBsAJBVV95cUxOc2pHVGQwcENHNVljMlBwenZURDlnV3Z4UHduN0sxUURUeHFqQ2hieEFscmotSzI4T00xVFlJc2Z0Q0Nia2g4OS12c2FseTJKaW1zUE1NUmY3X3pyTkdEYl84MUpVQzJza3RoSjFSdGhQWmZlS2lOWDgzY2lISUdyMjl0NG91S2dBc3hlMWxPdS02ZEF4OFNJSVFxc1l3OEt2U01pR01JOV9qY2JYQUdEeWI5N2pzM0JJa0tsSTBiaFRBdTlaTk9MTzVxRGw1NmRDcEtTWFRudHJhTEdxdWdsMUxvbWZoc0RWd3VhSlFpTG9FUy1NaGRTWTlpbTVwMEd4UzY1UG1sblBKX3E2emtDN25DZGcyUzRIenpmU0tDSVNuMkc2S0diMHU0MW5VNk11?oc=5",
   "timestamp": 1798117341.1224468,
   "published_ts": 1798115358.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Climbs Back Toward $1,583 High as ETF Outflows Persist",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41WllaZEpodzcxeEZha0dPT3ZDR1lfVFNXdXE5LVJmckw3ekttNzJxcFl5ejl5b0ZiQmdQU3JNdUFnUXJwN3JJNGpuZnJHVHllUmQzWlhDRFR4SHNUc2JSeUhMZmZzOE1EX2NxcXVpTFJtUQ?oc=5",
+  "timestamp": 1798124544.6607175,
+  "published_ts": 1798121049.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bloomberg experts warned of the risk of a mass emergence of \"zombie funds\" in the crypto ETF market",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHYzMGI5WWpZa0Z4RHpWTWNzZ0hacG5kVHpNci0wRnpFWWg3M2NYb3dRWEZLWHg1eElzWWxuTnRFRXRYUGhZb29FWVUxOGUydTYycEVsRHRKd3hCZkJPX2h3NXZ3d21BU1F2ZWNWM3MtMHU0dUpkOU9zVEVxUnB6OFJSdWNZWnU0aFRQVGN2Tl93bVlGRUtYVXhwVlpjbkh5SVB4NjlUcjNZUjRNMzBQVmVQMDQzVlRQNzRNZUpuc2I?oc=5",
+  "timestamp": 1798124545.1859624,
+  "published_ts": 1798117758.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Eight More Products Closing Next Month: Why Are Wall Street\u2019s Crypto ETFs Struggling to Sell?",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlFHTmZXcHJ0b1RTd2xhdk9SWnVaUlZNZzdDNTBpME1pdkxpMjhiMVZLT3g4RHpOTmFWODZhTDVBazBna1hicWYwWUM3N1BOYVpvc2FQTHNubGp1V0pLel9zdEpfeWpfSWhFOGVHRWpRSlBQeFh1WXFxdDNrR09JRXRJWmJmVXQ4Tld5VmNQbzFabWVGZ2NEVEh6aw?oc=5",
+  "timestamp": 1798124545.186566,
+  "published_ts": 1798119826.0
  }
 ]
