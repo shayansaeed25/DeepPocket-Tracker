@@ -1,27 +1,27 @@
 {
-  "computed_at": 1798070551.5859747,
-  "score": -14.6,
+  "computed_at": 1798074146.1530323,
+  "score": -13.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 23.8,
-      "note": "1h ↑ RSI 54 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
+      "score": 23.6,
+      "note": "1h ↑ RSI 53 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": -33.0,
-      "note": "117 headlines · 11 bullish / 21 bearish",
+      "score": -38.3,
+      "note": "117 headlines · 11 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 5.6,
-      "note": "S&P +0.4% · DXY +0.2% · VIX 16",
+      "score": 11.5,
+      "note": "S&P +0.8% · DXY +0.2% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
-      "score": -55.5,
-      "note": "5.03% · +2 bps 1d · +19 bps 5d · rising (headwind)",
+      "score": -46.7,
+      "note": "5.03% · +2 bps 1d · +13 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,44 +30,44 @@
       "weight": 0.1
     },
     "global": {
-      "score": -82.0,
-      "note": "mcap -5.5% 24h · BTC dom 53.7%",
+      "score": -67.5,
+      "note": "mcap -4.5% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.5,
-      "note": "funding +0.0065% · taker buy 46.2%",
+      "score": -10.7,
+      "note": "funding +0.0067% · taker buy 45.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "title": "Gold Slips As Traders Expect Further US Rate Hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January",
+      "title": "US President Trump posts \"The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hike",
       "impact": "Bearish"
     },
     {
-      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-      "impact": "Bullish"
+      "title": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798066972.4226568,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
-    "day_bps": 1.8,
-    "week_bps": 18.9,
-    "score": -55.5
+    "day_bps": 1.7,
+    "week_bps": 13.3,
+    "score": -46.7
   },
   "intraday": {
-    "score": 37.8,
+    "score": 41.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 53.8,
-    "btc_3h_return_pct": -0.28,
+    "btc_1h_rsi": 52.9,
+    "btc_3h_return_pct": 0.12,
     "btc_4h_rsi": 55.7,
     "btc_4h_above_ema20": true,
     "veto_short": true,
