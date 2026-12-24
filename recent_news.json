@@ -1658,5 +1658,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SckJPc1ZXR2xBWl9MdFlFMVBKbk1BVDNmUTZUdTJEQVJFUktkbUt3YzNfaHJWNFRKUG9DS2dmdndSVXRPb0FOWG13ZVlSMlZZNEVQUjlIWmhKaW5zS2otcXpEVFZNc2tVRDE2d0FVRl83RTB5UWc?oc=5",
   "timestamp": 1798129702.1712303,
   "published_ts": 1798110305.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Pushes Toward $50,000 as Whale Accumulation Offsets December ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wRWJWZkhtUHQ2VzBJZ1hLUHFWbXVvemZSQ0ctV0pDZzVYbmdZOUpMUlQ4blJTM3FKVXV2V09IWlhua0tiX09vWWNyZ1lUSndURFItRG9oZm5Md3NNRkd4Z2ZIR0taUzhKb1RNdUR5SWJ0LUdsLUE?oc=5",
+  "timestamp": 1798131719.4213078,
+  "published_ts": 1798130100.0
  }
 ]
