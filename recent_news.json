@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVrNUZXYnJLYndOQV9yWEFkNjZDUHhlZlRGNk5oeDEtR0F5S0RJZ1hjalpiVWFUODB3S3YteXY1UndyeVFjOXFYYm1ieC0wZEZKZ3BrVFhYWVk4cUVvbHluTWJ0YW9nT2FrOUNla0M1WWVTQmUxTWRhQV84SEo5MndCV3BCLWowb0JBNVUtQzBKdU1ZYlE?oc=5",
-  "timestamp": 1797829344.7467532,
-  "published_ts": 1797828000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Sinks Into $46,500s as \u00a5150 Billion Weekly ETF Outflow Weighs; Fed and BOJ Tightening Add Pressure",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOFhuOEdEdUVHTzUtV3AwVzZWQ2lOVml5VGwwbHNzb0V5aG9CQ3BQSy1FZGhDV1d1ajFlSTNqMkZRZ1g3SlJnVG5meDltQ1BJNFF3ZjdnQm9WQVhpZ3FVVjVEUnBEUWs1WmF4cEZVdzZhWGxvdEE?oc=5",
-  "timestamp": 1797829345.4128768,
-  "published_ts": 1797804300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Short interest in BlackRock\u2019s IBIT hits record high as options traders lean bearish",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sU1VydVdzazQ3a2wyWkRSeml4MHMwQ004b3VmMXFvcjFrcDZDUEVaaVJhNjFxTTUtSEJmTDkxTFBVVm5ZNTVxRG5GcFBNZEpLaG1RYW1uYzZOcTFIclNVWHpMcjJxMnhxZlBB?oc=5",
-  "timestamp": 1797829345.923236,
-  "published_ts": 1797827868.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1748,5 +1718,15 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
   "timestamp": 1798084945.6195838,
   "published_ts": 1798079588.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Citi\u2019s Proposed Bitcoin ETF-Linked Notes Set an 80% Coupon Threshold",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXJ2OThxNnR3amtkMEtIcFRDT2hiZng1MWRWamtCZHlCQUt6VW1hQW9qdEF2RWZiMjRKdURxQnNNQVNxWDRNUEJsWHJkQUxsVFNCUjhEWnFvTHgtNVJKeFM1d0Uwc3BGVDJGc1FLYkd4WXh2aDNBY2J5UGZ4Z3pHU1VLWjVzLW5SYXJPWHQ5NE56bFdfNmRZTXdnTjJyb1k4M3dIdVRZRkpsdVo0Ni02VG5CMURGLVNZZHZ1Q0R0ZUwzajdXVUhF?oc=5",
+  "timestamp": 1798088545.792231,
+  "published_ts": 1798083697.0
  }
 ]
