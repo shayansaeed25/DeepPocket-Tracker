@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares Bitcoin ETF (TBIT) Options Chain - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01azVmS0RSbUk0eVhMLTI3WS1tTWlndzc5VEpHOG9FVkJHQTFycHRfcmZwaVlUUHVhVUpLYzN3TnVWOHJCb3l5NTBtUzBaLU5LTjE4QlNQMW9rUlVO?oc=5",
-  "timestamp": 1797814944.1643193,
-  "published_ts": 1797756347.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Bitcoin ETF Inflows Resume, but a 120,000 BTC Decline in Holdings Highlights Recovery Challenges",
@@ -1718,5 +1708,25 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFLNVpncHhqV2t6dU1qdU5SdDJoYkx0cVpNMjFQbGlYeHBINnBPWXJreUw5eXdHaTRRNGRmZ1luY25sbXFmMzlSM0ZaZVhZVy10Q0FSUWo1ZHZGXzduZHRfcVNwVENHdHBaOWR2T2szdlQ2bC15aFduT1FUdXlSMElWamhMOGI0THh0anZjMTRQTFJYeE44eGhfbVczQlp2?oc=5",
   "timestamp": 1798070546.0739186,
   "published_ts": 1798070298.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yWWJmanF3WjFqRkxFTnkwUTluRWZ6WkU0YlY4X19ETW9FZl9kMmJSSFFsS3BZXzVSbVlRUWxWdE5TaGZSUGM5dGFTVW1UdFhmOWtsTC1rblNZLWZKQkJqZTFWdHVsYmJXWHptV2lXRQ?oc=5",
+  "timestamp": 1798077306.2304277,
+  "published_ts": 1798074554.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock and Fidelity Account for Nearly 90% of Bitcoin ETF Gross Outflows",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVQ4MjFaNFprVXpUcVJ3emZOYWliaE44d3dhQ0ttaE52bHl4QTlGajJaeFc3QTJmTWxqbnZxV2s3Znk2Qmw3TEh3d0dpbFRXemlfLXZZN3paSTk5R0JVOU55bjF4MGZkU2N2V2JJRC1CVkRvbXpIR29BQmZHWEtnX3UtUzFaMVgzTnV4WEtXcEhGWWpGZTJwQTZmeEk1S3U4Y19kX0J3?oc=5",
+  "timestamp": 1798077306.8055565,
+  "published_ts": 1798074803.0
  }
 ]
