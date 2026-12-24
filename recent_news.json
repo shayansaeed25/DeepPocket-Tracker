@@ -1,15 +1,5 @@
 [
  {
-  "coin": "SOL",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-  "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1797883344.0887005,
-  "published_ts": 1797881126.0
- },
- {
   "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -1628,5 +1618,25 @@
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
   "timestamp": 1798138939.627265,
   "published_ts": 1798086540.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+  "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
+  "timestamp": 1798146141.1112034,
+  "published_ts": 1798143888.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlVVWFJiOUJGOFlwRHozTlBBcDh1SW9kbGpyem84RWVZaHpkcVBnNUl2dmNlczdHcTJ2a19sTHJfeF9CSVdCaDVsc21HOEFpMlkxOHVhWFBJRkwxZVJjWGVRMVdnNG8xRnJWVzNkVW15bXNnSjV3MWZOZm9wMzRmMU9zTEZwa2FCQ0RXN3ZHRm5CNkg0TEVRTUVpdmRLQQ?oc=5",
+  "timestamp": 1798146141.5984323,
+  "published_ts": 1798145581.0
  }
 ]
