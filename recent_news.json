@@ -1638,5 +1638,25 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW5yYU5wUktzZTM3WWRkRGtneU5xSDdkZ2xZV19KN3l2bWMwck1qcmpTbGN5TWhHX0laajREUm9kUzZoNDdZYnRvQ0pYUmVXWXBjLUpGSmt0NU5lYmtWa3k0OTdoZHJwUHBMUWs0dTVQYm5VbV82ZkFHUFo2T3lnOThkWFBLTC1MeWJQNTA4eHdlWHJRaE9qeEllZ1A5MGhhX3JTV282S21fOFU?oc=5",
   "timestamp": 1798128144.5491555,
   "published_ts": 1798124547.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "CI GALAXY BITCOIN ETF USD UNHED (CGBCF) Seasonal returns chart",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QWRaaHZmQ0d0MkVYTWRPeElsaDlwcEp1amZ4ZHhpZzVROTNJX3JhYWh3NEhaWU9XenZ4S3pLVVVoYnBDaFRVQ0RDd0c2MnZvVTI3OGhrRzRQaTRvYU1qTEdnaw?oc=5",
+  "timestamp": 1798129702.170934,
+  "published_ts": 1798087428.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Stalls Near $46,000 as Stocks Rally and ETF Outflows Deepen",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SckJPc1ZXR2xBWl9MdFlFMVBKbk1BVDNmUTZUdTJEQVJFUktkbUt3YzNfaHJWNFRKUG9DS2dmdndSVXRPb0FOWG13ZVlSMlZZNEVQUjlIWmhKaW5zS2otcXpEVFZNc2tVRDE2d0FVRl83RTB5UWc?oc=5",
+  "timestamp": 1798129702.1712303,
+  "published_ts": 1798110305.0
  }
 ]
