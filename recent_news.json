@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ProShares Bitcoin ETF (BITO) Options Chain - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUtzY3ZBRzNhYmVhZnBUSGVWWnFnSndSNTV0M01Gd2l4TklhTlNqVk0tNkZyckpEOWc1aUFBcm5rZWlvVW1vNldtSlpTZ0FqYlpMT29Yc0x1bTkxdVRmMFZpd21qbmNpMnJJa2k0bUtvdVNTOTZiQ3BoaDFoZDI1YVNzbEZXTDVXYU9OeDZPRm5mQQ?oc=5",
-  "timestamp": 1797894141.6095796,
-  "published_ts": 1797873614.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "IBIT Price Forecast: BlackRock's Bitcoin ETF Slips to $25.52 as Outflows Hit $902M; $29.15 Target",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZEhfdE12dDJMZUFGNGs1dEhVbmdrZnBrQjNKRllZS2xhVnlVUlktakVSSlNCWGg2S1Jsb0l1N1I0S1czb29FX1NQa1JDVGZZVmkwZW9DaTA1V1dqa2lyV1VBMERSQzBXVGxlMlAwRXNCMHdPcmRBNFJBb191LUpBMUp5TUxHdS05dlc4Z1NxMzR1aFdPTi1sUXlUME5QNGM4TVNHaFgwYms4dlN2OFc5dTlQcFEwczJNOFEzajZCaFktSmZoc0tr?oc=5",
-  "timestamp": 1797894141.6098714,
-  "published_ts": 1797888937.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1648,5 +1628,25 @@
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEo5bFhISy1wamdSV0NSQkI5SmJOcktEVjVJX3NFbDZnLUtfZGo1aHYyUnpyYmNCdE9RMWZKRXBuZWJabmFLclFZaG82REI1Q2JfcVViMEJFVUFrTklfVnlsazBxdVgxZUdZTnZZN001YzJqNk0zZHNiQXE0bGcxYQ?oc=5",
   "timestamp": 1798149308.2927217,
   "published_ts": 1798137496.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF (BITO) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX1UtdTNuWkhJeWNvdmd3ZjEtNzdITEpzQS1WeWRnUUpMZ0dfYi1EWm5vUGFac0c4NGJtQjlNM0xQRzVaMk1UT21PZnJXN0dWSVIyZ3E1X0JVYTY4UHB4RzgySHlTRERraTVYb2U5YXpyeTV6dV9kbGlObm5zWV9CSTlWTG9FQQ?oc=5",
+  "timestamp": 1798153340.7602386,
+  "published_ts": 1798121469.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($28.02) $31.65 Upside Target on $58.7M Inflow and Bitcoin Near $50,000",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLS1mdUFveVFKV1N5Z3NXTzR0eGZWMEJqM3JiS004c2Q1ckJNaGpTRTVEVjNlNGJKWFhEX1FDV1M4Sk5PWGJQdkdodEFBX1ZNVlBPdHU3a2s1dDZjN3Aza0Fob3RVY1NWZ2xrTGZtUHpqSkZHOFVlbl80Q245MFVlVF9HUnJfeVFuNGdSNElIUEM0M3U5eFJUcWdydzJod2trb3J0c05LZUhJZHBrNDlsV1N6Mmh1V0k0eVJKNWV3UDdzQ2JWeTJBamVqajBpTFhnMUJRVnpxNVowTWhOVTBVUlZB?oc=5",
+  "timestamp": 1798153340.7606814,
+  "published_ts": 1798148023.0
  }
 ]
