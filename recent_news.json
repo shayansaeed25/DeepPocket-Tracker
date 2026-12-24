@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Outflows: Six Sessions Drained $1.15 Billion Before Friday\u2019s $12.6 Million Inflow",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QR0YxNXhNUkxlcFUzd00zdHhJZ3RoZW91THdhby1PQW0tT3FMR1NSYUNKUU9KVDBMX3dmT25sSXBqOGl3T2x3VlFrZk5OZEZrRVZmMFhzaXM?oc=5",
-  "timestamp": 1797811341.957448,
-  "published_ts": 1797803340.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1718,5 +1708,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTVRvSnZDd0l2N2h5Nml5OFBETG1fUG9kNjZSZW0yTEh0b2phLWxRS2U2cm5ESlByUkF2TWRFNGNCSmpLc2pVUXdkT0hBYXlaUFZqOFJKel9IaVp2OHA3OXFUcHRycVBVTkJlYV8xbGRLVmQ0QXc?oc=5",
   "timestamp": 1798066964.4483752,
   "published_ts": 1798063500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Spot Bitcoin ETF Outflows Hit $2B; Ether Sees Flows",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnoyNWluNUhWbmRWR2RrWmV5ay1rOV9lckRjbkxMbjd1MU9FWDVzSlhianZ2d3ZYX3lxbnUwSldpVjdTUUxVcFVsZ3lPNVNRVW51N1RZMlFORkdHeUdMaVZJcFZtOUZtTDVSNjE1bDFnZ19xNGpaSFNKMDVJRlZiSkhlZlhQQVZDNEZTT3M2dWw?oc=5",
+  "timestamp": 1798070545.6088614,
+  "published_ts": 1798068660.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFLNVpncHhqV2t6dU1qdU5SdDJoYkx0cVpNMjFQbGlYeHBINnBPWXJreUw5eXdHaTRRNGRmZ1luY25sbXFmMzlSM0ZaZVhZVy10Q0FSUWo1ZHZGXzduZHRfcVNwVENHdHBaOWR2T2szdlQ2bC15aFduT1FUdXlSMElWamhMOGI0THh0anZjMTRQTFJYeE44eGhfbVczQlp2?oc=5",
+  "timestamp": 1798070546.0739186,
+  "published_ts": 1798070298.0
  }
 ]
