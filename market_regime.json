@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798081348.5617225,
-  "score": -9.4,
+  "computed_at": 1798084951.027711,
+  "score": -7.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 24.4,
+      "score": 24.6,
       "note": "1h ↑ RSI 56 · 4h ↑ RSI 56 · 1d ↓ RSI 41 · 7d +6.9%",
       "weight": 0.3
     },
     "news": {
-      "score": -39.2,
-      "note": "116 headlines · 10 bullish / 21 bearish",
+      "score": -29.0,
+      "note": "120 headlines · 12 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 18.4,
+      "score": 18.3,
       "note": "S&P +0.8% · DXY -0.1% · VIX 16",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -42.1,
-      "note": "mcap -2.8% 24h · BTC dom 53.7%",
+      "score": -46.5,
+      "note": "mcap -3.1% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -7.6,
-      "note": "funding +0.0068% · taker buy 46.5%",
+      "score": -8.2,
+      "note": "funding +0.0075% · taker buy 46.3%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
+      "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High?",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes",
       "impact": "Bearish"
     },
     {
       "title": "'Biggest problem isn't China, it's the Fed': Trump lashes out at central bank over interest rate hikes",
-      "impact": "Bearish"
-    },
-    {
-      "title": "US President Trump posts \"The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hike",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -46.7
   },
   "intraday": {
-    "score": 46.3,
+    "score": 47.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 55.8,
-    "btc_3h_return_pct": 0.22,
-    "btc_4h_rsi": 55.7,
+    "btc_1h_rsi": 55.7,
+    "btc_3h_return_pct": 0.31,
+    "btc_4h_rsi": 56.3,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
