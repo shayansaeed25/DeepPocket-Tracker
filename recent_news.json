@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Issues Structured Note Linked to BlackRock Bitcoin ETF",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRVFJQ2ZtbkVQSjc4U0lnX3BEd0lDTHVlRDVwVmlXNG5mbHZBZkVXa0szMHNGSGdQaDkzRUNheEZ2UlBwTTNEVndfUkVmRWw1SVpDZElTeVJvckh2cmVXU21yU0E3NnlWV004UXBlNWFFOURQRkozX2xidnBUcGNGbXJZd3A4WERhSnZ1anVIeGlmeVR2aHZ2UGJaZGNpOWQzZXFkcjQ0dXRoVjF6SlZMbDM0aHhyWERvdzRoaElMNGE2d1VXR0dmMU1jWQ?oc=5",
-  "timestamp": 1797854546.0245175,
-  "published_ts": 1797832680.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "IBIT Short Interest Rises to About 4.2%, Highest Since Its January 2024 Launch",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVU5dURsSkVpZENNWGlLdU1BQ1UyMjZVNGNHRWdsX0ljdzM0R3gxcWNvU2JMcENLYU9wRjkyaWhkZkUyTW5Fa0RiWXFUT0hNdTdWOUk5U25rZWZabUM4bFFYT2pROGlmN0VseEJ3aVp5NUlCU1NCQXpNcG9OeUF6N3dmUzNGbkNCcUl5U3JtMnYwTTVmMXMtd2hlaEpHZW9JNTlMcC1XbjJkUzN3OFdmRlhFd1N5c2s0c3RSYUFGbnZuQjlRdWJIRHJ2M2NTSUR4SVlvZmZR?oc=5",
-  "timestamp": 1797854546.025649,
-  "published_ts": 1797831960.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Stock Market Update: Nikkei Gains 1.5%, S&P 500 Futures Rise 0.2% as Investors Await US PCE Inflation Data",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjkzM2ExM1E4UVVYVG5qY2tSZ2lNbEFQZjgzTmJEYXI5aS1ZLW9YNFpxRmt5Z2lqbThhczZ2dC1NbDYyY3liQzdzem8zNmtWVmdCaUVzV2d2VGZLT1pwLW11ajRZVllENUxzNEpOQ1RnS0JNNUtnUy1qR2R6WW5XUVRqRTJsSFRFaVZOcF83Wm5RQ3VzZFVGMGtmVzBDUXZ0ck9MMWc0T1FyTzRtZ1V0VTh0UktNME1KRTdjVm5PblZ4WEs5b1hDZkgyem43bHpkbWc?oc=5",
-  "timestamp": 1797854546.579266,
-  "published_ts": 1797850800.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETF short interest hits record high as bearish bets rise",
@@ -1668,5 +1638,35 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUh4ZThzZU5iMXdrd2V6djh1THk3MGhzRldyRjhUbmpKQU93V21aaTQwZ041dFZpNmVhVE9WOGNwYldMRkQxVnJ4YkxyYXJvTVJzbzBBRjdMTTdaVlprdFE0NEJyOGk4MTRUNFhmcTVzN2wxRUg2dHZXT2lzcHFCN0dxZUhTNjNhV1NLM0hMbmE1RjFQc0QxNzEzVFNnOElSQ3I1RA?oc=5",
   "timestamp": 1798113741.519537,
   "published_ts": 1798073600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21shares and ProShares to Shut Down 8 Crypto ETFs as Small Funds Fail to Cover Costs",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wYm12aTNoVGV0UFYxWXIxMFA3ekdScU9URGhaOTJmUDA4LWpGbHRnbVJoT2VVN3dSemtGWHcyYTBNM1hQOW9qWWhhSmhBOUZlMlRvdTIzX2VmMG14bEtITHBEbHFQLTFmQXlfSlBPNlM5T2Ut?oc=5",
+  "timestamp": 1798117341.1217425,
+  "published_ts": 1798116066.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares, ProShares to Close 8 US-Listed Crypto ETFs Next Month",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TXVyc3ZlR3ZWZjVWbWJ6VzJBRnNXWmRwd0Y5OExTQWRFYlVHYTBCcnBfLWhYQkp6RHpFMjZsTlI2YlJ1ZDRHMGRZNTNKRDB6RmM1Sg?oc=5",
+  "timestamp": 1798117341.1219804,
+  "published_ts": 1798114328.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin holds near $48K as inflation and ETF outflows weigh on Santa rally hopes; options expiry may fuel",
+  "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPTDFCeVlaX0xRYldKcXJtdUxvTzF5ZTcwOGxJLXBJOWR5dmZEcy16MEQ5d1B1OGpMUENyMVdIUHNWRTQtQk1UNDdPZVVNaWxTMzhNQ3FPUWlMRnhkSDY3OFJ5X3ZnY1kzYUpHUWx5TDhOMUxDZElJcGVWWm53VjhXUHpxQWdfLTZNRHlWVDZFcDlsY25DemkzejQ2VHJ3NTROZEZrdUQ1cnl1Q25ONE1RbTNXcVBlbGxyRm54amZCXzdsTjNqT0g2WFVMQ1NnWFVUNVg5d01zdUtQbG9nX1JNUktXNEtwTC1VVXlGR2FnMnpyeThxMm9BQ09IMjJ5dWtCMjA4TmRZV1BUQWFKb0tzNW1rMDdUd3h1UnpxOVEtTjVLS1VCaHNEU0pDTdIBsAJBVV95cUxOc2pHVGQwcENHNVljMlBwenZURDlnV3Z4UHduN0sxUURUeHFqQ2hieEFscmotSzI4T00xVFlJc2Z0Q0Nia2g4OS12c2FseTJKaW1zUE1NUmY3X3pyTkdEYl84MUpVQzJza3RoSjFSdGhQWmZlS2lOWDgzY2lISUdyMjl0NG91S2dBc3hlMWxPdS02ZEF4OFNJSVFxc1l3OEt2U01pR01JOV9qY2JYQUdEeWI5N2pzM0JJa0tsSTBiaFRBdTlaTk9MTzVxRGw1NmRDcEtTWFRudHJhTEdxdWdsMUxvbWZoc0RWd3VhSlFpTG9FUy1NaGRTWTlpbTVwMEd4UzY1UG1sblBKX3E2emtDN25DZGcyUzRIenpmU0tDSVNuMkc2S0diMHU0MW5VNk11?oc=5",
+  "timestamp": 1798117341.1224468,
+  "published_ts": 1798115358.0
  }
 ]
