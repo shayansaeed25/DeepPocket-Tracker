@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF short interest hits record high as bearish bets rise",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMVZQREM3UW12a1BuVGFIT2tWVWw4Wk5zcjlhRjhiWVBLaExxWktNdk5aeGtfb0Q1ejN1ODZUSFpkS3NjOVVWMjYxc2VBZHV1X1BEeWdYYXhRbEI3dU9uN2E5eDlUODRxTzFnaGgybEpINmFpV2lmbWhTZHZFWUZlVFhJRjZ6MzMxMUp2YzNLdnZHRnVBUlF3VEJib0ctUXdQWjVjU1hMTDlOZVhqc3lCN0s3bEZpdW9xaWFJWkhtTWI4QTZpbV9aU24xUzd3WWlOVlQ1eU9JcDRkdnBjeEI3ZV90MHM1a1JNclVfQzlFeGJGN2JBV1kxYnd3QQ?oc=5",
-  "timestamp": 1797861742.066925,
-  "published_ts": 1797861320.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Update: BTC Faces $40K Risk as ETF Outflows Hit $902M and Short Bets Rise",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkUxWUZWcDNIZ3F2ZFpGZGs3dlVyaEgzREl1Z2VjM19KVzhEUzgxanB0TmhzVXF0bEZfOXdDYjdiUHN3UldXbFR3cUdnczFyM2FoeV9fMmN2bzJjemdOZjBkckVja01OazN3U1RqZnRRSWF0MGhVQUxhRWJoZm8tQzE4clcybXZDb0FQWWdyOWViMHIwWGJKM0Z0RmFhczc3RFNzX2U0eVdKYkVNMTZFbk1sUkZ4TGpPdUsweHZ3?oc=5",
-  "timestamp": 1797861743.0739803,
-  "published_ts": 1797859140.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Add $59.5M Friday but Lose $849M on the Week",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTC1qRm15c055XzY2b3JQcm54dzlxdmxTVGlGM2RCejhGdDB1bjViZzVoNUpCNlpSNFR4RGdENzNiOFc2STQyM2tpQ2lLNkg0UDBwdEMyVDBDejdQNi1oaHpVLUhYM0xMeXRPV3hBUGdTemo4aThaeG52Y2lOVE50MzRJLTFNYi11bW5CSl9ldWVtQTZTVUVlN1g4M0dJM2p4WERZVno2Umx5Y3Fh?oc=5",
-  "timestamp": 1797861743.5924551,
-  "published_ts": 1797839180.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs Lose $902M as Ether Ends 11-Week Losing Streak",
