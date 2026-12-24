@@ -1728,5 +1728,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFJGbFBnZFN1eXY3SVF4ejZJNFdZem43U0dDYjdpSmUxZWpYdWpPTEw4ZFlfTEJxMC1YcWQ0Z3ZYU25pSENDVUJEN0tKVFJDcVdWWFdRNTNnUXNIUzJtZkl0NVNlVXlpNnpUOVZvM0V4TG82WlV5S0tuS0FDOVRBNm1uanhoVDI2WTROeXQ0WGphOGtMcWtGWnBrS2NQZkI2S0U4R2p2WnpwZw?oc=5",
   "timestamp": 1798102944.26953,
   "published_ts": 1798102666.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Record $27.5 Million in Inflows as Zcash and Bitcoin Lead Recovery",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmFJbTR4MVp2ZHdjVDBEZHFSZzJsOFVFRHV2cVR0VElMYmFNV3EtVlc3ejdGWm8zTFE5bGNrdlJLNy10a0MwNE43ZzFjajV1V1YzSGxxZy1tN0gwZFhUcENjb2MwNk9sNlhYMzREZm5ZR1FNV0lvVXJIeEdFaEZYM2ltQ1NtV0tOVEpyY2wtRl9IVkRqYmZrM1FtSmUxZGlFN0RFUjln?oc=5",
+  "timestamp": 1798105903.1434093,
+  "published_ts": 1798103906.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin 2027 Outlook: ETF Outflows, Forced Selling by Strategy, and Miners Pivoting to AI\u2014Who Will Step In to Buy?",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJfV3o5V05TYTJZS2h1WHRESVJXUDhxQVRDUktwWHN0OWUwNnFsdEs4QzlqVF9FNXN5R1hGRFZ3YmVUd3kwX0Y4ZjNFZ0tDTkZrTW1Zck52UTJGSjUzN1J0aWZ3a3pZY055aDg4REFyUUc1RWlvV3Vla1dJbV9NWTc4S3c3OUY4b01oQklXbXZmd2RUbTd4WjBYMlJEVE9ad2MyVEhXY3dZdjA?oc=5",
+  "timestamp": 1798105903.8218985,
+  "published_ts": 1798102533.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+  "timestamp": 1798105904.723194,
+  "published_ts": 1798102742.0
  }
 ]
