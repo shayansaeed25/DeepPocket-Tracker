@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798225349.2770154,
-  "score": 3.1,
+  "computed_at": 1798228948.9408658,
+  "score": 3.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 33.9,
+      "score": 33.7,
       "note": "1h ↑ RSI 52 · 4h ↑ RSI 61 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -20.5,
-      "note": "102 headlines · 13 bullish / 13 bearish",
+      "score": -19.9,
+      "note": "99 headlines · 13 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -22.1,
-      "note": "mcap -1.5% 24h · BTC dom 54.5%",
+      "score": -15.1,
+      "note": "mcap -1.0% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 11.9,
-      "note": "funding +0.0031% · taker buy 53.0%",
+      "score": 11.4,
+      "note": "funding +0.0030% · taker buy 52.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 b",
+      "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 b",
       "impact": "Bearish"
     },
     {
       "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
       "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover?",
+      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798207348.8128064,
+  "last_report_ts": 1798228951.8738704,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 5.2,
+    "score": 1.9,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 52.3,
-    "btc_3h_return_pct": 0.06,
+    "btc_1h_rsi": 51.7,
+    "btc_3h_return_pct": -0.15,
     "btc_4h_rsi": 61.4,
     "btc_4h_above_ema20": true,
     "veto_short": false,
