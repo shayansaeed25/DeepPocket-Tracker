@@ -1,16 +1,16 @@
 {
-  "computed_at": 1798160549.2366965,
-  "score": 13.1,
+  "computed_at": 1798164150.4480033,
+  "score": 13.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 38.3,
-      "note": "1h ↑ RSI 65 · 4h ↑ RSI 64 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 38.9,
+      "note": "1h ↑ RSI 68 · 4h ↑ RSI 64 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 8.5,
+      "score": 6.0,
       "note": "120 headlines · 17 bullish / 11 bearish",
       "weight": 0.2
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 7.1,
-      "note": "mcap +0.5% 24h · BTC dom 54.5%",
+      "score": 14.3,
+      "note": "mcap +1.0% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 11.8,
-      "note": "funding +0.0029% · taker buy 52.9%",
+      "score": 12.5,
+      "note": "funding +0.0027% · taker buy 53.2%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin bear market persists despite institutional inflows: Seven themes from crypto in 2026",
-      "impact": "Bullish"
+      "title": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
+      "impact": "Bearish"
     },
     {
-      "title": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
+      "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798142550.3803065,
+  "last_report_ts": 1798164153.496608,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 78.7,
+    "score": 77.2,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 65.3,
-    "btc_3h_return_pct": 1.53,
+    "btc_1h_rsi": 67.6,
+    "btc_3h_return_pct": 1.02,
     "btc_4h_rsi": 64.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,

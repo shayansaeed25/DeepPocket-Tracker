@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin's Slide Toward $45,000 Breaks Down as ETF Outflows Put 'Santa Rally' Out of Reach",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ialc3UVZxazRUd0R6VjZOR0YyT1d3Ni13M2EwZk1LdDFVdElBVG45M3o1Tm9qWnVpT1I4cUVkN2RWTDMxeDNtNTZrWnY4bmdOSWhzS0xFdVBJb0xoYjEwQnF2eXZjVlFCbDFGd3BNZjhSdVh1bFE?oc=5",
-  "timestamp": 1797904941.9165592,
-  "published_ts": 1797897300.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "'Fast Money' traders talk what's ahead for the Federal Reserve in 2027",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFNzRktSeGNpTDlkOG5IQUR2Z2c1TDRJRmVlUklIOUQ0cXhlNnU2OGVFb2hPc2Y4LTZTelpzbng5ckhpM3JEVmMtOVMzNVc5WmV2YkkyQnljNHhzOUhvTHJuMjlfYmxZVVo3ZFdVdHRidnVaeDlYcG1tcmxucm9IRzFHMmFEc3owWld0eDlPTGF3a2lMdmRRQWxKZkF1emNfemVRUzd3MjUzMlBJeWVJ?oc=5",
-  "timestamp": 1797904943.0731568,
-  "published_ts": 1797893322.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
