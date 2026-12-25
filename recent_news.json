@@ -1,45 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,477) $1,698 Upside Target on Third ETF Inflow and Bitmine Buying Halt",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnVOWUZPXzROVV9zaFJCSlJEZVk0cnJ3anM0ZmpkU2oxSnV4SkgyWm0xZS12amhHQmV6Q0RCdlIweVRRSkpVenFWR2ppTTBmaFRrTm9LTVltR2VvQlJGSUp6VXk5b1NQODJiM1owTC13V00xeGFBREx6UmlvelA2S1BPN2RlXzJybFFiR0wwVnJkRGgxWnVkLW4zWml1WGJmeHRzSV9HWmdJT3k2NWt2SXd3Qm4?oc=5",
-  "timestamp": 1797962549.6633062,
-  "published_ts": 1797961492.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Briefly Slips Below $45,000 as Spot ETF Outflows Resume",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85U2Yxek1jTWFKV0FhUU1CLTVPeEYtbUpwNnBPZGNGR3RyeE5kZ0dYUXc4ZGc0ekNTa2RKbi11eHNhX0JjZGMybzRSMWljNElVM0h6TQ?oc=5",
-  "timestamp": 1797962552.8337455,
-  "published_ts": 1797961164.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Clings to $45K as Chip Stocks Slide, ETF Outflows and PCE Data Loom",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51STV5VFhNWEUwN3BVNVJKOEt0Q2hqb3FQeVVybEtUc0hnTFFSWUoyM0ZYUVFvM2xXSURaRlU0RzFhMTdYLU9vd2E1ME5hamNyR01meHRtVUxMNEZJWVBvdmd5TEZuSG91bEd0UUhfdmp3dzhVekE?oc=5",
-  "timestamp": 1797962553.3592045,
-  "published_ts": 1797962100.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
-  "timestamp": 1797962554.944407,
-  "published_ts": 1797959582.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1428,5 +1388,45 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
   "timestamp": 1798221744.4544463,
   "published_ts": 1798138093.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+  "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+  "timestamp": 1798225341.4884732,
+  "published_ts": 1798225262.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Going Up? ETF Outflows Hit $6.5B",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVdvT0puT2pyUEJqTk9sNXIwREJzODZ2TTFQbUMzOGt5eFdJTzhabjc3T2dzYzdiNEpjcy1SSlBoTUhMN1NuVmlvVnAyNGZrb1FjM1dLSEx6eG5LeDJENmRJd1dQVDI2bEl3R0xtaEE4UjBUOGcwQVhHcTl2eUJwcWI1bXV6dGNvR2pCNTY3Z0F5X0RXUUgtM29TeGpadXB6WHBFSm5fT0FpTzRVUE4ybFZTaXI?oc=5",
+  "timestamp": 1798225342.7504456,
+  "published_ts": 1798222136.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Reclaims $50,000: Whale Accumulation and Two On-Chain Indicators Signal a Market Shift",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWdteEdRdS1xS0FSM1c5a2R0X3ROZjc2aXpCRVkxNG9MMkQ1ZmNtcVVGMmRjbXFuMFdUR2s2eFZTU3NsYzFjN253WDNUQXFMZlRhTWVKcGVrUjBWTmx1emdQMHg0YjA3Z0hmVHJVSWFqRVFfVGlZS3JCTElpWE82OVBjdHVnRHJnWmFzTDdudnE2Y3F3OUgyTUNpZlFxa3JVNDkwc0pySUl6M2oyaExmRmVvalNVVE5DSW96UkdVdW9TNnN0WTBwLWY1alhRTS15MGlZTVVIdGkxN25hazdBc3Nn?oc=5",
+  "timestamp": 1798225343.2673094,
+  "published_ts": 1798206857.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+  "timestamp": 1798225344.1586123,
+  "published_ts": 1798180676.0
  }
 ]

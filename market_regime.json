@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798221749.0344105,
-  "score": 3.7,
+  "computed_at": 1798225349.2770154,
+  "score": 3.1,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 33.4,
-      "note": "1h ↑ RSI 50 · 4h ↑ RSI 61 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 33.9,
+      "note": "1h ↑ RSI 52 · 4h ↑ RSI 61 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": -4.3,
-      "note": "105 headlines · 15 bullish / 12 bearish",
+      "score": -20.5,
+      "note": "102 headlines · 13 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -45.1,
-      "note": "mcap -3.0% 24h · BTC dom 54.5%",
+      "score": -22.1,
+      "note": "mcap -1.5% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 10.4,
-      "note": "funding +0.0028% · taker buy 52.5%",
+      "score": 11.9,
+      "note": "funding +0.0031% · taker buy 53.0%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover?",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 b",
       "impact": "Bearish"
     },
     {
-      "title": "Coinbase confirms exploit",
+      "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 0.3,
+    "score": 5.2,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 50.5,
-    "btc_3h_return_pct": -0.16,
+    "btc_1h_rsi": 52.3,
+    "btc_3h_return_pct": 0.06,
     "btc_4h_rsi": 61.4,
     "btc_4h_above_ema20": true,
     "veto_short": false,
