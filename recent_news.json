@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Japan\u2019s No. 2 brokerage Daiwa eyes crypto trading in 2027 ahead of ETF approval",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xN2VENFZhdHZqdUtZQW83M1JOeDhIWFd0OWFjUm5OX2EtcjZYT2VmVXVqOHlMeTN3T3pkR192eklfNEw4aGJGVzdBd21yYUIwUUp1MUNVOUJwbllfNEhYNXotZjFJRjF2QU5RQV9pNVFkN041?oc=5",
-  "timestamp": 1797926610.4909832,
-  "published_ts": 1797922980.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Dynamic Active Multi Crypto ETF (DXMC.NE) Performance History",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idmVON2hvTWczZmpGNlA4ZEY0V2ZIWGNjU3pTNmxDREZJVmJFOGtNYS1GMS1PRi1VNHpYbUFwcGxtSE9nOWVnb1NfZEFKc3pHQjUwYmxHbjY1NnJMaTNJVmdUYWtOUQ?oc=5",
-  "timestamp": 1797926611.2771156,
-  "published_ts": 1797904921.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93RjdHMl9MbjFCUlQ0OHRjWmtPZXpuSU1wR2t5WnJ2bWVmWmNXMEZOaFkwc0JwNVlORUlxbV8yRTg5eGVkUlhDSUJYUnpIODhaV2VQVzVpTm1EUnIycW9WUkdtQmNKdmltTktibk55LVMtMkQ2OTNjQTNR?oc=5",
-  "timestamp": 1797926611.2772875,
-  "published_ts": 1797924660.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin trades near $45,000 as ETF outflows continue | The Moon Show",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtYjhIb3VHQnRneUhDR3M4amlva1lXdndyS1JLY2Z0ei1PSDJtRjFZTFNveVJQbzRacUc0?oc=5",
-  "timestamp": 1797926611.8661869,
-  "published_ts": 1797923962.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin ETF outflows hit $7.4bn as institutional enthusiasm wanes",
@@ -1568,5 +1528,55 @@
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pjaEpoV2FUVzVvaHVONXRKRTRnaHhyM21KYkl3TmxjZE5ZRE1HZEs1Wkt5RnFHaWhhUDVyUzRSYTdSX0s3YzRRTS1LSGJDMU5HcWFHN1VBbXBLSGU4THpDY3J0NnFsLXI3LVE0SHpIVV8zOTl1aElXWmRXRTZkdHRZSDAzVEducExvS2VvTGhLX0FVQ1BaOGRFVER3Y3MxRlJXSno3WVpGY1hOX1VGQ1VtaHF0c0NFUnBQWWRma9IBxAFBVV95cUxOcGstZlh5ZUxqT3p5SkxLVldtQ1lHeWh1a2lNLTJHbTRCWVA5QUFjZXlROFhZMUZhanpuRVh0a2hxZzZ3TXJ5MnhzMzQ5eDZubkkzX3loTHpzZUtPM05Pc1BtSmVHbFJfdFhveWZXdTZOVDd1YzJuaWRUYUNkZ0l2UXFvdm5ZdmFmM1JWTHZuaEkycUVOUkZfYXk1elZ5QUlxRGtDdmFySl9FRExjTlF2NW9ZUlEtcmJaRFhYZVZKY3JDZlk3?oc=5",
   "timestamp": 1798185745.955441,
   "published_ts": 1798174021.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+  "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798189109.0041034,
+  "published_ts": 1798188247.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkFScFNpS3c5Tjh2QjVsSnJDRmpIZ2F5Z3ZxeVRtRkVzcU1YWlgxSzJKY1NrQmlJNDRtUVZ6eEFFamJteDNBYVpESU9qdERBS29Nd08tcTFTelkzcHl1UWZ3NWxONnVFX3NSdmE1YzQtV09XSUlTdmc0eTdiTVY4Y1lQTHFERER4VklLeG41MmxJMENha0xYRTlEcFd6al9VT2hQeEY2OEhKbzRkalY5aG1OMkxDSjZCVXFyQ24ybWdzMjVPR0s0?oc=5",
+  "timestamp": 1798189110.5943537,
+  "published_ts": 1798186436.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Crypto ETFs Attract $326.7 Million in Christmas Eve Inflows as Bitcoin Leads Recovery",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmlVenZrS0dkcVRmNWVKaUtJdzZMNGlmQmFUcE9UVHRXeTZiUHJtWENUbG1VQUhnSDRYU1p1aVRMaks2LTBvS2gzTVRsTVdoZm05RzhrcjItRHZreTltMUw3VVpVcDMzd0FnM3BSdllyTjd0MXM0dnFrUGdjb01hWXZhN2xxbjdqSUx2S0oyczc3Y090UkVOQ05MbVpabl9FZ3pJQlBaVEFDbzU0aVEw?oc=5",
+  "timestamp": 1798189111.2220032,
+  "published_ts": 1798186387.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Daily Inflows into Bitcoin ETFs Increased Nearly 14-Fold, Weekly Flow Turned Positive",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fcVRLWlF4Wjd6MS1mam9PNndNam1tSUZFNGJIWDZPM3hWeVZUNDNJTkZtekx2WVFBVThnM2ZhWG5YalBKWHRUTWxqSXVGZTBJejU1YlF4ZVY?oc=5",
+  "timestamp": 1798189111.7636218,
+  "published_ts": 1798186751.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "2026 Crypto ETF Reshuffle: Nearly 10 Billion USD Withdrawn from BTC and ETH",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX1lGSV9pSU1tUzd6anItR2dDX2o0dmhzOW5oZmNZNENNQlBmY1YxcjloOWpmMnk1WFJyeWJaOFFkcHRoUXk4VXBUWC1jaEhXdFZ4Z004cXo1SlE?oc=5",
+  "timestamp": 1798189112.3923697,
+  "published_ts": 1798185627.0
  }
 ]
