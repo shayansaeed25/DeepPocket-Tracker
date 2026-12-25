@@ -1,45 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Why is ETH falling despite spot ETF inflows?",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2wyeHRrUmM3RUFHQkxqRWtfOEZsRmVHT0ZZV0VjTzh0UlFPb21Ba2VvRHZHQ0tWSlRlTE1PbW85X09xa0JIRHNqRGhtdkg2ZEdCbUlHenZSeEtkWnF3TmpOUlJ0cmlyN3ZTSmpaQUt1RlNzcWhOUVF6NUg1aFpSRlRNNmhib3FMbHNfdTF0VDhNYjNlRXBrSXdLeGJhbENNUUd3YXUwNjZHWU1ORlh4UGtLd3Btd3Z1LURXVkpTWmNOSzIzQjN6WVdzSkh6WkxfbEppTjJxdHhpVjA?oc=5",
-  "timestamp": 1797944567.8678036,
-  "published_ts": 1797942424.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Record $193.5 Million in Outflows as Bitcoin Funds Resume Withdrawals",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlhUdjcxRG5Xb3k0MUF4Wkx4RGs5X1lERDh0em52dndPWGI0R1Y0RkFqT0g2NVV1cWRrSy0wblVEM3J0ekFjR1ZSOWE5RktKYjl6WXd3TmkwQjlkMmN1cXBneWo1MktELTFQbW5JNmVYc3dYNU1Rd05VNlV5X0t1Y216S01KWU8tNU0wM2FueEZGc1R3MS1YclZMSm5ZV3pVbXI1ZEFVb2NDUQ?oc=5",
-  "timestamp": 1797944569.3173707,
-  "published_ts": 1797941300.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZFBQVHI4ZmpYR3pVeDdTRUVLMUVhVzJGSFI2a1NZZGFjYjdDNGhsWnN5ZE0xLXIxSVNranFaUzQ3ZXM3ZWRkRG1DQXh1aDlWSDVWWFN6N2x6TjFPNmpOMHFKX1RhZ0ZGdGE4YWxJU282Wi04bTdyOV9MLXV6QU9aOTRSYzN6clNMTm9aQ2Zsb1ZVd1V2Uk9GVFg1WmpZbUpCRDlxY0x5QnRzZ2xyZXc4UHdPUXdvTVZjQkNGV1ZUWWZBUE9DaWg3Y3pyRHdfMjZKUzFDZTF1ZTZreXJV?oc=5",
-  "timestamp": 1797944569.8889816,
-  "published_ts": 1797940800.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYThseTVrSWpBVll5aThyM1cweUtCUnl3SXNQMzUwMVBoWjZzT0c1aHdWYnQydWNXb3hHcHN2aEx6ZkJQOVlYV0FKdmRDbzYzT0s1UVgwSE5NdUFhbVJpeklNNnZBUWpOV3BZY2lzbDJSRkhYdU9za00xTGg5MDBOay1TMnMyNFduWUdyVk1kWl9oNFV3bnRMU3JPVDVBVm8xd1JzdVBEVlpXV0x6SkpFMTU5R2NETjVrUk1GTmp4QWxVXzg?oc=5",
-  "timestamp": 1797944570.925736,
-  "published_ts": 1797943941.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1498,5 +1458,25 @@
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0NZWE5rQW5NZW1VUGdXU2ZSUVZRUDBhbDBpUFUxdmFDd3UzVXJfdGIzcU9LdjRSbmg2UzE2VXB1RFVKbEVWNjFwUjM2dkFRVDRZRTZGVEhOblFqZVZFUTYzLTlGWkVrT1ROQWpMVGpQVUktTURVbkxadnp1clFScFBtajlFNlk3RzJpQjgzWDlVLVJGQXZxSFJTSEFTVlprZ2Z4OW1TUVpST3QyZzFGUko2WkdoUF9QTzMwYXVJc2dsd3FmVkJQdC1aUHZULWs?oc=5",
   "timestamp": 1798200158.5282254,
   "published_ts": 1798194054.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares and ProShares to Close Eight U.S. Crypto ETFs in January as Subscale Funds Fail to Cover Fees",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
+  "timestamp": 1798207340.8599372,
+  "published_ts": 1798199319.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETFs Draw $326.7M on Christmas Eve, Led by Bitcoin",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmlVenZrS0dkcVRmNWVKaUtJdzZMNGlmQmFUcE9UVHRXeTZiUHJtWENUbG1VQUhnSDRYU1p1aVRMaks2LTBvS2gzTVRsTVdoZm05RzhrcjItRHZreTltMUw3VVpVcDMzd0FnM3BSdllyTjd0MXM0dnFrUGdjb01hWXZhN2xxbjdqSUx2S0oyczc3Y090UkVOQ05MbVpabl9FZ3pJQlBaVEFDbzU0aVEw?oc=5",
+  "timestamp": 1798207340.8600981,
+  "published_ts": 1798186387.0
  }
 ]
