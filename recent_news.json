@@ -1598,5 +1598,25 @@
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLS1mdUFveVFKV1N5Z3NXTzR0eGZWMEJqM3JiS004c2Q1ckJNaGpTRTVEVjNlNGJKWFhEX1FDV1M4Sk5PWGJQdkdodEFBX1ZNVlBPdHU3a2s1dDZjN3Aza0Fob3RVY1NWZ2xrTGZtUHpqSkZHOFVlbl80Q245MFVlVF9HUnJfeVFuNGdSNElIUEM0M3U5eFJUcWdydzJod2trb3J0c05LZUhJZHBrNDlsV1N6Mmh1V0k0eVJKNWV3UDdzQ2JWeTJBamVqajBpTFhnMUJRVnpxNVowTWhOVTBVUlZB?oc=5",
   "timestamp": 1798153340.7606814,
   "published_ts": 1798148023.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "21Shares to liquidate six US-listed crypto ETFs",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSjlPb0VHaDJXVlUwcS1OTGQxdEhLemN4RE5XZHRXNzhwcFU4NlFEZGdBa0laUkdIdUFjMjdfX25ESUJxOExCLWFrckJ1Zi0yajdMZ2lWaHpsSGVWdjFxVDNxSDRvdlpoWWRDQ3l4ZUszaFdIcTQwQmc5a0M4aWZ2a1lSZw?oc=5",
+  "timestamp": 1798163391.6379545,
+  "published_ts": 1798161724.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Experience Positive Net Flow of 1,419 BTC Today",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44bnpTYTZEcFozRHFQc1FtNm54RTUxX3hGWDhBWlRZdF9teGRTMllyR0lXaDVWdG11bXlGR2FGNkxFYzhuYUVUOGhBc0FZSk11aFRDTDREZlY?oc=5",
+  "timestamp": 1798163392.336856,
+  "published_ts": 1798163103.0
  }
 ]
