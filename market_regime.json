@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798218145.4818053,
-  "score": 5.0,
+  "computed_at": 1798221749.0344105,
+  "score": 3.7,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 34.2,
-      "note": "1h ↑ RSI 53 · 4h ↑ RSI 61 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 33.4,
+      "note": "1h ↑ RSI 50 · 4h ↑ RSI 61 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 1.1,
-      "note": "104 headlines · 16 bullish / 11 bearish",
+      "score": -4.3,
+      "note": "105 headlines · 15 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -46.4,
-      "note": "mcap -3.1% 24h · BTC dom 54.5%",
+      "score": -45.1,
+      "note": "mcap -3.0% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 10.7,
-      "note": "funding +0.0100% · taker buy 52.6%",
+      "score": 10.4,
+      "note": "funding +0.0028% · taker buy 52.5%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+      "title": "Coinbase confirms exploit",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 0.5,
+    "score": 0.3,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 53.4,
-    "btc_3h_return_pct": -0.46,
+    "btc_1h_rsi": 50.5,
+    "btc_3h_return_pct": -0.16,
     "btc_4h_rsi": 61.4,
     "btc_4h_above_ema20": true,
     "veto_short": false,
