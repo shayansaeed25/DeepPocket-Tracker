@@ -1,35 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM19nUmN3QndCZXF3UmVfc3NzV2xmNFhhY1ZmRUJCSEhQNk1mdml5SWt6UER6OUptXzYzQTRDcWExamdjNGJORTQyTWtXaEUxTUZ2bmFzRmUyMUpIOTJIZ19QVVZfV0ZwNE9WclNUMzd1ZEhYZDBRVFRnZXZPR1RzenZEakIwTmJMbXJpQXcyajZHeGRuYWZEMHV4RG41R1k?oc=5",
-  "timestamp": 1797958967.5956764,
-  "published_ts": 1797955351.0
- },
- {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Ethereum Price Forecast: ETH correction extends below $1,500 despite spot ETF inflows",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2wyeHRrUmM3RUFHQkxqRWtfOEZsRmVHT0ZZV0VjTzh0UlFPb21Ba2VvRHZHQ0tWSlRlTE1PbW85X09xa0JIRHNqRGhtdkg2ZEdCbUlHenZSeEtkWnF3TmpOUlJ0cmlyN3ZTSmpaQUt1RlNzcWhOUVF6NUg1aFpSRlRNNmhib3FMbHNfdTF0VDhNYjNlRXBrSXdLeGJhbENNUUd3YXUwNjZHWU1ORlh4UGtLd3Btd3Z1LURXVkpTWmNOSzIzQjN6WVdzSkh6WkxfbEppTjJxdHhpVjA?oc=5",
-  "timestamp": 1797958967.5959501,
-  "published_ts": 1797942424.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Lost $902 Million Last Week. Falling Prices Did Far More Damage Than the Exits",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94TzJOdkVOcFQxeVVaTGNOYzI0M3E3ZUFYR2RWTGp1YXcyZFhJNHV5V3VZRXVqc3BkLURpMV9PNVE2ck4tNGJjYUpWMjhNaVRuX2Y2TFUxNXE4QWxKeXJlOGxFd2NROWZ1Nk4wdzhB?oc=5",
-  "timestamp": 1797958968.2238338,
-  "published_ts": 1797957512.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
