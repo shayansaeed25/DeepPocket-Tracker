@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZFRhN3ZfVmJaSjdCaW1pM01kcU0taDZLcXVhenE0OTlqRE5WU0FaZi15MFRyWmhwSEpKRXpJS24xY1lWY1YtbU9JMl9OUnhuRVFXNE93b0NjVFlGX0wyOENmcmU1OXFodVJOLU9XZkVaN3RDUkE?oc=5",
-  "timestamp": 1797908627.208264,
-  "published_ts": 1797899100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Braces for Another Crash? Short Interest in BlackRock's ETF Hits Record High",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzBRNXFpdVFaVjl2R2F1dVd1RElHZXN4d3VTRXA5SDV3WkpZMU8yNEFhMVczYUpYOGRKNnlOUlRGTVAzb0ZuamdrV0dGRlpFTlpKU1NjSE94b1QxeTNZWXVKQTF2RTlpUldZVi0yMW5Da3M1Y1NqZVFKU2hLTWRYQWdpdlQ1QmRlS000ai1McXlUOUFsc0M0MFM3cXpnV2VH?oc=5",
-  "timestamp": 1797912143.2252462,
-  "published_ts": 1797847234.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1598,5 +1578,15 @@
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44bnpTYTZEcFozRHFQc1FtNm54RTUxX3hGWDhBWlRZdF9teGRTMllyR0lXaDVWdG11bXlGR2FGNkxFYzhuYUVUOGhBc0FZSk11aFRDTDREZlY?oc=5",
   "timestamp": 1798163392.336856,
   "published_ts": 1798163103.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETF boom spawns \u2018zombie\u2019 funds fears",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkVpQ2ljMUZoU0NpWXR1c3lSWDUtcjkySTlVdzd5dDZHMm9WNjBIbElwWVBFX3FNT3JvYUxDTVFtVWxRY1JYYkpwWWlqQWY3eW9rdU1CN09RbTlEd0VvTlM0YndSb3UzVkhmREVFYVpRTC1raF9ENkU1WnFMRG5Vdm9kVWl6cVJURXEzSTk4dG53STVPblVqMXhfcHg5Uy1ycjZQcA?oc=5",
+  "timestamp": 1798171343.6560981,
+  "published_ts": 1798153535.0
  }
 ]
