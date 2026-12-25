@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798207345.752322,
-  "score": 10.8,
+  "computed_at": 1798210947.35195,
+  "score": 8.9,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 38.3,
-      "note": "1h ↑ RSI 58 · 4h ↑ RSI 69 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 36.7,
+      "note": "1h ↑ RSI 52 · 4h ↑ RSI 69 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 8.8,
-      "note": "107 headlines · 18 bullish / 11 bearish",
+      "score": 10.7,
+      "note": "103 headlines · 19 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -16.7,
-      "note": "mcap -1.1% 24h · BTC dom 54.5%",
+      "score": -33.5,
+      "note": "mcap -2.2% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 11.5,
-      "note": "funding +0.0025% · taker buy 52.8%",
+      "score": 10.4,
+      "note": "funding +0.0023% · taker buy 52.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin crashed, but these 3 crypto projects made billions",
+      "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover?",
       "impact": "Bearish"
     },
     {
-      "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
+      "title": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange",
       "impact": "Bearish"
     }
   ],
@@ -63,14 +63,14 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 41.9,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 58.2,
-    "btc_3h_return_pct": -1.29,
+    "score": -5.8,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 52.3,
+    "btc_3h_return_pct": -1.71,
     "btc_4h_rsi": 69.0,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": true
   },
   "fear_greed_value": 15
