@@ -1578,5 +1578,15 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMjhockgzNFpjVnpsel9jWDBtWm5GdjJRRzdOY3pmWklELVlYemVCelRlVVQ0aXJ1ZjZZcXVkaldMc2JBb00zdFpvaTQ0bzc0Tmt2Nw?oc=5",
   "timestamp": 1798178541.6896162,
   "published_ts": 1798176776.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTUweWoycFFjT2g2cVRXTFdnRjB1VTZlNTlmOVJzZ2xvdVl6Vnh1dGpFcTZWQmw1TmxZbUZZOVJSdUNpdVJIdGVseHhveFIxM1FReDZqSlR0dkVyd0tkWnI1X3JpMElFdGhfMHgxSEJzY2oxcmQ4ZUJzNUJYbUlvRFoySHZZRUltVklneTczejZ3Z0lFb1c5cTQ5YVVoUzBYb3FoMUlQd2ozTmlwQVNISzZJMVc5aTM2YXVZ?oc=5",
+  "timestamp": 1798182143.7135706,
+  "published_ts": 1798179060.0
  }
 ]
