@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "January 2027 Options Now Available For Ishares Bitcoin Trust Etf (IBIT)",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR01MY1JobEEwZ0VWZUF0N0RmVThYTXZRZzZULVc0ejJsRGxrY0xMQmZXWWVabnNVdWxOLVRfV1RLakpkenlvWXkyOXVIcW4xQ204VzIwX0pwNU4wNlM5VGYyRTV1aUhQUHRzTEJDaTFJc3JHdG9SNnZ4MjBZVUJrRU9DamlJWGlHRTJkVWRjNlhfS2t1UmdrRDVkZVVodw?oc=5",
-  "timestamp": 1797955345.7794027,
-  "published_ts": 1797954180.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs Near $2 Billion in Monthly Outflows; Spot Ether ETFs Extend Inflow Streak to Three Days",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10NVZFUlJDR2oycy1lMXdxLTV6UFNobWZMck5zWDlSVzVPSG5lU3hnN0NCSlZpbTFudFlPSF84VldzYm40ckM5NXBGcElSR3pFT1YtTg?oc=5",
-  "timestamp": 1797955345.7797577,
-  "published_ts": 1797952143.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM19nUmN3QndCZXF3UmVfc3NzV2xmNFhhY1ZmRUJCSEhQNk1mdml5SWt6UER6OUptXzYzQTRDcWExamdjNGJORTQyTWtXaEUxTUZ2bmFzRmUyMUpIOTJIZ19QVVZfV0ZwNE9WclNUMzd1ZEhYZDBRVFRnZXZPR1RzenZEakIwTmJMbXJpQXcyajZHeGRuYWZEMHV4RG41R1k?oc=5",
   "timestamp": 1797958967.5956764,
@@ -1398,5 +1378,55 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmlVenZrS0dkcVRmNWVKaUtJdzZMNGlmQmFUcE9UVHRXeTZiUHJtWENUbG1VQUhnSDRYU1p1aVRMaks2LTBvS2gzTVRsTVdoZm05RzhrcjItRHZreTltMUw3VVpVcDMzd0FnM3BSdllyTjd0MXM0dnFrUGdjb01hWXZhN2xxbjdqSUx2S0oyczc3Y090UkVOQ05MbVpabl9FZ3pJQlBaVEFDbzU0aVEw?oc=5",
   "timestamp": 1798207340.8600981,
   "published_ts": 1798186387.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2pRRjhGN3dHNDVTMGU1N1lWWmFiWXpLQW9hM0NlQkhkUkMwLXFCbFBFTWdQZXFncGhlZV9RWXBTZklRNkRDY2lfZF9iSjgxYzUwZzg5cGN1dG5MdXNYYmlZcmx4QXowdzZyVl94OTBwaW1qQ2lrZDlvWjhPeVZpTWdVTUtmYm5uN3hoVFpqWlRFeHpVVzRIQkVjMkVWR0hiVlYybEkzZzNIeEV0Nzlaakx3?oc=5",
+  "timestamp": 1798214543.8267498,
+  "published_ts": 1798213245.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares and ProShares are closing 17 crypto ETFs \u2013 Because most don\u2019t make money",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWtkYTNyeU1hSmlHYVR5RHZ5VjZGSElLVFR5TGp5ZU5EbE9GbnRXUVhyYl8xaS1VZFhWcGlfbE5nSTlWX0FjMHBwakk0ODlZdS1uZEFmbVR4WWd5TGYtWDNQSGloaTMwcU5ZME1kemJIUHhsMVRaWWUtODZWMFZjY1NUZHgwNm5yUTBxZDFtRmxBNnZIZUNtY2Y0N3hDNldWOFFj?oc=5",
+  "timestamp": 1798214543.8279917,
+  "published_ts": 1798210825.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTThZUUhfWkxXUE9HekdPckNmS1hlc2NWc1V4a2xjZXBUTWsxYWU4b2pjbUxQYkFqaHJYbnJtRG9IcjJPbVl6RXJtMC1nTm5uaFhUZg?oc=5",
+  "timestamp": 1798214543.8283184,
+  "published_ts": 1798213952.0
+ },
+ {
+  "coin": "DOGE",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Dogecoin Slumps 70% This Year Despite Spot ETF Debut, Digital Commodity Classification",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQYklJeGk3WDlDV1pRV2t0c0Q5Y2VSdkpENWJCcWVDbElzZDQycGwzYlFEUDF2SDcwWlg1Z2pmTmducC1MNTRJMUUyM0Z5QzhjMkc3Wg?oc=5",
+  "timestamp": 1798214544.4471223,
+  "published_ts": 1798211046.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Stages Strong Christmas Rally, Reclaims $50,000; Spot ETFs Draw $280 Million on Christmas Eve as Zcash Surges Over 12%",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByVHNsQXBfNWVxajFTREt5RDRUOEVGa3RJb2szYnIyVzJzdzRjdzlzUVJLVDZBZ2FuWHlwdVY4bXJ5OGRGTlB5WE9hRFRyR2paVTNHejRTV0poVnFSREhWZ2xtdzZnVkFNLXNZMXR6QW9xcjhoZGc?oc=5",
+  "timestamp": 1798214545.094208,
+  "published_ts": 1798211100.0
  }
 ]
