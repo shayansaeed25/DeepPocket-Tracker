@@ -1428,5 +1428,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByVHNsQXBfNWVxajFTREt5RDRUOEVGa3RJb2szYnIyVzJzdzRjdzlzUVJLVDZBZ2FuWHlwdVY4bXJ5OGRGTlB5WE9hRFRyR2paVTNHejRTV0poVnFSREhWZ2xtdzZnVkFNLXNZMXR6QW9xcjhoZGc?oc=5",
   "timestamp": 1798214545.094208,
   "published_ts": 1798211100.0
+ },
+ {
+  "coin": "XRP",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin\u2019s Christmas Comeback, Coinbase Security Breach, XRP\u2019s Quantum Push: Weekly Recap",
+  "link": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+  "timestamp": 1798216418.5970027,
+  "published_ts": 1798215780.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR0xEWFNOVmxxY3pHOTBMSS1LTUltdlUzZDFyTFNITk9YdDk4eUpQbk5lVWh3cWtMWGs5S2FUMUV6Ni02Z3ZWMkJEYWVQZjB5LXNBM084WGpnMWZXTjByNXhlMjdDRFppa3RuOGlUTnRfcno5NUpxOE5PbDlEbnRQTWpOcHJCMnVjQTBUMEY1Q0V0VWJwSVoyYkQ3S3NON2Y2Z3ViVjN6QjhhS196cDlVNG5LcDd1WkVodnE3N1RPaU1kNzZmRThNcWJKSkFoNE5B?oc=5",
+  "timestamp": 1798216420.3836715,
+  "published_ts": 1798215060.0
  }
 ]
