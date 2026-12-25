@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Erases All Spot ETF-Era Gains, Faces First Back-to-Back Annual Decline",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyYVlMc0xVQTVMcGUteW9wZFZHOVBNMmU1QUdVNlRKUWlPSlZPNDREbWNjVzlsQU1jQ1lZc0Nza0EyOUZ4bHZ5TE1GUTdncVBfTWVGNQ?oc=5",
-  "timestamp": 1797915767.2508373,
-  "published_ts": 1797912755.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5",
-  "timestamp": 1797915767.691273,
-  "published_ts": 1797874991.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs See $216.6 Million in Net Outflows, Reversing Course in a Day",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IamUtYVhuQ3hFT0JMNjZ6em1wR1hfQVpzQktTOHdLRzhmbUZBY3I1UkZpaDROWTBFbWl5RmtPOXpTZkszWjZ2cG9HQnlZZjN3ZEZqNg?oc=5",
-  "timestamp": 1797917851.2419183,
-  "published_ts": 1797916284.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
-  "timestamp": 1797919339.951744,
-  "published_ts": 1797907619.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin slides below $45,000 as ETF outflows continue",
@@ -1598,5 +1558,25 @@
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zT3pDVjEwNnd3SGV5ajU5OXkwbXp5Rlo3bFMtYUJINE1JQndGRHhDejd6bHhvUGFlLW9QSHhBdFN0bG03ZmoycFpvbldLM1VobWNaRUxiZUNWV2E0bExCLW1LYzUyRWlqRldwbEhR?oc=5",
   "timestamp": 1798174942.8668394,
   "published_ts": 1798172700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FYWlZVnVlV2FRUERCZU9XYnp3MzJfQlAyR1p4a1NYXzZvbW9NX1Rnak4xNzZTNEluek9CYUhQR2FGOXFMNVJ2X1pWUVhKWHNlOUZGVHVNbi1kWXYwV0VXRy1jWUNJS0hnNXB5Zg?oc=5",
+  "timestamp": 1798178541.1486306,
+  "published_ts": 1798178040.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs Post $281.71 Million in Net Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMjhockgzNFpjVnpsel9jWDBtWm5GdjJRRzdOY3pmWklELVlYemVCelRlVVQ0aXJ1ZjZZcXVkaldMc2JBb00zdFpvaTQ0bzc0Tmt2Nw?oc=5",
+  "timestamp": 1798178541.6896162,
+  "published_ts": 1798176776.0
  }
 ]
