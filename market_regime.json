@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798236146.2486382,
-  "score": 6.4,
+  "computed_at": 1798237778.5487344,
+  "score": 6.1,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -10.0,
-      "note": "103 headlines · 15 bullish / 12 bearish",
+      "score": -15.4,
+      "note": "101 headlines · 14 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -13.8,
-      "note": "mcap -0.9% 24h · BTC dom 54.5%",
+      "score": -5.3,
+      "note": "mcap -0.4% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 9.9,
-      "note": "funding +0.0021% · taker buy 52.3%",
+      "note": "funding +0.0027% · taker buy 52.3%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing",
+      "impact": "Bearish"
+    },
     {
       "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 b",
       "impact": "Bearish"
     },
     {
       "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin ETF Outflows, Prediction Market Boom Among Five Crypto Shifts for 2026",
       "impact": "Bearish"
     }
   ],

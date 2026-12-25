@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Recovers to $46,600, but Spot ETF Outflows Raise Questions About Durability of Rebound",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tUndzUU16bFZ5SWhGU1pQOWhHRjEwaVMya3F5cWFPNklmM3hfek1UOXNuVDBSQ09ILWJ4Rkt1am5ZSDJnU0ROU3g2YWdYbVY3OTdET01faldlQVN6TVl5WmNIelBTVDl2MWZRaF9sdTBBU1NZWlE?oc=5",
-  "timestamp": 1797976942.2454593,
-  "published_ts": 1797972900.0
- },
- {
-  "coin": "BTC",
   "category": "Listing",
   "impact": "Bullish",
   "severity": "HIGH",
