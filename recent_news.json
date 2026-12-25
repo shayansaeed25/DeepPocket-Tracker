@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-  "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1797901339.5716588,
-  "published_ts": 1797899154.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0xQd3hlVmxWYlVRbS1abXhlN0hzbjdpWFlVT1RHQXRfUl94Wmh2UXl0dGlnbHVSZEJsNFN5LU4waFZuNVhfREkyc2lQRDljdUY3R005cGtYMFk3RkdxZjVxX2ZZZTBiTW5TWG5rcm1FV3BxRGdzVTJ6SGd5SmVnUlRMZDgzUQ?oc=5",
-  "timestamp": 1797901341.1979988,
-  "published_ts": 1797896404.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",

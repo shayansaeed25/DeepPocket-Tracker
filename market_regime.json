@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798156959.8685658,
-  "score": 13.5,
+  "computed_at": 1798160549.2366965,
+  "score": 13.1,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 37.9,
-      "note": "1h ↑ RSI 64 · 4h ↑ RSI 64 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 38.3,
+      "note": "1h ↑ RSI 65 · 4h ↑ RSI 64 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 10.9,
-      "note": "118 headlines · 17 bullish / 10 bearish",
+      "score": 8.5,
+      "note": "120 headlines · 17 bullish / 11 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": 9.0,
-      "note": "mcap +0.6% 24h · BTC dom 54.4%",
+      "score": 7.1,
+      "note": "mcap +0.5% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 10.1,
-      "note": "funding +0.0022% · taker buy 52.4%",
+      "score": 11.8,
+      "note": "funding +0.0029% · taker buy 52.9%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
-      "impact": "Bearish"
+      "title": "Bitcoin bear market persists despite institutional inflows: Seven themes from crypto in 2026",
+      "impact": "Bullish"
     },
     {
-      "title": "Bitcoin Price Prediction: Is the Christmas Rally the Beginning of a Recovery?",
-      "impact": "Bullish"
+      "title": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798142550.3803065,
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 75.6,
+    "score": 78.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 64.0,
-    "btc_3h_return_pct": 1.28,
+    "btc_1h_rsi": 65.3,
+    "btc_3h_return_pct": 1.53,
     "btc_4h_rsi": 64.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
