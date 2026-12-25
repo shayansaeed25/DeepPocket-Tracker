@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "IBIT Price Forecast \u2014 NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUpHN2Rhb1o3Z04yblNJWDRBUXBHVWMxUGhOcThOTmJrdS1PMUtucUttTnBaMTlTREgwWE9ZWXNXUF8tRkZmWkFmRFA1NlBmSk5nVW13NWdVcjZKa3RZV0tKYXl3RzhGY3dQYUpwcWdMMXlJTFdVaXhGNWlNRDRqenhBcEN0LXdIdUZUY3pXaGJEWVZ4LVVUOWlmNEw5M2FYS1JaNnpaSU1WU1h6VW95NFBiV2tmRTZs?oc=5",
-  "timestamp": 1797976941.6237178,
-  "published_ts": 1797974975.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "Bitcoin Recovers to $46,600, but Spot ETF Outflows Raise Questions About Durability of Rebound",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tUndzUU16bFZ5SWhGU1pQOWhHRjEwaVMya3F5cWFPNklmM3hfek1UOXNuVDBSQ09ILWJ4Rkt1am5ZSDJnU0ROU3g2YWdYbVY3OTdET01faldlQVN6TVl5WmNIelBTVDl2MWZRaF9sdTBBU1NZWlE?oc=5",
   "timestamp": 1797976942.2454593,
@@ -1398,5 +1388,15 @@
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTnRNd0xrZFNCYzczeXF2QjVHNDMtUjZzbDV0T1ZjNF9GNHl5OEZFRFVxSGU3cTk3d3hqS2Nvb1NPVnVmWVY5RDNlR290dFA5YmhRSklSSUQ1UQ?oc=5",
   "timestamp": 1798234610.3664155,
   "published_ts": 1798215537.0
+ },
+ {
+  "coin": "ETH",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+  "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798236139.1364985,
+  "published_ts": 1798235446.0
  }
 ]
