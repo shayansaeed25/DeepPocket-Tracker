@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798196547.352999,
-  "score": 16.8,
-  "label": "BULLISH",
+  "computed_at": 1798200165.1128376,
+  "score": 12.3,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 42.0,
-      "note": "1h ↑ RSI 75 · 4h ↑ RSI 67 · 1d ↓ RSI 47 · 7d +9.7%",
+      "score": 42.3,
+      "note": "1h ↑ RSI 73 · 4h ↑ RSI 69 · 1d ↓ RSI 47 · 7d +9.7%",
       "weight": 0.3
     },
     "news": {
-      "score": 20.8,
-      "note": "109 headlines · 21 bullish / 9 bearish",
+      "score": 10.9,
+      "note": "110 headlines · 19 bullish / 12 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": 5.7,
-      "note": "mcap +0.4% 24h · BTC dom 54.7%",
+      "score": -18.9,
+      "note": "mcap -1.3% 24h · BTC dom 55.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 13.8,
-      "note": "funding +0.0027% · taker buy 53.6%",
+      "score": 13.1,
+      "note": "funding +0.0021% · taker buy 53.4%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
+      "impact": "Bearish"
+    },
     {
       "title": "Crypto ETFs Attract $326.7 Million in Christmas Eve Inflows as Bitcoin Leads Recovery",
       "impact": "Bullish"
@@ -48,14 +52,10 @@
     {
       "title": "Bitcoin crashed, but these 3 crypto projects made billions",
       "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798192457.902313,
-  "last_report_label": "BULLISH",
+  "last_report_ts": 1798200167.5948231,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
     "day_bps": 0.0,
@@ -63,12 +63,12 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 87.6,
+    "score": 82.1,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 75.2,
-    "btc_3h_return_pct": 1.17,
-    "btc_4h_rsi": 66.8,
+    "btc_1h_rsi": 73.0,
+    "btc_3h_return_pct": 0.55,
+    "btc_4h_rsi": 69.0,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
