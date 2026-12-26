@@ -1,76 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Two fund giants accounted for nearly 90% of Monday\u2019s gross Bitcoin ETF outflows. What it means if your fun",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOEQzM0tHbGZWblY2Y0pwOHN4MWFxSEJGNUYxQVpiVkIyOE5OVU92TXhUVHMwdzBlbl9FM0hkV0Y5aVBrTC1ZYXpQaEFBOVN6djNyWXFiS3ZYN3hCMEF0WVhvOXZLN3dta09DdDBfTHk0ekR5eWFoMG5vaHJmSFhVT1M4YS1XWHkySUQ5VFhXNWdTcWgzWXQ0SzFUUThJRzB3Qk1hZzNIZTRwV3Z2aFNnR2I3ak5IVXhYTVNramp6N1JpWWVlVkdSUUFPVkNjY0tWVXd1U3ZRQVBDS1YwZ1p1VWRRZ05GUU90YzFJMktZVGZkbEdsMXNnbDVTM2hGWUxMdFJUMFFPdUNjcUFDYWNDckp3cVZoWTjSAZwCQVVfeXFMT0hkdW9kelRKUlZDX0NZWXBQNXNPU3ZoYThfZ244WE1NTjlnVEYxMExqRm5DTFhwTkF2R1lOVWVaMWI2TFlwR1FqRnFhdXlib0c3bTBmdUdUa0oxcWNDU1Y4eHp5elZJTzRVR1Z5NngwOUFGVGt2V0NNNGU1cjNTZGhTTHdUcDlRU1pNX2NnZnJzTkVLWnlXc1cyWFl5ZTlFcW5hektuZFFUMV9POXNTeFEwM1FRaXYybmFxQnNaR3VzSUJ2RWpGbmxPS3dKeERORGQtNzNCdkJqVTR1bE9ONnBnVW9XdGhfd1U5VHU0eFJYZVpZeVpzeVBmY0pWTG5YaFpGN3pwTktiNGxITExqSTlCWElVbnVOc0Y0anA?oc=5",
-  "timestamp": 1798034563.082826,
-  "published_ts": 1798033573.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "BTC/USD Signal: Bitcoin Forms Bearish Pennant Pattern As ETF Outflows Rise - TalkMarkets",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85VGZmQ2JvQ3pUSldBaVRPb2xsVlViTi1XOTNIUG5HRjJKRjdONE9XeW5DQnlja0VBZjlv?oc=5",
-  "timestamp": 1798034563.7583032,
-  "published_ts": 1798029600.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom?",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUNSLWxxemwxYXM0SWdaVkJGWW5ybFQ5N2pPMjR0c1U2VTRXeWI1RUJ0ZlM2eHEtczgyb21mTjNsNnRuYjRBZjhHSVhmU3hYOUI3ZGVYeWlzd255b2NYUTcyb0NBRTVCOXZQaVNxc0R2SGFBX0hhN1ltSkFBeEdjT25ibmVGVnM1YzRlQl9iRmJocDB0eXdjZUd0Uk5UemtPeHhUR2VYd0dyQQ?oc=5",
-  "timestamp": 1798034565.8179765,
-  "published_ts": 1798032602.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs are on track for their first year of net outflows",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3NCT0I0SGdYa2taZ3pJX0ZvcFpuUEdOb2JSTmNpQjIxeW9HQjZNTDNuME5vT1gyd09FMzFOaXVUQzByQTF1ZkRYT2M4T0hpMFJYVHpIdlRIV1VGQUxvLW5adC1IV01tcklocHVZM2lJMWNLN2sxQzNlQjBHczl4LUtnX3BGUjRvQTNQTVZRMUZ0cHkzNGlJUGtVWXRCODhwQXdWbENxT05LYjRCMmc?oc=5",
-  "timestamp": 1798038142.3054972,
-  "published_ts": 1798034453.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve gets set for a bumpy 2027",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRaSU1yWDRyVHZpdW45OExWZmRrWmoxdy16cWw2NUd2VWVrS0JLa3dLTENqRG50YV9WX1YtM2pnMVpWQ2pJR3QyYUxBdXpMY1FyMlFlcUJhZ3N2Q00tMkpOYWR4ZE0xdnVMQkVzamxua1JYbUdqVUpoa1Uwd1BtYzI5QlRVeFczN2pxMnBtV2lLRUxQR2FDdGFZWl9xLVlWa0k0cGZkYWV4YkY1?oc=5",
-  "timestamp": 1798038144.438469,
-  "published_ts": 1798024088.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Breaking: US core PCE inflation rises to 3.4% YoY in November, as expected",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
-  "timestamp": 1798038144.4387102,
-  "published_ts": 1798033085.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzBySEhEeUtWdzlYRnFkbm5aN25ZMlVFSHUwN25EMVh3QkJVcl9weHBQamU1bGRZNVhYQTNHa0FicTUwYjhqTnZ5a1E0d3hVVTNlMnVmUF9QdEVvWUdUZURuX0ZHM2cwNDA4dXlvdkNfczAxZ3QyemdoT2RRcVJuTDZjM1k4NDRkSFJXZmNpUnAxRGdITDRjWWczWkdySHMteF9EMmFpMnhYWUJhUXB2cA?oc=5",
-  "timestamp": 1798038144.956767,
-  "published_ts": 1798035982.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1388,5 +1318,15 @@
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
   "timestamp": 1798293743.4304821,
   "published_ts": 1798210605.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
+  "timestamp": 1798297343.7632122,
+  "published_ts": 1798294570.0
  }
 ]
