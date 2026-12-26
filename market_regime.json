@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798311745.817398,
-  "score": 0.8,
+  "computed_at": 1798315240.9820824,
+  "score": 1.7,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 33.4,
-      "note": "1h ↑ RSI 56 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 32.8,
+      "note": "1h ↑ RSI 53 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -2.5,
-      "note": "102 headlines · 15 bullish / 14 bearish",
+      "score": 5.3,
+      "note": "103 headlines · 16 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -60.9,
-      "note": "mcap -4.1% 24h · BTC dom 55.4%",
+      "score": -65.9,
+      "note": "mcap -4.4% 24h · BTC dom 55.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -2.7,
-      "note": "funding +0.0008% · taker buy 48.1%",
+      "score": -2.4,
+      "note": "funding +0.0007% · taker buy 48.2%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
+      "impact": "Bullish"
+    },
     {
       "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks?",
       "impact": "Bearish"
     },
     {
       "title": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Hyperliquid Price Eyes Breakout as HYPE ETFs Extend Four-Week Inflow Streak",
       "impact": "Bullish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 52.7,
+    "score": 46.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.4,
-    "btc_3h_return_pct": 0.51,
-    "btc_4h_rsi": 58.6,
+    "btc_1h_rsi": 53.0,
+    "btc_3h_return_pct": 0.29,
+    "btc_4h_rsi": 59.4,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
