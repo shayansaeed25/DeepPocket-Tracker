@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Coils in $41K-$51K Triangle as Leverage Builds and ETF Outflows Persist",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsU1hxc0ZtaUZaa2N1TzIzTHBQVWNjZ1VyZU5YeGtsSzhKNnIxc3NCODRqUk9FZ0cxZUtyMEtfdmVxNUFveS1vUUtGQV9KYzVxOG5FcDlhNnBBR0Rnb3c3MXdnM1BTZzNSMkFuSTA2NUpFUWNxSGc?oc=5",
-  "timestamp": 1797994943.8172028,
-  "published_ts": 1797990900.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
