@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-  "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1798048943.8098245,
-  "published_ts": 1798047618.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ProShares Bitcoin ETF declares monthly distribution of $0.0313",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDFqSllKOGJrazA3VVNTMkt3UHFnZGtrb0poVkxFMHRuZUg2dEZlakVtT29vMkF6T1NpTUhGZGNlWG9OdGZ1bXM4MTFab2RKS1U5TjA4ZFNWY2FUT0J5TGx6RWRSeVVqdGNRWmh4U3ZnektlRThXQkk1Zi1NdlFDei1ZRkdoS2lOMVNEVXJJaWV0T2ZMRll6OE0xdjRMZkdOSTh2U25Bc2tUY0JaTmtlMjRwS2RTaHhYLTRGeGVOQkZCdw?oc=5",
-  "timestamp": 1798048945.5269172,
-  "published_ts": 1798045610.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($46,684) $51,100 Upside Target on Quantum Relief and $77M ETF Outflow",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0Y3NHRpSmhNZEhNRm9fZEItUzNvbHhtR1JQYWx3Qk1vLWdfU29XZVlNTWtfRURINTRJdVZTajRFSzREQThlSklCTEN6eEF6X0ZKeGg3aS1HajJFMGp0d3lKSGpUanZmSE1IUl9DdDh1eTVnUEZOd0syT0xmbWZQZkp2REVHVFBHZV9JQUdnWTZVbGFfTnA0Q1RQdFRoMzJqbDZDcmNObHN1N0Zo?oc=5",
-  "timestamp": 1798048945.5273736,
-  "published_ts": 1798046771.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Crypto Market Stays Cautious as US PCE Inflation Soars to 3.8% in November",
@@ -1248,5 +1218,45 @@
   "link": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
   "timestamp": 1798304551.0046725,
   "published_ts": 1798303534.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Price Analysis: Apparent Demand Just Surged",
+  "link": "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/",
+  "timestamp": 1798308142.8634932,
+  "published_ts": 1798304372.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
+  "timestamp": 1798308144.1634529,
+  "published_ts": 1798302900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs head for first year of outflows: $7.45B",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWhnNXhlbHJCUjFOQkF3QTdMUUVBZ09ZRW80QjhKSG84dzFGdk5UTWVJdVo5WlBrZXhQV09OeV9lTGluZGQ2ZDF1dXI4RWlVUXRCcnRDUUVucWZCVGhhanRiNFZWY1dseFczSmktMmI1emtxSmQ1ejEybS1nZHlZWHhIcmt1Zw?oc=5",
+  "timestamp": 1798308144.1637566,
+  "published_ts": 1798302590.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks?",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVZLZW5uUFE3Qk90V3AyalJXbU4yRGZHVzlTYzBuZnBvbHVaMWN1YXhVT0phVkloT0NRdThwcEI1T2V3VXZPVWVlNnJta2QxU05ZTlA2R1IxTC1IVUFCTHNYWFd0RVdVeHZiQXg3SnJaYmczaVZYYU5NNlY3cUJSR0E1UHFjdmRaSm5qYlpwTEc?oc=5",
+  "timestamp": 1798308145.1181479,
+  "published_ts": 1798305545.0
  }
 ]

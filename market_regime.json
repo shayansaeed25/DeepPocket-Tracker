@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798304586.793309,
-  "score": -0.1,
+  "computed_at": 1798308150.7954762,
+  "score": -2.9,
   "label": "NEUTRAL",
-  "coverage": 0.8,
+  "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 31.8,
-      "note": "1h ↑ RSI 50 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 32.0,
+      "note": "1h ↑ RSI 51 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": null,
-      "note": "not enough headlines",
+      "score": -13.8,
+      "note": "105 headlines · 14 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,17 +30,30 @@
       "weight": 0.1
     },
     "global": {
-      "score": -68.5,
-      "note": "mcap -4.6% 24h · BTC dom 55.3%",
+      "score": -70.2,
+      "note": "mcap -4.7% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.4,
-      "note": "funding +0.0012% · taker buy 47.5%",
+      "score": -4.3,
+      "note": "funding +0.0004% · taker buy 47.6%",
       "weight": 0.1
     }
   },
-  "headlines": [],
+  "headlines": [
+    {
+      "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Hyperliquid Price Eyes Breakout as HYPE ETFs Extend Four-Week Inflow Streak",
+      "impact": "Bullish"
+    }
+  ],
   "last_report_ts": 1798300914.2975965,
   "last_report_label": "NEUTRAL",
   "us10y": {
@@ -50,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 36.6,
+    "score": 41.0,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 50.3,
-    "btc_3h_return_pct": -0.19,
+    "btc_1h_rsi": 51.0,
+    "btc_3h_return_pct": 0.12,
     "btc_4h_rsi": 58.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,
