@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798300910.7595096,
-  "score": -3.0,
+  "computed_at": 1798304586.793309,
+  "score": -0.1,
   "label": "NEUTRAL",
-  "coverage": 1.0,
+  "coverage": 0.8,
   "components": {
     "btc_momentum": {
-      "score": 31.9,
-      "note": "1h ↑ RSI 51 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 31.8,
+      "note": "1h ↑ RSI 50 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -14.5,
-      "note": "68 headlines · 3 bullish / 6 bearish",
+      "score": null,
+      "note": "not enough headlines",
       "weight": 0.2
     },
     "macro": {
@@ -30,30 +30,17 @@
       "weight": 0.1
     },
     "global": {
-      "score": -69.3,
+      "score": -68.5,
       "note": "mcap -4.6% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -3.9,
-      "note": "funding +0.0013% · taker buy 47.7%",
+      "score": -4.4,
+      "note": "funding +0.0012% · taker buy 47.5%",
       "weight": 0.1
     }
   },
-  "headlines": [
-    {
-      "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery",
-      "impact": "Bullish"
-    },
-    {
-      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
-      "impact": "Bearish"
-    }
-  ],
+  "headlines": [],
   "last_report_ts": 1798300914.2975965,
   "last_report_label": "NEUTRAL",
   "us10y": {
@@ -63,11 +50,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 42.1,
+    "score": 36.6,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 50.7,
-    "btc_3h_return_pct": 0.24,
+    "btc_1h_rsi": 50.3,
+    "btc_3h_return_pct": -0.19,
     "btc_4h_rsi": 58.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,
