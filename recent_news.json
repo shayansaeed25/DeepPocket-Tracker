@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBudGxzSFFBbU1CVGR1ZXpfT1VDa0VwMmVyUHlZZWZlNnI5UFE0YW9IOFlpamFfWFRrdXdfZDVJVm93WGVtSUZsckFjbjF6WU9pbXdfb3NEMjA2X3JoOUE?oc=5",
-  "timestamp": 1797988957.2757335,
-  "published_ts": 1797982061.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0ppbXhNRl9vbGtkbTE2b1ByVmExNUpIQlhfMHRPSlVqaFNZNXhvNnRkbGlmSDVyNTdOaXVSdzFkNkc2NFJOYzJLUmNPczNUaVdMMjE5RkplR2REUHpMRWtRMUo2MFU0VVFtSndVYjY5Z0FSVHo2QjFvSURja25Na3RpMVFzVXEtX3R0dUZDRVVWOGFuSnZiaC13UFFTZHlfc3VKVW85TjdpVkdXaEZLUjdn?oc=5",
-  "timestamp": 1797988957.275933,
-  "published_ts": 1797988200.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
   "title": "Bitcoin Coils in $41K-$51K Triangle as Leverage Builds and ETF Outflows Persist",
