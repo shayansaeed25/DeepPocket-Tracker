@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798286549.4281456,
-  "score": -3.0,
+  "computed_at": 1798290151.2360919,
+  "score": -3.2,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 31.2,
-      "note": "1h ↑ RSI 49 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 31.0,
+      "note": "1h ↑ RSI 48 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -11.7,
-      "note": "116 headlines · 12 bullish / 16 bearish",
+      "score": -2.3,
+      "note": "119 headlines · 15 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -69.8,
-      "note": "mcap -4.7% 24h · BTC dom 55.3%",
+      "score": -91.5,
+      "note": "mcap -6.1% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -7.1,
-      "note": "funding -0.0007% · taker buy 46.6%",
+      "score": -6.0,
+      "note": "funding +0.0002% · taker buy 47.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "Hyperliquid Price Eyes Breakout as HYPE ETFs Extend Four-Week Inflow Streak",
+      "impact": "Bullish"
+    },
+    {
       "title": "Are Bitcoin & Ethereum Preparing For Another Crash?",
       "impact": "Bearish"
     },
     {
-      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows",
+      "title": "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery",
       "impact": "Bullish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 0.6,
+    "score": 6.6,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 48.8,
-    "btc_3h_return_pct": 0.29,
+    "btc_1h_rsi": 48.3,
+    "btc_3h_return_pct": 0.84,
     "btc_4h_rsi": 58.0,
     "btc_4h_above_ema20": true,
     "veto_short": false,
