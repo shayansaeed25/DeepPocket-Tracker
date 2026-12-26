@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798318948.804527,
-  "score": 2.9,
+  "computed_at": 1798322547.8927882,
+  "score": 2.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 32.4,
-      "note": "1h ↑ RSI 52 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 31.0,
+      "note": "1h ↑ RSI 46 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": 11.4,
-      "note": "101 headlines · 18 bullish / 14 bearish",
+      "score": 15.7,
+      "note": "101 headlines · 18 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -66.7,
-      "note": "mcap -4.4% 24h · BTC dom 55.3%",
+      "score": -70.3,
+      "note": "mcap -4.7% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.3,
-      "note": "funding -0.0001% · taker buy 48.6%",
+      "score": -2.4,
+      "note": "funding -0.0006% · taker buy 48.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
+      "title": "3 US Homebuilder Stocks In Focus As Rate Cuts Stay Uncertain",
       "impact": "Bullish"
     },
     {
-      "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks?",
-      "impact": "Bearish"
+      "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
+      "impact": "Bullish"
     },
     {
       "title": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns",
       "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798300914.2975965,
+  "last_report_ts": 1798322550.9880095,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
@@ -63,14 +63,14 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 42.3,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 51.5,
-    "btc_3h_return_pct": 0.11,
+    "score": -14.6,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 46.2,
+    "btc_3h_return_pct": -0.83,
     "btc_4h_rsi": 59.4,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
+    "veto_short": false,
     "veto_long": false
   },
   "fear_greed_value": 15
