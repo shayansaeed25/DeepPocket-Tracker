@@ -1388,5 +1388,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5",
   "timestamp": 1798243357.5305955,
   "published_ts": 1798239300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF (BITO) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclNPWlBGN2VVRjhISVNDRTAtcW5DbkRqYW9FUVo1ekQ2T0tQNUQ3R3hoSnZKSF81RmZPQWJLdFd1dmlyVHBsR3JJODRVSm9ETjRmT1N5ZFE2cnRoZWx5REFrNEZWeHd4ZW9HNk4wSGhfcnM2RGtDejVDYXVuYlhRWGN6MW8xbmN5X2Q2TE85SEVVQQ?oc=5",
+  "timestamp": 1798246963.8316839,
+  "published_ts": 1798230149.0
  }
 ]
