@@ -1,56 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDZoTmhCb29NYVlTSUF1YjJVOTdJTER1b2dwZGM3MF9sZm1GRjZvU2tvcWNURTVHbjBYWE5SSERkaWJLQTVmdGlrbWtpZ0FuZFdHSkNPczJkUFZsZ0xPRXZMZFJ4TTJad1U5NVVWMWE5ek12MjlUeHRDV0FBZWJjdWVVQ1htMUgxZ2RBTUprbWMtTGZhTXlxZDRfWVQzbzJfam1KTVEycjVUUEdQSDdwV1V2VDM?oc=5",
-  "timestamp": 1798023743.095087,
-  "published_ts": 1798021427.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs launches autocallable notes linked to Bitcoin ETF",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXpBVzE4Q2o3dVdfdlBwMXFJOVB6ZUhqcHMtYi1EOXdWU2VocmJtM2I2dk5kZHNOMnhzdzBnNGdxOUxveVlqNHV5MGNXUTU4bXlSYUxnNGlQb1hxd25jZ1BqdVBGSTJ3TElYbmlSVHdHcnlKWlNwNWQ1UHhWdlVOTllaSVlJOURqbmtnVS1aTU9LRWh3RUJxLV9xYWFadGlXV1RPeWFjWE5VVnFU?oc=5",
-  "timestamp": 1798023743.605339,
-  "published_ts": 1798011551.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Extend Outflow Streak as Investors Withdraw $77 Million",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlZYMDZuZDlrVEVsODRyNDBuSkI4MGltS2U5ajRPY0pEQVQzYnB1eS1jLVcyN21TSzBWRk1GbmZfYmJFSHhfU29CR1BsTUo3YzlnMW5tLTFaZTBOVXFkZ2hIQk1BZVNLYjE1bUpkM09lWHdPMVgtaW4xWFN0Wko0a1ZSejFxcFVPVzJPOXBtZjF0ZWNhSWhBTFpFajI?oc=5",
-  "timestamp": 1798023743.6056304,
-  "published_ts": 1798017067.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Dow Jones futures gain ahead of November US PCE inflation data",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2hRSDZxNkdmaWtyZ2dTT09tSEtCUW9qVnppT0NrSEZ1X1lJZzdJWndGWERQSE9sLU5hUmoyYmRweWQ5eWgwM0pUNVh3UmhkVGF1MGY0LV8yaGFucVRQckhXSldQS2xuVUx1WDZqbzFDZnhPRGUzWHdGQVRudGVMODhoV2ZQeGdaQk1JMzV5WUhhVkQzYjJrVTF2YUNOOHoxQklCZUxJczg?oc=5",
-  "timestamp": 1798023744.5569983,
-  "published_ts": 1798016223.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Stock Market Today, Dec. 23: Markets Brace for November\u2019s PCE Inflation Report",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVY1X3RDeGxGZ01pSDktTXQ5aXI3SEtNSHB2dVJwS2RJYWVaelpqdDh2RjN6MldaQlBKMlJ6X0VUcWFBSmR3SzJEUGtxU3pIZkVpN1FibXFCbHN5c3ZEOTJjZlhLU0EzQ0VHUmFIUDZZRWc0ek5WTWF0QU40RlpQNUg0U2QtaVZodnBpakRHYXYzelloY3k0anZoa1Y1cEVNTmxjM0UxNA?oc=5",
-  "timestamp": 1798023744.5575092,
-  "published_ts": 1798022697.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1388,5 +1338,25 @@
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQjBGTmlUcDZCUnJUQ0dnM3p3cU5pZFFGVE9nSW4zek5xc05CY0Z4VnpvTzFDa2hBd1JiVHJSQlJsRzVvaE1TODc1ODFpbmRjOHZlY2l2WUU3RFhjRERqQzIwMHIwTXRBMTV1b1U1NmVKbFRLUGFRb2t1cWZYTW1VclJkRC1oSGdTWFRCd0NSZWpPYVJiT0R5OGNHaTN4enNwRWZYVEliSmFQWEkwb2RXby1nWTJwNGdmemV1Mi1felpDM2l2LTdybE9sZw?oc=5",
   "timestamp": 1798277210.9144654,
   "published_ts": 1798275674.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5",
+  "timestamp": 1798282943.9363024,
+  "published_ts": 1798281293.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGVKMFZ5bVZvLTkxakRkR1haR0NLUEZwQWhCWG9Wc0Y0cEhYcG1acDlLM1FtbnJaZTZlRXlmN2x5LWwwRHh3c0JSR3RqRnUyX25iSmRvaFl3VkRzQWVlWVdiNEpXS0FKb2syNmdyTHNqZVlkMVFYaGpUazREWVlnOGtadEoxc1RVWEQ2X0JBNTBWd0dXZWNLUHYySGRjNS1OVnFZbFlvMjVOVU83OFNORTltcw?oc=5",
+  "timestamp": 1798282944.4251661,
+  "published_ts": 1798281938.0
  }
 ]

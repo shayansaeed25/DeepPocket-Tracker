@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798279350.0130475,
-  "score": -12.2,
+  "computed_at": 1798282949.8344293,
+  "score": -6.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 15.1,
-      "note": "1h ↓ RSI 39 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 31.6,
+      "note": "1h ↑ RSI 51 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -23.7,
-      "note": "112 headlines · 12 bullish / 18 bearish",
+      "score": -18.9,
+      "note": "115 headlines · 14 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -92.1,
-      "note": "mcap -6.1% 24h · BTC dom 55.2%",
+      "score": -90.9,
+      "note": "mcap -6.1% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.6,
-      "note": "funding -0.0017% · taker buy 47.5%",
+      "score": -6.0,
+      "note": "funding -0.0008% · taker buy 47.0%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
       "impact": "Bearish"
     },
     {
@@ -63,14 +63,14 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -18.5,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.1,
-    "btc_3h_return_pct": -0.26,
+    "score": 42.4,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 50.7,
+    "btc_3h_return_pct": 0.32,
     "btc_4h_rsi": 57.7,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 15
