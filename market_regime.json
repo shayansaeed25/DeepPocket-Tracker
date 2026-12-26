@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798308150.7954762,
-  "score": -2.9,
+  "computed_at": 1798311745.817398,
+  "score": 0.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 32.0,
-      "note": "1h ↑ RSI 51 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 33.4,
+      "note": "1h ↑ RSI 56 · 4h ↑ RSI 59 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.8,
-      "note": "105 headlines · 14 bullish / 17 bearish",
+      "score": -2.5,
+      "note": "102 headlines · 15 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -70.2,
-      "note": "mcap -4.7% 24h · BTC dom 55.3%",
+      "score": -60.9,
+      "note": "mcap -4.1% 24h · BTC dom 55.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.3,
-      "note": "funding +0.0004% · taker buy 47.6%",
+      "score": -2.7,
+      "note": "funding +0.0008% · taker buy 48.1%",
       "weight": 0.1
     }
   },
@@ -46,8 +46,8 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
-      "impact": "Bearish"
+      "title": "Bitcoin’s Institutional Adoption Raises Decentralization Concerns",
+      "impact": "Bullish"
     },
     {
       "title": "Hyperliquid Price Eyes Breakout as HYPE ETFs Extend Four-Week Inflow Streak",
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 41.0,
+    "score": 52.7,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 51.0,
-    "btc_3h_return_pct": 0.12,
+    "btc_1h_rsi": 56.4,
+    "btc_3h_return_pct": 0.51,
     "btc_4h_rsi": 58.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,

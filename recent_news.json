@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Crypto Market Stays Cautious as US PCE Inflation Soars to 3.8% in November",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3QzVXhDTk13dkxkbERMTXRzZ1BUSjI0aTJmNGRsRS1QOFI5SnBhb19kdTg2T2p5bUhuZDZGZzhnZ2xhd1dwN2JqYmx3Zkt1RFh2ZWlkUXV3VUNEZW1BSEJQTzRiUmduTWdTWG45MndNeGxOOC1PNFRRM1VoWDV2dUJKLXdVZlpIRloxTVdwcnRQcFV6SjlFeTAyS2dTend6R1k5Z0tVVVRsN01UNVZr?oc=5",
-  "timestamp": 1798048946.905781,
-  "published_ts": 1798041440.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1258,5 +1248,15 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVZLZW5uUFE3Qk90V3AyalJXbU4yRGZHVzlTYzBuZnBvbHVaMWN1YXhVT0phVkloT0NRdThwcEI1T2V3VXZPVWVlNnJta2QxU05ZTlA2R1IxTC1IVUFCTHNYWFd0RVdVeHZiQXg3SnJaYmczaVZYYU5NNlY3cUJSR0E1UHFjdmRaSm5qYlpwTEc?oc=5",
   "timestamp": 1798308145.1181479,
   "published_ts": 1798305545.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum rises with institutional ETF outflows in focus and shifting investor demand",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRjBMTEZOZ0c0WkpuTFFtamZpOWNsZE1pWE5vLWRGQzFmNi1rNXpWZ3N3MWVzV1JCT0RFam50MDVNTTUwYXFJNnNrOUowdlhwakQzM1F0SXZXVnZXTVhxdVpfSXlTQTY4VUkxYnA4RC02NlVFV1gwWkRBcF9TRktlVGlNSm5QUHF6TzhORjc2MXllUEtqLVRYeFBQSTY?oc=5",
+  "timestamp": 1798311739.8181512,
+  "published_ts": 1798308331.0
  }
 ]
