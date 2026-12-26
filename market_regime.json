@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798272149.9896905,
-  "score": -3.0,
+  "computed_at": 1798275748.4424357,
+  "score": -4.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 30.3,
-      "note": "1h ↑ RSI 46 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 29.9,
+      "note": "1h ↑ RSI 44 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -8.9,
-      "note": "107 headlines · 13 bullish / 13 bearish",
+      "score": -10.4,
+      "note": "109 headlines · 12 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -78.0,
-      "note": "mcap -5.2% 24h · BTC dom 55.3%",
+      "score": -82.6,
+      "note": "mcap -5.5% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -1.9,
-      "note": "funding -0.0011% · taker buy 48.4%",
+      "score": -3.0,
+      "note": "funding -0.0019% · taker buy 48.0%",
       "weight": 0.1
     }
   },
@@ -46,15 +46,15 @@
       "impact": "Bearish"
     },
     {
-      "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
+      "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year.",
       "impact": "Bearish"
     },
     {
-      "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing",
-      "impact": "Bearish"
+      "title": "Crypto ETFs draw $51M as Christmas Eve inflows rescue Bitcoin funds",
+      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798250557.1949022,
+  "last_report_ts": 1798275751.4446325,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -3.0,
+    "score": -5.3,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.1,
-    "btc_3h_return_pct": 0.29,
+    "btc_1h_rsi": 44.4,
+    "btc_3h_return_pct": 0.28,
     "btc_4h_rsi": 57.7,
     "btc_4h_above_ema20": true,
     "veto_short": false,
