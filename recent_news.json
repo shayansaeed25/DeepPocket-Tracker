@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Downside Risk to the Stock Market and Consumption",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUS10ZU1nQ1NValYzbl9DUW5RZ0Vuc0pFNlNwYVJfaXdGRTNSZnREbFpCTFd0WUJvRUhuUTZCWGE5S3liSDZBZEZuVTNoYThRWmNZUkdZNHQ4S2ttSVNHTEZwOEdXcHZpbjQ5c1hISTVINHZGT293aVF2NjhPNnd5WVowVXFkNVJ4c0ZDem9XeWRhLXBlSzNQTTFHWXJVMzBiU20tQUZGRzgwMVVNYVpmdnBfczVXWkVoYUctZEhDWlY2WF9FTUNlbUU3QVA?oc=5",
-  "timestamp": 1798002145.150434,
-  "published_ts": 1797984000.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5",
-  "timestamp": 1798002145.1509314,
-  "published_ts": 1797995465.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs See $77.42 Million in Net Outflows, Extending Two-Day Streak",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HMlNDbzJCYUk3eW1MbzRYcVNINVgzSGFDNnpzVGNSWlpCeVlhaUxXNjBJTWNJbkpjYXFRaldHUEhMLTNZb0FHZmdRYzNmeWVxQjFmRA?oc=5",
-  "timestamp": 1798005745.3212078,
-  "published_ts": 1798002742.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1388,5 +1358,35 @@
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWXdNNV9NU2tQbW1WaF9rdjk4TDVaTEY4VUtZeG92X0pmcVVtT2c4ZDFGQnFJLWxtcnRHb2NGRGtCY2JuNmVOd2twVmVDc3N4NmpTQTZDY2tTSy0tVmRERVpXZWE?oc=5",
   "timestamp": 1798253163.1074789,
   "published_ts": 1798238040.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin spot ETFs log $282 million in net inflows on Christmas Eve",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KdzFpVl8zdGVaSERuam9jZkhwV0NqOGJ6NkJnQ0g3RXlFRk1QV3NjNGUyQjJiVHN2R000cXNSSnhTVEpaaG9UdUFwM2NYZUpvNENKOHd2emg?oc=5",
+  "timestamp": 1798264944.421894,
+  "published_ts": 1798216238.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve raises interest rates, citing persistent inflation",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+  "timestamp": 1798264945.5503163,
+  "published_ts": 1798259523.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGZoalZRU3c5MnZ4SjVPdlFfenI1dHBHVmpRQVhRRXBMSkJncGh1SVhxcm13T3dsLXdpZ1hfcVRDYUZJOUxUSkpWeUE1VENwTXc5VTlmRy1SZElkcVhlQVR6VDI4UXpKUUtjaUJsSkRJWkdGcEZHRmtwb25GUDdsWHl3dmFDWS1ZWFlRc1RmaEpHdE10V2Q1ZDRTVFFCVXdxdFB4MFZpN05DakdPRlpiRGlyMVR0NFVfNlhKTm02emhrMHpDTEF3d29YSUw3OE9fcUlj?oc=5",
+  "timestamp": 1798264945.5506916,
+  "published_ts": 1798243938.0
  }
 ]
