@@ -3,26 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHk4ZW1VQlgybDF0cFVjb2FtSDctNms2Rl9TYnp1MW56RUhJVnROblN0clRGU0xIODlEQXkxVzgzUzVmZ29RTjRXbzgzLVJaVXMxVkhpQmRIRXMyUWd5Ny1SVHVVeXdQcmhQOXZGN3U0Z3lCeEFEMEdkTjVPckdsYjhHUVRSc1BGLVloVzBtY2pIcnZETlhqcDl1czRCUVVNNURUM3paUV9sN29fM1owUklScW1EQ3RE?oc=5",
-  "timestamp": 1798030948.48006,
-  "published_ts": 1798029188.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Weekly Recap: BlackRock fund drew about 9.4% redemptions and ETF outflows hit $140.7 million",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaXRYSmpJeEdfaVEwVmg1TXJkcXNBUG1FUXY5bVlDejVCa0tzbm5JSXBWTUEyUEpFcU5Vd2wyYV9hVl9RQllpODR0S1U5YVYyUG12WmlBVDBhWGtrWUZ0NFlta0lEYUhYbDdDNWg5RmlmT2tvVTUxWlFLZ19VQ1NMVzZ0cmdaYlhIcDZwUnU2QVNNRDA5TVkwRXY4YUJxcXRRb0pnSnptczU5dnZTRDR6Tkh2aXJXdDQ4S3NzUS1sSG1hVXNtTTF2d1J3NEdzWEVWM2dnSE80VFc2d01rQnRrUEtnR2Z5QQ?oc=5",
-  "timestamp": 1798030949.462578,
-  "published_ts": 1798020000.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
   "severity": "HIGH",
   "title": "Two fund giants accounted for nearly 90% of Monday\u2019s gross Bitcoin ETF outflows. What it means if your fun",
   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOEQzM0tHbGZWblY2Y0pwOHN4MWFxSEJGNUYxQVpiVkIyOE5OVU92TXhUVHMwdzBlbl9FM0hkV0Y5aVBrTC1ZYXpQaEFBOVN6djNyWXFiS3ZYN3hCMEF0WVhvOXZLN3dta09DdDBfTHk0ekR5eWFoMG5vaHJmSFhVT1M4YS1XWHkySUQ5VFhXNWdTcWgzWXQ0SzFUUThJRzB3Qk1hZzNIZTRwV3Z2aFNnR2I3ak5IVXhYTVNramp6N1JpWWVlVkdSUUFPVkNjY0tWVXd1U3ZRQVBDS1YwZ1p1VWRRZ05GUU90YzFJMktZVGZkbEdsMXNnbDVTM2hGWUxMdFJUMFFPdUNjcUFDYWNDckp3cVZoWTjSAZwCQVVfeXFMT0hkdW9kelRKUlZDX0NZWXBQNXNPU3ZoYThfZ244WE1NTjlnVEYxMExqRm5DTFhwTkF2R1lOVWVaMWI2TFlwR1FqRnFhdXlib0c3bTBmdUdUa0oxcWNDU1Y4eHp5elZJTzRVR1Z5NngwOUFGVGt2V0NNNGU1cjNTZGhTTHdUcDlRU1pNX2NnZnJzTkVLWnlXc1cyWFl5ZTlFcW5hektuZFFUMV9POXNTeFEwM1FRaXYybmFxQnNaR3VzSUJ2RWpGbmxPS3dKeERORGQtNzNCdkJqVTR1bE9ONnBnVW9XdGhfd1U5VHU0eFJYZVpZeVpzeVBmY0pWTG5YaFpGN3pwTktiNGxITExqSTlCWElVbnVOc0Y0anA?oc=5",
@@ -1378,5 +1358,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3g3VE5BaFVjMzRvLUJ2NUppUkN1d3Z4cThmNExtZVVtMGp3c0JSQ0NGRWt5LU96NVdsVF9FOVczTzFSdkdzM24wZHFscjNGRU81SmNlN29ubFd4NVlGaFl3RXRtUUVyeGN6QW9XRWRFRXpXUVRBdzZSS19FMjFKc1JGbVdYakgwTW1XZjl3X3BEazFFdGdWZDJweXZaOXgzVW5FTFJDTzhrSTg?oc=5",
   "timestamp": 1798290146.196499,
   "published_ts": 1798286431.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "INSTITUTIONAL | BlackRock Commands ~90% of Overnight Bitcoin ETF Trading in December 2026",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVZVZ19qSVAzVEs2ZFVEN0xubnk2TTJTSFdMTE5wU3cxaW92eGo0TUZEaXpoNTZxZTNmLXo4SXhVVnBPajBWRDVCdnJyTDFuYzZuMGM5Z0ZKUHRtY0pScHozc0ZXcnpuU2dYbFJxb295QURXdVhOeDdLRk85UG1ZcWlJeC1YaFht?oc=5",
+  "timestamp": 1798293742.064938,
+  "published_ts": 1798290011.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFhRcUFPdkF1MkxSUDlHcGQtdzFhR3otX2JGb2ZtcGx6dWNfNjRxNWxUTjJER0Q4M2V1TDh4SGEtZUFVMlJTaEt0TWxlRUhDX0o2ZzFsTVRtRmhCU0xrQ2NuUDYxbVUzaWh2LWpoUE9CMHh4c1BFeU40M2NvbDlaSDJGNlNyc2MyaUhadTh2RzlFTDFhYWwwQ2h3cDlDeXVlVk5J?oc=5",
+  "timestamp": 1798293742.065273,
+  "published_ts": 1798290321.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
+  "timestamp": 1798293743.4304821,
+  "published_ts": 1798210605.0
  }
 ]

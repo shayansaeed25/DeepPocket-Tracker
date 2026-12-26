@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798290151.2360919,
-  "score": -3.2,
+  "computed_at": 1798293749.6017675,
+  "score": -1.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 31.0,
-      "note": "1h ↑ RSI 48 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 32.1,
+      "note": "1h ↑ RSI 52 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -2.3,
-      "note": "119 headlines · 15 bullish / 17 bearish",
+      "score": 1.3,
+      "note": "118 headlines · 16 bullish / 17 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -91.5,
-      "note": "mcap -6.1% 24h · BTC dom 55.3%",
+      "score": -86.6,
+      "note": "mcap -5.8% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.0,
-      "note": "funding +0.0002% · taker buy 47.0%",
+      "score": -4.5,
+      "note": "funding +0.0004% · taker buy 47.5%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bullish"
     },
     {
-      "title": "Are Bitcoin & Ethereum Preparing For Another Crash?",
-      "impact": "Bearish"
-    },
-    {
       "title": "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery",
       "impact": "Bullish"
+    },
+    {
+      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798275751.4446325,
@@ -63,14 +63,14 @@
     "score": -28.5
   },
   "intraday": {
-    "score": 6.6,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 48.3,
-    "btc_3h_return_pct": 0.84,
+    "score": 42.4,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 52.3,
+    "btc_3h_return_pct": 0.14,
     "btc_4h_rsi": 58.0,
     "btc_4h_above_ema20": true,
-    "veto_short": false,
+    "veto_short": true,
     "veto_long": false
   },
   "fear_greed_value": 15
