@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798268552.2312903,
-  "score": -7.1,
+  "computed_at": 1798272149.9896905,
+  "score": -3.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 14.9,
-      "note": "1h ↓ RSI 40 · 4h ↑ RSI 56 · 1d ↓ RSI 49 · 7d +9.1%",
+      "score": 30.3,
+      "note": "1h ↑ RSI 46 · 4h ↑ RSI 58 · 1d ↓ RSI 49 · 7d +9.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -5.1,
-      "note": "108 headlines · 13 bullish / 13 bearish",
+      "score": -8.9,
+      "note": "107 headlines · 13 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -82.9,
-      "note": "mcap -5.5% 24h · BTC dom 55.2%",
+      "score": -78.0,
+      "note": "mcap -5.2% 24h · BTC dom 55.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.7,
-      "note": "funding -0.0010% · taker buy 49.2%",
+      "score": -1.9,
+      "note": "funding -0.0011% · taker buy 48.4%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "impact": "Bearish"
+    },
     {
       "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
       "impact": "Bearish"
     },
     {
       "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -16.6,
+    "score": -3.0,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 39.9,
-    "btc_3h_return_pct": -0.1,
-    "btc_4h_rsi": 56.4,
+    "btc_1h_rsi": 46.1,
+    "btc_3h_return_pct": 0.29,
+    "btc_4h_rsi": 57.7,
     "btc_4h_above_ema20": true,
     "veto_short": false,
     "veto_long": false
