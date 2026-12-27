@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798405348.3257854,
-  "score": 2.4,
+  "computed_at": 1798408423.1164982,
+  "score": -0.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": 0.8,
-      "note": "92 headlines · 9 bullish / 7 bearish",
+      "score": -12.5,
+      "note": "90 headlines · 10 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -37.5,
-      "note": "mcap -2.5% 24h · BTC dom 55.5%",
+      "score": -41.2,
+      "note": "mcap -2.7% 24h · BTC dom 55.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 6.4,
-      "note": "funding +0.0049% · taker buy 51.1%",
+      "note": "funding +0.0045% · taker buy 51.1%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bullish"
     },
     {
-      "title": "Netflix vs. Coca-Cola Stock: Which Can Better Withstand Fed Rate Hikes?",
+      "title": "S’pore investors, home owners can look to next Fed minutes for clues on rate hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin’s Key Crash Model Just Flashed a Sign of Relief",
+      "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
       "impact": "Bearish"
     }
   ],

@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "About Two-Thirds of US Crypto ETFs Earn Less Than $300,000 a Year in Fees",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkIweWcxNzY0LVdXc0RsaW5GMkI5aFZaWXZmLVdRUUVhaTYxejVITGFvSzFKZGUxc2tGS2ppeWtBRnc2VDNsVjRIaFJDMmRtUGU5eDg1cjA2SWpLXzJsV3d4RmpMVmlIcFNqaF8ySzVLRTYwbkp0SjRqREpUX2lRMVgzLVE5WktFcE8tMi1qbGZEaVpjXzRNa21TTWlOa3M?oc=5",
-  "timestamp": 1798147996.5530648,
-  "published_ts": 1798146142.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -968,5 +958,15 @@
   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UQUUwc2R2R0NTNDNEWjFyNmpoN29NdDVKMkdvdWdIWlFESV9zREFtMHgxQjI3cDlURGkw?oc=5",
   "timestamp": 1798405250.6296828,
   "published_ts": 1798387893.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Trump calls Federal Reserve \u2018biggest and most dangerous enemy\u2019",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
+  "timestamp": 1798408418.9394703,
+  "published_ts": 1798407024.0
  }
 ]
