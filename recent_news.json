@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ProShares Bitcoin ETF (BITO) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX1UtdTNuWkhJeWNvdmd3ZjEtNzdITEpzQS1WeWRnUUpMZ0dfYi1EWm5vUGFac0c4NGJtQjlNM0xQRzVaMk1UT21PZnJXN0dWSVIyZ3E1X0JVYTY4UHB4RzgySHlTRERraTVYb2U5YXpyeTV6dV9kbGlObm5zWV9CSTlWTG9FQQ?oc=5",
-  "timestamp": 1798153340.7602386,
-  "published_ts": 1798121469.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "IBIT ETF Price Forecast \u2014 IBIT ($28.02) $31.65 Upside Target on $58.7M Inflow and Bitcoin Near $50,000",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLS1mdUFveVFKV1N5Z3NXTzR0eGZWMEJqM3JiS004c2Q1ckJNaGpTRTVEVjNlNGJKWFhEX1FDV1M4Sk5PWGJQdkdodEFBX1ZNVlBPdHU3a2s1dDZjN3Aza0Fob3RVY1NWZ2xrTGZtUHpqSkZHOFVlbl80Q245MFVlVF9HUnJfeVFuNGdSNElIUEM0M3U5eFJUcWdydzJod2trb3J0c05LZUhJZHBrNDlsV1N6Mmh1V0k0eVJKNWV3UDdzQ2JWeTJBamVqajBpTFhnMUJRVnpxNVowTWhOVTBVUlZB?oc=5",
-  "timestamp": 1798153340.7606814,
-  "published_ts": 1798148023.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "21Shares to liquidate six US-listed crypto ETFs",
@@ -958,5 +938,35 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13SVBBYm1zVlFNRWZOWDFLOHdaX3Z6WXFPV1RybDhLbk90S3hMUDJLUnFOMUFLazZ0a3VreHVZNzVGZ1pBblVjREplUzVxdE5OQmdXZw?oc=5",
   "timestamp": 1798408943.998113,
   "published_ts": 1798408252.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+  "link": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
+  "timestamp": 1798412542.0209975,
+  "published_ts": 1798411265.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "XRP ETF Outflows Hit a Record in December: Are Investors Leaving?",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TRTlSMGoxV3lYdWVrLVZIU1hlRlJfYnpHekJrd2NBOFNCbElWVUpHQzRyUzdKVnVya3N3?oc=5",
+  "timestamp": 1798412542.3679197,
+  "published_ts": 1798404853.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
+  "timestamp": 1798412543.4261498,
+  "published_ts": 1798331106.0
  }
 ]
