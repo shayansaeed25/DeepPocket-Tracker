@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Whales Accumulate 80K BTC in Days as Bitcoin\u2019s Largest Holders Change Course",
-  "link": "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/",
-  "timestamp": 1798113740.5639236,
-  "published_ts": 1798111867.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Eight U.S. Crypto ETFs Set to Shut Down in January 2027",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNG14TmdNUEVlcDVqeUE2VWFBSkpqMlpfcE9QNnloR0t1YzhIb3V4RWdTdWFvcjYyWHJ3bGFZMTZOTlFfeUFpLWc1REw5M2JXeUxFRzc3ZmxuanNfY3dkY0djZWxIeWkyci1WWWI5Wnc5ZDdSQmZpcURHenhraEI0NnQ4U09PNkprOERqckp2cE53Z1JudFM2LUZn0gGfAUFVX3lxTE1mZ0N2REtUUlhaaU1qQmhsT29iVm9uSE9TVXZBcHU0SzNXUVAxdjBRdWRnZVVyMVpmXzF2NXN1UmJNckhHS0hyUHd4VFdaYWlhSXF2Ty1QYVFlQVBySGhvNUQwQ2lfYXA4OUl1QlNTNE5pdDRwZU5VbW04aFZpTGFuU0ZGcEFnTVRLZjJ5eVNjcnhxckxrT0ExNF9lUERvbw?oc=5",
-  "timestamp": 1798113741.5191813,
-  "published_ts": 1798109652.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUh4ZThzZU5iMXdrd2V6djh1THk3MGhzRldyRjhUbmpKQU93V21aaTQwZ041dFZpNmVhVE9WOGNwYldMRkQxVnJ4YkxyYXJvTVJzbzBBRjdMTTdaVlprdFE0NEJyOGk4MTRUNFhmcTVzN2wxRUg2dHZXT2lzcHFCN0dxZUhTNjNhV1NLM0hMbmE1RjFQc0QxNzEzVFNnOElSQ3I1RA?oc=5",
-  "timestamp": 1798113741.519537,
-  "published_ts": 1798073600.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "21shares and ProShares to Shut Down 8 Crypto ETFs as Small Funds Fail to Cover Costs",
