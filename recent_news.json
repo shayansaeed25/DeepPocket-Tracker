@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Tiny Fees, Big Concentration: Crypto ETF Fees Come Mostly from Two Funds",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2FLTXVlMWctNzhUQU9oY0hMSHVVczBnMW9Wcnc2ODEyMmJpVXM2RklWVkhBV3JaQW5icU1nX2g1SlQ4MGd3OGl4Vzd6ZDlRdGZSdDJjUjV5azFXOGlfYVEwMW5NZ3RsOW5idEZNR1gzZGJfTEVfNDNzT0FCb2p6V3RtWlFreXRidGJGSVlCMG8zZw?oc=5",
-  "timestamp": 1798081343.3153298,
-  "published_ts": 1798056960.0
- },
- {
   "coin": "ETH",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1138,5 +1128,15 @@
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
   "timestamp": 1798326149.5552478,
   "published_ts": 1798294570.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock IBIT Flashes Golden Cross: What It Signals",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWXl5dVFNbXliTGV1ZTBWMDZJZVVpVWZGSTlURjRqMC1YZ3ZMX2xBcGhVTnZjbFUyQlo5ZjFJNWluaUE2T1VFN1ZSM29BMngtZ1hYMXNIQjZxeVdGbVRhMHBKcHdpWXNpQ09QbW1UV293Snl1eE5HLWRMOE81Sy1OT0Qtam83by1UUV9YNl85eDhHYXVVNVpKVUt5UGJRcjhKN1F2Q2FNdmdDcnM0dFo3NjhBTWQ3VkZqeGdNWVc3eHhabFFudTRUZlo2N2w2ZGhkZTJpTVlROC1MR2FLY1hMbDE1WmNIcUprSWkxOHJ3Z0NZRlNFQ1ZuM1BaaDdlLUth?oc=5",
+  "timestamp": 1798340544.0147831,
+  "published_ts": 1798296225.0
  }
 ]
