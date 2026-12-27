@@ -1,55 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum Price Climbs Back Toward $1,583 High as ETF Outflows Persist",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41WllaZEpodzcxeEZha0dPT3ZDR1lfVFNXdXE5LVJmckw3ekttNzJxcFl5ejl5b0ZiQmdQU3JNdUFnUXJwN3JJNGpuZnJHVHllUmQzWlhDRFR4SHNUc2JSeUhMZmZzOE1EX2NxcXVpTFJtUQ?oc=5",
-  "timestamp": 1798124544.6607175,
-  "published_ts": 1798121049.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bloomberg experts warned of the risk of a mass emergence of \"zombie funds\" in the crypto ETF market",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHYzMGI5WWpZa0Z4RHpWTWNzZ0hacG5kVHpNci0wRnpFWWg3M2NYb3dRWEZLWHg1eElzWWxuTnRFRXRYUGhZb29FWVUxOGUydTYycEVsRHRKd3hCZkJPX2h3NXZ3d21BU1F2ZWNWM3MtMHU0dUpkOU9zVEVxUnB6OFJSdWNZWnU0aFRQVGN2Tl93bVlGRUtYVXhwVlpjbkh5SVB4NjlUcjNZUjRNMzBQVmVQMDQzVlRQNzRNZUpuc2I?oc=5",
-  "timestamp": 1798124545.1859624,
-  "published_ts": 1798117758.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Eight More Products Closing Next Month: Why Are Wall Street\u2019s Crypto ETFs Struggling to Sell?",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlFHTmZXcHJ0b1RTd2xhdk9SWnVaUlZNZzdDNTBpME1pdkxpMjhiMVZLT3g4RHpOTmFWODZhTDVBazBna1hicWYwWUM3N1BOYVpvc2FQTHNubGp1V0pLel9zdEpfeWpfSWhFOGVHRWpRSlBQeFh1WXFxdDNrR09JRXRJWmJmVXQ4Tld5VmNQbzFabWVGZ2NEVEh6aw?oc=5",
-  "timestamp": 1798124545.186566,
-  "published_ts": 1798119826.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "iShares Bitcoin Trust ETF (IBIT) options chain",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2NHdVcyQzRaTThWZ2JOMFhfRFV6ckhHbFR6d3FuMTVXWkdXQ2hieVJrRFgzcEs2dFZnaTVMNmhrU3JzYTh6RklZV3pTTjkzM0JyWGdzbExmXzVQQ1FqTjc5WVZwX2kxSVE2V0NRc1JWRnJlUEM4Qlh1S2pHd2ctX1VBNDE2NnZ1NUxMazNoZlNsZw?oc=5",
-  "timestamp": 1798128144.548771,
-  "published_ts": 1798116629.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW5yYU5wUktzZTM3WWRkRGtneU5xSDdkZ2xZV19KN3l2bWMwck1qcmpTbGN5TWhHX0laajREUm9kUzZoNDdZYnRvQ0pYUmVXWXBjLUpGSmt0NU5lYmtWa3k0OTdoZHJwUHBMUWs0dTVQYm5VbV82ZkFHUFo2T3lnOThkWFBLTC1MeWJQNTA4eHdlWHJRaE9qeEllZ1A5MGhhX3JTV282S21fOFU?oc=5",
-  "timestamp": 1798128144.5491555,
-  "published_ts": 1798124547.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1018,5 +968,25 @@
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
   "timestamp": 1798383742.095471,
   "published_ts": 1798357193.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF (BITO) Stock Forum and Discussion",
+  "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPQk91eDhMVHpZbVd1aVJvWjhhWTlkcDZDVHJGTTZTTlRvWEw2RmQ2X0xvUEZfSXN5bVBfZGIwTlNuMWVPQkd0S2tPWmFHYTF3V1Z3NDRCX2VLZkpGYmJWd0dGSzl3VFY2WWtQNXREUzJDVWE1c28tNVJZdmxZdXdZX05LRnNic25nRmxmWTFfNmE4UkpiekVVZVdwZzZVSVFLVi1YSkZ6UGRITmxKSGlhVnRjUGlIclJsb2lHRmRGeTJFT0FsZmdkelYtamlsdHNLLW9nb1FpU0IxdEpvdll6aDN4cGJIaTBzaGdhai1kRzBzM3E4VDJGLUVvZHpyN2VPMmIzUnYtVElZcjd4UlR5S1c1UV91bEZvSEpfRWxYb1prZTVCMS1uVFd2SmJCMk8tcVFIR05xbDhYUkltVGxnb0lUYnhGQkVXZkRKMTVhRkRTc0JkZ0NpZlFXRjlqUzR4S0hkZm5aZ0RTRXB0RTB0OUhESjZOQWttY19SYXdVQzY3Zzk2ekJEX1ZEYklnQQ?oc=5",
+  "timestamp": 1798387360.9619038,
+  "published_ts": 1798366184.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
+  "timestamp": 1798387361.3129966,
+  "published_ts": 1798385177.0
  }
 ]
