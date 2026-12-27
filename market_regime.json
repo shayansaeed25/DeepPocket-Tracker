@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798390950.7786326,
-  "score": 2.3,
+  "computed_at": 1798393686.5020711,
+  "score": 2.5,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -4.9,
-      "note": "89 headlines · 8 bullish / 6 bearish",
+      "score": -4.0,
+      "note": "90 headlines · 7 bullish / 5 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -30.1,
+      "score": -29.8,
       "note": "mcap -2.0% 24h · BTC dom 55.5%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 5.4,
-      "note": "funding -0.0021% · taker buy 50.8%",
+      "note": "funding -0.0015% · taker buy 50.8%",
       "weight": 0.1
     }
   },
