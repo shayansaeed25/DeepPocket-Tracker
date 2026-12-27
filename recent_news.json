@@ -1088,5 +1088,35 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zLTE5OVNiQ1h0UEgyLXhWSTByMVNDemRhZFNDZ3M5U2pCLS04eG8zSHY4VG8ycF9sWUhkUjIxUnc5NVo5elVjNjZ4d0ZvRFVWazd5VmhrSG5RWUtzUWl5cDc5RnVzUFI3eUlPSDNnbmdlS2hkRWc?oc=5",
   "timestamp": 1798351344.1618447,
   "published_ts": 1798347300.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Lost $902 Million Last Week. Falling Prices Did Far More Damage Than the Exits",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94TzJOdkVOcFQxeVVaTGNOYzI0M3E3ZUFYR2RWTGp1YXcyZFhJNHV5V3VZRXVqc3BkLURpMV9PNVE2ck4tNGJjYUpWMjhNaVRuX2Y2TFUxNXE4QWxKeXJlOGxFd2NROWZ1Nk4wdzhB?oc=5",
+  "timestamp": 1798354941.1547434,
+  "published_ts": 1798336793.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "New York stock market kicks off Santa rally, focus turns to FOMC minutes this week",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zN1lUN29pQUtOMzU3UlY2WFVrOUo5MUU2Z29IR19QLXBXY2pneERVWl9HVUNnVVJsVHlMekpJUElrTS1PU1FRcmlYbG9yU0RXaHRMZmZ2U0JfRWluTDZ5Rk53?oc=5",
+  "timestamp": 1798354941.501359,
+  "published_ts": 1798353606.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
+  "timestamp": 1798354941.5016909,
+  "published_ts": 1798319071.0
  }
 ]
