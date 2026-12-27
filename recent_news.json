@@ -3,16 +3,6 @@
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of $9.3 Billion Options Expiry",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9POWVvSEFfbm5penJrUGlaZzk4ejVQdFFUWjMySTQwYm5WQkZvWWxEWTM1NHlNUldtUmtpOGdSUTA2ejFLZEc4Y3Z4RVFNaHBhYk0zY1VaaUlHb2pxRUh2OUNIOXluN2tkUGJvTjNBZDQ5eDR5c0E?oc=5",
-  "timestamp": 1798110143.6602888,
-  "published_ts": 1798106100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Whales Accumulate 80K BTC in Days as Bitcoin\u2019s Largest Holders Change Course",
   "link": "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/",
@@ -1028,5 +1018,15 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa09GSUxxR3h1ZFJLckVISjlvaWVnX3NyaDczOEFVVDZVZ1pudTJEV2ctNS1iUGdOZUdhanNtSUY4ZXc5aERBbUVTZGxnZ05KMk5BQVVjaUNEQ1VVZTc1Vnc3R1BuRWJjajlDOFpneVp5UFhSaGxiUUNTbzNZN19LbE05OWpVR1BpaUw4TWVlYWkzdEx6OHZNNUZnNXFEYVFPaUFPMzRJREtKcDgyMlNSb2xVQQ?oc=5",
   "timestamp": 1798363632.898492,
   "published_ts": 1798310314.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1Iwd3RqNXFUVmVGOTYyZm9PLTJ2bFpyal9nS2lhZjJTeElOaXdCWGM0TXVtUVZmeHkyRzF0NDlUOFl4UnRldE5EclpudzJEdUtzbDB3UTdNVG14QWp3LXdXLVpqalhSTjNSTF9qVzN4R0UzNTJWdGpzTUlVXzlhOUZUN0JqX0ZXMUMtWlZXWnlwRTNHYzdfcGlFSTJtMEQ5?oc=5",
+  "timestamp": 1798371391.0580926,
+  "published_ts": 1798369458.0
  }
 ]
