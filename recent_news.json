@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "HIGH",
-  "title": "Bitcoin Pushes Toward $50,000 as Whale Accumulation Offsets December ETF Outflows",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wRWJWZkhtUHQ2VzBJZ1hLUHFWbXVvemZSQ0ctV0pDZzVYbmdZOUpMUlQ4blJTM3FKVXV2V09IWlhua0tiX09vWWNyZ1lUSndURFItRG9oZm5Md3NNRkd4Z2ZIR0taUzhKb1RNdUR5SWJ0LUdsLUE?oc=5",
-  "timestamp": 1798131719.4213078,
-  "published_ts": 1798130100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
   "title": "Bitcoin faces $40,000 retest after $902M in ETF outflows",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UYVV2b0c0UzVOSUEyd0JzZUk3SjlNaFZWNHFYdnAyRi0tWnBjUk1JVFh5Vy11TGdGb1pLLThFNDBhcllYNWVtVHVMa1lPeTRPTlRCOExCR3VlU0xqMUtzUER0MnlZYVVwNHEzMm1VdzNmZWFLa0FycHU4cFc?oc=5",
   "timestamp": 1798135345.2812436,
@@ -988,5 +978,15 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWMtTklVcGpkQThnSW56dGZoV3c3ZmI4aENyLWFLRUtsbGctbUhuZ2puQ2NuQjJOdVJWSWZqWnF0WHRZOG42VC12R3NuNEVvTnAwamRzMWw2bG5ucEhRRWROZXJsWFB5NkY2MUJOS1hfTmhLOGpZQ3lFTGplcGgxVVBSRnVyZ05vVDROYldrXzVvSE1DR0R1VzVRM1J6Mm9IWVpZNHRETGlyRDlZTl9JXzhzRThDSjhHUW5uaE11TGRCcl9tQXNn?oc=5",
   "timestamp": 1798389491.890584,
   "published_ts": 1798384350.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Sustained spot ETF outflows may deepen macro demand concerns for Ethereum",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXBfR3JKbWdvM1ZCLWxmSzloRE1Fbl9aWUV2UXF0SFFTZU96Tm9kZEJEY3pQTV8tMk9pLTNFNkE5MmJxeFUtTHFkWjVDZTFUYmhWbG5IWUlPTWVZSGtPVW9lRlk4TlRRUVN6RkJGSUtkT3AtQmxWTVkzMWEycURGRGw1T1pqT3lVaFBSS2Fzbko?oc=5",
+  "timestamp": 1798390945.2132137,
+  "published_ts": 1798389806.0
  }
 ]
