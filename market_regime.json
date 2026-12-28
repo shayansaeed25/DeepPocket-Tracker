@@ -1,26 +1,26 @@
 {
-  "computed_at": 1798466548.5930855,
-  "score": -20.5,
+  "computed_at": 1798470150.482537,
+  "score": -21.0,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -27.1,
-      "note": "1h ↓ RSI 45 · 4h → RSI 44 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -27.6,
+      "note": "1h ↓ RSI 43 · 4h → RSI 44 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -10.6,
-      "note": "116 headlines · 9 bullish / 13 bearish",
+      "score": -1.1,
+      "note": "120 headlines · 8 bullish / 11 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -4.7,
-      "note": "S&P +0.7% · DXY +0.3% · VIX 17",
+      "score": -21.3,
+      "note": "S&P -0.6% · DXY +0.3% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
-      "score": -23.5,
+      "score": -22.4,
       "note": "5.02% · -1 bps 1d · +4 bps 5d · rising (headwind)",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -44.2,
-      "note": "mcap -2.9% 24h · BTC dom 54.4%",
+      "score": -52.0,
+      "note": "mcap -3.5% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.5,
-      "note": "funding +0.0001% · taker buy 46.8%",
+      "score": -6.6,
+      "note": "funding +0.0022% · taker buy 46.8%",
       "weight": 0.1
     }
   },
@@ -50,28 +50,28 @@
       "impact": "Bearish"
     },
     {
-      "title": "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike",
-      "impact": "Bearish"
+      "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
+      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798448551.0327463,
+  "last_report_ts": 1798470153.3069718,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.021,
-    "day_bps": -0.7,
-    "week_bps": 4.2,
-    "score": -23.5
+    "level": 5.019,
+    "day_bps": -0.9,
+    "week_bps": 4.0,
+    "score": -22.4
   },
   "intraday": {
-    "score": -32.8,
-    "status": "NEUTRAL",
+    "score": -36.0,
+    "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 44.9,
-    "btc_3h_return_pct": 0.87,
+    "btc_1h_rsi": 43.2,
+    "btc_3h_return_pct": 0.79,
     "btc_4h_rsi": 43.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 13
 }
