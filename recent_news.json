@@ -968,5 +968,25 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
   "timestamp": 1798412543.4261498,
   "published_ts": 1798331106.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares and ProShares set January closures for eight US crypto ETFs",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnRTYV9adDhsMDlGbEl2OEZPd0NRZW1LSzN4dWlZUk5zMTcxOUJnZVY1ZXNLY1U4QlNIWF9mTkt4a1BJYWg2TzU2clN2S3R4NDBEdm5MTWdNbWxRX2d3NFYtM250R2Vob2VxQ0Q2bThXZ2lwMDFhZ3NfNXlBNlFQWnQ2bTRQVW5WWGpuT0N2c1ZOOUgzdDJNUUtuNA?oc=5",
+  "timestamp": 1798419789.765564,
+  "published_ts": 1798412527.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Gold slips as Fed rate-hike bets dampen appeal",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXB4eGR5Q19zMkxONzlSd0ZQd21KcC0wWVc3cEM1LUMzdHRCLUZncWZhMTlmbUdNMGVmNk1KWUJKYkdSNFlQVmVsN2RBVExJMzN3RkpfR1hZd3VxZ1ZQcmNJZ2dSRHU1WllnTldCcU5KZDVVTzhBdE1YQ3FDanBWSnAtY0tJUnI1M0RkR3NJOFZVVVRFWHAxekhlX3JNVEHSAaQBQVVfeXFMTVBSUFhNM0lwUkdJM2NBbkF5Nzh5UlFmck5pNEYwUzZUem5xejlsNlVjRjQ2NHRITmEyZmpQOEszajMtUFJJYTNiTzJnWUVEank3dXlzZEttaEJ1ZW53UHhRUGEzbzdhWTJkQVcyYVVOZmdKTmwwcFphUjVYcWVKWHYxbDVwUF9XSUtJSUU3QVRzcmt2VHVPTGU5cjQzSFNDYTB4R1c?oc=5",
+  "timestamp": 1798419790.2117515,
+  "published_ts": 1798418387.0
  }
 ]
