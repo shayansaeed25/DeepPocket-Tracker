@@ -1,27 +1,27 @@
 {
-  "computed_at": 1798477352.8324058,
-  "score": -14.5,
-  "label": "NEUTRAL",
+  "computed_at": 1798480946.2085521,
+  "score": -15.3,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -6.6,
-      "note": "1h ↓ RSI 46 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -6.8,
+      "note": "1h ↓ RSI 45 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": 2.9,
-      "note": "123 headlines · 9 bullish / 10 bearish",
+      "score": 0.9,
+      "note": "127 headlines · 8 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.0,
-      "note": "S&P -0.4% · DXY +0.3% · VIX 16",
+      "score": -16.2,
+      "note": "S&P -0.4% · DXY +0.4% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
-      "score": -30.6,
-      "note": "5.03% · +1 bps 1d · +5 bps 5d · rising (headwind)",
+      "score": -34.0,
+      "note": "5.04% · +1 bps 1d · +6 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -54.6,
+      "score": -53.6,
       "note": "mcap -3.6% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.6,
-      "note": "funding +0.0048% · taker buy 46.8%",
+      "score": -7.5,
+      "note": "funding +0.0058% · taker buy 46.5%",
       "weight": 0.1
     }
   },
@@ -50,24 +50,24 @@
       "impact": "Bullish"
     },
     {
-      "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
+      "title": "Gold's 2026 slide from a record high to its worst year since 2013",
       "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798473769.7098613,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1798480949.33701,
+  "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.034,
-    "day_bps": 0.6,
-    "week_bps": 5.5,
-    "score": -30.6
+    "level": 5.04,
+    "day_bps": 1.2,
+    "week_bps": 6.1,
+    "score": -34.0
   },
   "intraday": {
-    "score": -37.4,
+    "score": -37.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.4,
-    "btc_3h_return_pct": 0.06,
+    "btc_1h_rsi": 45.4,
+    "btc_3h_return_pct": 0.16,
     "btc_4h_rsi": 47.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
