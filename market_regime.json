@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798452151.5044568,
-  "score": -25.9,
+  "computed_at": 1798455788.9110737,
+  "score": -23.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -30.4,
-      "note": "1h ↓ RSI 35 · 4h ↓ RSI 42 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -30.9,
+      "note": "1h ↓ RSI 33 · 4h ↓ RSI 42 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.1,
-      "note": "108 headlines · 9 bullish / 13 bearish",
+      "score": 2.9,
+      "note": "108 headlines · 12 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -4.5,
+      "score": -3.4,
       "note": "S&P +0.7% · DXY +0.3% · VIX 17",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -78.4,
-      "note": "mcap -5.2% 24h · BTC dom 55.2%",
+      "score": -82.0,
+      "note": "mcap -5.5% 24h · BTC dom 55.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.9,
-      "note": "funding +0.0010% · taker buy 46.7%",
+      "score": -7.4,
+      "note": "funding -0.0006% · taker buy 46.5%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
+      "impact": "Bullish"
+    },
     {
       "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO",
       "impact": "Bearish"
     },
     {
       "title": "Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits",
-      "impact": "Bearish"
-    },
-    {
-      "title": "105 Crypto Treasuries Faced a Massive Collapse in 2026",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -59.1,
+    "score": -55.3,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 34.6,
-    "btc_3h_return_pct": -0.13,
+    "btc_1h_rsi": 32.7,
+    "btc_3h_return_pct": 0.4,
     "btc_4h_rsi": 42.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
