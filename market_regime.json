@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798426952.273228,
-  "score": -10.9,
-  "label": "NEUTRAL",
+  "computed_at": 1798430548.7047577,
+  "score": -16.6,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 4.0,
-      "note": "1h ↓ RSI 29 · 4h ↑ RSI 53 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -11.0,
+      "note": "1h ↓ RSI 31 · 4h ↑ RSI 47 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -6.7,
-      "note": "100 headlines · 8 bullish / 10 bearish",
+      "score": -14.0,
+      "note": "98 headlines · 6 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 11.5,
+      "score": 11.0,
       "note": "S&P +0.7% · DXY +0.2% · VIX 15",
       "weight": 0.1
     },
@@ -30,32 +30,32 @@
       "weight": 0.1
     },
     "global": {
-      "score": -60.3,
-      "note": "mcap -4.0% 24h · BTC dom 55.1%",
+      "score": -58.0,
+      "note": "mcap -3.9% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -7.2,
-      "note": "funding +0.0061% · taker buy 46.6%",
+      "score": -6.0,
+      "note": "funding +0.0081% · taker buy 47.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts",
+      "title": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts",
       "impact": "Bullish"
     },
     {
-      "title": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts",
-      "impact": "Bullish"
+      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+      "impact": "Bearish"
     },
     {
       "title": "Gold Slips As US Rate Hike Expectations Persist",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798416156.3901582,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1798430551.31274,
+  "last_report_label": "BEARISH",
   "us10y": {
     "level": 5.028,
     "day_bps": 0.0,
@@ -63,13 +63,13 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -48.8,
+    "score": -73.4,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 28.6,
-    "btc_3h_return_pct": -1.55,
-    "btc_4h_rsi": 53.3,
-    "btc_4h_above_ema20": true,
+    "btc_1h_rsi": 30.9,
+    "btc_3h_return_pct": -1.25,
+    "btc_4h_rsi": 47.1,
+    "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true
   },

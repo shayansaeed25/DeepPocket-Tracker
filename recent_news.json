@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Crypto ETF boom spawns \u2018zombie\u2019 funds fears",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkVpQ2ljMUZoU0NpWXR1c3lSWDUtcjkySTlVdzd5dDZHMm9WNjBIbElwWVBFX3FNT3JvYUxDTVFtVWxRY1JYYkpwWWlqQWY3eW9rdU1CN09RbTlEd0VvTlM0YndSb3UzVkhmREVFYVpRTC1raF9ENkU1WnFMRG5Vdm9kVWl6cVJURXEzSTk4dG53STVPblVqMXhfcHg5Uy1ycjZQcA?oc=5",
-  "timestamp": 1798171343.6560981,
-  "published_ts": 1798153535.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
