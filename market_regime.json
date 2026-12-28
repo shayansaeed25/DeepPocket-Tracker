@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798470150.482537,
-  "score": -21.0,
-  "label": "BEARISH",
+  "computed_at": 1798473766.754472,
+  "score": -13.7,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -27.6,
-      "note": "1h ↓ RSI 43 · 4h → RSI 44 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -7.3,
+      "note": "1h ↓ RSI 44 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -1.1,
-      "note": "120 headlines · 8 bullish / 11 bearish",
+      "score": 5.9,
+      "note": "122 headlines · 10 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -21.3,
-      "note": "S&P -0.6% · DXY +0.3% · VIX 17",
+      "score": -18.1,
+      "note": "S&P -0.5% · DXY +0.3% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,32 +30,32 @@
       "weight": 0.1
     },
     "global": {
-      "score": -52.0,
-      "note": "mcap -3.5% 24h · BTC dom 54.4%",
+      "score": -55.8,
+      "note": "mcap -3.7% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.6,
-      "note": "funding +0.0022% · taker buy 46.8%",
+      "score": -7.2,
+      "note": "funding +0.0030% · taker buy 46.6%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts",
-      "impact": "Bullish"
+      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+      "impact": "Bearish"
     },
     {
-      "title": "Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears",
-      "impact": "Bearish"
+      "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts",
+      "impact": "Bullish"
     },
     {
       "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
       "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798470153.3069718,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1798473769.7098613,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.019,
     "day_bps": -0.9,
@@ -63,12 +63,12 @@
     "score": -22.4
   },
   "intraday": {
-    "score": -36.0,
+    "score": -35.9,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.2,
-    "btc_3h_return_pct": 0.79,
-    "btc_4h_rsi": 43.9,
+    "btc_1h_rsi": 43.8,
+    "btc_3h_return_pct": 0.47,
+    "btc_4h_rsi": 47.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true

@@ -1,55 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2pRRjhGN3dHNDVTMGU1N1lWWmFiWXpLQW9hM0NlQkhkUkMwLXFCbFBFTWdQZXFncGhlZV9RWXBTZklRNkRDY2lfZF9iSjgxYzUwZzg5cGN1dG5MdXNYYmlZcmx4QXowdzZyVl94OTBwaW1qQ2lrZDlvWjhPeVZpTWdVTUtmYm5uN3hoVFpqWlRFeHpVVzRIQkVjMkVWR0hiVlYybEkzZzNIeEV0Nzlaakx3?oc=5",
-  "timestamp": 1798214543.8267498,
-  "published_ts": 1798213245.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares and ProShares are closing 17 crypto ETFs \u2013 Because most don\u2019t make money",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWtkYTNyeU1hSmlHYVR5RHZ5VjZGSElLVFR5TGp5ZU5EbE9GbnRXUVhyYl8xaS1VZFhWcGlfbE5nSTlWX0FjMHBwakk0ODlZdS1uZEFmbVR4WWd5TGYtWDNQSGloaTMwcU5ZME1kemJIUHhsMVRaWWUtODZWMFZjY1NUZHgwNm5yUTBxZDFtRmxBNnZIZUNtY2Y0N3hDNldWOFFj?oc=5",
-  "timestamp": 1798214543.8279917,
-  "published_ts": 1798210825.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTThZUUhfWkxXUE9HekdPckNmS1hlc2NWc1V4a2xjZXBUTWsxYWU4b2pjbUxQYkFqaHJYbnJtRG9IcjJPbVl6RXJtMC1nTm5uaFhUZg?oc=5",
-  "timestamp": 1798214543.8283184,
-  "published_ts": 1798213952.0
- },
- {
-  "coin": "DOGE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Dogecoin Slumps 70% This Year Despite Spot ETF Debut, Digital Commodity Classification",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQYklJeGk3WDlDV1pRV2t0c0Q5Y2VSdkpENWJCcWVDbElzZDQycGwzYlFEUDF2SDcwWlg1Z2pmTmducC1MNTRJMUUyM0Z5QzhjMkc3Wg?oc=5",
-  "timestamp": 1798214544.4471223,
-  "published_ts": 1798211046.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin Stages Strong Christmas Rally, Reclaims $50,000; Spot ETFs Draw $280 Million on Christmas Eve as Zcash Surges Over 12%",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByVHNsQXBfNWVxajFTREt5RDRUOEVGa3RJb2szYnIyVzJzdzRjdzlzUVJLVDZBZ2FuWHlwdVY4bXJ5OGRGTlB5WE9hRFRyR2paVTNHejRTV0poVnFSREhWZ2xtdzZnVkFNLXNZMXR6QW9xcjhoZGc?oc=5",
-  "timestamp": 1798214545.094208,
-  "published_ts": 1798211100.0
- },
- {
   "coin": "XRP",
   "category": "Hack / Exploit",
   "impact": "Bearish",
@@ -948,5 +898,15 @@
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQendHSWhEQ1ltUERfU2ZJWEh6Wk1rRFN3ZXZwNFdSOXN0OUxvblo5eGdJVVIzTlJPR3RqZWxpVGxjZUhtdUo3QUxyWDBZZGJfRldkY2daVjVWR3FXMDFsaE5uWkpVUk04MGxueV9PYXBjb3h4dEgtM0ZCcE1pVko1MUVxZ2Q1ODNvd3I5WS1FdGlRR01ZWGM4b1kxVHVfcmxkeFA4Q2wzR0lxeTZBOEQ2XzNOR2w0TTFMbmR3?oc=5",
   "timestamp": 1798470145.7675774,
   "published_ts": 1798468810.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin 2027 Outlook: BTC Could Hit $80K, but There\u2019s a Major Catch",
+  "link": "https://cryptopotato.com/bitcoin-2027-outlook-btc-could-hit-80k-but-theres-a-major-catch/",
+  "timestamp": 1798473761.732144,
+  "published_ts": 1798473275.0
  }
 ]

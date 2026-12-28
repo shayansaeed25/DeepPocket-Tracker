@@ -16,10 +16,10 @@
     "tp2_hit": false,
     "position_size_usd": 100.0,
     "quantity": 182.91567587342237,
-    "last_price": 0.5494,
+    "last_price": 0.5457,
     "created_ts": 1798444980000,
-    "last_checked_ts": 1798470060000,
-    "checked_through_ts": 1798470060000,
+    "last_checked_ts": 1798473660000,
+    "checked_through_ts": 1798473660000,
     "partial_tp1_pct": 0.5,
     "max_favorable_pct": 0.3658313517468481,
     "max_adverse_pct": -1.188951893177248
@@ -146,10 +146,10 @@
     "created_ts": 1798452233787.1682,
     "position_size_usd": 100.0,
     "quantity": 817.6614881439084,
-    "last_price": 0.1231,
-    "checked_through_ts": 1798470060000,
-    "last_checked_ts": 1798470060000,
-    "max_favorable_pct": 0.0,
+    "last_price": 0.122,
+    "checked_through_ts": 1798473660000,
+    "last_checked_ts": 1798473660000,
+    "max_favorable_pct": 0.49059689288635244,
     "max_adverse_pct": -1.3082583810302362
   }
 ]
