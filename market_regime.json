@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798434147.2814603,
-  "score": -15.0,
-  "label": "BEARISH",
+  "computed_at": 1798437747.1719253,
+  "score": -14.9,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -11.9,
-      "note": "1h ↓ RSI 28 · 4h ↑ RSI 47 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -11.3,
+      "note": "1h ↓ RSI 30 · 4h ↑ RSI 47 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -8.0,
-      "note": "103 headlines · 7 bullish / 10 bearish",
+      "score": -2.2,
+      "note": "105 headlines · 8 bullish / 9 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": 21.4,
-      "note": "S&P +0.7% · DXY -0.3% · VIX 15",
+      "score": 10.1,
+      "note": "S&P +0.7% · DXY +0.3% · VIX 15",
       "weight": 0.1
     },
     "us10y": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -62.4,
+      "score": -63.3,
       "note": "mcap -4.2% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.3,
-      "note": "funding +0.0082% · taker buy 46.9%",
+      "score": -6.1,
+      "note": "funding +0.0083% · taker buy 47.0%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits",
+      "impact": "Bearish"
+    },
     {
       "title": "Trump Slams Fed as Traders See 85% Chance of January Rate Hike",
       "impact": "Bearish"
@@ -48,14 +52,10 @@
     {
       "title": "Trump Calls Federal Reserve US’s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared",
       "impact": "Bullish"
-    },
-    {
-      "title": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts",
-      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798430551.31274,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1798437750.0781698,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.028,
     "day_bps": 0.0,
@@ -63,11 +63,11 @@
     "score": -28.5
   },
   "intraday": {
-    "score": -74.1,
+    "score": -62.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 27.7,
-    "btc_3h_return_pct": -0.96,
+    "btc_1h_rsi": 29.9,
+    "btc_3h_return_pct": -0.22,
     "btc_4h_rsi": 47.1,
     "btc_4h_above_ema20": false,
     "veto_short": false,

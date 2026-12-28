@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "What awaits Kevin Warsh and the Federal Reserve in 2027",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zT3pDVjEwNnd3SGV5ajU5OXkwbXp5Rlo3bFMtYUJINE1JQndGRHhDejd6bHhvUGFlLW9QSHhBdFN0bG03ZmoycFpvbldLM1VobWNaRUxiZUNWV2E0bExCLW1LYzUyRWlqRldwbEhR?oc=5",
-  "timestamp": 1798174942.8668394,
-  "published_ts": 1798172700.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FYWlZVnVlV2FRUERCZU9XYnp3MzJfQlAyR1p4a1NYXzZvbW9NX1Rnak4xNzZTNEluek9CYUhQR2FGOXFMNVJ2X1pWUVhKWHNlOUZGVHVNbi1kWXYwV0VXRy1jWUNJS0hnNXB5Zg?oc=5",
-  "timestamp": 1798178541.1486306,
-  "published_ts": 1798178040.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "US Spot-Bitcoin ETFs Post $281.71 Million in Net Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMjhockgzNFpjVnpsel9jWDBtWm5GdjJRRzdOY3pmWklELVlYemVCelRlVVQ0aXJ1ZjZZcXVkaldMc2JBb00zdFpvaTQ0bzc0Tmt2Nw?oc=5",
-  "timestamp": 1798178541.6896162,
-  "published_ts": 1798176776.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1018,5 +988,25 @@
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTd0T1VMVEk4UlAzNFdGbWVKSjRkZEdvcUdDZWpuSGdKeDRZNFEtajhKbFJpR0ZPWVk2X25teHBnclZ0Rl9ZdFp4TXVwMzliRFh4VmJCNlMwa0FwdVdrOUtteVkxeklteGRULV83OUVtaHJHczU4b0p3MTRSajlfYWVnWkRwanNPUk83Yl81djg?oc=5",
   "timestamp": 1798426946.6678631,
   "published_ts": 1798423545.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmR6d1lCb0JRc29MMGFycndHQ0ZZWnNjaXlEdWMtd2MyTFpsaWRQeEcyOHJtRDVmWXhEQXBqckU0WFBBQ2pUQ281eGVWVllxcVlUNURUZGdqQmZ5WklvR201dWJBcUpuVjdYSUpTcGZxdHhxNGsxMzNqcWZqbExMZ29uUDVnbnkwNUFTOEhnd0Q2SFNxSTZaRHp3SUk0RU1RQURBaGJrWmM?oc=5",
+  "timestamp": 1798437741.6338232,
+  "published_ts": 1798435498.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend?",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkVKSnRqZm95S3o3dzVkZUFtMTdmQjZid2ZyajdKNTJsblJyZDNPN1BIeVd2enVjUlkzMGh1ejVtcXMzbkxwZXRlWkdYWHlmR2xvT2g0TU1yMmJMaHdFeTVoaUkwWXFrNGtRV0NYSEZ1ejBOOHBNaThtYWJhcUltcXVucno0S3RTNWQ4ZFF6MGFvVGllQ1czRGFyNjltNzRyUTRtVnhSelZoQdIBrwFBVV95cUxPdzd1UWpfeFAwOFNxclVQNURNeldXSF9IT1F6QldDeGVnMWQzTWFtZzA1eGNHZ1VjZUdBWW15OXd6Vm5vWjgwZDhKRVJoNUFadmU2WWlsWVAtX1M1RzdUb3J4SFpreHA3TGRxeHkzMkNCS3B5QXZtLUtfR0ViV2l1Zi1wM0JQYXgwRk0xMHk3SnJvZzN0V0wzN3NLTWhsdWdTejJPVDkxSXl1enhfT3dn?oc=5",
+  "timestamp": 1798437741.6340728,
+  "published_ts": 1798435582.0
  }
 ]
