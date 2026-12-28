@@ -1,25 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin\u2019s Christmas Comeback, Coinbase Security Breach, XRP\u2019s Quantum Push: Weekly Recap",
-  "link": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
-  "timestamp": 1798216418.5970027,
-  "published_ts": 1798215780.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR0xEWFNOVmxxY3pHOTBMSS1LTUltdlUzZDFyTFNITk9YdDk4eUpQbk5lVWh3cWtMWGs5S2FUMUV6Ni02Z3ZWMkJEYWVQZjB5LXNBM084WGpnMWZXTjByNXhlMjdDRFppa3RuOGlUTnRfcno5NUpxOE5PbDlEbnRQTWpOcHJCMnVjQTBUMEY1Q0V0VWJwSVoyYkQ3S3NON2Y2Z3ViVjN6QjhhS196cDlVNG5LcDd1WkVodnE3N1RPaU1kNzZmRThNcWJKSkFoNE5B?oc=5",
-  "timestamp": 1798216420.3836715,
-  "published_ts": 1798215060.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
@@ -908,5 +888,35 @@
   "link": "https://cryptopotato.com/bitcoin-2027-outlook-btc-could-hit-80k-but-theres-a-major-catch/",
   "timestamp": 1798473761.732144,
   "published_ts": 1798473275.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Draw $282M on Christmas Eve, Erase Weekly Outflows",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ21sNnNlZS1NZkNNWjFLY2xMNW1icnFuNmNIZVpQS1d1TmE5dWtfMDFuVWllUzV2RTBLaWV0aWtKSGxTR1RaZ0plQ3YyNDBFSEp4ZmNnelVUWlVIT2FYYno2SENUZkkxUUZRVEI4VHNDU3VvdjRZcmcxMnVPRmZpa2FBZFdYSjg0Zmt0Vw?oc=5",
+  "timestamp": 1798477347.5019085,
+  "published_ts": 1798470900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
+  "timestamp": 1798477348.6593757,
+  "published_ts": 1798475184.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "FOMC meeting schedule 2027: All Fed decision dates",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcFF0MkF4dktnX3RCd1dNVks1QU9MWG5feEo5a3VwYm9lRFM3YlhKcmlUOVJLX2JBRDBBaTYtV19BN25Ba21FZWQwN1BXLTdMX1ZVblZBdHhaU1k2cW1NbmVtclEyRkhGYmV5WEprM09FZk1xTU5QeEtFclB5MGRQZFBMTQ?oc=5",
+  "timestamp": 1798477348.6599343,
+  "published_ts": 1798469370.0
  }
 ]
