@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "event_id": "92779e342ccf41afadc9671eb002abd6",
+    "symbol": "SUIUSDT",
+    "scanner": "STRATEGY",
+    "strategy_name": "Consensus: Alpha Prime, Smart Money CVD Breakdown, Elite Trend, Future Admiral, Global Core",
+    "watch_only": false,
+    "action": "SELL",
+    "direction": "SHORT",
+    "price": 0.5467,
+    "stop_loss": 0.557419,
+    "take_profit_1": 0.541233,
+    "take_profit_2": 0.533306,
+    "tp1_hit": false,
+    "break_even_activated": false,
+    "tp2_hit": false,
+    "position_size_usd": 100.0,
+    "quantity": 182.91567587342237,
+    "last_price": 0.5481,
+    "created_ts": 1798444980000,
+    "last_checked_ts": 1798448460000,
+    "checked_through_ts": 1798448460000,
+    "partial_tp1_pct": 0.5,
+    "max_favorable_pct": 0.3658313517468481,
+    "max_adverse_pct": -0.5487470276202666
+  }
+]
