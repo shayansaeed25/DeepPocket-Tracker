@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Stock markets fall in early trade dragged by IT firms, US Fed rate hike jitters",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWk0THBWNFR4aDRRNHdFcUxQcDB0Q0ZUc0JTU1Y3eEFrNXdJdVQ4Q2RkVndLME5vTzZkT0hhbDJweW9pR1V2RTkwdkhpajM5OUZBbW5pbWpsZXoyUG1EWUpWMmlWanpmYllkRkRIWWJfVEFwbzI5Y3J0TWUtOU9LWjMyQVM1SC1ZMmtpSktVZDgwMmcyWGd6UGx2cDVQMFJTSlRPYlpHcw?oc=5",
-  "timestamp": 1798221744.4544463,
-  "published_ts": 1798138093.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -928,5 +918,25 @@
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLW9ILXZndDBFd1pKWE5oMUhCMGFSdmNWNzFFUHlzM1BjakRzM0R1bVA1NHJqMTlFVjRqd09ZM0JodkFmb0lWT0FxaGNTZ2U5T3h2R3I4SHBCQUotU0RyYjU5bWlnOXo1N2k0NVZJTVJmc2t5SHlaeDZZWXJoYzU2bTN4YnRmTC1obkJmMGZ0QnlURlV1d1BMazhJV01vby02NDMxYlZPX3lmT21yQTZyeFIwRHVvaDVkN2hKZGVyQUoyMmM?oc=5",
   "timestamp": 1798480941.213453,
   "published_ts": 1798474637.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin Fuels 82% of Crypto Rebound as US Spot ETFs Head for First Annual Outflow",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHVFowdTdQWEFraDI1ZUp0dmJiYjB3SzdGOVQ0dzhmd2FRc2ZhdTRHeUFoRThhekM0bkdkYlFoR0ljQmJmc0xCZTJISlF4MnJBTFhWV3BENjhXMkc2VzlxcVZaYW1uWVNETFJtamJGaWFXM20tNXc?oc=5",
+  "timestamp": 1798484332.381893,
+  "published_ts": 1798481100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "President Donald Trump Just Labeled the Federal Reserve as the Country\u2019s \u2018Most Dangerous Enemy.\u2019 But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
+  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
+  "timestamp": 1798484333.3251953,
+  "published_ts": 1798481501.0
  }
 ]
