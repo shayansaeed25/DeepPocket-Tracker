@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTUweWoycFFjT2g2cVRXTFdnRjB1VTZlNTlmOVJzZ2xvdVl6Vnh1dGpFcTZWQmw1TmxZbUZZOVJSdUNpdVJIdGVseHhveFIxM1FReDZqSlR0dkVyd0tkWnI1X3JpMElFdGhfMHgxSEJzY2oxcmQ4ZUJzNUJYbUlvRFoySHZZRUltVklneTczejZ3Z0lFb1c5cTQ5YVVoUzBYb3FoMUlQd2ozTmlwQVNISzZJMVc5aTM2YXVZ?oc=5",
-  "timestamp": 1798182143.7135706,
-  "published_ts": 1798179060.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs draw $281.7 million on Christmas Eve, but Ether funds lead the week",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTRydmkxRVBFN2taUVBBNU5CUk1zTlZUcW9iZWZ2RWZmLUxwTmRBd3ZNRGk2MzJIZEZBSmF0NXgwaDNVTzZFSzVCVFdUVUZPUk1DajgwQjE0eVBUYkVLSEVLVHJtaDZUdXV1QnNPdFpWRDQ5SWVUc01mZzdoaUlCSGVfakpmQ29JQ2FZR3hES2FhOVNZcXUwdUV4S0VjUnZ6WkE0VTJqeUI?oc=5",
   "timestamp": 1798185744.713227,
@@ -1008,5 +998,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkVKSnRqZm95S3o3dzVkZUFtMTdmQjZid2ZyajdKNTJsblJyZDNPN1BIeVd2enVjUlkzMGh1ejVtcXMzbkxwZXRlWkdYWHlmR2xvT2g0TU1yMmJMaHdFeTVoaUkwWXFrNGtRV0NYSEZ1ejBOOHBNaThtYWJhcUltcXVucno0S3RTNWQ4ZFF6MGFvVGllQ1czRGFyNjltNzRyUTRtVnhSelZoQdIBrwFBVV95cUxPdzd1UWpfeFAwOFNxclVQNURNeldXSF9IT1F6QldDeGVnMWQzTWFtZzA1eGNHZ1VjZUdBWW15OXd6Vm5vWjgwZDhKRVJoNUFadmU2WWlsWVAtX1M1RzdUb3J4SFpreHA3TGRxeHkzMkNCS3B5QXZtLUtfR0ViV2l1Zi1wM0JQYXgwRk0xMHk3SnJvZzN0V0wzN3NLTWhsdWdTejJPVDkxSXl1enhfT3dn?oc=5",
   "timestamp": 1798437741.6340728,
   "published_ts": 1798435582.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRWR3lOR1NRMTgycEFmak5vYjdLQm0xUVhucW1ZR3pXcUFLcWxKaHpqZWJjaWUtaDlOM000TEw2dmUzdjhyZGZmQTUwdlFoR2duV3ZnU1JRb0lJcm1ua1NHbHNob1ktNFNxQ085dWVoVFlhRVpUTzh3RVVXSi1zRzVfblE3cGxsVnNHcXoyTWE0LVBLSXNDVS0yOEdrdWVpb19JaTR6OW9INXBaNC1vWVE4ZTFWVUhUNEVleFBHWm9EZ1BLUWFnUXQySzNKbUt5?oc=5",
+  "timestamp": 1798441351.209883,
+  "published_ts": 1798419600.0
  }
 ]
