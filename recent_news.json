@@ -998,5 +998,35 @@
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44ZGU0ZThFQnl2TVB3N1haMklvR3ZOb3NSY29vOFRiV05lSGk4WWpJVFRIenB0SEhXT21icjkxaFJWUzBZY1hhaFhzYlZqdWQxLXQ0UE9TY0ZweHJZeWhZS00zZFlReGF3OEotZVU4OW4xc1kyN2hZRkFn?oc=5",
   "timestamp": 1798423016.5934205,
   "published_ts": 1798421963.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Japan plans to keep crypto ETFs out of NISA's tax-free growth quota",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGZWVW4tLWUtdUwtNnVPOEJCMUp5d1lEMXhXbnZQU1k4VnUyZ0ZFZThLRExZOHdINFJsclBZRTBUTV9XRUd5Rk8yM1NES1g4STctaUlwZXplQTZCMUtFRE5UX3dVWHhLYmI0WUw5TndxMmJmTHRZMU9wQkJEZ1Nsag?oc=5",
+  "timestamp": 1798426946.0482657,
+  "published_ts": 1798421128.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Bitcoin ETFs Draw \u00a545.6 Billion Inflow, but Head for First Annual Net Outflow",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSm9lNGVtRGRBRjVsblczbDJwX05CRmFxR1k3UXUxZkxkdW9HcmtYeWVBU0JoZ3Zjd2ZyXzhIVHZ0bVE2Zk9HckMwTUx0NE9INExaZlpDM2x0bDdjZEMteUg0V1I3MEFYLXJGV1BPckRrN3NsZHc?oc=5",
+  "timestamp": 1798426946.0485408,
+  "published_ts": 1798422900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "JPMorgan reports $540 million in Bitcoin ETF holdings; pay less attention to Wall Street words and more to actions, Wendy O urges",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTd0T1VMVEk4UlAzNFdGbWVKSjRkZEdvcUdDZWpuSGdKeDRZNFEtajhKbFJpR0ZPWVk2X25teHBnclZ0Rl9ZdFp4TXVwMzliRFh4VmJCNlMwa0FwdVdrOUtteVkxeklteGRULV83OUVtaHJHczU4b0p3MTRSajlfYWVnWkRwanNPUk83Yl81djg?oc=5",
+  "timestamp": 1798426946.6678631,
+  "published_ts": 1798423545.0
  }
 ]
