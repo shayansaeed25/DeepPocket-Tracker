@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798488147.3521426,
-  "score": -16.1,
+  "computed_at": 1798490267.1377726,
+  "score": -16.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,18 +10,18 @@
       "weight": 0.3
     },
     "news": {
-      "score": -4.3,
-      "note": "128 headlines · 6 bullish / 10 bearish",
+      "score": -5.4,
+      "note": "128 headlines · 7 bullish / 9 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.0,
-      "note": "S&P -0.2% · DXY +0.3% · VIX 16",
+      "score": -10.7,
+      "note": "S&P -0.1% · DXY +0.3% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
-      "score": -29.6,
-      "note": "5.03% · +0 bps 1d · +5 bps 5d · rising (headwind)",
+      "score": -31.8,
+      "note": "5.04% · +1 bps 1d · +6 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -60.2,
-      "note": "mcap -4.0% 24h · BTC dom 54.4%",
+      "score": -58.1,
+      "note": "mcap -3.9% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": -8.1,
-      "note": "funding +0.0077% · taker buy 46.3%",
+      "note": "funding +0.0075% · taker buy 46.3%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Firm dollar and Fed rate hike bets pressure gold",
+      "impact": "Bearish"
+    },
     {
       "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts",
       "impact": "Bullish"
@@ -48,19 +52,15 @@
     {
       "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
       "impact": "Bearish"
-    },
-    {
-      "title": "Crypto Markets Today: Christmas crypto hacks hit a record as attackers target old code",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798480949.33701,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.032,
-    "day_bps": 0.4,
-    "week_bps": 5.3,
-    "score": -29.6
+    "level": 5.036,
+    "day_bps": 0.8,
+    "week_bps": 5.7,
+    "score": -31.8
   },
   "intraday": {
     "score": -39.9,
