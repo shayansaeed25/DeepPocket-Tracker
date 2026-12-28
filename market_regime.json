@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798495351.9771755,
-  "score": -15.1,
-  "label": "BEARISH",
+  "computed_at": 1798498947.965215,
+  "score": -14.3,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -6.2,
-      "note": "1h ↓ RSI 47 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -5.6,
+      "note": "1h ↓ RSI 49 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -6.3,
-      "note": "128 headlines · 7 bullish / 8 bearish",
+      "score": -7.2,
+      "note": "131 headlines · 6 bullish / 8 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -11.2,
-      "note": "S&P -0.2% · DXY +0.4% · VIX 15",
+      "score": -10.9,
+      "note": "S&P -0.2% · DXY +0.3% · VIX 15",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -47.2,
-      "note": "mcap -3.1% 24h · BTC dom 54.4%",
+      "score": -41.5,
+      "note": "mcap -2.8% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -6.4,
-      "note": "funding +0.0055% · taker buy 46.9%",
+      "score": -4.3,
+      "note": "funding +0.0050% · taker buy 47.6%",
       "weight": 0.1
     }
   },
@@ -50,12 +50,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Markets Today: Christmas crypto hacks hit a record as attackers target old code",
+      "title": "Crypto Market Analysis Today (December 28, 2026): Bitcoin Gains into Year-End as US Core PCE Inflation Rises to 3.4%",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798480949.33701,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1798498951.116846,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.036,
     "day_bps": 0.8,
@@ -63,11 +63,11 @@
     "score": -31.8
   },
   "intraday": {
-    "score": -32.6,
+    "score": 8.1,
     "status": "NEUTRAL",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 47.2,
-    "btc_3h_return_pct": 0.36,
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 49.4,
+    "btc_3h_return_pct": 0.25,
     "btc_4h_rsi": 48.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
