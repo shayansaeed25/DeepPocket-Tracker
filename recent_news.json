@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "21Shares and ProShares to Close Eight U.S. Crypto ETFs in January as Subscale Funds Fail to Cover Fees",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
-  "timestamp": 1798207340.8599372,
-  "published_ts": 1798199319.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Crypto ETFs Draw $326.7M on Christmas Eve, Led by Bitcoin",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmlVenZrS0dkcVRmNWVKaUtJdzZMNGlmQmFUcE9UVHRXeTZiUHJtWENUbG1VQUhnSDRYU1p1aVRMaks2LTBvS2gzTVRsTVdoZm05RzhrcjItRHZreTltMUw3VVpVcDMzd0FnM3BSdllyTjd0MXM0dnFrUGdjb01hWXZhN2xxbjdqSUx2S0oyczc3Y090UkVOQ05MbVpabl9FZ3pJQlBaVEFDbzU0aVEw?oc=5",
-  "timestamp": 1798207340.8600981,
-  "published_ts": 1798186387.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2pRRjhGN3dHNDVTMGU1N1lWWmFiWXpLQW9hM0NlQkhkUkMwLXFCbFBFTWdQZXFncGhlZV9RWXBTZklRNkRDY2lfZF9iSjgxYzUwZzg5cGN1dG5MdXNYYmlZcmx4QXowdzZyVl94OTBwaW1qQ2lrZDlvWjhPeVZpTWdVTUtmYm5uN3hoVFpqWlRFeHpVVzRIQkVjMkVWR0hiVlYybEkzZzNIeEV0Nzlaakx3?oc=5",
   "timestamp": 1798214543.8267498,
@@ -938,5 +918,15 @@
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2htTXNrcXNLb3dBYlk0bVlHb3cwVkpidWdZMFg2aThja25qeEVCUXJtMHBIZkpndWl0bGJuLVBXTERsd0tOLWVpd1RIRzFzYVE2enA5Qk5DU2VlU0ZaZ2pYX011NUlPZ3ROVGYyZjBxNmMtczdlc0o3ZjJHRmZRWU16NGlQbkVBeFNkT1hweXlJbXBLVjIxNlJ0cUZQaFNJZWpZcHJwMUk1T0t2QnVfdk1pOE1oVTlrdjFBbHRJa0ZTcHNlMjZnbU1kY3UyekxYb0ZfbVJEQjZZN0hiVm53LVpR?oc=5",
   "timestamp": 1798455783.0940938,
   "published_ts": 1798453598.0
+ },
+ {
+  "coin": "ZEC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Zcash Price Rally Gains Steam as ETF Inflows Hit $20.5M: Is $840 Next?",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjE0Nkp1S1JMeEpJRXh1TWl5T3lDMUw0MEpsTWszajRHek9KenVhTjJrdzBtam03Z0VUSE1BRjlZOGJPb1lSSEtVSWI3Y05KTzNBR2NodHdtbWpkZDVVZVRhTWNOSXM2bDdHb1dtbndoeHFqZExNTjRDZWhXYUwxT2pCVTJvRE1WTFlTVlZEQktFemhHRTBfRHpnNDBmUUNwaVhKYTQzd00zcFBhcEpxVl96NWZpYXZaa3h0UmpRUTB1S0Fh?oc=5",
+  "timestamp": 1798466542.5645592,
+  "published_ts": 1798456128.0
  }
 ]

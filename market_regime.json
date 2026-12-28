@@ -1,27 +1,27 @@
 {
-  "computed_at": 1798462947.4397876,
-  "score": -27.9,
+  "computed_at": 1798466548.5930855,
+  "score": -20.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -29.2,
-      "note": "1h ↓ RSI 37 · 4h → RSI 44 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -27.1,
+      "note": "1h ↓ RSI 45 · 4h → RSI 44 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -23.8,
-      "note": "106 headlines · 7 bullish / 14 bearish",
+      "score": -10.6,
+      "note": "116 headlines · 9 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -5.0,
+      "score": -4.7,
       "note": "S&P +0.7% · DXY +0.3% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
-      "score": -28.5,
-      "note": "5.03% · +0 bps 1d · +6 bps 5d · rising (headwind)",
+      "score": -23.5,
+      "note": "5.02% · -1 bps 1d · +4 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -80.4,
-      "note": "mcap -5.4% 24h · BTC dom 55.2%",
+      "score": -44.2,
+      "note": "mcap -2.9% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -7.4,
-      "note": "funding -0.0010% · taker buy 46.5%",
+      "score": -6.5,
+      "note": "funding +0.0001% · taker buy 46.8%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts",
+      "impact": "Bullish"
+    },
     {
       "title": "Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears",
       "impact": "Bearish"
@@ -48,30 +52,26 @@
     {
       "title": "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike",
       "impact": "Bearish"
-    },
-    {
-      "title": "Gold price forecast: Why gold falls below $3,600 as January Fed rate hike bets rise, with $3,426 emerging",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798448551.0327463,
   "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.028,
-    "day_bps": 0.0,
-    "week_bps": 5.7,
-    "score": -28.5
+    "level": 5.021,
+    "day_bps": -0.7,
+    "week_bps": 4.2,
+    "score": -23.5
   },
   "intraday": {
-    "score": -53.3,
-    "status": "BEARISH_DUMP",
+    "score": -32.8,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 37.2,
-    "btc_3h_return_pct": -0.02,
+    "btc_1h_rsi": 44.9,
+    "btc_3h_return_pct": 0.87,
     "btc_4h_rsi": 43.9,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 13
 }
