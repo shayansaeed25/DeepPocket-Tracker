@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798490267.1377726,
-  "score": -16.2,
+  "computed_at": 1798495351.9771755,
+  "score": -15.1,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -6.6,
-      "note": "1h ↓ RSI 46 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": -6.2,
+      "note": "1h ↓ RSI 47 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -5.4,
-      "note": "128 headlines · 7 bullish / 9 bearish",
+      "score": -6.3,
+      "note": "128 headlines · 7 bullish / 8 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -10.7,
-      "note": "S&P -0.1% · DXY +0.3% · VIX 16",
+      "score": -11.2,
+      "note": "S&P -0.2% · DXY +0.4% · VIX 15",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -58.1,
-      "note": "mcap -3.9% 24h · BTC dom 54.4%",
+      "score": -47.2,
+      "note": "mcap -3.1% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.1,
-      "note": "funding +0.0075% · taker buy 46.3%",
+      "score": -6.4,
+      "note": "funding +0.0055% · taker buy 46.9%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts",
-      "impact": "Bullish"
+      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+      "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+      "title": "Crypto Markets Today: Christmas crypto hacks hit a record as attackers target old code",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -31.8
   },
   "intraday": {
-    "score": -39.9,
-    "status": "BEARISH_DUMP",
+    "score": -32.6,
+    "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.9,
-    "btc_3h_return_pct": -0.12,
+    "btc_1h_rsi": 47.2,
+    "btc_3h_return_pct": 0.36,
     "btc_4h_rsi": 48.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 13
 }
