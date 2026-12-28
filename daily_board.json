@@ -1,6 +1,20 @@
 {
  "date": "2026-12-28",
- "entries": [],
+ "entries": [
+  {
+   "key": "ADAUSDT|SHORT|STRATEGY",
+   "symbol": "ADAUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Elite Trend, Smart Vector",
+   "score": 96.3,
+   "tier": "A",
+   "price": 0.1223,
+   "stop": 0.1262136,
+   "timeframe": "4h",
+   "session": "LONDON_SESSION",
+   "time": "10:03"
+  }
+ ],
  "posted_slots": [
   6
  ]
