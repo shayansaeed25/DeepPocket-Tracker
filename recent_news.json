@@ -1,25 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5",
-  "timestamp": 1798282943.9363024,
-  "published_ts": 1798281293.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGVKMFZ5bVZvLTkxakRkR1haR0NLUEZwQWhCWG9Wc0Y0cEhYcG1acDlLM1FtbnJaZTZlRXlmN2x5LWwwRHh3c0JSR3RqRnUyX25iSmRvaFl3VkRzQWVlWVdiNEpXS0FKb2syNmdyTHNqZVlkMVFYaGpUazREWVlnOGtadEoxc1RVWEQ2X0JBNTBWd0dXZWNLUHYySGRjNS1OVnFZbFlvMjVOVU83OFNORTltcw?oc=5",
-  "timestamp": 1798282944.4251661,
-  "published_ts": 1798281938.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1008,5 +988,15 @@
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmZTRHp5MXVHVV91SWlPWF9qNGc3cldoc3pXbXJMQWxZM2loUWZGR29EYkRwZUdGYjJ3dGRDaDdtd29mOGJ6R2NHWm5EeGh2OExsekprZDdKM0N6b3dEc3ZkUWJPc2gwZFhFOHVZSUZLeXI5N2Y1VnhpRmNzOG5CMWRKbnRMOTRic2FjaEN5MGxiYTNSZ3U2cUJGLVFWd0xrUmY2TVNrZTQ?oc=5",
   "timestamp": 1798542140.847774,
   "published_ts": 1798534836.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs log $449 million three-day inflow streak as December outflows mount",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tZWhCZ1VOejJSdm5nUGdIaWlHTWxPSHc5aFdGbmtGMmtiUzNhSU5wU2hZbUk2QmV3SUVyMFIyaTZOdERzdldQd1FVLUhhTy15TGMxOGxXOWg?oc=5",
+  "timestamp": 1798545605.8212638,
+  "published_ts": 1798543188.0
  }
 ]

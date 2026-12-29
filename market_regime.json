@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798542147.523514,
-  "score": -7.0,
+  "computed_at": 1798545613.0136714,
+  "score": -14.9,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -3.7,
-      "note": "1h ↓ RSI 39 · 4h ↑ RSI 47 · 1d ↓ RSI 47 · 7d +8.8%",
+      "score": -23.3,
+      "note": "1h ↓ RSI 38 · 4h → RSI 45 · 1d ↓ RSI 47 · 7d +8.8%",
       "weight": 0.3
     },
     "news": {
-      "score": 15.7,
-      "note": "127 headlines · 13 bullish / 7 bearish",
+      "score": 3.1,
+      "note": "129 headlines · 14 bullish / 11 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -3.6,
-      "note": "S&P -0.2% · DXY -0.0% · VIX 16",
+      "score": -2.1,
+      "note": "S&P -0.2% · DXY -0.1% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,31 +30,31 @@
       "weight": 0.1
     },
     "global": {
-      "score": -41.2,
-      "note": "mcap -2.7% 24h · BTC dom 55.1%",
+      "score": -37.9,
+      "note": "mcap -2.5% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 5.6,
-      "note": "funding +0.0007% · taker buy 50.9%",
+      "score": 6.1,
+      "note": "funding +0.0019% · taker buy 51.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes",
-      "impact": "Bullish"
-    },
-    {
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "impact": "Bullish"
     },
     {
-      "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+      "title": "Donald Trump Brands Federal Reserve 'Most Dangerous Enemy' After Two Rate Hikes Under His Chosen Chair",
       "impact": "Bearish"
+    },
+    {
+      "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes",
+      "impact": "Bullish"
     }
   ],
-  "last_report_ts": 1798520554.5012076,
+  "last_report_ts": 1798545619.5762818,
   "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.036,
@@ -63,12 +63,12 @@
     "score": -31.7
   },
   "intraday": {
-    "score": -52.9,
+    "score": -60.7,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 38.8,
-    "btc_3h_return_pct": -0.38,
-    "btc_4h_rsi": 47.2,
+    "btc_1h_rsi": 38.1,
+    "btc_3h_return_pct": -0.83,
+    "btc_4h_rsi": 45.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
     "veto_long": true
