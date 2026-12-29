@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798513364.269438,
-  "score": -8.4,
+  "computed_at": 1798514939.5917687,
+  "score": -7.8,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
@@ -10,13 +10,13 @@
       "weight": 0.3
     },
     "news": {
-      "score": -11.2,
-      "note": "128 headlines · 5 bullish / 9 bearish",
+      "score": -12.6,
+      "note": "125 headlines · 4 bullish / 8 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -4.1,
-      "note": "S&P -0.2% · DXY -0.0% · VIX 15",
+      "score": -5.2,
+      "note": "S&P -0.2% · DXY +0.0% · VIX 15",
       "weight": 0.1
     },
     "us10y": {
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -18.0,
-      "note": "mcap -1.2% 24h · BTC dom 54.4%",
+      "score": -7.9,
+      "note": "mcap -0.5% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 5.9,
-      "note": "funding +0.0032% · taker buy 51.0%",
+      "note": "funding +0.0035% · taker buy 51.0%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond ",
+      "impact": "Bearish"
+    },
     {
       "title": "Firm dollar and Fed rate hike bets pressure gold",
       "impact": "Bearish"
@@ -48,10 +52,6 @@
     {
       "title": "MEXC On-Chain Daily Report: U.S. Spot Bitcoin ETFs Record $7.4 Billion in Net Outflows, Heading Toward Their First Annua",
       "impact": "Bearish"
-    },
-    {
-      "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798498951.116846,
