@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin spot ETFs log $282 million in net inflows on Christmas Eve",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KdzFpVl8zdGVaSERuam9jZkhwV0NqOGJ6NkJnQ0g3RXlFRk1QV3NjNGUyQjJiVHN2R000cXNSSnhTVEpaaG9UdUFwM2NYZUpvNENKOHd2emg?oc=5",
-  "timestamp": 1798264944.421894,
-  "published_ts": 1798216238.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve raises interest rates, citing persistent inflation",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-  "timestamp": 1798264945.5503163,
-  "published_ts": 1798259523.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGZoalZRU3c5MnZ4SjVPdlFfenI1dHBHVmpRQVhRRXBMSkJncGh1SVhxcm13T3dsLXdpZ1hfcVRDYUZJOUxUSkpWeUE1VENwTXc5VTlmRy1SZElkcVhlQVR6VDI4UXpKUUtjaUJsSkRJWkdGcEZHRmtwb25GUDdsWHl3dmFDWS1ZWFlRc1RmaEpHdE10V2Q1ZDRTVFFCVXdxdFB4MFZpN05DakdPRlpiRGlyMVR0NFVfNlhKTm02emhrMHpDTEF3d29YSUw3OE9fcUlj?oc=5",
-  "timestamp": 1798264945.5506916,
-  "published_ts": 1798243938.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -898,5 +868,15 @@
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTJoNXBwUzBOV0VweHdGUFRUM0p1alRseHNrVC1FT0RfNjNwRkhBQ1E2MnpSYjRoQlhTX190eFA4RzJXSURVSFhSS1RqcXdSTUhhN0FueW96WWRFY1ExdG5XWXZHSHdvQzNoVDZvX0lUSTY1R1ppaWc0VXJfUjNjVDE3SzM3amw0eTk3dXFsXzZjdC1VU3RQT1ljYmxHaHhrVDhn?oc=5",
   "timestamp": 1798520545.940446,
   "published_ts": 1798509754.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYm5kMUU1MmFoVWdxTTFjVFBmTmZ3OFlJazFmM0N3UC12by1heEJKYW11aW5VRW5NN0lJU3IxaF81b2s1TGJBaXFEMC1Ld2c1OEg1RFp5dEdhUEpEQmlWOTV3MjhzX21Nd3pHR0FaMnF0RThaT28tYlZrN1kzRTc0SUlndTJLMXIz?oc=5",
+  "timestamp": 1798524156.9176896,
+  "published_ts": 1798514303.0
  }
 ]

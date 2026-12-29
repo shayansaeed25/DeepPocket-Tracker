@@ -1,26 +1,26 @@
 {
-  "computed_at": 1798520551.3817134,
-  "score": -3.2,
+  "computed_at": 1798524162.4168332,
+  "score": -2.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 17.8,
-      "note": "1h ↑ RSI 61 · 4h ↑ RSI 53 · 1d ↓ RSI 47 · 7d +8.8%",
+      "score": 16.4,
+      "note": "1h → RSI 56 · 4h ↑ RSI 53 · 1d ↓ RSI 47 · 7d +8.8%",
       "weight": 0.3
     },
     "news": {
-      "score": -13.4,
-      "note": "126 headlines · 6 bullish / 11 bearish",
+      "score": -11.2,
+      "note": "126 headlines · 6 bullish / 9 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -10.6,
-      "note": "S&P -0.2% · DXY +0.3% · VIX 15",
+      "score": -4.8,
+      "note": "S&P -0.2% · DXY +0.0% · VIX 15",
       "weight": 0.1
     },
     "us10y": {
-      "score": -31.8,
+      "score": -31.7,
       "note": "5.04% · +1 bps 1d · +6 bps 5d · rising (headwind)",
       "weight": 0.1
     },
@@ -30,17 +30,21 @@
       "weight": 0.1
     },
     "global": {
-      "score": -5.5,
-      "note": "mcap -0.4% 24h · BTC dom 54.5%",
+      "score": -2.6,
+      "note": "mcap -0.2% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 9.1,
-      "note": "funding +0.0037% · taker buy 52.0%",
+      "score": 8.9,
+      "note": "funding +0.0023% · taker buy 52.0%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Markets See 85% Chance of US Rate Hike in January...",
+      "impact": "Bearish"
+    },
     {
       "title": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond ",
       "impact": "Bearish"
@@ -48,10 +52,6 @@
     {
       "title": "IBIT ETF Price Forecast — IBIT ($27.49) $31.10 Upside Target on $281.7M Christmas Eve Bitcoin ETF Inflow",
       "impact": "Bullish"
-    },
-    {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798520554.5012076,
@@ -60,14 +60,14 @@
     "level": 5.036,
     "day_bps": 0.8,
     "week_bps": 5.7,
-    "score": -31.8
+    "score": -31.7
   },
   "intraday": {
-    "score": 53.7,
+    "score": 45.5,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 60.7,
-    "btc_3h_return_pct": 0.46,
+    "btc_1h_rsi": 55.7,
+    "btc_3h_return_pct": 0.32,
     "btc_4h_rsi": 53.5,
     "btc_4h_above_ema20": true,
     "veto_short": true,
