@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
-  "timestamp": 1798297343.7632122,
-  "published_ts": 1798294570.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -998,5 +988,35 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEZmemNpZXNrZWstSmQxY1dsZUg5VDhIbzQ1NE1heklZWXJHckFUS01fUFp2Vjc5WFRmWFZSQ2NFWDR1N2ZNdUZjdS1SSlFZQUphX2RWUDVCTW1FajM1QjRySnlzUS1PY01RT2ZyVkYxVE80b2JMR2VBUVRIbVVrOHV4WjVsZDVNX2xkbjNnVjNzODJxMnFIZWh3cWl1UFpHQnQtQWxPdXlOb1E?oc=5",
   "timestamp": 1798552965.5022292,
   "published_ts": 1798545844.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "How a one-cent move in BlackRock\u2019s Bitcoin ETF could cost JPMorgan investors $300",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxLZi00ajlrSGlUNUpHaTVMQ3lYa3pnNnlkbkdxYmgzSzJXSnZKY0huVmM0X1V4bVN5aV9CTDg5ZDc4Y1REMGdMNEgzQXVvWmNiUFRpQWJFMWM1M21XZEFVVUdHNXlfT25zRlFvNnRPVkF5b1JqbS0yeXF4b1pacmtkQjFUbGhrU0xpMmpJWE0yd25Wbm8wMGZUcDlBQzViZkZjYThvMA?oc=5",
+  "timestamp": 1798556543.4382873,
+  "published_ts": 1798552803.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "$449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QLUEzcmg3ak0zcUtkN1JEeXlnZWRQVHVVRUZMTTJKZDVBT1ZTRmxEMDMxZ0NRVHlva1dnZGJfSFpMa1FsUm5FVlVLYTJyend1dUs3TEUxeU0?oc=5",
+  "timestamp": 1798556543.4385436,
+  "published_ts": 1798553926.0
+ },
+ {
+  "coin": "XRP",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN3BzZy1aWEdwd21EaVY4QWFtU3lwWENWbTdTZlFHRnhadGNYenJHWEQ2VVlaV2VMZEQtcExjUmdQUkR3YVR2eV9PT3NWd3lIdFQwXy1TX1NBMjJSVEV4djBlVmRKcldwMXRTTXRkNGY3aXdOaUIwRzFrVTlSMG8zQV9jNzc1OXBnVnVsVWZfeENKX1pUWkV1Q1p5cEEzRzZLS1NZdF9oMXFDYU5aZFI4b01sX1pJNjkzMDNBdzMtVmlmU2QxWUQ3djJabW85VkZKN3ZPTGtlZUNJWndWejhXR0JKMWJUcWY0LUY5bHd3RzhCbzBDb2FYa201UExpZHRBZlE?oc=5",
+  "timestamp": 1798556544.4201517,
+  "published_ts": 1798546741.0
  }
 ]

@@ -1,6 +1,20 @@
 {
  "date": "2026-12-29",
- "entries": [],
+ "entries": [
+  {
+   "key": "AVAXUSDT|SHORT|STRATEGY",
+   "symbol": "AVAXUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Nova Alpha, Future Admiral",
+   "score": 97.5,
+   "tier": "A",
+   "price": 5.579,
+   "stop": 5.657106,
+   "timeframe": "1h",
+   "session": "LONDON_NY_OVERLAP",
+   "time": "15:04"
+  }
+ ],
  "posted_slots": [
   6,
   12
