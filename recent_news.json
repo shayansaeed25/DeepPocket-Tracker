@@ -848,5 +848,15 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlBXZlItR2txalZzUGZIOHNYQldPTVlaTUpkc3cwYmZaOWJWTk96SVZER1FlbFBudmRYX3l1ZGJlUUF1QXVteXdvVE1pQ0QwNlM0bnRPcXp0SWRkeGc1VGV1cnhXbDNyQkVyNEJRTnlsU3VaZURiczdfX0k5d0gzRWtZT3BRS3plaFBJQ0dmNlBaaTRnQU1GVUp0a09CbV9qLUZmNA?oc=5",
   "timestamp": 1798502568.1376104,
   "published_ts": 1798498815.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "MEXC On-Chain Daily Report: U.S. Spot Bitcoin ETFs Record $7.4 Billion in Net Outflows, Heading Toward Their First Annual Net Outflow",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObnBZZWkzc0NQVG9pd0o5RlVDVnUxbG9GU2dJQldBYnYyODBUblhKMUtqcDE3RWVSazJUc2l2VXctenZoZXlUeGh4SV9tekJyVjBITE44UVBDaFpIVVhOSy1hZjRwLTNKRXFlU3R1LXVxYmdIUVhlMzFQa2pjLXdKeWpVeWUwTEROVmQ1TWhUVFhlR2dpeDU3eFRMTGZuZw?oc=5",
+  "timestamp": 1798506143.6206226,
+  "published_ts": 1798503173.0
  }
 ]

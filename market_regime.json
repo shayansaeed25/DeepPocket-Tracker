@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798502573.667307,
-  "score": -4.5,
+  "computed_at": 1798506149.075945,
+  "score": -6.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 16.5,
-      "note": "1h ↑ RSI 58 · 4h ↑ RSI 52 · 1d ↓ RSI 47 · 7d +8.8%",
+      "score": 15.9,
+      "note": "1h → RSI 55 · 4h ↑ RSI 52 · 1d ↓ RSI 47 · 7d +8.8%",
       "weight": 0.3
     },
     "news": {
-      "score": -0.5,
-      "note": "128 headlines · 8 bullish / 8 bearish",
+      "score": -12.2,
+      "note": "127 headlines · 6 bullish / 11 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -11.0,
+      "score": -10.0,
       "note": "S&P -0.2% · DXY +0.3% · VIX 15",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -30.7,
-      "note": "mcap -2.0% 24h · BTC dom 54.5%",
+      "score": -25.9,
+      "note": "mcap -1.7% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -0.6,
-      "note": "funding +0.0043% · taker buy 48.8%",
+      "score": 0.9,
+      "note": "funding +0.0027% · taker buy 49.3%",
       "weight": 0.1
     }
   },
@@ -46,8 +46,8 @@
       "impact": "Bearish"
     },
     {
-      "title": "Trump Calls the Fed His Worst Enemy, Demands Rate Cuts",
-      "impact": "Bullish"
+      "title": "MEXC On-Chain Daily Report: U.S. Spot Bitcoin ETFs Record $7.4 Billion in Net Outflows, Heading Toward Their First Annua",
+      "impact": "Bearish"
     },
     {
       "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
@@ -63,11 +63,11 @@
     "score": -31.8
   },
   "intraday": {
-    "score": 51.8,
+    "score": 47.5,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.5,
-    "btc_3h_return_pct": 0.73,
+    "btc_1h_rsi": 55.1,
+    "btc_3h_return_pct": 0.63,
     "btc_4h_rsi": 52.4,
     "btc_4h_above_ema20": true,
     "veto_short": true,
