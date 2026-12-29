@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Ethereum rises with institutional ETF outflows in focus and shifting investor demand",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRjBMTEZOZ0c0WkpuTFFtamZpOWNsZE1pWE5vLWRGQzFmNi1rNXpWZ3N3MWVzV1JCT0RFam50MDVNTTUwYXFJNnNrOUowdlhwakQzM1F0SXZXVnZXTVhxdVpfSXlTQTY4VUkxYnA4RC02NlVFV1gwWkRBcF9TRktlVGlNSm5QUHF6TzhORjc2MXllUEtqLVRYeFBQSTY?oc=5",
-  "timestamp": 1798311739.8181512,
-  "published_ts": 1798308331.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1068,5 +1058,25 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVVI4bWsxc0lJcXpvSHVRUG84TzJzU2pFbms1Y1RDTHRONGtiMGpaVG1lTnN2WjFhTFpkZXExV18tUWVfMWZPV3BlbjZYUkllcS00MjdZV3RveHVEQ21xeHVXVFRhLXdocWVJbk1uQU9sUkJrQm52VTcyZGtsakJnSFY4Q1JRMHFCVHZQc1lCblNfc0E2Y2pSS1cyR3ZMRHpwbzNWNzE5MjlzU05tMjd3RXItTjBUbUdXWTJOV1ZEUXdCTUJXb0E?oc=5",
   "timestamp": 1798567345.3275406,
   "published_ts": 1798567110.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmSjg4dTY1ZUVLbjh3ME9zOEtUSnp4UGVGLUdXWlRKeVFnemliVENiSUpuc1VPWXRWbXRBLXA3TmhZRExqc0ZWQnRLcWVrVjlZNXltblpoWEJfUzhKcFFaSlR1a19vb0tO?oc=5",
+  "timestamp": 1798570943.2620173,
+  "published_ts": 1798567800.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve independence remains a key market consideration heading into 2027",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnZJazAtRndzbzE1cnBJNm9LNGtvejR3X2dKenNPVkE1cEdnZXhpUkYxY24wRkl5aXl1NVc1aDlmNkd5VkktS3phek00cnB5RHpCM1pQNlB5X0EyM3R2TWtodmx0b3ZjUlBVdDBlZWhybmNLN2VnM2JPTVR5czk0YnZuNFRWdm03VDhsRE1kblhnZkhzRmxyYjJrOGRXMHptSmpZd2NYYTg0ZnBiWW1sag?oc=5",
+  "timestamp": 1798570944.5897334,
+  "published_ts": 1798570195.0
  }
 ]
