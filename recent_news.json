@@ -1018,5 +1018,35 @@
   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN3BzZy1aWEdwd21EaVY4QWFtU3lwWENWbTdTZlFHRnhadGNYenJHWEQ2VVlaV2VMZEQtcExjUmdQUkR3YVR2eV9PT3NWd3lIdFQwXy1TX1NBMjJSVEV4djBlVmRKcldwMXRTTXRkNGY3aXdOaUIwRzFrVTlSMG8zQV9jNzc1OXBnVnVsVWZfeENKX1pUWkV1Q1p5cEEzRzZLS1NZdF9oMXFDYU5aZFI4b01sX1pJNjkzMDNBdzMtVmlmU2QxWUQ3djJabW85VkZKN3ZPTGtlZUNJWndWejhXR0JKMWJUcWY0LUY5bHd3RzhCbzBDb2FYa201UExpZHRBZlE?oc=5",
   "timestamp": 1798556544.4201517,
   "published_ts": 1798546741.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Coinbase Shares Trail Bitcoin ETF After 57% Drop",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3BVVjRuVWpXUDhPWkJCUmtfSlRkS2MzZ0RBblhUZjZSSWZMQUdCQzRjR1hoaGFNLXdSRVp0QUhIT2JEMTUyNHNXY21heTJtV3NvUno0S1NBSzN5elNhNGJZZWl4a0JrTnFVSlZqeERsV3RSVnVSeS14QTdjNUFBaXRtaUdYbTVKd3Y4azdjWQ?oc=5",
+  "timestamp": 1798560144.143442,
+  "published_ts": 1798557819.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "BlackRock\u2019s IBIT Dominated the Bitcoin ETF Boom. Now It\u2019s Leading the $7.4B 2026 Exodus",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ29XZlMxOFpFa2ViTVMxYXR4MUFNSEp6cDQ0aE9yVDM4NWdrSXBOMm9NWUQtTDhkSGY1YXJZQVF4QXV0NnVjZUpsSXF0M1lQWnlYZHRqVUVaNzY0LS1Cckk4bVNnd1o3S2tncy1iRzZ1dXJVWDMwbGVZcHdLWXVGZUh6YTRaT1FBa1VrOC04X045d3VIOHlaZmZ1MWZnQlc2YXJ6OFdReWRlQWozaTJ5X1lzUk8zZkxSSmRzV3REaEp4VUdCZHY0SlM2ZW5yX0NWQ19Vbkh3d3RyWnM?oc=5",
+  "timestamp": 1798560144.1437309,
+  "published_ts": 1798559488.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin 2027 Outlook: ETF Outflows, Forced Selling by Strategy, and Miners Pivoting to AI\u2014Who Will Step In to Buy?",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJfV3o5V05TYTJZS2h1WHRESVJXUDhxQVRDUktwWHN0OWUwNnFsdEs4QzlqVF9FNXN5R1hGRFZ3YmVUd3kwX0Y4ZjNFZ0tDTkZrTW1Zck52UTJGSjUzN1J0aWZ3a3pZY055aDg4REFyUUc1RWlvV3Vla1dJbV9NWTc4S3c3OUY4b01oQklXbXZmd2RUbTd4WjBYMlJEVE9ad2MyVEhXY3dZdjA?oc=5",
+  "timestamp": 1798560145.3340557,
+  "published_ts": 1798551862.0
  }
 ]
