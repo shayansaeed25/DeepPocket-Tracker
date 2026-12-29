@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "HASHDEX BITCOIN ETF INTRADAY VA (^DEFI-IV) Seasonal returns chart",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03TXVZMEZqcEhwbmlMbUM0Mk5PWjNMR1hKbGZoY3NGRC1KYS1sdDFud3N0WFJaMDRCNFNaU2lPbXRyM21nbUkwZHgzM3pXa29SQXhEd29YaVMtaEc4Zm9NUENqVkYxSWpzZXc?oc=5",
-  "timestamp": 1798322542.096471,
-  "published_ts": 1798284207.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
-  "timestamp": 1798322542.4462976,
-  "published_ts": 1798289160.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETF short interest hits record high, raising questions about a bottom",
@@ -1108,5 +1088,35 @@
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEw0N2hINWc4OUlBbDN5TU9DdlpHZl9OdHdjekNDZjBNRzZNRHhDVUd0cHJlbk1nZEJhU01weUdTb3lKMldWRHp1Q1RuU2x6aTQzb3NyRjQ0cEFCX3pjbmtLYTV6SEQ1Y3h5MkZNSVVNb0Y3eDNZRlh4X2VNamppeTd2V24?oc=5",
   "timestamp": 1798578143.8662221,
   "published_ts": 1798546013.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Short Bitcoin ETF (BITI) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWtTWk1JWHNTQ3hfM3JmOGtRdnZoSzFzYkNVSmdIR0liRVUxOVNuOVJyVmxJcjVRNTVtSUdJZlYyZ2l3Z1RqUGVCeWZ5b0ljZ0hhUnQ5MWdwVWJvOElaUHlnOG4zYzRzYzhlTlB3UzV0MXJNZWFRcV80bmlCdmxKVzU5cTVIcEtIMUJZWEUwcDhNZw?oc=5",
+  "timestamp": 1798581765.8083878,
+  "published_ts": 1798562435.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($27.38) $31.10 Upside Target on $449.4M Three-Day Bitcoin ETF Inflows",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHZBa3o1SkpObWExTl9uZmx4ZnFuX3Nkc2lSWFdsTHpLNEk2OUNEMVAtcGZvYXhpeVdic1R0Ymc4UjdvTy1uSmlwbFU2QU1uWVBGT3llVld2WWE2UjYxd0dEUFBOZXBRZVJaZjNKcl9YRnctT2plUWJyNERpckVSOXVMSXN2N3d4b0dONFlpeE9OOW05bkU5a0c1VUQxS2ZLLU9jSlY4SEJoRjJOOC01RjhPbUhUamhUZjRhNGdncTZ2YTFoTW1F?oc=5",
+  "timestamp": 1798581765.8086283,
+  "published_ts": 1798579416.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock's IBIT Wipes Out All Post-Launch Gains as Bitcoin ETFs Log First Year of Outflows",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fNF9RRkp2UzFMemNRZzlqZjRsMnBGcmRJbzdFZ0RxNTlPNllrSXp0aUFpNDQteXVXYlhvTmc2OTZrVk9tdENyN2twQWUwTVVnUU1IOEwxUmVnMmV4YmEzeHhRa0ZYRDVhZndpV2lKbVNKdnAtUVE?oc=5",
+  "timestamp": 1798581766.4788818,
+  "published_ts": 1798577700.0
  }
 ]
