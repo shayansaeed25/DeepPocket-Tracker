@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETF short interest hits record high, raising questions about a bottom",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mWXFYSDBFb0NtdzJzUU1TWEZIMkktOVR4RmZzX3JYUjNoS09IV3psWUlGcy1tUjFpa293anNidGd4SG1EUFNlMmtBY2xreUF2aHBEdERhOGo2aFcyR1JINkdjRGRRY3RaZzdnUGxyb05vQV9p?oc=5",
-  "timestamp": 1798326148.9515486,
-  "published_ts": 1798325813.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Take In $281.7M, December Outflows Near $1.7B",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
-  "timestamp": 1798326149.5552478,
-  "published_ts": 1798294570.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "BlackRock IBIT Flashes Golden Cross: What It Signals",
@@ -1118,5 +1098,45 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fNF9RRkp2UzFMemNRZzlqZjRsMnBGcmRJbzdFZ0RxNTlPNllrSXp0aUFpNDQteXVXYlhvTmc2OTZrVk9tdENyN2twQWUwTVVnUU1IOEwxUmVnMmV4YmEzeHhRa0ZYRDVhZndpV2lKbVNKdnAtUVE?oc=5",
   "timestamp": 1798581766.4788818,
   "published_ts": 1798577700.0
+ },
+ {
+  "coin": "SOL",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+  "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798585356.5195527,
+  "published_ts": 1798581585.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+  "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+  "timestamp": 1798585357.4291842,
+  "published_ts": 1798225262.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Banks Top Hedge Funds in Bitcoin ETFs, But Will They Stay?",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTFvUUVGUlhZbDRVR3ZmY1VQRlhJZUE4NDBDVXB4b1NWRzhVdGxBdVdmd1p5cGtGU2NOZHU0LVJtX0FFeERPMkEtUkx0ZTBfR2dFMjB1QzNCdzlNVUlKdDVkbWJqVFdkT0xwbVFnOXhBNUVvelJNaFNIQThJcmFXRkhFeTgzV3A0c3NPbXpOdjMwcTRlSVZXMmo2Njkwams?oc=5",
+  "timestamp": 1798585358.537336,
+  "published_ts": 1798581290.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs head for their first year of net outflows",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0R1a3NsdkNmMlJhRmtEWGNCSjg3WHo2QjBlZlRxUC02b0oyMjYwMHlMeHg5aTQwVzF0eEFZMkd2bno0eGtlX2lTanAyNXhRbk9uN1M0Z3hqRlV3eFNJalpEelBMdnZiYkpEUkVNUkxoOGdoXzZzNko5TGVHLVFUc0VkS2JMODhBWERVRjllV0VVNlZ6UHU5NU5SZXpORklfbmhNRkNza3hOMmV2OWdmRXkwMWo?oc=5",
+  "timestamp": 1798585358.5376241,
+  "published_ts": 1798535480.0
  }
 ]
