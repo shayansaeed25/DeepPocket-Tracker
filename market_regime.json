@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798570949.5195282,
-  "score": -18.1,
+  "computed_at": 1798573461.6203737,
+  "score": -18.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,13 +10,13 @@
       "weight": 0.3
     },
     "news": {
-      "score": 8.3,
-      "note": "126 headlines · 24 bullish / 15 bearish",
+      "score": 5.9,
+      "note": "123 headlines · 21 bullish / 14 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -14.2,
-      "note": "S&P -0.4% · DXY +0.3% · VIX 16",
+      "score": -14.5,
+      "note": "S&P -0.4% · DXY +0.4% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -54.7,
+      "score": -54.6,
       "note": "mcap -3.6% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 3.4,
-      "note": "funding +0.0094% · taker buy 50.1%",
+      "note": "funding +0.0096% · taker buy 50.1%",
       "weight": 0.1
     }
   },
@@ -46,7 +46,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Gold rebounds after a sharp sell-off, but rate hike fears persist: What does this mean for investors heading into 2027?",
+      "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
       "impact": "Bearish"
     },
     {
