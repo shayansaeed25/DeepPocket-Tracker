@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5",
-  "timestamp": 1798239748.9985704,
-  "published_ts": 1798238640.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs finish holiday week in the green after $282M inflow",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMnBxS0dVekg0QWV6X2hhY1ZpN2xWaTd4M29LaHZwX1RBOS00SVNJWVBCOHhBOVBRNUZQa0NYWGlWcENuT05fdXV5eEhOV1RPYmVWMnIyOS1HYXdxWmRxcjliZUNueWt3bHZsTTFmd19hWkVVQ0lGazM2d3podU0?oc=5",
-  "timestamp": 1798243356.9617386,
-  "published_ts": 1798240099.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Reclaims $50,000 as \u00a545.6 Billion ETF Inflow and On-Chain Improvements Signal a Supply-Demand Turning Point",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5",
-  "timestamp": 1798243357.5305955,
-  "published_ts": 1798239300.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -858,5 +828,25 @@
   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "timestamp": 1798491741.4206276,
   "published_ts": 1798491372.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Grayscale Zcash ETF Draws $20.5 Million in Christmas Week, Surpassing Bitcoin and Ether ETF Inflows",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zaDRPUFVlRm5zaGpmeXBKSnowQmszT0V4ZU9NTnNLNHlQT3c1Y3d2RGVna2xSX0VXbEdDRUJxQ3k3ZjFFcmxvVUNMOWxQRFExV25vRQ?oc=5",
+  "timestamp": 1798502567.4388347,
+  "published_ts": 1798501137.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlBXZlItR2txalZzUGZIOHNYQldPTVlaTUpkc3cwYmZaOWJWTk96SVZER1FlbFBudmRYX3l1ZGJlUUF1QXVteXdvVE1pQ0QwNlM0bnRPcXp0SWRkeGc1VGV1cnhXbDNyQkVyNEJRTnlsU3VaZURiczdfX0k5d0gzRWtZT3BRS3plaFBJQ0dmNlBaaTRnQU1GVUp0a09CbV9qLUZmNA?oc=5",
+  "timestamp": 1798502568.1376104,
+  "published_ts": 1798498815.0
  }
 ]

@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798498947.965215,
-  "score": -14.3,
+  "computed_at": 1798502573.667307,
+  "score": -4.5,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -5.6,
-      "note": "1h ↓ RSI 49 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +6.1%",
+      "score": 16.5,
+      "note": "1h ↑ RSI 58 · 4h ↑ RSI 52 · 1d ↓ RSI 47 · 7d +8.8%",
       "weight": 0.3
     },
     "news": {
-      "score": -7.2,
-      "note": "131 headlines · 6 bullish / 8 bearish",
+      "score": -0.5,
+      "note": "128 headlines · 8 bullish / 8 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -10.9,
+      "score": -11.0,
       "note": "S&P -0.2% · DXY +0.3% · VIX 15",
       "weight": 0.1
     },
@@ -25,18 +25,18 @@
       "weight": 0.1
     },
     "sentiment": {
-      "score": -23.0,
-      "note": "Fear & Greed 13 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "score": -19.4,
+      "note": "Fear & Greed 12 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
       "weight": 0.1
     },
     "global": {
-      "score": -41.5,
-      "note": "mcap -2.8% 24h · BTC dom 54.4%",
+      "score": -30.7,
+      "note": "mcap -2.0% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.3,
-      "note": "funding +0.0050% · taker buy 47.6%",
+      "score": -0.6,
+      "note": "funding +0.0043% · taker buy 48.8%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
-      "impact": "Bearish"
+      "title": "Trump Calls the Fed His Worst Enemy, Demands Rate Cuts",
+      "impact": "Bullish"
     },
     {
-      "title": "Crypto Market Analysis Today (December 28, 2026): Bitcoin Gains into Year-End as US Core PCE Inflation Rises to 3.4%",
-      "impact": "Bearish"
+      "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798498951.116846,
@@ -63,15 +63,15 @@
     "score": -31.8
   },
   "intraday": {
-    "score": 8.1,
-    "status": "NEUTRAL",
+    "score": 51.8,
+    "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 49.4,
-    "btc_3h_return_pct": 0.25,
-    "btc_4h_rsi": 48.2,
-    "btc_4h_above_ema20": false,
-    "veto_short": false,
+    "btc_1h_rsi": 57.5,
+    "btc_3h_return_pct": 0.73,
+    "btc_4h_rsi": 52.4,
+    "btc_4h_above_ema20": true,
+    "veto_short": true,
     "veto_long": false
   },
-  "fear_greed_value": 13
+  "fear_greed_value": 12
 }
