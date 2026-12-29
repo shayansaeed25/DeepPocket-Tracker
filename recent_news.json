@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
-  "timestamp": 1798268547.4663286,
-  "published_ts": 1798192800.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
@@ -928,5 +918,45 @@
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
   "timestamp": 1798527744.797174,
   "published_ts": 1798513928.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
+  "timestamp": 1798531360.7675016,
+  "published_ts": 1798520761.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Crypto Markets Today: Bitcoin ETFs head for their first year of net outflows",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMndOSWowX05SbGp2RkNnYV9YU2JkRVNYM01icy1HSldoTTI0cWlKbnNXRC1MZThUWl9Ob2xFNVowLXVZMzhLOVpNWm9MWEdFTkFsVFpoVm43S2RUU0dWTG1WeWZDU0g4UE92WGQ3dXVaQnd3OGxqRlBVZF9KUUFMUDlUX3pya3NHOFpWM3RTakFhcTZoU2UwcW9MYw?oc=5",
+  "timestamp": 1798531360.7678277,
+  "published_ts": 1798529400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin ETF inflows reach nearly $450 million in three days",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalpKa2NiWjlDQ3BQSkw2MzBRM2xBSHJTSnp4V2tiWVEyVWZnUHZJNmZMdDJoYWhmOTdHZ2NZTG5lUEZ6NGZqWm5aWnNWVEh5eWxpSVNDeGhNZDVnZEQwVnc5Nkd1cVR1UnBuS0o4M21ZV0pGT0lDMlc2S3dSUmFfdXpIajRsWFFhQjBB?oc=5",
+  "timestamp": 1798531362.2225423,
+  "published_ts": 1798528087.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejl6RGFfQmg5MHNqMC1na3NJZ1c4STFlbkMyUjNvNnEwaXcxRkFHSVh1bU1kTXctUlNqMC1Yamx2bGEtc3JnZ1NQbTBHQ1ZNUGFsMURleHYxT0Zlc2NGWFhoR0F6cmp3THdtNkF1T0JoY25XaGwwR2hJTm1fRjA4LXJlUWRKNGx0amhQUjlUUU9MSDNKb2dwcFZRa1B4ME0?oc=5",
+  "timestamp": 1798531363.3198438,
+  "published_ts": 1798470639.0
  }
 ]
