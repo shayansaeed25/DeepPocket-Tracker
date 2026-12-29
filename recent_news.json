@@ -1048,5 +1048,45 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnJfV3o5V05TYTJZS2h1WHRESVJXUDhxQVRDUktwWHN0OWUwNnFsdEs4QzlqVF9FNXN5R1hGRFZ3YmVUd3kwX0Y4ZjNFZ0tDTkZrTW1Zck52UTJGSjUzN1J0aWZ3a3pZY055aDg4REFyUUc1RWlvV3Vla1dJbV9NWTc4S3c3OUY4b01oQklXbXZmd2RUbTd4WjBYMlJEVE9ad2MyVEhXY3dZdjA?oc=5",
   "timestamp": 1798560145.3340557,
   "published_ts": 1798551862.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+  "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798563743.6749792,
+  "published_ts": 1798563151.0
+ },
+ {
+  "coin": "ETH",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+  "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+  "timestamp": 1798563743.956384,
+  "published_ts": 1798561078.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Extends $449 Million ETF Inflow Streak Ahead of \u2018Evergreen\u2019 January",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWNBWnlSY0o5MkpqaEYxZmotd3lHTlg5VTYyVnJma1RIT3ZkOHRxSDhXZUd2UHlFb2MwNHN4SC1rT0tBOU5RQ0loLWZLT0JGLUZVNEE2c3duMjJIcXhHNG5Dc3pMTGh4a1AzME5qV3BSNURBZkN4Nno0MHphSlpkdUY5LTl5T1dxSi1uU2JZWjd0X3o5VnBUbkRlNGtSVUpQQkFZVEotVDE5dEJPVWVKbko0cnpHcFJrZ19wbTJoS1NpQnRyMmtyNXJB?oc=5",
+  "timestamp": 1798563745.6582155,
+  "published_ts": 1798556970.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Draw $449 Million Over 3 Sessions as Inflows Concentrate in BlackRock, Fidelity",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NcGRFT0FmOGMzVU9jTUprNXFEZS1OaFRKM2U5MmRkYnN3VjFnS2YwSXVURkFqZ1p6b1VVZTB0cXBMcFlMXzVHX2V5OHpoWXFuRjd3Vw?oc=5",
+  "timestamp": 1798563746.2649236,
+  "published_ts": 1798562765.0
  }
 ]
