@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798664548.699426,
-  "score": -24.6,
+  "computed_at": 1798668171.5980535,
+  "score": -19.7,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -20.6,
-      "note": "1h ↓ RSI 44 · 4h ↑ RSI 48 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -3.9,
+      "note": "1h → RSI 57 · 4h ↑ RSI 48 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -43.6,
-      "note": "122 headlines · 11 bullish / 18 bearish",
+      "score": -48.4,
+      "note": "125 headlines · 11 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -18.7,
+      "score": -18.3,
       "note": "S&P -0.8% · DXY +0.2% · VIX 17",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -33.9,
-      "note": "mcap -2.3% 24h · BTC dom 54.2%",
+      "score": -26.0,
+      "note": "mcap -1.7% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.7,
-      "note": "funding +0.0042% · taker buy 49.6%",
+      "score": 1.5,
+      "note": "funding +0.0050% · taker buy 49.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
       "impact": "Bearish"
     },
     {
-      "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -23.6
   },
   "intraday": {
-    "score": -44.1,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 44.1,
-    "btc_3h_return_pct": -0.28,
+    "score": 27.5,
+    "status": "BULLISH_BOUNCE",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 56.7,
+    "btc_3h_return_pct": 1.11,
     "btc_4h_rsi": 48.1,
     "btc_4h_above_ema20": false,
-    "veto_short": false,
-    "veto_long": true
+    "veto_short": true,
+    "veto_long": false
   },
   "fear_greed_value": 10
 }
