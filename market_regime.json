@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798649501.99273,
-  "score": -6.2,
+  "computed_at": 1798653747.292185,
+  "score": -10.0,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 11.7,
-      "note": "1h ↑ RSI 58 · 4h ↑ RSI 53 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -4.6,
+      "note": "1h → RSI 47 · 4h ↑ RSI 53 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.6,
-      "note": "126 headlines · 17 bullish / 14 bearish",
+      "score": 5.0,
+      "note": "125 headlines · 13 bullish / 9 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.3,
-      "note": "S&P -0.6% · DXY +0.1% · VIX 16",
+      "score": -16.2,
+      "note": "S&P -0.8% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,20 +30,20 @@
       "weight": 0.1
     },
     "global": {
-      "score": -32.3,
-      "note": "mcap -2.2% 24h · BTC dom 54.3%",
+      "score": -32.8,
+      "note": "mcap -2.2% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 4.6,
-      "note": "funding +0.0036% · taker buy 50.5%",
+      "score": 3.5,
+      "note": "funding +0.0044% · taker buy 50.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "impact": "Bearish"
+      "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against",
+      "impact": "Bullish"
     },
     {
       "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
@@ -63,15 +63,15 @@
     "score": -27.9
   },
   "intraday": {
-    "score": 49.6,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.9,
-    "btc_3h_return_pct": 0.43,
+    "score": -25.2,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 46.7,
+    "btc_3h_return_pct": -1.44,
     "btc_4h_rsi": 53.4,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
-    "veto_long": false
+    "veto_short": false,
+    "veto_long": true
   },
   "fear_greed_value": 10
 }
