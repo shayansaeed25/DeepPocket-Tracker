@@ -1258,5 +1258,15 @@
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IR3RyWkdtekY0NUU4ZVM5ZHZQN3hESmRwM1B0akxKUnB5cnlfRmlkelREcnp1cy1abFNZQng0dktyVTBjWXdKTXRiblVxUWZqQmhBcDFyVThoWUdkTTlxNF9GSFRvdHZyb1IxTk8wLVNkYS01Snc?oc=5",
   "timestamp": 1798617743.5794284,
   "published_ts": 1798616100.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin holds near $49k as ETF inflows reach $437 million",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFZoaGJFaG01YXhHeUVjNTNuYlFRWXNoLTBHRlNiMWlVb0Fzd0lBQVJRZWtsXy00b0lXTG5UaGFtSmlJZVhYTnYyMnptV3lFMnVjNEV1S2R2cnZma3FRbmVkQVdhRXBqb21OR2VDOGFYdU9NWjh4bC1DaUphdFpZRHJ3RnRJam9pbGVJcXNfVlA3MDZ3eUE?oc=5",
+  "timestamp": 1798621151.648337,
+  "published_ts": 1798613746.0
  }
 ]
