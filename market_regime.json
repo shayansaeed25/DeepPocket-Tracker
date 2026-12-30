@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798624958.4014773,
-  "score": -12.3,
+  "computed_at": 1798628566.6278784,
+  "score": -11.6,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -3.1,
-      "note": "1h → RSI 56 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -2.1,
+      "note": "1h ↑ RSI 60 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.0,
-      "note": "129 headlines · 24 bullish / 18 bearish",
+      "score": -3.7,
+      "note": "126 headlines · 22 bullish / 16 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -7.1,
+      "score": -6.9,
       "note": "S&P -0.3% · DXY +0.1% · VIX 16",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -40.1,
-      "note": "mcap -2.7% 24h · BTC dom 55.1%",
+      "score": -36.0,
+      "note": "mcap -2.4% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.6,
-      "note": "funding +0.0010% · taker buy 49.2%",
+      "score": 2.1,
+      "note": "funding +0.0017% · taker buy 49.7%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times",
+      "impact": "Bearish"
+    },
     {
       "title": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify",
       "impact": "Bearish"
     },
     {
       "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Record-breaking crypto market hacks are a reality. How is the industry preparing to protect its assets?",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -39.3
   },
   "intraday": {
-    "score": 40.3,
+    "score": 50.2,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.3,
-    "btc_3h_return_pct": -0.01,
+    "btc_1h_rsi": 60.0,
+    "btc_3h_return_pct": 0.44,
     "btc_4h_rsi": 50.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,
