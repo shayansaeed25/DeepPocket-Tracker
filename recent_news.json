@@ -1238,5 +1238,25 @@
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbnBLZm9oVHFLcEttenVRUnhicVlYRlhudWRhelhfUHZyNUQxX19xZnNkdi1WTl9HWFdyVU9LZmh4Q2pXU0lLWFZXLUJWbUotS3pMRW5fRThkenlyTHZmOGRfcGQxejZWY3NvbkxCXzA?oc=5",
   "timestamp": 1798606943.8808463,
   "published_ts": 1798606382.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock\u00ae Canada Announces Final December Cash Distributions for the iShares\u00ae ETFs",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0ZCLXotcDRMZFpNMVExYi1IRTBjZFZpYW00YkYwTXhkdDFVQmRRTFlrU3FoX3N6cG0tT0xqVFZGeS1hZmRBSTVha3hienFvdm5HbV9qZjMtcng2dURzMFlhNkVUNjZ5Zm1FV21lM1oxWU83TDM4LUE1MVNSajNudHptNU5aUmxiZmZTMmoxNVJtZElX?oc=5",
+  "timestamp": 1798610539.572973,
+  "published_ts": 1798607700.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See $12.7 Million in Net Outflows, Ending Three-Day Inflow Streak",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zMlNBVnNIdi1iaHNTWWxmOXZWRUNMdWtUbDdCXzdiRjJMT09fc0x6YVdCNFBNMFlmcnFfOW01cmtFVTRJV0JxSUJqSDRxaXllY0pzdg?oc=5",
+  "timestamp": 1798610539.573312,
+  "published_ts": 1798607948.0
  }
 ]

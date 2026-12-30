@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798606949.1952002,
-  "score": -24.7,
+  "computed_at": 1798610545.6359854,
+  "score": -17.3,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -43.0,
-      "note": "1h ↓ RSI 38 · 4h ↓ RSI 42 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -24.2,
+      "note": "1h ↑ RSI 59 · 4h ↓ RSI 42 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": 14.5,
-      "note": "131 headlines · 23 bullish / 14 bearish",
+      "score": 10.0,
+      "note": "109 headlines · 19 bullish / 13 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.7,
-      "note": "S&P -0.3% · DXY +0.4% · VIX 16",
+      "score": -4.2,
+      "note": "S&P -0.3% · DXY -0.0% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -68.6,
-      "note": "mcap -4.6% 24h · BTC dom 54.1%",
+      "score": -51.0,
+      "note": "mcap -3.4% 24h · BTC dom 54.2%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -4.1,
-      "note": "funding +0.0060% · taker buy 47.6%",
+      "score": -3.6,
+      "note": "funding +0.0057% · taker buy 47.8%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "$51K Breakout in Focus: Bitcoin (BTC) price outlook as ETF inflows and spot demand rebound",
-      "impact": "Bullish"
+      "title": "Fed Minutes Due December 30 After Unanimous Rate Hike",
+      "impact": "Bearish"
     },
     {
-      "title": "Bitcoin's Christmas Rally Hits a Wall at $51,000 as ETF Inflows Remain Modest",
+      "title": "$51K Breakout in Focus: Bitcoin (BTC) price outlook as ETF inflows and spot demand rebound",
       "impact": "Bullish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -39.3
   },
   "intraday": {
-    "score": -58.8,
-    "status": "BEARISH_DUMP",
-    "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 38.5,
-    "btc_3h_return_pct": -0.52,
+    "score": 23.5,
+    "status": "NEUTRAL",
+    "btc_1h_above_ema20": true,
+    "btc_1h_rsi": 58.7,
+    "btc_3h_return_pct": 0.93,
     "btc_4h_rsi": 42.3,
     "btc_4h_above_ema20": false,
     "veto_short": false,
-    "veto_long": true
+    "veto_long": false
   },
   "fear_greed_value": 10
 }
