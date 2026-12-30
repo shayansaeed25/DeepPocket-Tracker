@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjV1d1JPQmMtX29ocEtGUXhyaEpyRnFXNjJtWTFaUnJSRkVDZmRlS2V5by1vMDVfVmtIS2E0aFFoMThjQWxDMzRFOElDcVZZNmZvTXVxRDBMeGlzRU5tNzNLOGptcXZ2Vk03dWdQTU1WQlA2MF9WLU5nTGlvallpMW9jS0JGLTJiQnotM2FEYm9ETjBKaVk5eTZVYzNwd2o3LUQ4TnVwSzM5UWs?oc=5",
-  "timestamp": 1798383741.7330236,
-  "published_ts": 1798380136.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Federal Reserve takes its fight against inflation into 2027",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
-  "timestamp": 1798383742.095471,
-  "published_ts": 1798357193.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "ProShares Bitcoin ETF (BITO) Stock Forum and Discussion",
   "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPQk91eDhMVHpZbVd1aVJvWjhhWTlkcDZDVHJGTTZTTlRvWEw2RmQ2X0xvUEZfSXN5bVBfZGIwTlNuMWVPQkd0S2tPWmFHYTF3V1Z3NDRCX2VLZkpGYmJWd0dGSzl3VFY2WWtQNXREUzJDVWE1c28tNVJZdmxZdXdZX05LRnNic25nRmxmWTFfNmE4UkpiekVVZVdwZzZVSVFLVi1YSkZ6UGRITmxKSGlhVnRjUGlIclJsb2lHRmRGeTJFT0FsZmdkelYtamlsdHNLLW9nb1FpU0IxdEpvdll6aDN4cGJIaTBzaGdhai1kRzBzM3E4VDJGLUVvZHpyN2VPMmIzUnYtVElZcjd4UlR5S1c1UV91bEZvSEpfRWxYb1prZTVCMS1uVFd2SmJCMk8tcVFIR05xbDhYUkltVGxnb0lUYnhGQkVXZkRKMTVhRkRTc0JkZ0NpZlFXRjlqUzR4S0hkZm5aZ0RTRXB0RTB0OUhESjZOQWttY19SYXdVQzY3Zzk2ekJEX1ZEYklnQQ?oc=5",
   "timestamp": 1798387360.9619038,
@@ -1338,5 +1318,45 @@
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUlCU3hRWFJLNzItT2dUbTg0ZU1BMGgydmZTRnJjM3pmRVd5ellsQmNlRHFQWTVINU5rdWFSSlFybmFGNTF5aEJGdnBTbWQ1ZTU0Vmw4WlpIQW5sNjFKWlZ4RnF2QXRMTDhlNDNLT3Q1cUlyVk5DeldFdDBTa01xTzdPblpjZThuZl9wRjBR?oc=5",
   "timestamp": 1798642941.1803386,
   "published_ts": 1798637100.0
+ },
+ {
+  "coin": "SOL",
+  "category": "Hack / Exploit",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+  "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+  "timestamp": 1798646548.0338686,
+  "published_ts": 1798643500.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0tEaElHbFFCRW8tcl9RendZdzVIV0RNSEl4cjZacE9YUWJGRFZvQ3JWeTU2UUxNMF92QTlpdDlSXzUyVTAtYndsOTNQeTZwYU5vX0xGTUwyZ0JHWHRoQ3h2REhzTld3LXJjM21hMTNpeDIwOTdUOERPdmpqb1FXcFFfV1B3SzkwTXdBMXlLMzZ3X2NtalF1Wkp4SQ?oc=5",
+  "timestamp": 1798646549.874267,
+  "published_ts": 1798644466.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs See $7 Billion Leave in 2026, Head for First Annual Net Outflow",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcXpBU3ZreFBDbkJVM05iUnM2b3l5R1hsOTYxUkJpVmphemFOSTJRZWFYXzMtVUEzM21SWXB2Nll4VzhoWktfcnh3QVl3YzJ0WVd6Sw?oc=5",
+  "timestamp": 1798646550.5612338,
+  "published_ts": 1798638786.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVF9CTGdlZzE2ZGs4bGVuTlNBWDFqWWF3ZV9tOUYxdHVJUmFzRzV5NklLeFgwZElMOEE1NFM3X09RQ3ZvTFJCd3d1eVpLYmptME9EamNBZjJEOEJWRlpyYkpUWHA4TWhkM0R1NGd6MEFnbFNDNUc3aTFkTE5wNERMT2p0YUxiR0dIRDg3eFp2aFpmTnJfdDRJYU1fM2tYelJ0MHJKWHotZnN1ZmJVTkxtblR3bm5kRktfN1pkOUdPdmplVHdzbFd4VFU5Qk9RaC05bk5UQmlDelZYNzNKR1ozX2pEOE1JS2dudXJ0TDFfZjhJUTZYbnRXb3E3WUR2TWc5bXB30gGIAkFVX3lxTE1XSnVkeG91T0w5aVRBdi0xdGZJcEdXUDhhTUdSR25ySkJ1LVJZb1kyR2ZjaXVsLUFqRjIza2JXZmVKZ1BibFNrU3Q3dWU5R0pYOWh1aWdyOTNaOTBNNWk4RzdQUmFxdF9nOVl3YUt2dmVoUWNrb2xEeG5CbU5TdE5LTEVLQWRjNURpMDl4YWtkS2d4V0tqSGNGczBfOFpseUdYcDEyYUFrWlZ4MTNTOUM0aUNFWC1zcnpvSFJDV1J0SU9QRG1EbUxmd1pCcXljTTNIcVR5dXNUbDZwMEFnOUpveEVoTXBEcWRqV2lBRHlERkszMUZyZXBxYUItYzhWdWk4Y2JOdGE3MA?oc=5",
+  "timestamp": 1798646551.0853477,
+  "published_ts": 1798644498.0
  }
 ]

@@ -1,27 +1,27 @@
 {
-  "computed_at": 1798642946.1294436,
-  "score": -8.9,
+  "computed_at": 1798646556.959598,
+  "score": -5.7,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -0.7,
-      "note": "1h ↑ RSI 64 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": 11.7,
+      "note": "1h ↑ RSI 58 · 4h ↑ RSI 53 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -8.0,
-      "note": "124 headlines · 16 bullish / 16 bearish",
+      "score": -5.6,
+      "note": "121 headlines · 15 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -1.3,
-      "note": "S&P -0.1% · DXY +0.0% · VIX 16",
+      "score": -6.6,
+      "note": "S&P -0.4% · DXY -0.0% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
-      "score": -27.9,
-      "note": "5.06% · +0 bps 1d · +5 bps 5d · rising (headwind)",
+      "score": -30.1,
+      "note": "5.07% · +0 bps 1d · +6 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -30,21 +30,17 @@
       "weight": 0.1
     },
     "global": {
-      "score": -22.7,
-      "note": "mcap -1.5% 24h · BTC dom 54.4%",
+      "score": -26.8,
+      "note": "mcap -1.8% 24h · BTC dom 54.3%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.8,
-      "note": "funding +0.0047% · taker buy 50.3%",
+      "score": 4.6,
+      "note": "funding +0.0038% · taker buy 50.5%",
       "weight": 0.1
     }
   },
   "headlines": [
-    {
-      "title": "Markets see 85% chance of another rate hike in January ahead of Fed minutes",
-      "impact": "Bearish"
-    },
     {
       "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
       "impact": "Bearish"
@@ -52,23 +48,27 @@
     {
       "title": "Record-breaking crypto market hacks are a reality. How is the industry preparing to protect its assets?",
       "impact": "Bearish"
+    },
+    {
+      "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation",
+      "impact": "Bearish"
     }
   ],
   "last_report_ts": 1798639366.514843,
   "last_report_label": "NEUTRAL",
   "us10y": {
-    "level": 5.064,
-    "day_bps": 0.0,
-    "week_bps": 5.3,
-    "score": -27.9
+    "level": 5.068,
+    "day_bps": 0.4,
+    "week_bps": 5.7,
+    "score": -30.1
   },
   "intraday": {
-    "score": 62.2,
+    "score": 49.6,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 64.5,
-    "btc_3h_return_pct": 0.92,
-    "btc_4h_rsi": 51.1,
+    "btc_1h_rsi": 57.9,
+    "btc_3h_return_pct": 0.43,
+    "btc_4h_rsi": 53.4,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
