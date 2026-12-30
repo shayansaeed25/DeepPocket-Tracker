@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Why Grayscale\u2019s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWUxQW9lQWJiMlhXbDRWMWtibjY3S1Z3Y2g0VFdtaDhTRnFaZ01zZU5BQkJSUDVkMjNWTlpOcjJfYXdHTEhGRzZuUVpjM3NERXFMaGlMb3ZXd2NTWDRGM1M1Sk81a0o5UUsyWmlOWFJpTmt0all6S2U2cUlsampHaFFqQ2lRX2h5OEtpVzM5Q0NZdW9YYkJJSA?oc=5",
-  "timestamp": 1798380141.376717,
-  "published_ts": 1798376696.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjV1d1JPQmMtX29ocEtGUXhyaEpyRnFXNjJtWTFaUnJSRkVDZmRlS2V5by1vMDVfVmtIS2E0aFFoMThjQWxDMzRFOElDcVZZNmZvTXVxRDBMeGlzRU5tNzNLOGptcXZ2Vk03dWdQTU1WQlA2MF9WLU5nTGlvallpMW9jS0JGLTJiQnotM2FEYm9ETjBKaVk5eTZVYzNwd2o3LUQ4TnVwSzM5UWs?oc=5",
   "timestamp": 1798383741.7330236,
@@ -1288,5 +1278,25 @@
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlNVVmZvdFdSYVBTa3U3amJQY2hqMUJ2X0RrN3FSR3pEMmFBUDVYRUR0UU14cG1YdFBuQld5X1hKTnU2NFFDOGNCRVktYWEtZkExZlhJSGFhdlkxOVdXdXRQRkV2bVNRQ0RBdF9xRUVidktQTThBNDlIVGJJcDdSR3d3Q1dCMWxwaWcwUDVSYllySDlqSzhFazBGNjAyZENTektFWC1URnBzdEdWQms3QkNwcXZUZnQ4RkpEbzdMZGg1N3lYV0pfSEY4b1Y?oc=5",
   "timestamp": 1798635745.1175835,
   "published_ts": 1798635600.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "U.S. Spot Bitcoin ETFs Lose $7 Billion This Year, Headed for First Annual Net Outflow Since 2024 Launch",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcXpBU3ZreFBDbkJVM05iUnM2b3l5R1hsOTYxUkJpVmphemFOSTJRZWFYXzMtVUEzM21SWXB2Nll4VzhoWktfcnh3QVl3YzJ0WVd6Sw?oc=5",
+  "timestamp": 1798639356.6322079,
+  "published_ts": 1798638786.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Meeting Minutes Become the Global Market\u2019s Next Major Catalyst",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTXowelB0QzdTWk5aeGFCYnh0dnpId2Z0ZE1ySmpDdGZfYmlHWi12aHl4MVo2cS1wazl6TEVnZkNzb2lrRUJRNXZzWVZ6RlRSV1R1UTNRSDZOV0dnaE16Mzc3QmgwdWFFMFIxOEFzcW50dGJNN3VWRmlEQ3dIYTZEd3hiX1ZXRXdrX0hfaTNLMXVZRGFHOVFDRERwU3NxRnhFcWR1ODdiZzNrZkNiZ0dIRlR4OFY?oc=5",
+  "timestamp": 1798639357.981213,
+  "published_ts": 1798636860.0
  }
 ]
