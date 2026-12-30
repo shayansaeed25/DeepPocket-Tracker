@@ -1,27 +1,27 @@
 {
-  "computed_at": 1798653747.292185,
-  "score": -10.0,
-  "label": "NEUTRAL",
+  "computed_at": 1798657351.0450613,
+  "score": -15.6,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -4.6,
-      "note": "1h → RSI 47 · 4h ↑ RSI 53 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -18.4,
+      "note": "1h ↓ RSI 45 · 4h ↑ RSI 53 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": 5.0,
-      "note": "125 headlines · 13 bullish / 9 bearish",
+      "score": -0.2,
+      "note": "123 headlines · 11 bullish / 10 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -16.2,
-      "note": "S&P -0.8% · DXY +0.1% · VIX 17",
+      "score": -20.4,
+      "note": "S&P -1.0% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
-      "score": -27.9,
-      "note": "5.06% · +0 bps 1d · +5 bps 5d · rising (headwind)",
+      "score": -26.8,
+      "note": "5.06% · -0 bps 1d · +5 bps 5d · rising (headwind)",
       "weight": 0.1
     },
     "sentiment": {
@@ -35,8 +35,8 @@
       "weight": 0.1
     },
     "derivatives": {
-      "score": 3.5,
-      "note": "funding +0.0044% · taker buy 50.2%",
+      "score": 1.9,
+      "note": "funding +0.0033% · taker buy 49.6%",
       "weight": 0.1
     }
   },
@@ -46,28 +46,28 @@
       "impact": "Bullish"
     },
     {
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "title": "FOMC minutes set to reinforce hawkish Fed expectations",
       "impact": "Bearish"
     },
     {
-      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798639366.514843,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1798657354.3776505,
+  "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.064,
-    "day_bps": 0.0,
-    "week_bps": 5.3,
-    "score": -27.9
+    "level": 5.062,
+    "day_bps": -0.2,
+    "week_bps": 5.1,
+    "score": -26.8
   },
   "intraday": {
-    "score": -25.2,
+    "score": -24.4,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.7,
-    "btc_3h_return_pct": -1.44,
+    "btc_1h_rsi": 45.0,
+    "btc_3h_return_pct": -1.14,
     "btc_4h_rsi": 53.4,
     "btc_4h_above_ema20": true,
     "veto_short": false,
