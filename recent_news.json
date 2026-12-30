@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETF expense sales can create taxable gains for holders who sell no shares",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnFPelJjN3JsZ2FQb3JlY0w0T1NpOVBLcDJ6OXBSR0JBLWNuRGgtVzdNYnJjbDhEcmVWRzBfOW9Sa3ZDT3BqaldJVk1Pc0JSZWhtVjhPU2NJY0tSZFRiOFM3N3FScUVXRG4wQ0Jtb1R5Snp2em9LZExpbEFGeXUyVDNjZ3Q0anEyRG9qSTIzU2dYTHZ2eWtiSDU5NnU0bktMWUd5Zk9CV3p6cmM?oc=5",
-  "timestamp": 1798376544.149649,
-  "published_ts": 1798372924.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Key facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjlValNpMXNaakpQNlFrNHVzNm5jcGFScEhidW5rOWhzNFU4UUxoaDBnRkhERUhEdTFYUUpYWWdDSXROWGxGRGJ2Rl93Rm96UDJJMUgwTE1ReUV2N1ZneGs2WC1NM1BGTjlHd3ptdWNRNllvMmg0WkVmVWJxaTRoakZzalgtRXVBZ2xVSFRaM1VJMlNvZ3hsZnBTTzZleXhjTXVKNVc3Ti1zZDVURWpJYkxhTkJ1TWQ4bC0zdVowX1JENnRSZGdUeTlsZk94bDl6U1pqNXFRNzNEcUlpUnc?oc=5",
-  "timestamp": 1798376544.149872,
-  "published_ts": 1798372800.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Why Grayscale\u2019s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWUxQW9lQWJiMlhXbDRWMWtibjY3S1Z3Y2g0VFdtaDhTRnFaZ01zZU5BQkJSUDVkMjNWTlpOcjJfYXdHTEhGRzZuUVpjM3NERXFMaGlMb3ZXd2NTWDRGM1M1Sk81a0o5UUsyWmlOWFJpTmt0all6S2U2cUlsampHaFFqQ2lRX2h5OEtpVzM5Q0NZdW9YYkJJSA?oc=5",
   "timestamp": 1798380141.376717,
@@ -1288,5 +1268,25 @@
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1NCTmpsRDNMeGtWUTI3cXdtLWxJdDNoSkRzcUxrcklSZEhxWFgyM2VkRTRoSXY3dlNXU2FvUFZyU3NnV1otS2V2SXZEcUR3ZzJBM0R5V1U0bno4UXZ6cTdxZ0FwaUVmR2dVSW90dlRyWnppT0pTZ1VISzFJMjc1a0oxRnlDNnNjZ044U3RpXzc1SlZXNXJWZXdXUkYybWpJU3NTNzR4LXJVdXdaM2xqdHlLMGc2VXc?oc=5",
   "timestamp": 1798632144.89371,
   "published_ts": 1798616532.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3dRUWtoSnNXVGxhTGdob281ZVItMUdlbU9md2JPS0ZvQy1lNWR2OTJHcmxsUXVjUzEyT0hGZldxS2VvRjBQZ0VmcGZuenc2U1BBaExPTlFTckp2dzBBckplT1RiRlB1bzJZWldBQ3pnNkhLZzdEYy1rd2ZNX3ZpT0JTRUJ6ck1zX0lwZVkyR0NqaFFybjlZd2E5cGJlQ01WRkRURE96bHQ5RmotQzdWUnl4cFB0dlZo?oc=5",
+  "timestamp": 1798635743.998139,
+  "published_ts": 1798631774.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Victus Global Founders: Public BTC ETF Outflows Misread 2027 Institutional Crypto Liquidity",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlNVVmZvdFdSYVBTa3U3amJQY2hqMUJ2X0RrN3FSR3pEMmFBUDVYRUR0UU14cG1YdFBuQld5X1hKTnU2NFFDOGNCRVktYWEtZkExZlhJSGFhdlkxOVdXdXRQRkV2bVNRQ0RBdF9xRUVidktQTThBNDlIVGJJcDdSR3d3Q1dCMWxwaWcwUDVSYllySDlqSzhFazBGNjAyZENTektFWC1URnBzdEdWQms3QkNwcXZUZnQ4RkpEbzdMZGg1N3lYV0pfSEY4b1Y?oc=5",
+  "timestamp": 1798635745.1175835,
+  "published_ts": 1798635600.0
  }
 ]
