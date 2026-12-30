@@ -1,15 +1,5 @@
 [
  {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Crypto Billionaires Ranked: CZ, Ripple's Brad Garlinghouse and Chris Larsen, XRP ETF Inflows - YouTube",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UQUUwc2R2R0NTNDNEWjFyNmpoN29NdDVKMkdvdWdIWlFESV9zREFtMHgxQjI3cDlURGkw?oc=5",
-  "timestamp": 1798405250.6296828,
-  "published_ts": 1798387893.0
- },
- {
   "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
@@ -1398,5 +1388,15 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRlVxOGdqcEUwZ3BiUmxYRl9YM3hiYUc5enc3ZHY0TjdtVHczTjQyREpuSXhraUNNQy0wNUdNb2x6ZHlEd08wRGFxcW1ONFZmUnRCRGd6LTdVNGZ0RTBTSTM3RU9UVDExSVBEblc3N21xQmN4SnZaQTdWdDRGU2k5bXd4T25RckJQZXJ0ZExnVWNMU2VXMklYbGtQZkpVbnhRYmthc0k0WW9tTG1qQVJ1b2lXdGZ2bWVja2NldDRkVEMtSGo5LWc?oc=5",
   "timestamp": 1798660947.3468018,
   "published_ts": 1798658900.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+  "timestamp": 1798664543.1768057,
+  "published_ts": 1798659720.0
  }
 ]
