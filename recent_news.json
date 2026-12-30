@@ -1208,5 +1208,25 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmU5NWFVdHlQX1lsUUw1T3BnaWVESzNGaDJJNEJzZnRES0RaUVljZURrNHo3WmFQaS1BM3ZIekRfdHM2YnBHejZnWEhMSk85Vm1UcWEzaVNPSWxNYzJ5LXhUNzdOeUNrOVNqa19pVkR0aFEzUWlUcDlMd1htV21JQTBMQWZ6S1RKS0lJd25mdGZSSHAyREs4?oc=5",
   "timestamp": 1798599746.1616232,
   "published_ts": 1798594599.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "BlackRock\u2019s Bitcoin ETF Options Rival Four Crypto Exchanges",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzNxWlBFZHlmaGdaVjREUGNDRVN0OEFRSnI5YWk2WDlsOHlqNFpMR2tQUjZLTDZsSk1EV1diT0VzZ1VwcURXcFZRYkxYcFhGRWVjWHRHMGdMSkFkNjY5SkZoNUNfTWcwR3ZvclRxc1ZzM3hLdFNtTjlLN1c1UW9xakhOaHA4ejRCa3lGYi01R3pJUQ?oc=5",
+  "timestamp": 1798602252.997446,
+  "published_ts": 1798599481.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast: BTC eyes $51K breakout as ETF inflows and spot demand recover",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1RTM1JWOHExbllmVmVuUDlqUXNuaDNzX3BGTEZCQzFQTDlfTEZoMFVNeU5JNGdpZ2ZBdXd2WTNiZHd0TWxrdVhuYzJnc2Z5MG5yZHVudXU2dU9JSDBuNFdyalpHVVJnOUxReVEycE5zY2NURnJDSGFQYWhuSk5xOEwwUQ?oc=5",
+  "timestamp": 1798602252.9977283,
+  "published_ts": 1798596269.0
  }
 ]
