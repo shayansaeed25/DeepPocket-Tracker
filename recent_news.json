@@ -4,16 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1Iwd3RqNXFUVmVGOTYyZm9PLTJ2bFpyal9nS2lhZjJTeElOaXdCWGM0TXVtUVZmeHkyRzF0NDlUOFl4UnRldE5EclpudzJEdUtzbDB3UTdNVG14QWp3LXdXLVpqalhSTjNSTF9qVzN4R0UzNTJWdGpzTUlVXzlhOUZUN0JqX0ZXMUMtWlZXWnlwRTNHYzdfcGlFSTJtMEQ5?oc=5",
-  "timestamp": 1798371391.0580926,
-  "published_ts": 1798369458.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "Bitcoin ETF expense sales can create taxable gains for holders who sell no shares",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnFPelJjN3JsZ2FQb3JlY0w0T1NpOVBLcDJ6OXBSR0JBLWNuRGgtVzdNYnJjbDhEcmVWRzBfOW9Sa3ZDT3BqaldJVk1Pc0JSZWhtVjhPU2NJY0tSZFRiOFM3N3FScUVXRG4wQ0Jtb1R5Snp2em9LZExpbEFGeXUyVDNjZ3Q0anEyRG9qSTIzU2dYTHZ2eWtiSDU5NnU0bktMWUd5Zk9CV3p6cmM?oc=5",
   "timestamp": 1798376544.149649,
@@ -1278,5 +1268,25 @@
   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
   "timestamp": 1798629544.7845604,
   "published_ts": 1798628463.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares, Teucrium to Shutter Four Crypto ETFs as US Fund Closures Accelerate",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdVdjZ25SOTZsUHRXeVFJSFRZdFlLZUdqQjktNkhqbXNDbTRVdXBMYUVRbEljYVluNVVNdDlnajhxU2lWWVVqaWVROHM1ZUVlSEdKT1ZQREdnTWhaMmVqUVBsdHpVZENQOVJBejJhM0UyX0JZY3c?oc=5",
+  "timestamp": 1798632144.4688208,
+  "published_ts": 1798630500.0
+ },
+ {
+  "coin": "NEAR",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "U.S. Dollar Holds Near 22-Month High Ahead of Federal Reserve Minutes",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1NCTmpsRDNMeGtWUTI3cXdtLWxJdDNoSkRzcUxrcklSZEhxWFgyM2VkRTRoSXY3dlNXU2FvUFZyU3NnV1otS2V2SXZEcUR3ZzJBM0R5V1U0bno4UXZ6cTdxZ0FwaUVmR2dVSW90dlRyWnppT0pTZ1VISzFJMjc1a0oxRnlDNnNjZ044U3RpXzc1SlZXNXJWZXdXUkYybWpJU3NTNzR4LXJVdXdaM2xqdHlLMGc2VXc?oc=5",
+  "timestamp": 1798632144.89371,
+  "published_ts": 1798616532.0
  }
 ]

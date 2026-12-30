@@ -1,21 +1,21 @@
 {
-  "computed_at": 1798628566.6278784,
-  "score": -11.6,
+  "computed_at": 1798632148.9171896,
+  "score": -9.7,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -2.1,
-      "note": "1h ↑ RSI 60 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -3.1,
+      "note": "1h → RSI 55 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -3.7,
-      "note": "126 headlines · 22 bullish / 16 bearish",
+      "score": 5.4,
+      "note": "127 headlines · 23 bullish / 15 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -6.9,
+      "score": -7.0,
       "note": "S&P -0.3% · DXY +0.1% · VIX 16",
       "weight": 0.1
     },
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -36.0,
-      "note": "mcap -2.4% 24h · BTC dom 55.1%",
+      "score": -31.2,
+      "note": "mcap -2.1% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 2.1,
-      "note": "funding +0.0017% · taker buy 49.7%",
+      "score": 1.5,
+      "note": "funding +0.0017% · taker buy 49.5%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against",
+      "impact": "Bullish"
+    },
     {
       "title": "US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times",
       "impact": "Bearish"
     },
     {
       "title": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
       "impact": "Bearish"
     }
   ],
@@ -63,12 +63,12 @@
     "score": -39.3
   },
   "intraday": {
-    "score": 50.2,
+    "score": 35.9,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 60.0,
-    "btc_3h_return_pct": 0.44,
-    "btc_4h_rsi": 50.6,
+    "btc_1h_rsi": 55.5,
+    "btc_3h_return_pct": -0.33,
+    "btc_4h_rsi": 51.1,
     "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
