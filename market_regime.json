@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798621157.8125505,
-  "score": -10.5,
+  "computed_at": 1798624958.4014773,
+  "score": -12.3,
   "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -2.9,
-      "note": "1h → RSI 57 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": -3.1,
+      "note": "1h → RSI 56 · 4h ↑ RSI 51 · 1d ↓ RSI 44 · 7d +0.1%",
       "weight": 0.3
     },
     "news": {
-      "score": 2.0,
-      "note": "134 headlines · 23 bullish / 17 bearish",
+      "score": -3.0,
+      "note": "129 headlines · 24 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -6.2,
-      "note": "S&P -0.3% · DXY +0.0% · VIX 16",
+      "score": -7.1,
+      "note": "S&P -0.3% · DXY +0.1% · VIX 16",
       "weight": 0.1
     },
     "us10y": {
@@ -30,28 +30,28 @@
       "weight": 0.1
     },
     "global": {
-      "score": -32.6,
-      "note": "mcap -2.2% 24h · BTC dom 55.1%",
+      "score": -40.1,
+      "note": "mcap -2.7% 24h · BTC dom 55.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 0.1,
-      "note": "funding +0.0013% · taker buy 49.0%",
+      "score": 0.6,
+      "note": "funding +0.0010% · taker buy 49.2%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
+      "title": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+      "impact": "Bearish"
+    },
+    {
       "title": "Record-breaking crypto market hacks are a reality. How is the industry preparing to protect its assets?",
       "impact": "Bearish"
-    },
-    {
-      "title": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, w",
-      "impact": "Bearish"
-    },
-    {
-      "title": "$51K Breakout in Focus: Bitcoin (BTC) price outlook as ETF inflows and spot demand rebound",
-      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798617752.117552,
@@ -63,11 +63,11 @@
     "score": -39.3
   },
   "intraday": {
-    "score": 57.8,
+    "score": 40.3,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 57.2,
-    "btc_3h_return_pct": 1.45,
+    "btc_1h_rsi": 56.3,
+    "btc_3h_return_pct": -0.01,
     "btc_4h_rsi": 50.6,
     "btc_4h_above_ema20": true,
     "veto_short": true,

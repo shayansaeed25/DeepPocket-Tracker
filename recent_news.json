@@ -1,36 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-  "timestamp": 1798363632.2376783,
-  "published_ts": 1798361880.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The Week Ahead: Blockbuster Nvidia Q3 Earnings Arrive as US October Retail Sales, FOMC Minutes and Walmart Earnings Follow",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNUpqSU4ya1ZSYkNPUFB0X3p4c1p2OFlQWDVaSFBLZ2JWOFAzRGU1MWdFNHk1cXg4MC1PbFBNSnIwV3FELUppMmJPb1d5NzBnWjFTdWdTTTU5T3dwR3VVd0NKUW5xSG1jWWV0REE2WGZLSWFvbmlDa1dvZXJqQ3RTOXFnbXFaV2prUGJlMlhUMzAwdlF4VVIxdjRTNFVMRjlfdVNRcEliTklrRmQ1QzlGRzJ0ME1laFJnODJpaGpSMFU1UU1SYjRXcEk1b0d6RklrX3pkWWVObFF6bVVHbUZvZlB3?oc=5",
-  "timestamp": 1798363632.8982296,
-  "published_ts": 1798332434.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Indian markets end higher on easing Fed rate hike concerns; smallcaps hits lifetime high",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa09GSUxxR3h1ZFJLckVISjlvaWVnX3NyaDczOEFVVDZVZ1pudTJEV2ctNS1iUGdOZUdhanNtSUY4ZXc5aERBbUVTZGxnZ05KMk5BQVVjaUNEQ1VVZTc1Vnc3R1BuRWJjajlDOFpneVp5UFhSaGxiUUNTbzNZN19LbE05OWpVR1BpaUw4TWVlYWkzdEx6OHZNNUZnNXFEYVFPaUFPMzRJREtKcDgyMlNSb2xVQQ?oc=5",
-  "timestamp": 1798363632.898492,
-  "published_ts": 1798310314.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1268,5 +1238,25 @@
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFZoaGJFaG01YXhHeUVjNTNuYlFRWXNoLTBHRlNiMWlVb0Fzd0lBQVJRZWtsXy00b0lXTG5UaGFtSmlJZVhYTnYyMnptV3lFMnVjNEV1S2R2cnZma3FRbmVkQVdhRXBqb21OR2VDOGFYdU9NWjh4bC1DaUphdFpZRHJ3RnRJam9pbGVJcXNfVlA3MDZ3eUE?oc=5",
   "timestamp": 1798621151.648337,
   "published_ts": 1798613746.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFc0R1ZuTktXM2RJUmtISm5BYVhoeS1qaGZSenVaSm1EVUE3TGJ3ODhqbjNRREZ4UGVPR0JsM2cxa2tlRUxsOFNYS3NaS3F3TkpLSDFmSFhRUUJRSFdwZEs4MjVxSV9EYVp3RmxIYlpUYy1kSGk5ZFZyRDB1T1ljUHk4OUI0ZjBacnRsNnYtQnkzdEp0QTFhSEduQXlWNDJqTEx1UHpR?oc=5",
+  "timestamp": 1798624951.1520073,
+  "published_ts": 1798622155.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3I5V3o4MERHRTZEenlRRl9kbDhub0J4T2xJWmhNbVZWUWJCYUtJb3A4ZjllRDUwZGNmYk13Q3hrdWlvOXBMRHdfdnpVWkR6MjFHZE5CcWtfX0hKNmNtUkRpUXo5NnhzSWdHMlFjYklwNmdnRTdPOFgzQXRxYk55NWdvcWhsaTFxS1l0S0dQcGVNcXhRd0ZTQUZxTHVRQVIzQzF1akNpUTZkbFBtcnpxcHJJLWFseUd6Sk9nYXhNTnhfV2s?oc=5",
+  "timestamp": 1798624953.0762784,
+  "published_ts": 1798621561.0
  }
 ]
