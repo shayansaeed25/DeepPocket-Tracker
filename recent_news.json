@@ -1178,5 +1178,15 @@
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN21lNmxjSWF6V3Fwa0FnMUlsT0txanpfN3RQWHdrRU4yWm9zRXFNdFNlUjJHU21POFRFc2RGNUZHS3pmdzhCMDBPcW1sa1YzWkVLdGUwVTlJWHdKLTV5OEhJcGdxQlAyZER4MVVhbXhac19QNTNiNWpUOFBBRmZ3MDZSTklpdjdwZXFQN25B?oc=5",
   "timestamp": 1798587198.4507663,
   "published_ts": 1798530406.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "21shares to liquidate three US-listed crypto ETFs",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2Q5aEdaS3FBYlRmZHhXSlBtUEZpa05MZGh6VmFLSFFNbUFOLUNvTWpHdm5zdjhSV1VuNTlBWlhjVnZXRERTdUdUNWRiRDlSV1o2V0dhSlBOakZ5MW52TlJKU1VIT2pUdFFNQmJTTVNaQ3ZEY3VnaGljVHk0RXdQRXB1aTBSUQ?oc=5",
+  "timestamp": 1798588940.5236416,
+  "published_ts": 1798587646.0
  }
 ]
