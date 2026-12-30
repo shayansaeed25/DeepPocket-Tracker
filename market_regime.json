@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798668171.5980535,
-  "score": -19.7,
+  "computed_at": 1798670442.0664818,
+  "score": -19.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,13 +10,13 @@
       "weight": 0.3
     },
     "news": {
-      "score": -48.4,
-      "note": "125 headlines · 11 bullish / 20 bearish",
+      "score": -54.2,
+      "note": "123 headlines · 11 bullish / 22 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -18.3,
-      "note": "S&P -0.8% · DXY +0.2% · VIX 17",
+      "score": -17.9,
+      "note": "S&P -0.8% · DXY +0.1% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -26.0,
-      "note": "mcap -1.7% 24h · BTC dom 54.4%",
+      "score": -9.7,
+      "note": "mcap -0.6% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 1.5,
-      "note": "funding +0.0050% · taker buy 49.5%",
+      "note": "funding +0.0051% · taker buy 49.5%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "title": "Fed signals more rate hikes",
       "impact": "Bearish"
     },
     {
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
       "impact": "Bearish"
     }
   ],
