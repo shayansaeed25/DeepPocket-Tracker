@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ZEC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Grayscale\u2019s Zcash fund leads holiday inflows for U.S. spot crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHZmd0NvaG4wZV9wR3V6ZzJZRk92UERIS3RrTWt1cFhrQTdUU0VFS2poOVdTN1lfLU1qQ0paeWNYc2Q0MGNZZi1DWlNueDl3MDlYTFBoOE0teXJYbGxnUnpQM2FjVHQ0Wm15VWF0Rm9OQ1hOdXNnSHRpT2JNSm1HYlFFWHJIOTJab09XVDNWSGQ1SVRyWERnT2VvSFE1N0hYSGc?oc=5",
-  "timestamp": 1798401743.077427,
-  "published_ts": 1798398569.0
- },
- {
   "coin": "XRP",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1338,5 +1328,75 @@
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CWUoybUV6d3I1cFNhUEVfOVl5X3RVQTVKdjdPbzhfcFVaRUc4LVpsMGhvc1l6dE9ZUk9PbU5jWWNGNXRQLWYzMDhlOXpoSHdrWFBSUXJxakwyaDd1M0pGdklWTW95dkRvZ1phVDZpN1J3cjNmNWlZcUtpWQ?oc=5",
   "timestamp": 1798656161.2173805,
   "published_ts": 1798655400.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+  "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+  "timestamp": 1798660944.2059433,
+  "published_ts": 1798659124.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Major crypto ETF issuer is closing most of its U.S. funds",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTlHcWlwajhBMEhJY1g3Z2NUSUhKVE1ZOHFVQml6ZzFfX095VzBGMHBBWEpSV1NmNHFTekpaT0g2TFFJdi03VjZBYXJnOURQTUhJaEF0b1UtV2w0eWVaTDJDaHFmejA5UEVWbGtBb0dHWGVjMDVfRTd3VUc2OFVyX2Z0WXNHOG9sWmRzeDBEUHhzdDF5dzREOURiMThHQQ?oc=5",
+  "timestamp": 1798660945.1400824,
+  "published_ts": 1798657992.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed officials backed December rate hike, signaled support for future increases after inflation \u2018stalled,\u2019 minutes show",
+  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+  "timestamp": 1798660945.688162,
+  "published_ts": 1798659720.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed December meeting minutes show strong lean to more rate hikes",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1o3S3cwc1NmU3pLWVhPOWE2clVPaWVkOGRGb00zY2lMTUVBS1FtQzUzajVuOGRnczM4UkNmaTdLR20zLTFETDhveDkzazNFWGx6UkdBdEN3c1JGX3U1ZS0xR2JsYXc1bUFZbUU4NlpMV3M1RTZLQkF0SDFiRDBpb2x2TXoySGNPS0RXc1c3QUJaN2doWEtuWUhpemt2ajRCRjJ1SUNnaU0wYXNGYlZmOTVzT2stMXBuNExkOXJuVXpER1RBLU80ZnVqcXY3QQ?oc=5",
+  "timestamp": 1798660946.3520474,
+  "published_ts": 1798659060.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+  "timestamp": 1798660946.8768873,
+  "published_ts": 1798657201.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "FOMC minutes show 'almost all' \u2014but not all \u2014 officials see inflation risks tilted to upside",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXlIS2FoU3QyVFRtc3A4QXhXc1dPMjRRV2didWo5OWlFanQtN2RvSmxaUDk3OFhGRFRZYVl0V3pBVE10WlBFX0pKRVBheTVQWUFDMmpvSFByTWY3RFczVjZpYlBKdTZHcXFMMTY2cHZYQjAxc2dCd0YzVTFVZExGUG45MlREc2t3MFR2NnBhZFZ0WURaUEk1a1Jid2pOQU5mTnU5cTdibklGVC1obmxhWjFhbFNyTURnQ0tHX1F4UWpTU0E?oc=5",
+  "timestamp": 1798660947.3458135,
+  "published_ts": 1798658762.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRlVxOGdqcEUwZ3BiUmxYRl9YM3hiYUc5enc3ZHY0TjdtVHczTjQyREpuSXhraUNNQy0wNUdNb2x6ZHlEd08wRGFxcW1ONFZmUnRCRGd6LTdVNGZ0RTBTSTM3RU9UVDExSVBEblc3N21xQmN4SnZaQTdWdDRGU2k5bXd4T25RckJQZXJ0ZExnVWNMU2VXMklYbGtQZkpVbnhRYmthc0k0WW9tTG1qQVJ1b2lXdGZ2bWVja2NldDRkVEMtSGo5LWc?oc=5",
+  "timestamp": 1798660947.3468018,
+  "published_ts": 1798658900.0
  }
 ]
