@@ -1428,5 +1428,25 @@
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZVYwUU4za25yS2JYWkEwVmZiaktTTnMtU1ItTXYtZjNoWkw1Ymg3UDgybEM3VTUxRjN3X0tsWjBINHlyVm1HbGRYbGpiM19ta3VFWXlrNXB6Zl83R0ZaM0VTdXlWWUJfaElMZzRySURVcW9kX3RwV2gtTmhWM0puVW94ZmlrODYta2tSVk1mbTBPWGdLS29NSkhzbndyZjBZV2cybG5YSkJzYTB0VThXdjlTOHZRVTVsLS0yWUFBUkJ6eVpnQkloOUVtYVFQRVFTRmFVT09QcVNDemZZUEVCWDBlWU96YlRmclFhNlRXTQ?oc=5",
   "timestamp": 1798678943.2409225,
   "published_ts": 1798658564.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ChinaAMC Bitcoin ETF (03042) rises nearly 5%, Harvest Bitcoin ETF (03439) gains over 4%",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWRwcGxDN2Z6Z2hra0tMTDdaLVJpdE8wUXllTGJTcDB2VUszekVYZlNLVzVMUXdUQWUtRXhMcUxWek9GSFNVTm5NeDk5RmRDN1FFcTVrRDR0U0JsM0w0ZkVkN3ZNWmtEM2g0UEVnMFVtaXFaUDRqdlpBVnROQ1RXOENqZjc1NUUzNnBQVmxyUUNiX0k5VWdyTG51SzVpNnpva19lTHZzdnpfbVV6?oc=5",
+  "timestamp": 1798689742.4931738,
+  "published_ts": 1798683442.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "VanEck Bitcoin ETF (HODL) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVljbktVdC0yM0cyV3ZIejBJNVlFeTlfMEVCLWdaNjdJRm1vUG9UWGpzQUc0S0tRVXJuQ3RnejhqQ3lBa3pzY1g0V3ZmbGtDcWZwczlPeFFEdTlJaFZQNjJmNC1TWUxEOXBjbGxIYTMyYTlIdklNQk9FdFc5SXUxdF9R?oc=5",
+  "timestamp": 1798689742.4938104,
+  "published_ts": 1798636021.0
  }
 ]
