@@ -1508,5 +1508,25 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlp5akF5Z0pKbUlsemhTOTY5eUlpRDRqUTItakJ3U2k2cVJMYllxRml4MVdoTDRySDRGTGdKV3BDLWZqM0FFOHB2UHRVTTFZWVI1dHNaZGltVmZocVdTNGtoNHBfVGluOWJ5akNveHlldHBWUk00RUtGTDEyTmM1bVRsZ2FDTW15TXYxcWpjQU9iNXhiM1pVNw?oc=5",
   "timestamp": 1798711342.5736349,
   "published_ts": 1798708273.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US spot Bitcoin ETFs draw $53 million as funds head for first yearly net outflows",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2V5dzd3LTE5ckM1dUNvVUNkci1ySFozd202bXZZaDA4SW9QWXAwRDVnYTNLcFFpWXV3VzFWdEc2UFNDbEJuZFpwbDA1c1Z5Vzd3VVFRTUlmcEYtLXh2bV9uVkpSajhYTWJsOUpHVXdRRU5PWFZVS2RVRXh2YnBnTllQbHZXcXFBS3Z1RHBCTDItSzJvRV9XaGNwMXlRRHdLd3dQYVN6VlZHQQ?oc=5",
+  "timestamp": 1798714960.7555132,
+  "published_ts": 1798707720.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes \u2014 FCX, N",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
+  "timestamp": 1798714962.6159961,
+  "published_ts": 1798710819.0
  }
 ]
