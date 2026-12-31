@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ZEC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Zcash Price Rally Gains Steam as ETF Inflows Hit $20.5M: Is $840 Next?",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjE0Nkp1S1JMeEpJRXh1TWl5T3lDMUw0MEpsTWszajRHek9KenVhTjJrdzBtam03Z0VUSE1BRjlZOGJPb1lSSEtVSWI3Y05KTzNBR2NodHdtbWpkZDVVZVRhTWNOSXM2bDdHb1dtbndoeHFqZExNTjRDZWhXYUwxT2pCVTJvRE1WTFlTVlZEQktFemhHRTBfRHpnNDBmUUNwaVhKYTQzd00zcFBhcEpxVl96NWZpYXZaa3h0UmpRUTB1S0Fh?oc=5",
-  "timestamp": 1798466542.5645592,
-  "published_ts": 1798456128.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
@@ -1538,5 +1528,35 @@
   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
   "timestamp": 1798722144.5068204,
   "published_ts": 1798717922.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?",
+  "link": "https://cryptopotato.com/almost-all-fed-officials-saw-more-rate-hikes-in-2027-what-does-it-mean-for-bitcoin/",
+  "timestamp": 1798725745.016571,
+  "published_ts": 1798722961.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Flags Cyberattack Risks as Major Threat to US Economic Stability",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UVjhtRTFJbDlhTnhhT3lQX0JTRG1OMlhaSTU1dGdPdE51TW5OOGpIbzA2SzFQYkxpWHBjNU9aMVlkNFFPTG5VZi1FZjhDc0lRNDh6cU1TTE1FUnBldlBKTTYyTGxhSW1hY2RIN040QVJFQQ?oc=5",
+  "timestamp": 1798725746.8357124,
+  "published_ts": 1798724023.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Canadian Stock Market Today: TSX Futures Dip On Rising Yields And Copper Tariff Shock",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5",
+  "timestamp": 1798725746.8360903,
+  "published_ts": 1798722457.0
  }
 ]
