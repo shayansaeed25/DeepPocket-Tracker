@@ -1478,5 +1478,25 @@
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX29ia2RWemVva3E1Q0JlM1NxVl9SU2tWcXBuMlBmRDd2NFhaai1oNGh0VDZFY2E2N21DUkpyVEltMk5ZcXJjNzREc1ZfMW94ME5FMjE4MjdYN19kVTZHRjFTM2VIOW80aHJ1Q2ZmZm5YQ0VNM2k0RmhSNEp1UnRTeFN3Q3A5Ulk2RW10WmpPX1A1bkxZYk80d1BOcDBiNE1ITllxTtIBqgFBVV95cUxPeDRpdDBFWkRtU3UtNTBqNHZrbm1tNHpJNU9RdGZfc1NVbkNXempQV2dZZDFleVRxVHFEbFB0ajllXzBEcWFrQlVsV3l4UldtQllDdllxd044WUdqMXNTX2hjWnlKWXFXRWQ3c0otRHhGVFhYMS15MUZNZU14cDA1OGNEbmFOc0VNcWpsa0Z0czNmV0tTUUlyS2JZMEVIM1NESGFxSHFmc1ZSUQ?oc=5",
   "timestamp": 1798675342.6379263,
   "published_ts": 1798666313.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "IShares Bitcoin Trust ETF (IBIT) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3RkU19USUpCLTExSDRYNzROeFZDR1QtaXliTDlfZ05zUWVNX3h6QndVdC1yb3A5LS1sTC0tNW53a2g4ekg1OGNVZm1aWDF5blRMQzl6MURObng0YnBCNFFpWGxCanZWYlZvNFRuTXFraGl5ektqb1FLWER2S0FndE13THJuTHV4eC1F?oc=5",
+  "timestamp": 1798675510.35436,
+  "published_ts": 1798640041.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US Stock Market Today: Dow Drops Nearly 500 Points as Fed Minutes Fuel Fresh Rate Hike Concerns",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qWC1hTEV6ODI4V1RFdnA2eXFXV2drQXA1NUtrWVR0LS1CeDZoS2twaXhXMm5tTV9XMnE2VmRrZmlUSTNIN002TG91akFhdXFaVkJmOHZoVGhIdVhrREpITE9uNWh5eHNoSGxBTFFXZGd2TWlmQU84?oc=5",
+  "timestamp": 1798675510.8411164,
+  "published_ts": 1798664410.0
  }
 ]
