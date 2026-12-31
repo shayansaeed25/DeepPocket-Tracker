@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin 2027 Outlook: BTC Could Hit $80K, but There\u2019s a Major Catch",
-  "link": "https://cryptopotato.com/bitcoin-2027-outlook-btc-could-hit-80k-but-theres-a-major-catch/",
-  "timestamp": 1798473761.732144,
-  "published_ts": 1798473275.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
@@ -1578,5 +1568,25 @@
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV1JDLUE5WVFBbG1TYmlyUEwyaEpqZXFUczNPYldIbmFNenl1V0RQQ0lwMzFYa2NDYXgtZWJTVW1lQ3N4aHM3RkhZbEFFVTMtWVo2NDVQV3laNTVmNmZXTDNldzRkVF9vUVVESTlTU0FmR3NvWGMyRWZzNzVCcWNEbFVLZ0VjNHdfWlk4TjAwUllZNE1YbHBzUHlPVU00ZmdLZXE4NTkwRlh6Y0xpdTRERnA5VXJBdw?oc=5",
   "timestamp": 1798732940.1713684,
   "published_ts": 1798723433.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+  "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+  "timestamp": 1798736539.885198,
+  "published_ts": 1798732966.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs Take In $53M but Sit on $7.34B Outflow for 2026",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob3o2NzdRZHhEVUlobzY5V0JvWndwVlhLeXpnNF9HZUc5Z3JMY3lsYmtvZ0x3NC00Q2d5aU1laHhpM1A4ekFwRVRzSlNtYWQ2N3E5OEFJdkJPUV94aTY1ZjJzczJnU3RnUGxPUmxRanNnQ3V3ZGQyTDBR?oc=5",
+  "timestamp": 1798736541.2829385,
+  "published_ts": 1798734836.0
  }
 ]
