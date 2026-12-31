@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Draw $282M on Christmas Eve, Erase Weekly Outflows",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ21sNnNlZS1NZkNNWjFLY2xMNW1icnFuNmNIZVpQS1d1TmE5dWtfMDFuVWllUzV2RTBLaWV0aWtKSGxTR1RaZ0plQ3YyNDBFSEp4ZmNnelVUWlVIT2FYYno2SENUZkkxUUZRVEI4VHNDU3VvdjRZcmcxMnVPRmZpa2FBZFdYSjg0Zmt0Vw?oc=5",
-  "timestamp": 1798477347.5019085,
-  "published_ts": 1798470900.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
-  "timestamp": 1798477348.6593757,
-  "published_ts": 1798475184.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "FOMC meeting schedule 2027: All Fed decision dates",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcFF0MkF4dktnX3RCd1dNVks1QU9MWG5feEo5a3VwYm9lRFM3YlhKcmlUOVJLX2JBRDBBaTYtV19BN25Ba21FZWQwN1BXLTdMX1ZVblZBdHhaU1k2cW1NbmVtclEyRkhGYmV5WEprM09FZk1xTU5QeEtFclB5MGRQZFBMTQ?oc=5",
-  "timestamp": 1798477348.6599343,
-  "published_ts": 1798469370.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back",
@@ -1588,5 +1558,25 @@
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ob3o2NzdRZHhEVUlobzY5V0JvWndwVlhLeXpnNF9HZUc5Z3JMY3lsYmtvZ0x3NC00Q2d5aU1laHhpM1A4ekFwRVRzSlNtYWQ2N3E5OEFJdkJPUV94aTY1ZjJzczJnU3RnUGxPUmxRanNnQ3V3ZGQyTDBR?oc=5",
   "timestamp": 1798736541.2829385,
   "published_ts": 1798734836.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWk5HcDBTWnF2RDVaMElpZDJBQTlxYzR0VkExODdYY2RhRGFtZnRpbGlJMmM2eXVSLW5XYUNTN0ZYSlR4Y3hwQTNtemhMaHhSSkw3YUs4cWZQbG5tdmRnM0JnRlhkQ3NRclhNRldoLUlBX3RVXzdYRmQtc1lsQVlIWEt4b3dSRTVobFg4RXh4eTVHYU93Y01YclZCOXgzNS1kUkZJSUxfcU8?oc=5",
+  "timestamp": 1798740138.242157,
+  "published_ts": 1798736974.0
+ },
+ {
+  "coin": "XRP",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Could Ripple\u2019s Banking License Give XRP Access to the Federal Reserve?",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5",
+  "timestamp": 1798740139.3966737,
+  "published_ts": 1798735359.0
  }
 ]
