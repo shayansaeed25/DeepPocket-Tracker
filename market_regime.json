@@ -1,26 +1,26 @@
 {
-  "computed_at": 1798729343.3009987,
-  "score": -7.3,
-  "label": "NEUTRAL",
+  "computed_at": 1798732944.9038837,
+  "score": -17.1,
+  "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": 31.8,
-      "note": "1h ↑ RSI 59 · 4h ↑ RSI 67 · 1d ↓ RSI 50 · 7d +6.2%",
+      "score": 9.0,
+      "note": "1h ↓ RSI 42 · 4h ↑ RSI 53 · 1d ↓ RSI 50 · 7d +6.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -26.9,
-      "note": "139 headlines · 20 bullish / 30 bearish",
+      "score": -22.8,
+      "note": "143 headlines · 21 bullish / 30 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -12.8,
-      "note": "S&P -0.5% · DXY +0.2% · VIX 18",
+      "score": -21.2,
+      "note": "S&P -1.0% · DXY +0.2% · VIX 18",
       "weight": 0.1
     },
     "us10y": {
-      "score": -89.7,
+      "score": -93.0,
       "note": "5.18% · +12 bps 1d · +15 bps 5d · rising (headwind)",
       "weight": 0.1
     },
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -3.4,
-      "note": "mcap -0.2% 24h · BTC dom 54.8%",
+      "score": -26.1,
+      "note": "mcap -1.7% 24h · BTC dom 54.6%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 13.5,
-      "note": "funding +0.0100% · taker buy 53.5%",
+      "score": 10.4,
+      "note": "funding +0.0100% · taker buy 52.5%",
       "weight": 0.1
     }
   },
@@ -54,24 +54,24 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798722152.5481777,
-  "last_report_label": "NEUTRAL",
+  "last_report_ts": 1798732948.4341488,
+  "last_report_label": "BEARISH",
   "us10y": {
-    "level": 5.175,
-    "day_bps": 11.9,
-    "week_bps": 14.7,
-    "score": -89.7
+    "level": 5.181,
+    "day_bps": 12.5,
+    "week_bps": 15.3,
+    "score": -93.0
   },
   "intraday": {
-    "score": 48.3,
-    "status": "BULLISH_BOUNCE",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 58.7,
-    "btc_3h_return_pct": -0.66,
-    "btc_4h_rsi": 66.7,
+    "score": -31.6,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 41.8,
+    "btc_3h_return_pct": -2.67,
+    "btc_4h_rsi": 53.3,
     "btc_4h_above_ema20": true,
-    "veto_short": true,
-    "veto_long": false
+    "veto_short": false,
+    "veto_long": true
   },
   "fear_greed_value": 19
 }

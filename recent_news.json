@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Strategy buys $243M of Stretch preferred, adds no bitcoin in past week (MSTR)",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWswSG5DZXpOVHNQZzZBTEFLRzU3LUJQZ0FpVG05V1YybUI3ckFqMXV6NHJRcDZJUVFlREJUQXBhSzBSVVhROTNOZDdvV09kVEUwRW5lZ0ZDblBsOWNZUnFsUHVNS3pWZXdNTlVTZnViLVU2S21IcHBueTRjaktXamh2RDNuMWJrbTY0ZEUzQ0hmTl9LV1B1QjlnTVFWaGxZS1hsMTdiZGsyRHNpajdGZQ?oc=5",
-  "timestamp": 1798470145.7672727,
-  "published_ts": 1798467027.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQendHSWhEQ1ltUERfU2ZJWEh6Wk1rRFN3ZXZwNFdSOXN0OUxvblo5eGdJVVIzTlJPR3RqZWxpVGxjZUhtdUo3QUxyWDBZZGJfRldkY2daVjVWR3FXMDFsaE5uWkpVUk04MGxueV9PYXBjb3h4dEgtM0ZCcE1pVko1MUVxZ2Q1ODNvd3I5WS1FdGlRR01ZWGM4b1kxVHVfcmxkeFA4Q2wzR0lxeTZBOEQ2XzNOR2w0TTFMbmR3?oc=5",
-  "timestamp": 1798470145.7675774,
-  "published_ts": 1798468810.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",
@@ -1578,5 +1558,25 @@
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
   "timestamp": 1798727753.0962741,
   "published_ts": 1798719391.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbi1KWVNOQVJvOVoxUGVrc1ByVUNNcFN2RFBRLVE0X0Y3V1BsbDZKdlI0TkVjcUZiRENTdTBkMkdsWV9UVkRWaUFEYzVxQ1VqZDF0VUFHQVYxb3dwdkhBZ2ljeGdzMmtGS3BKU3ZuLU1jZjN5RzNQcENWbUhhRnFZQjlKS1ItQktaWHFnY1hEb1ZpandTUkNxUg?oc=5",
+  "timestamp": 1798732939.6366935,
+  "published_ts": 1798731923.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Data center buildout fuels Federal Reserve\u2019s inflation worries, minutes show",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV1JDLUE5WVFBbG1TYmlyUEwyaEpqZXFUczNPYldIbmFNenl1V0RQQ0lwMzFYa2NDYXgtZWJTVW1lQ3N4aHM3RkhZbEFFVTMtWVo2NDVQV3laNTVmNmZXTDNldzRkVF9vUVVESTlTU0FmR3NvWGMyRWZzNzVCcWNEbFVLZ0VjNHdfWlk4TjAwUllZNE1YbHBzUHlPVU00ZmdLZXE4NTkwRlh6Y0xpdTRERnA5VXJBdw?oc=5",
+  "timestamp": 1798732940.1713684,
+  "published_ts": 1798723433.0
  }
 ]
