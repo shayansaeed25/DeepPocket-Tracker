@@ -1518,5 +1518,25 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGlXMGswTkVrZlo2Rm5QOU9NUVdqNE1zVzA3WDk0cTg2MlRiRmI5OXozSXRnUlJFS095ZTRkZ3JxeWU4bmhNSWtPQnFxb2tOZHZnWk1fZDlZU00zeEtfOTNrcHN2MXExNVcwd1ZkYkhxMmloY3pwQzZuaDdubXFZaXgyNXVrbnNMMXYzR1AxdWFsb1RJUGI0ZWhwamtzZkpqX3hzeEpTZGRBdXV6R053?oc=5",
   "timestamp": 1798718174.7442544,
   "published_ts": 1798717788.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Record Provisional $53.2 Million Net Inflows, Fidelity Leads: 7 outlets compared",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDRZQU1GNW9TVURDSXE0TGhxZmhFdjV3aHMzOFBWcEkxekpnSHZKS3JpRjFzNVJJVmlDY3UzNnlhSGk0djljOEpmcmlLbjk2cE8yUnNKMTJrRjNfNHYzZW9lMFlaZmNodm1Qcks1MDdmakI5Tk5HTy1yOUowa0dieml3QlpCcmk2VERnTWRGdmY5Zy05ZGR4SzZxckQxUTYzRVd4UjRLYk8zV3dpWk1VZW9HYnI2em4yWXdEcENESEZfUE83QmpWdlVQdGN4M19LbXAyT3BXOW5TdDhHTDlzc3lXdld0TXM?oc=5",
+  "timestamp": 1798722143.2886848,
+  "published_ts": 1798712494.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+  "timestamp": 1798722144.5068204,
+  "published_ts": 1798717922.0
  }
 ]
