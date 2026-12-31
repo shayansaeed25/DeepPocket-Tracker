@@ -1,16 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRWR3lOR1NRMTgycEFmak5vYjdLQm0xUVhucW1ZR3pXcUFLcWxKaHpqZWJjaWUtaDlOM000TEw2dmUzdjhyZGZmQTUwdlFoR2duV3ZnU1JRb0lJcm1ua1NHbHNob1ktNFNxQ085dWVoVFlhRVpUTzh3RVVXSi1zRzVfblE3cGxsVnNHcXoyTWE0LVBLSXNDVS0yOEdrdWVpb19JaTR6OW9INXBaNC1vWVE4ZTFWVUhUNEVleFBHWm9EZ1BLUWFnUXQySzNKbUt5?oc=5",
-  "timestamp": 1798441351.209883,
-  "published_ts": 1798419600.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1458,5 +1448,25 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1RGhURHFySENJbWFGSE1CSGNUd01qaHA3UVNhbUJWdFR3dk5sYWVKcGJXMjU3T3I4UTVmMnlseEhYUUw2ZFZ3bG9tZGwtNmNXa0doMQ?oc=5",
   "timestamp": 1798696944.1535113,
   "published_ts": 1798693683.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "BlackRock\u2019s staked Ethereum ETF sees record $41.8m outflow as spot funds rebound",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUYUtXeXdRZ1VYYUhKMmd0enM1RkJkbzZKQXJDaDdJTkQtbFRZTGRJVzlvMFhZU2pYT3F1RFBYVFowcnNSU0FkVTl5bU5USmFyby1Ed2JqMzFkLUFWalZCTTY5cXdqd2NSLXFBaTJSSWdZYTA?oc=5",
+  "timestamp": 1798700550.2160604,
+  "published_ts": 1798698060.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares Bitcoin ETF (BITO) Options Chain - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3QycEFZVHpFUGdFZmN0UDR4SF9BNzBudVlmeWlxNEVYd2ZYZkwtTmV1cG9UNGptYy0yR3gwdllLNVNwVnNnaVE3RjgyTG82cWptcVRoaEl0a3R1YlBXVFBoNmQ4T2NQQnJqMGtHVGdnRUE1UUNpZTY4dVBDenBJOV9sd2dGSncwVkxVaWJqb2REdw?oc=5",
+  "timestamp": 1798700550.9457428,
+  "published_ts": 1798678002.0
  }
 ]
