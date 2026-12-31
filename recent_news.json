@@ -4,26 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmR6d1lCb0JRc29MMGFycndHQ0ZZWnNjaXlEdWMtd2MyTFpsaWRQeEcyOHJtRDVmWXhEQXBqckU0WFBBQ2pUQ281eGVWVllxcVlUNURUZGdqQmZ5WklvR201dWJBcUpuVjdYSUpTcGZxdHhxNGsxMzNqcWZqbExMZ29uUDVnbnkwNUFTOEhnd0Q2SFNxSTZaRHp3SUk0RU1RQURBaGJrWmM?oc=5",
-  "timestamp": 1798437741.6338232,
-  "published_ts": 1798435498.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend?",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkVKSnRqZm95S3o3dzVkZUFtMTdmQjZid2ZyajdKNTJsblJyZDNPN1BIeVd2enVjUlkzMGh1ejVtcXMzbkxwZXRlWkdYWHlmR2xvT2g0TU1yMmJMaHdFeTVoaUkwWXFrNGtRV0NYSEZ1ejBOOHBNaThtYWJhcUltcXVucno0S3RTNWQ4ZFF6MGFvVGllQ1czRGFyNjltNzRyUTRtVnhSelZoQdIBrwFBVV95cUxPdzd1UWpfeFAwOFNxclVQNURNeldXSF9IT1F6QldDeGVnMWQzTWFtZzA1eGNHZ1VjZUdBWW15OXd6Vm5vWjgwZDhKRVJoNUFadmU2WWlsWVAtX1M1RzdUb3J4SFpreHA3TGRxeHkzMkNCS3B5QXZtLUtfR0ViV2l1Zi1wM0JQYXgwRk0xMHk3SnJvZzN0V0wzN3NLTWhsdWdTejJPVDkxSXl1enhfT3dn?oc=5",
-  "timestamp": 1798437741.6340728,
-  "published_ts": 1798435582.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRWR3lOR1NRMTgycEFmak5vYjdLQm0xUVhucW1ZR3pXcUFLcWxKaHpqZWJjaWUtaDlOM000TEw2dmUzdjhyZGZmQTUwdlFoR2duV3ZnU1JRb0lJcm1ua1NHbHNob1ktNFNxQ085dWVoVFlhRVpUTzh3RVVXSi1zRzVfblE3cGxsVnNHcXoyTWE0LVBLSXNDVS0yOEdrdWVpb19JaTR6OW9INXBaNC1vWVE4ZTFWVUhUNEVleFBHWm9EZ1BLUWFnUXQySzNKbUt5?oc=5",
   "timestamp": 1798441351.209883,
@@ -1468,5 +1448,15 @@
   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
   "timestamp": 1798693345.2345338,
   "published_ts": 1798681771.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Draw $53.2 Million in Net Inflows, Led by Fidelity",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1RGhURHFySENJbWFGSE1CSGNUd01qaHA3UVNhbUJWdFR3dk5sYWVKcGJXMjU3T3I4UTVmMnlseEhYUUw2ZFZ3bG9tZGwtNmNXa0doMQ?oc=5",
+  "timestamp": 1798696944.1535113,
+  "published_ts": 1798693683.0
  }
 ]

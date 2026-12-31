@@ -1,23 +1,7 @@
 {
- "date": "2026-12-30",
- "entries": [
-  {
-   "key": "RENDERUSDT|SHORT|STRATEGY",
-   "symbol": "RENDERUSDT",
-   "direction": "SHORT",
-   "source": "Consensus: Smart Vector, Apex Trend, Signal Edge",
-   "score": 91.7,
-   "tier": "A",
-   "price": 0.971,
-   "stop": 0.98948306,
-   "timeframe": "1h",
-   "session": "SESSION_TRANSITION",
-   "time": "21:04"
-  }
- ],
+ "date": "2026-12-31",
+ "entries": [],
  "posted_slots": [
-  6,
-  12,
-  18
+  6
  ]
 }
