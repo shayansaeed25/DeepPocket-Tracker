@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
-  "link": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
-  "timestamp": 1798412542.0209975,
-  "published_ts": 1798411265.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "XRP ETF Outflows Hit a Record in December: Are Investors Leaving?",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TRTlSMGoxV3lYdWVrLVZIU1hlRlJfYnpHekJrd2NBOFNCbElWVUpHQzRyUzdKVnVya3N3?oc=5",
-  "timestamp": 1798412542.3679197,
-  "published_ts": 1798404853.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
-  "timestamp": 1798412543.4261498,
-  "published_ts": 1798331106.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "21Shares and ProShares set January closures for eight US crypto ETFs",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnRTYV9adDhsMDlGbEl2OEZPd0NRZW1LSzN4dWlZUk5zMTcxOUJnZVY1ZXNLY1U4QlNIWF9mTkt4a1BJYWg2TzU2clN2S3R4NDBEdm5MTWdNbWxRX2d3NFYtM250R2Vob2VxQ0Q2bThXZ2lwMDFhZ3NfNXlBNlFQWnQ2bTRQVW5WWGpuT0N2c1ZOOUgzdDJNUUtuNA?oc=5",
   "timestamp": 1798419789.765564,
@@ -1488,5 +1458,25 @@
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTZuVHBsSGZkZ0RhbF9SMVBTejBXNjJWMHQyVE1TY1U3emplaUw5dGFvRlh4b0lBelFwWnR6ZVYxT1VncXB4VHU3eWg0SWt2aEtfbHc2UXF0eDVGY2tuQ1NQR1Q0TW1FMkY5TUZCN0lkR1IxTTRjUkctc0hxN2dmZzJBOVZnclZoNHZqczYxQ0w5YUNQc19UeEZrMXhuQQ?oc=5",
   "timestamp": 1798670437.2122123,
   "published_ts": 1798667520.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "BlackRock's ETHA accounted for the entire December drop in Ethereum ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0pkYS1pTnBkVFNwZ3J5RzFDN1dUc2lXQ3VJWjYycXFtSVhVRW5IeGdzVnp0WUoxSmgxTW1vX3ZhT1Mwa1VxT2p3M3RkUDFRWnB0QmFzbFdNSmNjb2lCWlZPV3hsa2dvengzQXY4U1BuWUlEMFd0RVZFVjN0SDYzUWY1SXdPYk9sZldkQm9vRmRYZ1dUb0VPN0NVc3lqNllMckVWc0hodDU?oc=5",
+  "timestamp": 1798675342.0551648,
+  "published_ts": 1798671736.0
+ },
+ {
+  "coin": "XRP",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX29ia2RWemVva3E1Q0JlM1NxVl9SU2tWcXBuMlBmRDd2NFhaai1oNGh0VDZFY2E2N21DUkpyVEltMk5ZcXJjNzREc1ZfMW94ME5FMjE4MjdYN19kVTZHRjFTM2VIOW80aHJ1Q2ZmZm5YQ0VNM2k0RmhSNEp1UnRTeFN3Q3A5Ulk2RW10WmpPX1A1bkxZYk80d1BOcDBiNE1ITllxTtIBqgFBVV95cUxPeDRpdDBFWkRtU3UtNTBqNHZrbm1tNHpJNU9RdGZfc1NVbkNXempQV2dZZDFleVRxVHFEbFB0ajllXzBEcWFrQlVsV3l4UldtQllDdllxd044WUdqMXNTX2hjWnlKWXFXRWQ3c0otRHhGVFhYMS15MUZNZU14cDA1OGNEbmFOc0VNcWpsa0Z0czNmV0tTUUlyS2JZMEVIM1NESGFxSHFmc1ZSUQ?oc=5",
+  "timestamp": 1798675342.6379263,
+  "published_ts": 1798666313.0
  }
 ]

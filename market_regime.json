@@ -1,22 +1,22 @@
 {
-  "computed_at": 1798670442.0664818,
-  "score": -19.2,
-  "label": "BEARISH",
+  "computed_at": 1798675348.5523453,
+  "score": -6.6,
+  "label": "NEUTRAL",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -3.9,
-      "note": "1h → RSI 57 · 4h ↑ RSI 48 · 1d ↓ RSI 44 · 7d +0.1%",
+      "score": 33.2,
+      "note": "1h ↑ RSI 71 · 4h ↑ RSI 62 · 1d ↓ RSI 50 · 7d +6.2%",
       "weight": 0.3
     },
     "news": {
-      "score": -54.2,
-      "note": "123 headlines · 11 bullish / 22 bearish",
+      "score": -55.6,
+      "note": "121 headlines · 11 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
-      "score": -17.9,
-      "note": "S&P -0.8% · DXY +0.1% · VIX 17",
+      "score": -18.5,
+      "note": "S&P -0.8% · DXY +0.2% · VIX 17",
       "weight": 0.1
     },
     "us10y": {
@@ -26,23 +26,23 @@
     },
     "sentiment": {
       "score": -22.2,
-      "note": "Fear & Greed 10 (Extreme Fear) · ⚠️ Squeeze Bottom Zone",
+      "note": "Fear & Greed 19 (Extreme Fear)",
       "weight": 0.1
     },
     "global": {
-      "score": -9.7,
-      "note": "mcap -0.6% 24h · BTC dom 54.6%",
+      "score": 0.7,
+      "note": "mcap +0.0% 24h · BTC dom 54.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 1.5,
-      "note": "funding +0.0051% · taker buy 49.5%",
+      "score": 9.0,
+      "note": "funding +0.0044% · taker buy 52.0%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "title": "Federal Reserve meeting minutes point to more rate hikes",
       "impact": "Bearish"
     },
     {
@@ -54,8 +54,8 @@
       "impact": "Bearish"
     }
   ],
-  "last_report_ts": 1798657354.3776505,
-  "last_report_label": "BEARISH",
+  "last_report_ts": 1798675352.1140053,
+  "last_report_label": "NEUTRAL",
   "us10y": {
     "level": 5.056,
     "day_bps": -0.8,
@@ -63,15 +63,15 @@
     "score": -23.6
   },
   "intraday": {
-    "score": 27.5,
+    "score": 83.8,
     "status": "BULLISH_BOUNCE",
     "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 56.7,
-    "btc_3h_return_pct": 1.11,
-    "btc_4h_rsi": 48.1,
-    "btc_4h_above_ema20": false,
+    "btc_1h_rsi": 70.6,
+    "btc_3h_return_pct": 3.56,
+    "btc_4h_rsi": 61.8,
+    "btc_4h_above_ema20": true,
     "veto_short": true,
     "veto_long": false
   },
-  "fear_greed_value": 10
+  "fear_greed_value": 19
 }
