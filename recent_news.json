@@ -1558,5 +1558,25 @@
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5",
   "timestamp": 1798725746.8360903,
   "published_ts": 1798722457.0
+ },
+ {
+  "coin": "LINK",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Crypto ETF explained: A guide to how cryptocurrency funds work | The Moon Show",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56X0h6TEtPWFVaOWJseW5rSGMzQmVVUUl5NlV1bjhraWZmcjdsSXhkZ2U0QlBNMEQxMHgw?oc=5",
+  "timestamp": 1798727752.6172423,
+  "published_ts": 1798726598.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+  "timestamp": 1798727753.0962741,
+  "published_ts": 1798719391.0
  }
 ]
