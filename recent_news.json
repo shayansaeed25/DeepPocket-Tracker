@@ -1498,5 +1498,15 @@
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qWC1hTEV6ODI4V1RFdnA2eXFXV2drQXA1NUtrWVR0LS1CeDZoS2twaXhXMm5tTV9XMnE2VmRrZmlUSTNIN002TG91akFhdXFaVkJmOHZoVGhIdVhrREpITE9uNWh5eHNoSGxBTFFXZGd2TWlmQU84?oc=5",
   "timestamp": 1798675510.8411164,
   "published_ts": 1798664410.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve Meeting Minutes: Financial Conditions Tightened but Were Not Restrictive Overall",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZVYwUU4za25yS2JYWkEwVmZiaktTTnMtU1ItTXYtZjNoWkw1Ymg3UDgybEM3VTUxRjN3X0tsWjBINHlyVm1HbGRYbGpiM19ta3VFWXlrNXB6Zl83R0ZaM0VTdXlWWUJfaElMZzRySURVcW9kX3RwV2gtTmhWM0puVW94ZmlrODYta2tSVk1mbTBPWGdLS29NSkhzbndyZjBZV2cybG5YSkJzYTB0VThXdjlTOHZRVTVsLS0yWUFBUkJ6eVpnQkloOUVtYVFQRVFTRmFVT09QcVNDemZZUEVCWDBlWU96YlRmclFhNlRXTQ?oc=5",
+  "timestamp": 1798678943.2409225,
+  "published_ts": 1798658564.0
  }
 ]
