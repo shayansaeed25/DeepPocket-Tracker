@@ -1478,5 +1478,35 @@
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWJhZ01PRTNOU0ZLd0hlQWh2S19QYjI2SmNXR1RrU2lRTDBNSjliTEFCclhLTlFGWmI3NmRMS3oyYTdHTzBCblFjMEZqRW44YjF3NWhWVUlNeEs3R3lfamk4emc3XzEtWFI4dUJKTllqUFlsa1dWUlg3bzN1Yldob1FwWlVhT2xMTWplSEROZ241Nk9JUkxYd24wZnhNV0xfd1lmR09KVUZ3cDVOT1diSUhpWjFqRTVBbExTcA?oc=5",
   "timestamp": 1798704143.2756276,
   "published_ts": 1798703684.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+  "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798707742.3892949,
+  "published_ts": 1798706309.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1FqMDQwanNYYndSNHVxSXg4SjYtTmJlQndNQW1MNXg5SUF3bXVMdnpVaWxldmpnN1ZZVzRjWGp0d0FWa2ttcnljcERWM09wUEhNR2d3dV9FbkczbjBwVFdmUmZPTHVEMmMzS2NuY215cjZIZUUzMElOWHBSLXlORkpNN29pOGRyUFhv?oc=5",
+  "timestamp": 1798707743.7635343,
+  "published_ts": 1798699020.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+  "timestamp": 1798707744.2131422,
+  "published_ts": 1798707431.0
  }
 ]
