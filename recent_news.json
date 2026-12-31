@@ -1,15 +1,5 @@
 [
  {
-  "coin": "ETH",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-  "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1798491741.4206276,
-  "published_ts": 1798491372.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
