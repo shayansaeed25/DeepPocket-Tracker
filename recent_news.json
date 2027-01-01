@@ -4,56 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3ZCdFdlblVmc1p1VnpLRmhkNU45aUZIa1YwV1VOY2Z3QTJJdXZOM2hibnY1VXRjNGtMdjE3WUZFLXh5OEdSQkNEWkpUX0dybzdud2ZTbjRuQnM1SEtuZUtnQU03Tnhnblp4SHRycDZ3ZERGeEV2U0RSOGRwNV9nSlhTeXREV0hld1ZLMjlUUmt4dHJiX1BNQXBn?oc=5",
-  "timestamp": 1798527743.151951,
-  "published_ts": 1798525320.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON0lwNHpiT0U0ekhQZHpkQWtlZDVCd1ZDNGIwbzF3Zi0xRjU1ZlMwaXh2MVNwTG9fb2NQVHNiU0RENFJQMjZSMzdxNmpzTGVVZUJkek1Zcng5OEVvd3duNlJpNkVLWDVCaGJfWk5GUlJ5NHYxdGlnVGdDOU96OHJ2VjVacV9OcDd0R0lLNHVxVGkzUXdPT3lPRFZMeVRLbkdFNFFBaERwUWtPbFB3SmpJV3FsMkZjWUhmU1Y1UjJLMNIBxAFBVV95cUxPeHhlNGVRa09COVFCT2MwVlVmNXNhVnp1c1VYeWthQ09WdTlwVVhyNHNXckh0VDBacE1EbnV3bHlKVHJOakg2T0RSRzdjbnVMR0V1cUdmc0NMVF9nSzBCbHI0ZnVyUjBVLW81Wm5YY2d1VlVmeGEtdTFfSWpwdkNXQ0JHckR6YVFjZFJpOGRWWHQxWDk1MEV6OGRmNnlJZjVZcEdHakJGQW9fODA4aGJFZE56VVJLUGJHSXZxNDZ2S3lseE1M?oc=5",
-  "timestamp": 1798527743.1522107,
-  "published_ts": 1798523854.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares announces staking rewards for five crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlA0Z3FCaXpGTFN4ejhTbF9INEdQekJLUGRza1V4Wmt2Zk90LXdJX1NHcEJqbUdNb0dvbVlUWGxleTdvUkx0U0dpM1FZRmJtWjVuZFhhNWxjY2lNR1RlaENCb3pPRmdLNE5sYVhIVS1lUXhsRE5hTDBwVHZndTcwRmpZSHQybWZvQld1dmNR?oc=5",
-  "timestamp": 1798527743.6219413,
-  "published_ts": 1798526025.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs See $147.8 Million of Net Inflows for Third Straight Trading Session",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQzlvSEZhZlJkdGstZ25fR2t3VlBSby14dm9IQ01lZFlXSTI1Tm95VmFmWW1NeHh3UDJiYUlYOGdybkRJN01lck5HMGh2UDVQWGVxVw?oc=5",
-  "timestamp": 1798527743.6223664,
-  "published_ts": 1798520813.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027.",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
-  "timestamp": 1798527744.797174,
-  "published_ts": 1798513928.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
   "timestamp": 1798531360.7675016,

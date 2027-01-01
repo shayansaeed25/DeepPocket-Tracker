@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798786946.110911,
-  "score": -28.7,
+  "computed_at": 1798790545.4373736,
+  "score": -28.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -3.8,
-      "note": "1h → RSI 46 · 4h ↑ RSI 50 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -3.0,
+      "note": "1h → RSI 46 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -19.4,
-      "note": "137 headlines · 14 bullish / 24 bearish",
+      "score": -23.1,
+      "note": "136 headlines · 12 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -84.4,
-      "note": "mcap -5.6% 24h · BTC dom 54.4%",
+      "score": -75.2,
+      "note": "mcap -5.0% 24h · BTC dom 54.5%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.2,
-      "note": "funding +0.0059% · taker buy 51.4%",
+      "score": 8.5,
+      "note": "funding +0.0033% · taker buy 51.8%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027",
+      "title": "Crypto Market 2026 Review: Bitcoin, ETF Outflows, and $10B in Thefts",
       "impact": "Bearish"
     },
     {
-      "title": "New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-offs, and ",
-      "impact": "Bullish"
+      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "impact": "Bearish"
     },
     {
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027",
       "impact": "Bearish"
     }
   ],
@@ -63,13 +63,13 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -33.4,
+    "score": -3.9,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.7,
-    "btc_3h_return_pct": 0.34,
-    "btc_4h_rsi": 49.9,
-    "btc_4h_above_ema20": false,
+    "btc_1h_rsi": 46.5,
+    "btc_3h_return_pct": 0.57,
+    "btc_4h_rsi": 51.6,
+    "btc_4h_above_ema20": true,
     "veto_short": false,
     "veto_long": false
   },
