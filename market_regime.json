@@ -1,6 +1,6 @@
 {
-  "computed_at": 1798822945.3908613,
-  "score": -30.6,
+  "computed_at": 1798826193.0070913,
+  "score": -27.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
@@ -10,8 +10,8 @@
       "weight": 0.3
     },
     "news": {
-      "score": -27.5,
-      "note": "133 headlines · 9 bullish / 22 bearish",
+      "score": -19.3,
+      "note": "133 headlines · 12 bullish / 20 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -47.7,
-      "note": "mcap -3.2% 24h · BTC dom 54.1%",
+      "score": -30.5,
+      "note": "mcap -2.0% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 12.0,
-      "note": "funding +0.0020% · taker buy 53.0%",
+      "note": "funding +0.0028% · taker buy 53.0%",
       "weight": 0.1
     }
   },
@@ -50,8 +50,8 @@
       "impact": "Bearish"
     },
     {
-      "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com",
-      "impact": "Bearish"
+      "title": "Solana spot ETFs led crypto funds in 2026 with $624.16 million in net inflows, ahead of XRP.",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798822948.1625204,
