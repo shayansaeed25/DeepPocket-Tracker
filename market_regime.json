@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798837358.527769,
-  "score": -31.9,
+  "computed_at": 1798840945.6234176,
+  "score": -29.5,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -19.7,
-      "note": "1h ↓ RSI 38 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -23.1,
+      "note": "1h ↓ RSI 26 · 4h ↑ RSI 48 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -30.4,
-      "note": "128 headlines · 9 bullish / 27 bearish",
+      "score": -0.8,
+      "note": "89 headlines · 9 bullish / 7 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -45.2,
-      "note": "mcap -3.0% 24h · BTC dom 54.1%",
+      "score": -67.4,
+      "note": "mcap -4.5% 24h · BTC dom 53.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 6.0,
-      "note": "funding +0.0043% · taker buy 51.0%",
+      "score": 3.6,
+      "note": "funding -0.0000% · taker buy 50.2%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bullish"
     },
     {
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
       "impact": "Bearish"
     },
     {
-      "title": "U.S jobless claims hit 188K — Is crypto facing a longer rate hike cycle?",
-      "impact": "Bearish"
+      "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798822948.1625204,
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -56.3,
+    "score": -78.5,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 38.3,
-    "btc_3h_return_pct": -0.69,
+    "btc_1h_rsi": 25.6,
+    "btc_3h_return_pct": -2.38,
     "btc_4h_rsi": 48.4,
     "btc_4h_above_ema20": false,
     "veto_short": false,

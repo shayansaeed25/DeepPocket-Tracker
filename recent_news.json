@@ -1258,5 +1258,25 @@
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDdvbXpmdzJDN3NOUUstSEFLUlNtenY5WjhnV3JRS0NLbGw3VzZOdzlXNmdfS2tNQ3NzaHhSQTRNUFJlQzVCbUlJWllCbzgwR0wxblIxYTExYkF6QS1yQk43RTVUNUdDMDR0cktyQm9JeUd0bzNuc2hBOFNCb3JPdEhtVEUtNExYQmI5aHU2eFZ5Zw?oc=5",
   "timestamp": 1798837353.304123,
   "published_ts": 1798836840.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDNlc2VjNm9nMDVQelpDUS1WdHFfR3NUVkxMSWxlMmVJczZ4RG1STEljZ0w2NTBSSV9iN1k2M0hwNHZuSFN3SXhNTFVEc09oeXBnMzI1SnBobG5LSUVMVjVwQjJOYmFLcWZsMlg0ckUwazZwNHJlcjBZWl84S192NXhhekZud2RTVXFVMTlvMUIxNThYcG9ldW02WDFDcjUxZTJzb0tvRXNSMGxYcHZ3ak42RmhJNmI3WWpN?oc=5",
+  "timestamp": 1798840939.7466433,
+  "published_ts": 1798838639.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Fortuna Hedged Bitcoin ETF (HBTC) ETF Price and Holdings",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHdUVFF1S3RPUjJLSWduOGVCNTdpenRlcmdmQTNILWRsZ1I0TGM4N1Z5cTNKaXEtbG1FbWUyVmhSSmx5VU1KOGRxbXk1V0o3WGtZNzl4OGxCcEUxVTlHeWEtVF9Jak9Wa0J3NmpFSDdyam04UmI2TlM0b2QyLWxSdnJBWkw?oc=5",
+  "timestamp": 1798840940.8337886,
+  "published_ts": 1798766103.0
  }
 ]
