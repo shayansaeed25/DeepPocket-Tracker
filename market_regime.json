@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798826193.0070913,
-  "score": -27.2,
+  "computed_at": 1798830162.5345802,
+  "score": -31.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -18.3,
-      "note": "1h ↓ RSI 43 · 4h ↑ RSI 49 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -19.0,
+      "note": "1h ↓ RSI 41 · 4h ↑ RSI 49 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -19.3,
-      "note": "133 headlines · 12 bullish / 20 bearish",
+      "score": -34.9,
+      "note": "133 headlines · 10 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -30.5,
-      "note": "mcap -2.0% 24h · BTC dom 54.1%",
+      "score": -35.3,
+      "note": "mcap -2.4% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 12.0,
-      "note": "funding +0.0028% · taker buy 53.0%",
+      "score": 10.2,
+      "note": "funding +0.0038% · taker buy 52.4%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
-      "impact": "Bullish"
-    },
-    {
-      "title": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum ",
+      "title": "U.S jobless claims hit 188K — Is crypto facing a longer rate hike cycle?",
       "impact": "Bearish"
     },
     {
-      "title": "Solana spot ETFs led crypto funds in 2026 with $624.16 million in net inflows, ahead of XRP.",
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "impact": "Bearish"
+    },
+    {
+      "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
       "impact": "Bullish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -50.5,
+    "score": -47.2,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 43.2,
-    "btc_3h_return_pct": -0.76,
+    "btc_1h_rsi": 40.6,
+    "btc_3h_return_pct": -0.18,
     "btc_4h_rsi": 48.5,
     "btc_4h_above_ema20": false,
     "veto_short": false,
