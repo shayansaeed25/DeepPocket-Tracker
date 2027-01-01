@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "21Shares to shutter 9 US crypto ETFs in January",
-  "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1798587196.373623,
-  "published_ts": 1798585360.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin's Christmas Rally Hits a Wall at $51,000 as ETF Inflows Remain Modest",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HODRxeklxVGVVbHhseFBTNlptOHlmQmhlN3NIX3gtLW53R1k0cURYZnRfU094NDhMSGlNdER0dUtQMW9UYnFIZVl6ZTZjUnFMb05rQWVwNWpqS3dPYTE2Vy1aanVJTmFvVFRORmtfVE4yV2k5OFE?oc=5",
-  "timestamp": 1798587197.349154,
-  "published_ts": 1798585500.0
- },
- {
-  "coin": "XRP",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Inside XRP ETFs\u2019 2026: $585M Inflows, Record Outflows and Blackrock\u2019s Criteria",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZndGZWZ1dzJyLU54djhMNW05eWxKX1hJYVhvQ2tHTXZNX1Bib1VCVVNnS1lLeThJYmYtb2gwdzRzSVNsbE1vaDUwVWZkMTh0a1NxX2dIdWJMWTFENGRCd1N3YjVxaFNHNklfcDV6UmU1X0stYmRmd0wzeWo2d0VpaGZSdW5MZ1VvYk9PTHJWUXcyckRKUGZ2UGlzREpWbEJRMFlJTDZtZw?oc=5",
-  "timestamp": 1798587197.9282315,
-  "published_ts": 1798586675.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ProShares Ultra Bitcoin ETF (BITU) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN21lNmxjSWF6V3Fwa0FnMUlsT0txanpfN3RQWHdrRU4yWm9zRXFNdFNlUjJHU21POFRFc2RGNUZHS3pmdzhCMDBPcW1sa1YzWkVLdGUwVTlJWHdKLTV5OEhJcGdxQlAyZER4MVVhbXhac19QNTNiNWpUOFBBRmZ3MDZSTklpdjdwZXFQN25B?oc=5",
-  "timestamp": 1798587198.4507663,
-  "published_ts": 1798530406.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "21shares to liquidate three US-listed crypto ETFs",
