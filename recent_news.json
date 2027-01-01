@@ -2,66 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTl5bThVcExTdzg3YU56SFJkeG5hMFpfVkQ5Qy15NVVyM2VURUpzdkl1XzV1MmF4akRoR1pWbldUa0NnbGdQWHpJY2I1dngzT3hNemV3aDFmSEpoVTRhblh6alNoR093Yk90b1BRVW1vSGg1QVVLa2xhdEJHTXc5cjRWNkNzbzZTYWpsTW9ybDZ6MHFfaFJBdzdONmVRaGc?oc=5",
-  "timestamp": 1798538457.787144,
-  "published_ts": 1798535741.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "ProShares UltraShort Bitcoin ETF (SBIT) stock price, news, quote and history",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIcG1RTDFwR3kxSjMyM1NnaDlsdXpTaUFjdVpmSU00TXo3dVZBWWNpb3gwMzVVZWZBUmk5ajk2dDV1N3NYUUF5bXE1ZHpHTW1ha3c?oc=5",
-  "timestamp": 1798538458.9540136,
-  "published_ts": 1798485591.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Exchange Bitcoin Reserves Fall as US Spot ETFs Hold over 1 Million BTC",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXB1aVJUSGlMUF9jenNMN0F0Vy1FbUFKbEpfWUdWWUtEYWRYYkJ2dThKeUNqMVNWV2YzMUdpSTUwSVJLTnZHX2tES21oQVNPNWNyQUR2OFpjRW41SW5OYURwaDNMeGtiY2M5THNmR3lYR01fN2VvU2k5NkJXelFWTHJKWk82eEJEWngzcXRqNjlPdw?oc=5",
-  "timestamp": 1798538458.9542935,
-  "published_ts": 1798515900.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin slips below $49,000 as weak spot demand, ETF outflows weigh",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcUxpRDdIUUQ0UDVmdHlKSWl0TVRXbHp0OU9kSG5iWmR5LU1TZUx1dTlVZ3ctaWNuUVRnY1BDT3lCRlR0dDdvMHVIREF3dnhsemppS0ZPZXNMWGVtWGl3amRrYTFzajRGVUhLR3dFU2l2bWg3dXN6OWFjckZmNFQxOXh3eWFVVjVsbWJPX2lKZnJZb1FSN0VzY0lGQk1ZY21Cby02cGRFa0dmRXdtRmRZNE9Wd243WmYxTGdkQkgyNXAyY0tEeW9j?oc=5",
-  "timestamp": 1798538458.9545348,
-  "published_ts": 1798536696.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin Treasuries Pass US Spot ETFs in SoSoValue Tally",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTm9CamdrMEZ0bFZoejlMUGlvWGt4cC1wQ0hQOE01ZWtWMlNIak8tNWlLNmpIRk1KNUFudkFISlBIZjBVU2hPWml2TkJHTFU1b1hPS1NyWmFKSHgwVTNYZU9URXRibDRnaXRkS2FLeW81ZU9UbFBkUVBtVWduVEFBb3hGQ0pQUUt3Y0E4Y3RSVU9fVFVMUXlWb3J3?oc=5",
-  "timestamp": 1798538459.4986112,
-  "published_ts": 1798537878.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Draw $449 Million in Three Days, Yet 2026 Still Set for First Annual Outflow",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGT3pJSko4TXR0dVZudkw2RGVnLXlfd3VnWUxqaXhZaG9DTzZ3MDctUHNFckM0YlZlWG10Q0VtNFUzbXpZdFMtZVJ2cnFKd25Id2gyWnlQdnRXOWlKQ1RNY3g2X3hocHZsV04tNU5fdHlVS1BaU1E?oc=5",
-  "timestamp": 1798538459.4988425,
-  "published_ts": 1798536900.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Australian ETF Movers for Tuesday | IShares Bitcoin ETF Was the Top Gainer",

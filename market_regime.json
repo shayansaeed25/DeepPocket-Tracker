@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798794144.1027758,
-  "score": -33.2,
+  "computed_at": 1798797742.972462,
+  "score": -33.8,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -16.5,
-      "note": "1h ↓ RSI 46 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -15.7,
+      "note": "1h ↓ RSI 49 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -28.1,
-      "note": "135 headlines · 11 bullish / 26 bearish",
+      "score": -33.9,
+      "note": "134 headlines · 10 bullish / 29 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -74.6,
-      "note": "mcap -5.0% 24h · BTC dom 54.4%",
+      "score": -72.1,
+      "note": "mcap -4.8% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 8.5,
-      "note": "funding +0.0019% · taker buy 51.8%",
+      "note": "funding +0.0009% · taker buy 51.8%",
       "weight": 0.1
     }
   },
@@ -46,11 +46,11 @@
       "impact": "Bearish"
     },
     {
-      "title": "Crypto Market 2026 Review: Bitcoin, ETF Outflows, and $10B in Thefts",
+      "title": "Bitcoin short liquidations hit $20b in 2026 despite 67.6% drawdown",
       "impact": "Bearish"
     },
     {
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "title": "Crypto Market 2026 Review: Bitcoin, ETF Outflows, and $10B in Thefts",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -5.9,
+    "score": -4.8,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 45.9,
-    "btc_3h_return_pct": 0.47,
+    "btc_1h_rsi": 48.7,
+    "btc_3h_return_pct": 0.24,
     "btc_4h_rsi": 51.6,
     "btc_4h_above_ema20": true,
     "veto_short": false,
