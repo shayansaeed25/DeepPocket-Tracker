@@ -1258,5 +1258,25 @@
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UcElEQ08zN3B2dUhHd2RCNXZwdzUyWnlDdHRYUEpZQmg1NkNXSXpHaldUdmVFUFU1YUUyRXhFYmYxOEtlZE1YWmctdmYxUlZTa2ZOUzg2ZjB2RlVvTnBkTHJMRk5tSXQ3alN5bVdXTTAxNEU?oc=5",
   "timestamp": 1798830160.02746,
   "published_ts": 1798821276.0
+ },
+ {
+  "coin": "ETH",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,612) $1,850 Upside Target on Glamsterdam Upgrade and $1.8B ETF Outflow",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3FGTHJXRTJjcW1IazROalVCMkt4OUZ6czQ2bW91MUpUTTVabjAxR2pTOGZvbUJib2haTk5WdXAwSVoxY3F5bURnQjR2cGlSVkxBeHNwdG53Zng5MGdrZVhJbFhwcjRZSE5SXzZ3ZHZjZlZhVTQzdDlDNVJyT24xdURBTGdJWXVUcEpwejNSYjAybUowSTdKRXEtU0RfN2ZDQ1B5WE4wek5HbmdweEZXMHFlYnpmS1dEeXdzMg?oc=5",
+  "timestamp": 1798833741.5464284,
+  "published_ts": 1798826098.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "US Jobs Report Puts 2027 Stock Market Outlook in Focus",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeUJkbzBtdUtoNUo4WmRrZDZMcW1JOV9nTmxRMTQ4SlRLYi03TkZ6RVc1cFJya0tLbTZlOFZSVzJNSXduSXR4QndJR2U1Mm13WFJSV3VtanpOS0RVcWRVN0p3?oc=5",
+  "timestamp": 1798833742.8678544,
+  "published_ts": 1798827780.0
  }
 ]
