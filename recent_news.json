@@ -4,36 +4,6 @@
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
-  "title": "Bitcoin ETFs Pull $449M in 3 Days, Still $7.4B Out in 2026",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0hmNEl4LWFENW96VmFQQjc0UC1CMmY1UjhwUFdtVEFCVVZXT0JKX0JSRm5ZVmdkVTNQajVsWm5Cc2JvTjJncXp5ZWNwTC1yd0lERnpWRmh4Vndtd0xpQXc2NmRBNXlmbVhEbGVGZ0M2TEpydWdGdzVTUGNscTd3TDJIUVZmVXJob2NyX3Uxd0c3T0Y0THNaOTZNTFBWYWxmSDE5MTZyWlpmcGVWM0pibXV6VG9aRXJORk9vek0wbjczM25kZzY1T00tQVVCZm10ZXNaeldR?oc=5",
-  "timestamp": 1798574542.963728,
-  "published_ts": 1798552216.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "The World\u2019s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great?",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
-  "timestamp": 1798578143.2872887,
-  "published_ts": 1798574402.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Beyond Fed Expectations: What Drives Treasury Yields?",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEw0N2hINWc4OUlBbDN5TU9DdlpHZl9OdHdjekNDZjBNRzZNRHhDVUd0cHJlbk1nZEJhU01weUdTb3lKMldWRHp1Q1RuU2x6aTQzb3NyRjQ0cEFCX3pjbmtLYTV6SEQ1Y3h5MkZNSVVNb0Y3eDNZRlh4X2VNamppeTd2V24?oc=5",
-  "timestamp": 1798578143.8662221,
-  "published_ts": 1798546013.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
   "title": "ProShares Short Bitcoin ETF (BITI) Options Chain - Yahoo Finance",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWtTWk1JWHNTQ3hfM3JmOGtRdnZoSzFzYkNVSmdIR0liRVUxOVNuOVJyVmxJcjVRNTVtSUdJZlYyZ2l3Z1RqUGVCeWZ5b0ljZ0hhUnQ5MWdwVWJvOElaUHlnOG4zYzRzYzhlTlB3UzV0MXJNZWFRcV80bmlCdmxKVzU5cTVIcEtIMUJZWEUwcDhNZw?oc=5",
   "timestamp": 1798581765.8083878,
@@ -1278,5 +1248,15 @@
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeUJkbzBtdUtoNUo4WmRrZDZMcW1JOV9nTmxRMTQ4SlRLYi03TkZ6RVc1cFJya0tLbTZlOFZSVzJNSXduSXR4QndJR2U1Mm13WFJSV3VtanpOS0RVcWRVN0p3?oc=5",
   "timestamp": 1798833742.8678544,
   "published_ts": 1798827780.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Spot ETF Flows: Bitcoin, Ether Out; Solana In",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDdvbXpmdzJDN3NOUUstSEFLUlNtenY5WjhnV3JRS0NLbGw3VzZOdzlXNmdfS2tNQ3NzaHhSQTRNUFJlQzVCbUlJWllCbzgwR0wxblIxYTExYkF6QS1yQk43RTVUNUdDMDR0cktyQm9JeUd0bzNuc2hBOFNCb3JPdEhtVEUtNExYQmI5aHU2eFZ5Zw?oc=5",
+  "timestamp": 1798837353.304123,
+  "published_ts": 1798836840.0
  }
 ]
