@@ -1,15 +1,5 @@
 [
  {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Australian ETF Movers for Tuesday | IShares Bitcoin ETF Was the Top Gainer",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFZQZGpqQk13TVo3Q19VV1Z2WmoyeUtGSWhCQ2lYWWNCY3pBMFNDUnZBOWFPajdTX1gwZHBseEE4U3BYUHh1YmJ6T3cxczR4RHdVQkYxMVFmc1RUZ1VJVzltMGdlRC1JOG9HUFRSbXUtRWNmc0VvV3VxU1JoRUF6R2tmbmpDTFBIYlFOOXZKX3NLSG55X1RoZUZPTk5iREJLSE5IQkxBdVE?oc=5",
-  "timestamp": 1798538541.221013,
-  "published_ts": 1798535587.0
- },
- {
   "coin": "HYPE",
   "category": "ETF / Institutional Flow",
   "impact": "Bullish",
@@ -1338,5 +1328,15 @@
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
   "timestamp": 1798794139.0984287,
   "published_ts": 1798783536.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
+  "timestamp": 1798801339.850062,
+  "published_ts": 1798723302.0
  }
 ]
