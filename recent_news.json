@@ -1328,5 +1328,15 @@
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sMDhKMVROaGpXQVNfbjVqdkdlRkg5R2tDRmNBNWlJVkdydXZ3bC12eE1hRVpFZzgzUEFlOVE2eHBFSXNTd1VKTFRRSkI0dnFBVjMtWjR1RF8wSUhhTDhGcE5R?oc=5",
   "timestamp": 1798804937.12235,
   "published_ts": 1798789358.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "21Shares Is Closing 9 of Its 15 US Crypto ETFs: What Went Wrong?",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2laWkowX2Eyc0UwX3YtNDluOV9pNEp2VENLdmxONURMOHcwcXBKZ3F5YTBleDJEWHgyX2tZMzNXb1dnYmJJVk1OXzhBM3g5Q2otaU1FUnVEbjFTdXhheVRWc0lMRHhDNV84ODV4UzFPMlN2UU5aa1c2VTNQOS1wZkFkUjZfQ3JlSDIxbnBDVFFjci04ZzRZ?oc=5",
+  "timestamp": 1798808539.0465086,
+  "published_ts": 1798807071.0
  }
 ]
