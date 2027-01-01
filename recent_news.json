@@ -1,46 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-  "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1798563743.6749792,
-  "published_ts": 1798563151.0
- },
- {
-  "coin": "ETH",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-  "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-  "timestamp": 1798563743.956384,
-  "published_ts": 1798561078.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Extends $449 Million ETF Inflow Streak Ahead of \u2018Evergreen\u2019 January",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWNBWnlSY0o5MkpqaEYxZmotd3lHTlg5VTYyVnJma1RIT3ZkOHRxSDhXZUd2UHlFb2MwNHN4SC1rT0tBOU5RQ0loLWZLT0JGLUZVNEE2c3duMjJIcXhHNG5Dc3pMTGh4a1AzME5qV3BSNURBZkN4Nno0MHphSlpkdUY5LTl5T1dxSi1uU2JZWjd0X3o5VnBUbkRlNGtSVUpQQkFZVEotVDE5dEJPVWVKbko0cnpHcFJrZ19wbTJoS1NpQnRyMmtyNXJB?oc=5",
-  "timestamp": 1798563745.6582155,
-  "published_ts": 1798556970.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs Draw $449 Million Over 3 Sessions as Inflows Concentrate in BlackRock, Fidelity",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NcGRFT0FmOGMzVU9jTUprNXFEZS1OaFRKM2U5MmRkYnN3VjFnS2YwSXVURkFqZ1p6b1VVZTB0cXBMcFlMXzVHX2V5OHpoWXFuRjd3Vw?oc=5",
-  "timestamp": 1798563746.2649236,
-  "published_ts": 1798562765.0
- },
- {
-  "coin": "BTC",
   "category": "Hack / Exploit",
   "impact": "Bearish",
   "severity": "HIGH",
@@ -1318,5 +1278,25 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV200OUEwYk9XTWJxVEl6Q21OQ0l5TGJieV91QWJtWjNjeGpjdjZVTWlXMXdVUHZxRGFlRkR2M0tSYWZqaVFZcmkzNk9iVkN0TkRqdjlLb05WSG5KZjNzWHdWcmxKVXBtVENyYnF6LWEzZ0w3OHdmdURPTjdOMU1nMG01cktjc1UtcThwMXpEeEM5cC1MSlhZejBxbDBhWnphU0h2R29QTHNZN0dZSUJF?oc=5",
   "timestamp": 1798822940.1433935,
   "published_ts": 1798818020.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($49,540) $54,082 Upside Target on Iran Oil Shock and $7.33B 2026 ETF Outflow",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBVTXZHdWx1U2NWUV8yTkN0T0ZLZklFNHFMZ2llSTd1RTk4OFpvUDlkUXdEOXA1X3B1S2lWb2pVcjJqaEVvVkp6S2ltQjNBQlNRU05TUDgwSE1mZlVuYVhWWUJMSzY4U0pIRzBJMFJFcC1rZmFjRG9fb1BCSkNPeWlabFQxc0h6N0QtaFFJdlNhTHBRZUNQVGJ4bG1maG00c2xYMms5MDJvcW1NUEx3?oc=5",
+  "timestamp": 1798825538.0335824,
+  "published_ts": 1798823638.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin (BTC) ETF Outflows Hit $1.54B in December, Sealing a $7.29B Loss",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wbDNNTlFIN3k5NVZGOENpMENlYW1WSEVYRUVlSUZTQndPX0hoLTkwdzJId2lzcDEwd2JaQW9sekxfbWRmd19zYkk2cmdoZTNyUUctS0duUjY?oc=5",
+  "timestamp": 1798825538.9221005,
+  "published_ts": 1798824562.0
  }
 ]
