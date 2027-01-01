@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Grayscale Zcash ETF Draws $20.5 Million in Christmas Week, Surpassing Bitcoin and Ether ETF Inflows",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zaDRPUFVlRm5zaGpmeXBKSnowQmszT0V4ZU9NTnNLNHlQT3c1Y3d2RGVna2xSX0VXbEdDRUJxQ3k3ZjFFcmxvVUNMOWxQRFExV25vRQ?oc=5",
-  "timestamp": 1798502567.4388347,
-  "published_ts": 1798501137.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlBXZlItR2txalZzUGZIOHNYQldPTVlaTUpkc3cwYmZaOWJWTk96SVZER1FlbFBudmRYX3l1ZGJlUUF1QXVteXdvVE1pQ0QwNlM0bnRPcXp0SWRkeGc1VGV1cnhXbDNyQkVyNEJRTnlsU3VaZURiczdfX0k5d0gzRWtZT3BRS3plaFBJQ0dmNlBaaTRnQU1GVUp0a09CbV9qLUZmNA?oc=5",
-  "timestamp": 1798502568.1376104,
-  "published_ts": 1798498815.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "MEXC On-Chain Daily Report: U.S. Spot Bitcoin ETFs Record $7.4 Billion in Net Outflows, Heading Toward Their First Annual Net Outflow",
