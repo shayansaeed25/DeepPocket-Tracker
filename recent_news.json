@@ -2,76 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXc4aDZqOGRObkg0b0FMVnprYmNzeGVyTmVsbGlCYTBfa2J3aS1qQ1g5TXRVa3RDT0tSM3kyNHFFR0M1NFhZYnZJemw1OVQ3RzdPZDF3WWQxUmRob0NhQnc4OE9IVUJmVGo4T3lEV0lWUEZGSFdRcEFfRllDb1UtRmQtVDdodkMtVXJXRFEyemgyekwzQ3VBQ001THhrSHF0UlNDTkYxWQ?oc=5",
-  "timestamp": 1798552962.8518894,
-  "published_ts": 1798550860.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs Attract $449 Million in Three Sessions but Face First Annual Outflows as BlackRock\u2019s Fund Assets Halve",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0hmNEl4LWFENW96VmFQQjc0UC1CMmY1UjhwUFdtVEFCVVZXT0JKX0JSRm5ZVmdkVTNQajVsWm5Cc2JvTjJncXp5ZWNwTC1yd0lERnpWRmh4Vndtd0xpQXc2NmRBNXlmbVhEbGVGZ0M2TEpydWdGdzVTUGNscTd3TDJIUVZmVXJob2NyX3Uxd0c3T0Y0THNaOTZNTFBWYWxmSDE5MTZyWlpmcGVWM0pibXV6VG9aRXJORk9vek0wbjczM25kZzY1T00tQVVCZm10ZXNaeldR?oc=5",
-  "timestamp": 1798552964.4692988,
-  "published_ts": 1798552216.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs draw $449.3 million in three days as Fidelity reclaims $10 billion mark",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnpaTGIyRnFuWGxIbEo2dUZQZm9FYWR4QUlQN2Zfem1DUm5kM0poNC1LS1FNdXhlb0h0Tnc4S0lWckpyTzl1V2kxVk9FX0pvVDR1OC1ta0hORll4Vl9kaTdMclhkNzNzQmJFS0pDTFg2dDhEWERrMHFsR0ZON3dFMjhvN190ZFBpU2doaGlXVVNxVEg4bVJlc1ZoLUdaUXZvLXRoelNEa0NlaW8?oc=5",
-  "timestamp": 1798552965.0681689,
-  "published_ts": 1798527742.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Goldman Sachs Identifies Potential Federal Reserve Policy Shift as Key Driver of Equity Gains in 2027",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEZmemNpZXNrZWstSmQxY1dsZUg5VDhIbzQ1NE1heklZWXJHckFUS01fUFp2Vjc5WFRmWFZSQ2NFWDR1N2ZNdUZjdS1SSlFZQUphX2RWUDVCTW1FajM1QjRySnlzUS1PY01RT2ZyVkYxVE80b2JMR2VBUVRIbVVrOHV4WjVsZDVNX2xkbjNnVjNzODJxMnFIZWh3cWl1UFpHQnQtQWxPdXlOb1E?oc=5",
-  "timestamp": 1798552965.5022292,
-  "published_ts": 1798545844.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "How a one-cent move in BlackRock\u2019s Bitcoin ETF could cost JPMorgan investors $300",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxLZi00ajlrSGlUNUpHaTVMQ3lYa3pnNnlkbkdxYmgzSzJXSnZKY0huVmM0X1V4bVN5aV9CTDg5ZDc4Y1REMGdMNEgzQXVvWmNiUFRpQWJFMWM1M21XZEFVVUdHNXlfT25zRlFvNnRPVkF5b1JqbS0yeXF4b1pacmtkQjFUbGhrU0xpMmpJWE0yd25Wbm8wMGZUcDlBQzViZkZjYThvMA?oc=5",
-  "timestamp": 1798556543.4382873,
-  "published_ts": 1798552803.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "$449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QLUEzcmg3ak0zcUtkN1JEeXlnZWRQVHVVRUZMTTJKZDVBT1ZTRmxEMDMxZ0NRVHlva1dnZGJfSFpMa1FsUm5FVlVLYTJyend1dUs3TEUxeU0?oc=5",
-  "timestamp": 1798556543.4385436,
-  "published_ts": 1798553926.0
- },
- {
-  "coin": "XRP",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning",
-  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN3BzZy1aWEdwd21EaVY4QWFtU3lwWENWbTdTZlFHRnhadGNYenJHWEQ2VVlaV2VMZEQtcExjUmdQUkR3YVR2eV9PT3NWd3lIdFQwXy1TX1NBMjJSVEV4djBlVmRKcldwMXRTTXRkNGY3aXdOaUIwRzFrVTlSMG8zQV9jNzc1OXBnVnVsVWZfeENKX1pUWkV1Q1p5cEEzRzZLS1NZdF9oMXFDYU5aZFI4b01sX1pJNjkzMDNBdzMtVmlmU2QxWUQ3djJabW85VkZKN3ZPTGtlZUNJWndWejhXR0JKMWJUcWY0LUY5bHd3RzhCbzBDb2FYa201UExpZHRBZlE?oc=5",
-  "timestamp": 1798556544.4201517,
-  "published_ts": 1798546741.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Coinbase Shares Trail Bitcoin ETF After 57% Drop",
@@ -1358,5 +1288,35 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
   "timestamp": 1798812142.5430765,
   "published_ts": 1798810200.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs\u2019 First Negative Year",
+  "link": "https://cryptopotato.com/from-35b-in-inflows-to-7-3b-in-outflows-bitcoin-etfs-first-negative-year/",
+  "timestamp": 1798815754.7125587,
+  "published_ts": 1798813542.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Bitcoin ETFs See First Year in the Red",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0NPSzhUYzN0R0NlZ09oOWZlaTh5ZjJTRVhBa2MzRVFuRVZEM2lmNGNnbnhFbnB2cHVNUFFhRXd1Y1pwRXBjRzV6cW9SYW5pNEdSejdpbThjUDRwRUs1SDRDVHNkRjc4Z2JKQzFfd2FmMjBjOVppakM1YVNVMWNWc2Y2bkl6WHlOdnhuV3lWZ2lPdTZRaE90QjZHSWc?oc=5",
+  "timestamp": 1798815755.670552,
+  "published_ts": 1798808398.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot Bitcoin ETFs Record First Annual Net Outflows, Losing $7.3 Billion in 2026: 7 outlets compared",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUhzZ1hnZnVRak9udkx0cmZVTjFTYWZVVzZ0UVh5M2xNcldSSjBQTzJIdk9zRDJ3MERySjA3bXo5YTBZazRrU0JhbzY4bEppVzUzaTZTOEwxZ1FoaVVvUm04R2xBTFI1bDZFbDhuOGdVX3BPZlZVUTFzbXJUN2YzSnYyN1RHT3BVdlVDZ0NoWlBiRENicTlpTG9feEtnWnZabkF3M3llQkgweDhuQmd4bkFsZDY3X2NGSllEd1BSSUZMSWFrSkZ0RVJiMW9hcWlNRzlqVEU0WDhneEtpdDdsY3luMmFQQW1D?oc=5",
+  "timestamp": 1798815755.6707008,
+  "published_ts": 1798813425.0
  }
 ]

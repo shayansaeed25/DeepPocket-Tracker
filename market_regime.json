@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798812147.0397224,
-  "score": -30.2,
+  "computed_at": 1798815760.6754894,
+  "score": -35.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -1.9,
-      "note": "1h → RSI 50 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -18.4,
+      "note": "1h ↓ RSI 38 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -36.1,
-      "note": "139 headlines · 12 bullish / 29 bearish",
+      "score": -29.6,
+      "note": "138 headlines · 12 bullish / 25 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,13 +30,13 @@
       "weight": 0.1
     },
     "global": {
-      "score": -69.7,
-      "note": "mcap -4.6% 24h · BTC dom 54.3%",
+      "score": -81.8,
+      "note": "mcap -5.5% 24h · BTC dom 54.1%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 6.1,
-      "note": "funding +0.0024% · taker buy 51.0%",
+      "score": 4.1,
+      "note": "funding +0.0020% · taker buy 50.4%",
       "weight": 0.1
     }
   },
@@ -50,7 +50,7 @@
       "impact": "Bearish"
     },
     {
-      "title": "Gold heads for worst year since 2013 as rate hikes dim shine",
+      "title": "Bitcoin price struggles below $50,000 after ETF outflows",
       "impact": "Bearish"
     }
   ],
@@ -63,15 +63,15 @@
     "score": -100.0
   },
   "intraday": {
-    "score": 32.0,
-    "status": "NEUTRAL",
-    "btc_1h_above_ema20": true,
-    "btc_1h_rsi": 49.8,
-    "btc_3h_return_pct": -0.09,
+    "score": -33.4,
+    "status": "BEARISH_DUMP",
+    "btc_1h_above_ema20": false,
+    "btc_1h_rsi": 38.0,
+    "btc_3h_return_pct": -1.04,
     "btc_4h_rsi": 52.0,
     "btc_4h_above_ema20": true,
     "veto_short": false,
-    "veto_long": false
+    "veto_long": true
   },
   "fear_greed_value": 19
 }
