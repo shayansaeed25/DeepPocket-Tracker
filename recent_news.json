@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Gold Flows Rise as Bitcoin ETF Funds Pull Back",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTh4NE5NOVZLLVl1RUpIM3RPQ29TaVFqc01LLVM3clpzVGFwU0RFX19aXzZQd3VLT0RVNmg3NVBEbFpkYjE5blQ0Z0NMUFg4UVo0RjNPUXJHODVDaUpDWHN0Q1g3VE44ZnJXMTR1UVJFMy0wQjl4RDBmRlJLdnYwOWlPck1DZw?oc=5",
-  "timestamp": 1798509743.2284503,
-  "published_ts": 1798506420.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "BlackRock (BLK.US) dominates overnight trading in Bitcoin ETFs, while competitors see marginal share gains.",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd3ZMaXNnRDRtXzMwWW1jbWh3M3c0eFp6UWRmQ2pNdTdjYmhLd1RETlVHUzR4QmFKdHJWVFZzdVBxdXNoQlV2M1hiLUlLYWVQalA2YmRNSkN6TU9wbVl6dUFKZHQ5R1o4YzZYdDJYX1JUV2NsUVN0WndhUUthMWh6ZFhCM0NSZENVUTljRW1sQUlUeFBTbkt5a0p1YjdXdHp4ZDF2SHVZSkFwc09qMlFORmpfZ1Ffc2dQQzlCOWNR?oc=5",
-  "timestamp": 1798509743.2286403,
-  "published_ts": 1798485870.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
-  "timestamp": 1798509743.758718,
-  "published_ts": 1798491540.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion",
