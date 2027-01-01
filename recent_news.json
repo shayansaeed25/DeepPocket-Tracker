@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-  "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "timestamp": 1798567073.8523736,
-  "published_ts": 1798566109.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin Price Forecast \u2014 BTC-USD ($48,311) $55,000 Upside Target on $449M ETF Inflow Streak and 5.1% Yield",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkpGM1lSZHVwaHIxYTJoS1lucW96M2pSamNSQmdURG0xcVRpcl9sS0JvUUk1R1JuWDN3OFgwX0YzWnJUamlzeDBENVF0dDQzclo1SXRsbndodkNUSlprSUh5MklkYU9GVmVTZmlUQ012U2tQTWZHVVFONHBRM2VvaW14SzlCQUdsT1JiQlIxTFFiUlNLSnBkdThHMnVGM1pWNVVWMk5xeWtrSXhHa1BPOWF6MWluUUts?oc=5",
-  "timestamp": 1798567075.4579237,
-  "published_ts": 1798564158.0
- },
- {
-  "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
