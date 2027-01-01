@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798790545.4373736,
-  "score": -28.2,
+  "computed_at": 1798794144.1027758,
+  "score": -33.2,
   "label": "BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -3.0,
-      "note": "1h → RSI 46 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
+      "score": -16.5,
+      "note": "1h ↓ RSI 46 · 4h ↑ RSI 52 · 1d ↓ RSI 48 · 7d +0.3%",
       "weight": 0.3
     },
     "news": {
-      "score": -23.1,
-      "note": "136 headlines · 12 bullish / 25 bearish",
+      "score": -28.1,
+      "note": "135 headlines · 11 bullish / 26 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -75.2,
-      "note": "mcap -5.0% 24h · BTC dom 54.5%",
+      "score": -74.6,
+      "note": "mcap -5.0% 24h · BTC dom 54.4%",
       "weight": 0.1
     },
     "derivatives": {
       "score": 8.5,
-      "note": "funding +0.0033% · taker buy 51.8%",
+      "note": "funding +0.0019% · taker buy 51.8%",
       "weight": 0.1
     }
   },
   "headlines": [
+    {
+      "title": "Brasil Bitcoin Pledges No User Losses After $6.7M Outflow",
+      "impact": "Bearish"
+    },
     {
       "title": "Crypto Market 2026 Review: Bitcoin, ETF Outflows, and $10B in Thefts",
       "impact": "Bearish"
     },
     {
       "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
-      "impact": "Bearish"
-    },
-    {
-      "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -3.9,
+    "score": -5.9,
     "status": "NEUTRAL",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 46.5,
-    "btc_3h_return_pct": 0.57,
+    "btc_1h_rsi": 45.9,
+    "btc_3h_return_pct": 0.47,
     "btc_4h_rsi": 51.6,
     "btc_4h_above_ema20": true,
     "veto_short": false,

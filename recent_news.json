@@ -2,46 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "3x Bitcoin ETF (BITH) ETF Price and Holdings",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
-  "timestamp": 1798531360.7675016,
-  "published_ts": 1798520761.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Crypto Markets Today: Bitcoin ETFs head for their first year of net outflows",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMndOSWowX05SbGp2RkNnYV9YU2JkRVNYM01icy1HSldoTTI0cWlKbnNXRC1MZThUWl9Ob2xFNVowLXVZMzhLOVpNWm9MWEdFTkFsVFpoVm43S2RUU0dWTG1WeWZDU0g4UE92WGQ3dXVaQnd3OGxqRlBVZF9KUUFMUDlUX3pya3NHOFpWM3RTakFhcTZoU2UwcW9MYw?oc=5",
-  "timestamp": 1798531360.7678277,
-  "published_ts": 1798529400.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin ETF inflows reach nearly $450 million in three days",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalpKa2NiWjlDQ3BQSkw2MzBRM2xBSHJTSnp4V2tiWVEyVWZnUHZJNmZMdDJoYWhmOTdHZ2NZTG5lUEZ6NGZqWm5aWnNWVEh5eWxpSVNDeGhNZDVnZEQwVnc5Nkd1cVR1UnBuS0o4M21ZV0pGT0lDMlc2S3dSUmFfdXpIajRsWFFhQjBB?oc=5",
-  "timestamp": 1798531362.2225423,
-  "published_ts": 1798528087.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Snowflake Stock and Other US Software Names in Focus as Rate Cut Calls Grow",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejl6RGFfQmg5MHNqMC1na3NJZ1c4STFlbkMyUjNvNnEwaXcxRkFHSVh1bU1kTXctUlNqMC1Yamx2bGEtc3JnZ1NQbTBHQ1ZNUGFsMURleHYxT0Zlc2NGWFhoR0F6cmp3THdtNkF1T0JoY25XaGwwR2hJTm1fRjA4LXJlUWRKNGx0amhQUjlUUU9MSDNKb2dwcFZRa1B4ME0?oc=5",
-  "timestamp": 1798531363.3198438,
-  "published_ts": 1798470639.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -1428,5 +1388,25 @@
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa1JUUUozdUwzNGJyUldUREtLeDZrRXFLaEhwRUlmRUlhZEd0Q19rRm5fRi1QZ1drS2pZT201YV9iLWpodzAzVnk0cVpkUXg3eG00dG1RTmNuQjY0VUh0WEtQQ0doRUV1OGlrdkV0anBEbFpQZE9GSDF2ekJOTmZKV09ETU9uUnQ4Rzc4ZHlBd0d6YkdOWjI3aDNHU0RiWHBQOVNwY0txOHBlcGtFcVpHNmZRbFhzT3V6RlhUZWx0UGxMbm1xYW0zeXJfU3lUX2FUSklXc05ULWY?oc=5",
   "timestamp": 1798786941.5225718,
   "published_ts": 1798760681.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "Federal Reserve worries interest rates have stalled",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0pDQ1ZpVTgzSGZxX0VRdXBMMGhPS2NYVXVUVDNHeUJSSTFxWmp2WUx1UFhvYUUwbTdVbHgyZjVsdGZ5a0ZaVGtmcmNLR01BTHlVemlOSXFSSld2Z2NKUEEwa0QwNFRzU3dCbFhLQXYyNDU4WkVoZTV5bzhZX2hCcVBtQ0NPM2tvTXZWdWtvZEFtTkwtVHZuN1oxNXc2NDNMNU9rZ2ln?oc=5",
+  "timestamp": 1798794139.098181,
+  "published_ts": 1798722313.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
+  "timestamp": 1798794139.0984287,
+  "published_ts": 1798783536.0
  }
 ]
