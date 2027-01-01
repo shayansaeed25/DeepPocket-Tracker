@@ -1288,5 +1288,35 @@
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUhzZ1hnZnVRak9udkx0cmZVTjFTYWZVVzZ0UVh5M2xNcldSSjBQTzJIdk9zRDJ3MERySjA3bXo5YTBZazRrU0JhbzY4bEppVzUzaTZTOEwxZ1FoaVVvUm04R2xBTFI1bDZFbDhuOGdVX3BPZlZVUTFzbXJUN2YzSnYyN1RHT3BVdlVDZ0NoWlBiRENicTlpTG9feEtnWnZabkF3M3llQkgweDhuQmd4bkFsZDY3X2NGSllEd1BSSUZMSWFrSkZ0RVJiMW9hcWlNRzlqVEU0WDhneEtpdDdsY3luMmFQQW1D?oc=5",
   "timestamp": 1798815755.6707008,
   "published_ts": 1798813425.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Spot-Bitcoin ETFs See First Annual Net Outflow Since Launch, With About $8 Billion Exiting in 2026",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aeXFWNUJrWnIycHhoUmVBU3Z1enBMVmZSTDVIYjc0TXFDRjBQWEpDN1ltUlNfTkZKd2hnQ1pZUzIzdU1MWU9COWt6SElOb2VvdGFUSQ?oc=5",
+  "timestamp": 1798822938.8722057,
+  "published_ts": 1798821106.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Bitcoin ETF funds post a net outflow for the full year for the first time after more than $6 billion flowed out in November alone",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMVJ1Y1YtUVR0aDN5SGZYMnNtUndNRmpUVm5YVW10S0E0VThCano5ZThGSC1VcWY5QnlwbmczSU41ckxhODJlWTVvbnktenB1RzZNZHJHRzBWdW1MaFpQVXVlakFULWlhcmp5eUgxWUZPM3JrNFlCNHp2Nk5rVGJKRWdzczFBekVEV2g5UkhOWUUxUmJpMG5zNWRBakc?oc=5",
+  "timestamp": 1798822939.6257203,
+  "published_ts": 1798819704.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin Recovery May Wait Until April 2027 as ETF Outflows and Rate Risks Linger",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV200OUEwYk9XTWJxVEl6Q21OQ0l5TGJieV91QWJtWjNjeGpjdjZVTWlXMXdVUHZxRGFlRkR2M0tSYWZqaVFZcmkzNk9iVkN0TkRqdjlLb05WSG5KZjNzWHdWcmxKVXBtVENyYnF6LWEzZ0w3OHdmdURPTjdOMU1nMG01cktjc1UtcThwMXpEeEM5cC1MSlhZejBxbDBhWnphU0h2R29QTHNZN0dZSUJF?oc=5",
+  "timestamp": 1798822940.1433935,
+  "published_ts": 1798818020.0
  }
 ]
