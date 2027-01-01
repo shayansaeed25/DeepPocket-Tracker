@@ -2,26 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOEEySlRDWVdGUlVLejR4QmRDNWphc3p2RnFkV0lldWtMM0stam5PaE1pZEw3VDVYRmN5dDB5SFFTWmRJNm8zeDNNTUwxMDBzZzBDMVBSQ2xyS000UXdyTkhRdlJVdFhyWUd5TkVRQzdCeWtYTk9LOFpHTHhnNFJBdFI2VE1lY2NqMnhYZXU4UEprTkR3dGFBZXphdU82ZEVJMUdld0toZHAwQy13QmpxSE5mMmFfRUlCeUxleWtzMk4tbGVwN2hWNzhJN2dMeXNkdWpyTmw4N3VaTzFQcUZYSzFlWk1URXph?oc=5",
-  "timestamp": 1798549341.4674966,
-  "published_ts": 1798545600.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Cuba tensions, higher oil prices and Fed rate bets - what\u2019s moving markets",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWZzOFY2MHFudmxBd3ZITGNrN1pnX210RnlyVGtoTk5qWE90TEZfQkxENjBzdjhiVE02SGxCM3N6UTY5cVVFS3l5VnBqbjNZT2h4YVg1QVdCb2JrNG9jQmJyWGhtdGpFOUJJLWhyWjVJTWVvMUhodVg4cVRDLWdfbjhaa3RyRTZfVDE0cndCbENZdnJBR0VWcllxcmdvYk5xNUtmRFc0WDJGRHFtSXlMSU5wZjNWS1F5VWlpbmM1Umw?oc=5",
-  "timestamp": 1798549343.2263339,
-  "published_ts": 1798534859.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
@@ -1338,5 +1318,45 @@
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2laWkowX2Eyc0UwX3YtNDluOV9pNEp2VENLdmxONURMOHcwcXBKZ3F5YTBleDJEWHgyX2tZMzNXb1dnYmJJVk1OXzhBM3g5Q2otaU1FUnVEbjFTdXhheVRWc0lMRHhDNV84ODV4UzFPMlN2UU5aa1c2VTNQOS1wZkFkUjZfQ3JlSDIxbnBDVFFjci04ZzRZ?oc=5",
   "timestamp": 1798808539.0465086,
   "published_ts": 1798807071.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+  "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "timestamp": 1798812139.2752903,
+  "published_ts": 1798810383.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "Bitcoin price struggles below $50,000 after ETF outflows",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWSHhmd0tGN2xwT3VEdHZJNjRiWGpuVjBOQm5OdnJ2bnhKd3pDaDBtSTgzQTBpRHZMb1B3Vnd0UmZvdkd2bTBmdGhZODlKaFBqMDlTazhuUkI2eEs5cWpsc2dPNA?oc=5",
+  "timestamp": 1798812140.9126384,
+  "published_ts": 1798811349.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bullish",
+  "severity": "HIGH",
+  "title": "IBIT ETF Price Forecast \u2014 IBIT ($28.81) $31.12 Upside Target on $188M Weekly Bitcoin ETF Inflow and Record Shorts",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFVHYkFvZHBHdFlVSUJkWWJJek5JU0FqbmhsRS1KcFMwYV9sRFZFR3E4VGhkRlFtTmV2SkN0U3UtSHRqcVA4ajFraGpkcmc2M2M0WmRWcUdJQmhJRmZhSHp2cFgwSWNIVU5MU09FTzlaZzVpbUtVSW1JUXBnM1RnaVZQc2U3d3VYb0FuSXBIYWRwN3dibFBxbVk2N0dfWDNHajAwbTJSaGVFMzdCbmxpLQ?oc=5",
+  "timestamp": 1798812141.5572255,
+  "published_ts": 1798754337.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+  "timestamp": 1798812142.5430765,
+  "published_ts": 1798810200.0
  }
 ]
