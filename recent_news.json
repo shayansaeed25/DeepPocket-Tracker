@@ -1,25 +1,5 @@
 [
  {
-  "coin": "HYPE",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "4 weeks of HYPE ETF inflows and $59.16M in platform buying: Who\u2019s driving Hyperliquid?",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmZTRHp5MXVHVV91SWlPWF9qNGc3cldoc3pXbXJMQWxZM2loUWZGR29EYkRwZUdGYjJ3dGRDaDdtd29mOGJ6R2NHWm5EeGh2OExsekprZDdKM0N6b3dEc3ZkUWJPc2gwZFhFOHVZSUZLeXI5N2Y1VnhpRmNzOG5CMWRKbnRMOTRic2FjaEN5MGxiYTNSZ3U2cUJGLVFWd0xrUmY2TVNrZTQ?oc=5",
-  "timestamp": 1798542140.847774,
-  "published_ts": 1798534836.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs log $449 million three-day inflow streak as December outflows mount",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tZWhCZ1VOejJSdm5nUGdIaWlHTWxPSHc5aFdGbmtGMmtiUzNhSU5wU2hZbUk2QmV3SUVyMFIyaTZOdERzdldQd1FVLUhhTy15TGMxOGxXOWg?oc=5",
-  "timestamp": 1798545605.8212638,
-  "published_ts": 1798543188.0
- },
- {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
   "impact": "Bearish",
@@ -1338,5 +1318,15 @@
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
   "timestamp": 1798801339.850062,
   "published_ts": 1798723302.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Mixed",
+  "severity": "LOW",
+  "title": "ProShares CoinDesk 20 Crypto ETF (KRYP) Seasonal Returns Chart - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sMDhKMVROaGpXQVNfbjVqdkdlRkg5R2tDRmNBNWlJVkdydXZ3bC12eE1hRVpFZzgzUEFlOVE2eHBFSXNTd1VKTFRRSkI0dnFBVjMtWjR1RF8wSUhhTDhGcE5R?oc=5",
+  "timestamp": 1798804937.12235,
+  "published_ts": 1798789358.0
  }
 ]
