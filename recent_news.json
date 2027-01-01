@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYTlVajRxT19FeDVDaUN3VHUyQkJIUkpQZnR6elhjdGcwZTk5M2lTR2JsRmh5RUQ3Wkh2VWpGR0FLWUZBZjJMOFJ5dHBBNXRKTWtJVXRzQjNubFIteW1LSUZUTUZ6Ym4wOWhoU0ZMLWluTEhUSkY0VGVjdXNPMnpXWUFpTy13S1hpT1VSMzNnU3NnbjlTQ2hROXhJa3RIVzJEMFRzbXBBVTY4ckFxaUlMOER1UDRUaXNvT045ai1UY2FtOXpmNDZ0RmFYUzhRTU1pbng3eHNKQ3RKLTBOSGFzUHhyNjNKakRQbGlNRFpWMGlHUVYtQ2hWZzJuMmpsbUN0amZJNVlXOTZaLXlFVmxqVy1xMGU?oc=5",
-  "timestamp": 1798513358.0701127,
-  "published_ts": 1798490346.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bullish",
   "severity": "HIGH",
   "title": "IBIT ETF Price Forecast \u2014 IBIT ($27.49) $31.10 Upside Target on $281.7M Christmas Eve Bitcoin ETF Inflow",
