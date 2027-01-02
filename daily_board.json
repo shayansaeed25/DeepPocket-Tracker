@@ -1,6 +1,20 @@
 {
  "date": "2027-01-02",
- "entries": [],
+ "entries": [
+  {
+   "key": "SUIUSDT|SHORT|STRATEGY",
+   "symbol": "SUIUSDT",
+   "direction": "SHORT",
+   "source": "Consensus: Alpha Prime, Elite Trend, Future Admiral, Global Core",
+   "score": 100.0,
+   "tier": "A",
+   "price": 0.5171,
+   "stop": 0.52868222,
+   "timeframe": "1h",
+   "session": "LONDON_SESSION",
+   "time": "08:03"
+  }
+ ],
  "posted_slots": [
   6
  ]
