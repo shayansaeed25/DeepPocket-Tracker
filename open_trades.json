@@ -124,10 +124,10 @@
     "created_ts": 1798877027499.7139,
     "position_size_usd": 100.0,
     "quantity": 193.38619222587508,
-    "last_price": 0.5228,
-    "checked_through_ts": 1798887660000,
-    "last_checked_ts": 1798887660000,
+    "last_price": 0.5218,
+    "checked_through_ts": 1798890960000,
+    "last_checked_ts": 1798890960000,
     "max_favorable_pct": 0.3287565267839909,
-    "max_adverse_pct": -1.2183330110230095
+    "max_adverse_pct": -1.2956874879133773
   }
 ]
