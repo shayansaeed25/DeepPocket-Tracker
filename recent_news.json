@@ -2,36 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "MEDIUM",
-  "title": "Bitcoin ETFs end $449m inflow streak as BlackRock\u2019s crypto funds shed $39m",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80dkg5OFduNkhXYU9fS2dYTTRsOGVLdWRDWERnT0RiVUFXWTNSQ0stakJJbWhRdGFFNzlRdl9CUXBjLUo5dGxRNHhNYU4yOW45RVVTWGtIWENOZ0FqdFNWOHl3ckJzbGdIVlB2ZHlhZEJMbWJ3?oc=5",
-  "timestamp": 1798617742.6387541,
-  "published_ts": 1798614420.0
- },
- {
-  "coin": "BTC",
-  "category": "Hack / Exploit",
-  "impact": "Bearish",
-  "severity": "HIGH",
-  "title": "Bitcoin Stumbles Below $48,000 as 10-Year Treasury Yield Breaches 5% and ETF Outflows Resume",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IR3RyWkdtekY0NUU4ZVM5ZHZQN3hESmRwM1B0akxKUnB5cnlfRmlkelREcnp1cy1abFNZQng0dktyVTBjWXdKTXRiblVxUWZqQmhBcDFyVThoWUdkTTlxNF9GSFRvdHZyb1IxTk8wLVNkYS01Snc?oc=5",
-  "timestamp": 1798617743.5794284,
-  "published_ts": 1798616100.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Bullish",
-  "severity": "HIGH",
-  "title": "Bitcoin holds near $49k as ETF inflows reach $437 million",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFZoaGJFaG01YXhHeUVjNTNuYlFRWXNoLTBHRlNiMWlVb0Fzd0lBQVJRZWtsXy00b0lXTG5UaGFtSmlJZVhYTnYyMnptV3lFMnVjNEV1S2R2cnZma3FRbmVkQVdhRXBqb21OR2VDOGFYdU9NWjh4bC1DaUphdFpZRHJ3RnRJam9pbGVJcXNfVlA3MDZ3eUE?oc=5",
-  "timestamp": 1798621151.648337,
-  "published_ts": 1798613746.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Bearish",
   "severity": "MEDIUM",
   "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027",
@@ -1128,5 +1098,15 @@
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGZoalZRU3c5MnZ4SjVPdlFfenI1dHBHVmpRQVhRRXBMSkJncGh1SVhxcm13T3dsLXdpZ1hfcVRDYUZJOUxUSkpWeUE1VENwTXc5VTlmRy1SZElkcVhlQVR6VDI4UXpKUUtjaUJsSkRJWkdGcEZHRmtwb25GUDdsWHl3dmFDWS1ZWFlRc1RmaEpHdE10V2Q1ZDRTVFFCVXdxdFB4MFZpN05DakdPRlpiRGlyMVR0NFVfNlhKTm02emhrMHpDTEF3d29YSUw3OE9fcUlj?oc=5",
   "timestamp": 1798861355.3775625,
   "published_ts": 1798836712.0
+ },
+ {
+  "coin": "BTC",
+  "category": "ETF / Institutional Flow",
+  "impact": "Bearish",
+  "severity": "MEDIUM",
+  "title": "Bitcoin ETFs draw $156m in final week as December losses top $1.5b",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmaXFqRlQzMFM0cWFZUE9KQnVMamIybGthblZNRjZiUG12ZldjSVhYTHIydDNpbFpWZWdTLVJqTE5kMDJKY1ptR2M0dFF3Ni10LUdDS2JkNGJoUmxuUjNnZnhMN0haSC1faG84LURBcGdGWWdfNndwaWFydw?oc=5",
+  "timestamp": 1798880538.7646725,
+  "published_ts": 1798876825.0
  }
 ]
