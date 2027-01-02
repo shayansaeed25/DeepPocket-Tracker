@@ -1,26 +1,6 @@
 [
  {
   "coin": "BTC",
-  "category": "ETF / Institutional Flow",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Bitcoin ETFs Rally $449M After Holidays",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVXlBMDJNX3NkVEM0Um04ZjQ2bXh1ZDQxRi1nR3plSVIzVnc0b1luVW9JQkhlazdZRGhIalA1NTBWN3ZELVh6TThtODZZSTFqRF9MMWlDb1JjYnlWNk55U1NUd2t2cl92Y19LM21iRWd3WEJXTDkzNU9ySXFRVmZpS0hHLVlXWmxXeWsyN01XVWlBZw?oc=5",
-  "timestamp": 1798593141.980228,
-  "published_ts": 1798568520.0
- },
- {
-  "coin": "BTC",
-  "category": "Macro / Fed / CPI",
-  "impact": "Mixed",
-  "severity": "LOW",
-  "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-  "timestamp": 1798593142.4560122,
-  "published_ts": 1798572554.0
- },
- {
-  "coin": "BTC",
   "category": "Macro / Fed / CPI",
   "impact": "Mixed",
   "severity": "LOW",

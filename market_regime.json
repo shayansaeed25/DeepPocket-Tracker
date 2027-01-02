@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798851744.121629,
-  "score": -45.2,
+  "computed_at": 1798855344.869614,
+  "score": -44.6,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
-      "score": -59.8,
-      "note": "1h ↓ RSI 18 · 4h ↓ RSI 36 · 1d ↓ RSI 43 · 7d -5.1%",
+      "score": -59.4,
+      "note": "1h ↓ RSI 27 · 4h ↓ RSI 36 · 1d ↓ RSI 43 · 7d -5.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -16.9,
-      "note": "86 headlines · 6 bullish / 15 bearish",
+      "score": -20.6,
+      "note": "126 headlines · 8 bullish / 23 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -30,27 +30,27 @@
       "weight": 0.1
     },
     "global": {
-      "score": -92.3,
-      "note": "mcap -6.2% 24h · BTC dom 53.6%",
+      "score": -81.9,
+      "note": "mcap -5.5% 24h · BTC dom 53.7%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": 7.5,
-      "note": "funding -0.0060% · taker buy 49.0%",
+      "score": 9.5,
+      "note": "funding -0.0072% · taker buy 49.7%",
       "weight": 0.1
     }
   },
   "headlines": [
     {
-      "title": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027?",
-      "impact": "Bullish"
-    },
-    {
       "title": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K",
       "impact": "Bullish"
     },
     {
-      "title": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse",
+      "title": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027?",
+      "impact": "Bullish"
+    },
+    {
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
       "impact": "Bearish"
     }
   ],
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -88.3,
+    "score": -81.6,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 18.4,
-    "btc_3h_return_pct": -2.13,
+    "btc_1h_rsi": 26.8,
+    "btc_3h_return_pct": -0.81,
     "btc_4h_rsi": 35.6,
     "btc_4h_above_ema20": false,
     "veto_short": false,
