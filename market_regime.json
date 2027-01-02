@@ -1,17 +1,17 @@
 {
-  "computed_at": 1798880544.694943,
-  "score": -47.8,
+  "computed_at": 1798884144.0413187,
+  "score": -48.2,
   "label": "STRONG BEARISH",
   "coverage": 1.0,
   "components": {
     "btc_momentum": {
       "score": -59.9,
-      "note": "1h ↓ RSI 30 · 4h ↓ RSI 32 · 1d ↓ RSI 43 · 7d -5.1%",
+      "note": "1h ↓ RSI 29 · 4h ↓ RSI 32 · 1d ↓ RSI 43 · 7d -5.1%",
       "weight": 0.3
     },
     "news": {
-      "score": -17.6,
-      "note": "115 headlines · 5 bullish / 15 bearish",
+      "score": -19.7,
+      "note": "115 headlines · 6 bullish / 18 bearish",
       "weight": 0.2
     },
     "macro": {
@@ -31,12 +31,12 @@
     },
     "global": {
       "score": -100.0,
-      "note": "mcap -8.2% 24h · BTC dom 54.8%",
+      "note": "mcap -6.9% 24h · BTC dom 54.8%",
       "weight": 0.1
     },
     "derivatives": {
-      "score": -8.7,
-      "note": "funding +0.0059% · taker buy 46.1%",
+      "score": -9.1,
+      "note": "funding +0.0042% · taker buy 46.0%",
       "weight": 0.1
     }
   },
@@ -46,12 +46,12 @@
       "impact": "Bearish"
     },
     {
-      "title": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K",
-      "impact": "Bullish"
+      "title": "Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow",
+      "impact": "Bearish"
     },
     {
-      "title": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disa",
-      "impact": "Bearish"
+      "title": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K",
+      "impact": "Bullish"
     }
   ],
   "last_report_ts": 1798873345.6880405,
@@ -63,11 +63,11 @@
     "score": -100.0
   },
   "intraday": {
-    "score": -70.0,
+    "score": -71.6,
     "status": "BEARISH_DUMP",
     "btc_1h_above_ema20": false,
-    "btc_1h_rsi": 29.6,
-    "btc_3h_return_pct": 0.17,
+    "btc_1h_rsi": 29.5,
+    "btc_3h_return_pct": 0.05,
     "btc_4h_rsi": 32.2,
     "btc_4h_above_ema20": false,
     "veto_short": false,
