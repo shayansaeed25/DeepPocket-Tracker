@@ -2,16 +2,6 @@
  {
   "coin": "BTC",
   "category": "ETF / Institutional Flow",
-  "impact": "Bearish",
-  "severity": "MEDIUM",
-  "title": "21shares to liquidate three US-listed crypto ETFs",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2Q5aEdaS3FBYlRmZHhXSlBtUEZpa05MZGh6VmFLSFFNbUFOLUNvTWpHdm5zdjhSV1VuNTlBWlhjVnZXRERTdUdUNWRiRDlSV1o2V0dhSlBOakZ5MW52TlJKU1VIT2pUdFFNQmJTTVNaQ3ZEY3VnaGljVHk0RXdQRXB1aTBSUQ?oc=5",
-  "timestamp": 1798588940.5236416,
-  "published_ts": 1798587646.0
- },
- {
-  "coin": "BTC",
-  "category": "ETF / Institutional Flow",
   "impact": "Mixed",
   "severity": "LOW",
   "title": "Bitcoin ETFs Rally $449M After Holidays",
@@ -1208,5 +1198,15 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjZJOV9QMjN1ejhFZjAtRXVvN21rS0VWWFpRUzdyMmFibndvd0Zxd05SMnNhWXUwT1B2UFZzMExzeUR3dmg1VkdlUlVrOWRDcXBPZHB2eHhpUFJUN29fTk9pOTBtWVl4a2pCd2JhUGlidUVydjVEZDdTMXB0X21Mb1ctaWNNOEY3VWMxNWY2ZFVpaDRfT2NaTQ?oc=5",
   "timestamp": 1798845341.6380556,
   "published_ts": 1798775575.0
+ },
+ {
+  "coin": "BTC",
+  "category": "Macro / Fed / CPI",
+  "impact": "Bearish",
+  "severity": "HIGH",
+  "title": "US tariff move deepens global supply concerns for copper futures market",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVpzdnFHLVg2bUcwbUFNWHczX0V6NzJrN29fR181Zkp6NlVSSXg1Nm5nVGtUcUxsNVA0eFM5YkV2dEh1Y1VRUUJlYWhCeWIzNGozUl9pSkFIRndiMnF2S3FJUUpqbkVCT0dFLWQxRWZROGlTa2VBSllMQWxJRVR6NDJ1eFZxa0k5Uy00?oc=5",
+  "timestamp": 1798848142.649988,
+  "published_ts": 1798825477.0
  }
 ]
